@@ -1,0 +1,53 @@
+Term,Definition,Chapter,Difficulty
+Reference Service,"Personal assistance provided by library staff to users in pursuit of information.",1,Easy
+Samuel Swett Green,"Pioneer who introduced the concept of reference services in 1876 emphasizing personal relations with readers.",1,Easy
+Conservative Reference,"A reference philosophy where the librarian strictly points patrons to sources without searching or interpreting for them.",1,Medium
+Moderate Reference,"A balanced reference philosophy where the librarian instructs and guides the user in conducting their search.",1,Easy
+Liberal Reference,"A comprehensive reference philosophy where the librarian conducts the full search and delivers the synthesized answer to the patron.",1,Medium
+Reference Interview,"The structured interpersonal dialogue between a librarian and patron to clarify and identify the user's real information need.",1,Easy
+Open-Ended Question,"A question that encourages patrons to describe their research topic in their own words without restriction.",1,Easy
+Closed-Ended Question,"A targeted question with a yes/no or specific factual answer used to verify boundaries like dates or language.",1,Medium
+Bibliographic Database,"A digital database providing structured citations and abstracts of literature without full text.",2,Easy
+Full-Text Database,"A database that provides complete digital articles and book chapters alongside bibliographic metadata.",2,Easy
+Citation Indexing,"A bibliographic retrieval system tracking forward and backward citation relationships between scholarly papers.",2,Hard
+Discovery Service,"A unified single-search interface indexing library catalogs, e-resources, and repositories simultaneously.",2,Medium
+Institutional Repository,"A digital archive maintained by an institution to preserve and provide open access to its research output.",2,Medium
+EZproxy,"A reverse proxy server used by libraries to grant authenticated off-campus access to restricted subscription e-resources.",2,Medium
+Hernon & McClure 55% Rule,"Landmark finding that reference librarians historically answered factual and bibliographic queries accurately only 50-55% of the time.",3,Hard
+LibQUAL+,"A standardized survey instrument measuring patron perceptions of library service quality across three dimensions.",3,Hard
+Unobtrusive Testing,"An evaluation method where proxy patrons ask standardized questions without library staff knowing they are being evaluated.",3,Hard
+Transaction Log Analysis,"The examination of recorded electronic transaction records such as chat logs and search queries to assess user patterns.",3,Medium
+Ready Reference,"Brief, factual inquiries that can typically be answered within 2 to 5 minutes using an authoritative reference tool.",4,Easy
+Almanac,"A compendium of useful data, statistics, tables, and miscellaneous facts published periodically.",4,Easy
+Yearbook,"An annual reference publication summarizing the events, statistics, and developments of a single designated calendar year.",4,Easy
+Handbook,"A compact reference volume containing concise facts, formulas, principles, or tables in a specific field.",4,Medium
+Directory,"A systematic list of persons, organizations, or manufacturers providing contact and descriptive information.",4,Easy
+Gazetteer,"A geographical dictionary providing alphabetical entries of place names, coordinates, and physical or historical descriptions.",4,Medium
+Atlas,"A bound or digital collection of geographic, political, or thematic maps.",4,Easy
+Search Strategy,"A systematically planned pathway and set of commands designed to retrieve relevant information from a database.",5,Easy
+Boolean AND,"A logical operator retrieving documents containing both keywords, narrowing the search and increasing precision.",5,Easy
+Boolean OR,"A logical operator retrieving documents containing either or both keywords, broadening the search and increasing recall.",5,Easy
+Boolean NOT,"A logical operator that excludes documents containing the specified term.",5,Easy
+Truncation,"A search technique using a symbol like * to search a root word stem with various possible word endings.",5,Medium
+Wildcard,"A search symbol like ? used within a word to account for spelling variations or single character changes.",5,Medium
+Nesting,"The use of parentheses in search strings to establish logical order of evaluation for Boolean operators.",5,Medium
+Phrase Searching,"Enclosing terms in quotation marks to force words to appear adjacent to each other in exact sequence.",5,Easy
+Field Limiting,"Restricting a search query to specific metadata fields such as Title (TI), Author (AU), or Subject (SU).",5,Medium
+Precision,"The proportion of retrieved documents that are relevant to the user's information need.",5,Medium
+Recall,"The proportion of all relevant documents existing in the database that are successfully retrieved.",5,Medium
+Social Media Analytics (SMA),"The art and science of extracting actionable insights from semi-structured and unstructured social media data.",6,Medium
+Text Analytics,"The extraction of structured themes, sentiment polarity, and topics from unstructured textual comments and posts.",7,Medium
+Sentiment Analysis,"An NLP technique that classifies text into positive, neutral, or negative emotional tone.",7,Medium
+Action Analytics,"The measurement of patron engagement actions such as likes, shares, comments, bookmarks, and link clicks.",7,Easy
+Engagement Rate,"The percentage of total audience impressions or followers that actively interacted with a social media post.",7,Medium
+Network Analytics,"The structural analysis of social relationships, follower graphs, and information diffusion using graph theory.",7,Hard
+Social Network Analysis (SNA),"A methodological technique that models social entities as nodes and their relationships as ties.",7,Hard
+Degree Centrality,"The total number of direct connections a node maintains in a network graph, indicating immediate popularity.",7,Hard
+Betweenness Centrality,"The frequency with which a node falls on the shortest path between other nodes, indicating a bridge or gatekeeper role.",7,Hard
+Closeness Centrality,"A metric measuring how close a node is to all other nodes in a network, indicating speed of information access.",7,Hard
+Mobile & Apps Analytics,"The evaluation of user access, traffic volume, and app performance across smartphone and tablet platforms.",7,Medium
+Hyperlink Analytics,"The mapping and evaluation of inbound, outbound, and referral hyperlinks connecting web and social assets.",7,Hard
+Search Engine Analytics,"The analysis of search query terms, keyword trends, and discoverability logs on search engines and library OPACs.",7,Medium
+Location Analytics,"The spatial and geographic analysis of social interactions using GPS geotags and check-in coordinates.",7,Medium
+Proactive Reference,"A service model where librarians use data to anticipate patron difficulties and initiate research assistance.",8,Medium
+Personal Data Protection Act (PDPA),"Malaysian legislation governing the lawful and ethical collection, processing, and protection of personal data.",8,Hard

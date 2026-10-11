@@ -1,0 +1,26 @@
+# === OS Artifacts ===
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# === Temporary Files ===
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+
+# === Editor / IDE ===
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# === Office Temp Files ===
+~$*
+*.~lock.*
+
+# === System ===
+$RECYCLE.BIN/
+System Volume Information/
