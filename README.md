@@ -134,6 +134,9 @@ cd IML302
 
 - [Scheme of Work (Syllabus & SLT)](References/SCHEME_OF_WORK.md)
 - [Official Scheme of Work PDF](References/IML302_SoW_20264%20-%20Updated.pdf)
+- [Academic Calendar & Class Timetable Guide](References/ACADEMIC_CALENDAR_AND_TIMETABLE.md)
+- [UiTM Academic Calendar System Repo](file:///D:/RepoTools/GitHub/uitm-systems/uitm-academic-calendar)
+- [UiTM Timetable System Repo](file:///D:/RepoTools/GitHub/uitm-systems/uitm-timetable)
 - [Course Assessment Guidelines & Rubrics](References/COURSE_GUIDELINES.md)
 - [Individual Assignment Template (30%)](Project_Assignments/Individual_Assignment_Template.md)
 - [Group Project Report Template (30%)](Project_Assignments/Group_Project_Report_Template.md)
@@ -150,4 +153,5 @@ cd IML302
 ---
 
 *Course: IML302 — Digital Reference and Information Analytics | Faculty of Information Science | Universiti Teknologi MARA (UiTM)*
+
 

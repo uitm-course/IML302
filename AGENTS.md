@@ -101,3 +101,19 @@ When assisting with the Group Project, strictly adhere to the project framework:
   2. Khan, G. F. (2015). *Seven layers of social media analytics: Mining business insights from social media text, actions, networks, hyperlinks, apps, search engine, and location data*. CreateSpace Independent Publishing Platform.
   3. Wong, M. A., & Saunders, L. (Eds.). (2020). *Reference and information services: An introduction* (6th ed.). Libraries Unlimited.
 
+---
+
+### 9. External System References: Academic Calendar & Timetable
+- **Academic Calendar (Source of Truth):**
+  - Always refer to the dedicated system repository at [`D:\RepoTools\GitHub\uitm-systems\uitm-academic-calendar`](file:///D:/RepoTools/GitHub/uitm-systems/uitm-academic-calendar) for official UiTM academic session dates, lecture weeks, mid-semester breaks, revision weeks, and examination schedules.
+  - Campus classification: **Group A (Kedah Campus)** — working week runs from Sunday to Thursday.
+  - Semester reference: **Semester 20264** (October 2026 – February 2027).
+- **Class Timetable (Source of Truth):**
+  - Always refer to the dedicated system repository at [`D:\RepoTools\GitHub\uitm-systems\uitm-timetable`](file:///D:/RepoTools/GitHub/uitm-systems/uitm-timetable) (`web/public/api/groups/K.json` and database) for official class schedules, room allocations, and lecture/tutorial hours.
+  - Class Group: `KCDIM1445E` | Campus: `K` (UiTM Kampus Sungai Petani).
+  - **IML302 Class Schedule:**
+    - **Monday 10:00 AM – 12:00 PM:** Room **TEC1** (Face-to-Face Lecture & Practical Lab).
+    - **Monday 04:00 PM – 05:00 PM:** **BLENDED** (Online Guided Learning / Tutorial).
+  - Summary reference document: `References/ACADEMIC_CALENDAR_AND_TIMETABLE.md`.
+
+
