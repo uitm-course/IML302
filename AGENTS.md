@@ -93,6 +93,13 @@ When assisting with the Group Project, strictly adhere to the project framework:
   - **Telephone:** `019-9579576` / `04-4562411`
   - **Office:** Room A2-1023 (UiTM Cawangan Kedah, Kampus Sungai Petani)
   - **Profile Card:** `Assets/lecturer_profile.png`
+- **Official Course Telegram Group & Guidelines:**
+  - **Platform:** Telegram Group ("Welcome to IML302: Digital Reference and Information Analytics") administered by Dr. Sharunizam ("SS").
+  - **Functional Hub:** Announcements (lecture links, schedule changes, assignment deadlines), Q&A / discussions, and resource sharing (data science, library analytics).
+  - **Group Rules & Etiquette:**
+    1. *Respect & Positivity:* Maintain respectful, constructive, and supportive discussions.
+    2. *Check Pinned Messages First:* Core syllabus documents (including [`IML302_SoW_20264 - Updated.pdf`](References/IML302_SoW_20264%20-%20Updated.pdf)) and critical links are pinned.
+    3. *Communication Hours:* Inquiries welcome anytime, but official responses follow working days/hours (Sunday to Thursday in Kedah); responses after hours or on weekends may take longer.
 - **Cohort & Class Group:** `KCDIM1445E` (20 Students, Semester 20264)
   - **Class Roster Document:** `References/CLASS_ROSTER.md`
   - **Photo Directory:** `Assets/classmates_roster.png`
@@ -105,15 +112,35 @@ When assisting with the Group Project, strictly adhere to the project framework:
 
 ### 9. External System References: Academic Calendar & Timetable
 - **Academic Calendar (Source of Truth):**
-  - Always refer to the dedicated system repository at [`D:\RepoTools\GitHub\uitm-systems\uitm-academic-calendar`](file:///D:/RepoTools/GitHub/uitm-systems/uitm-academic-calendar) for official UiTM academic session dates, lecture weeks, mid-semester breaks, revision weeks, and examination schedules.
-  - Campus classification: **Group A (Kedah Campus)** — working week runs from Sunday to Thursday.
-  - Semester reference: **Semester 20264** (October 2026 – February 2027).
+  - Dedicated system repository: [`D:\RepoTools\GitHub\uitm-systems\uitm-academic-calendar`](file:///D:/RepoTools/GitHub/uitm-systems/uitm-academic-calendar).
+  - Official HEA Source: [UiTM HEA Academic Calendar](https://hea.uitm.edu.my/index.php/calendars/academic-calendar) (Approved by 327 UiTM Senate / Updated 10 February 2026).
+  - Campus classification: **Group A (Kedah Campus)** — academic week runs Sunday to Thursday.
+  - Semester reference: **Session 2026/2027, Semester I [20264]** (Commenced **Sunday, 27 September 2026**).
+  - **Calibrated 14-Week Calendar & Assessment Schedule (Group A):**
+    - **Week 1 (27 Sep – 1 Oct 2026):** Semester Commencement, Orientation & Entrance Survey.
+    - **Week 2 (4 Oct – 8 Oct 2026):** Chapter 1 (cont.), Entrance Survey deadline.
+    - **Week 3 (11 Oct – 15 Oct 2026):** **[CURRENT TEMPORAL ANCHOR]** First active lecture sessions; Chapter 2; Individual Assignment briefed.
+    - **Week 4 (18 Oct – 22 Oct 2026):** Chapter 3: Evaluation of Reference Services.
+    - **Week 5 (25 Oct – 29 Oct 2026):** Chapter 4: Ready Reference Sources.
+    - **Week 6 (1 Nov – 5 Nov 2026):** Chapter 5: Search Strategy | ⏰ **DUE: Individual Assignment (30%)**.
+    - **Week 7 (8 Nov – 12 Nov 2026):** Chapter 6: Social Media vs Traditional Analytics | Group Project Briefing.
+    - **Week 8 (15 Nov – 19 Nov 2026):** Chapter 7: Seven Layers (Part 1: Text, Action, Network Analytics).
+    - **Week 9 (22 Nov – 26 Nov 2026):** Chapter 7: Seven Layers (Part 2: Mobile, Hyperlink, Search, Location Analytics).
+    - **Week 10 (29 Nov – 3 Dec 2026):** Chapter 8: Aligning Analytics with Library Goals.
+    - **Week 11 (6 Dec – 10 Dec 2026):** Revision tutorial & Final Test consultation.
+    - **Week 12 (13 Dec – 17 Dec 2026):** ⏰ **Final Test (Face-to-Face, 2 Hours, 30%)** & Exit Survey opens.
+    - **Mid-Semester Break (20 Dec – 26 Dec 2026):** 1 Week recess (Christmas: 25 Dec).
+    - **Week 13 (27 Dec – 31 Dec 2026):** Group Project report drafting & refinement.
+    - **Week 14 (3 Jan – 7 Jan 2027):** ⏰ **DUE: Group Project Report (30%) & Group Presentation (10%)**.
+    - **Revision Week (10 Jan – 16 Jan 2027):** 1 Week.
+    - **Final Examination Period (17 Jan – 6 Feb 2027):** 3 Weeks *(No central paper for IML302)*.
 - **Class Timetable (Source of Truth):**
-  - Always refer to the dedicated system repository at [`D:\RepoTools\GitHub\uitm-systems\uitm-timetable`](file:///D:/RepoTools/GitHub/uitm-systems/uitm-timetable) (`web/public/api/groups/K.json` and database) for official class schedules, room allocations, and lecture/tutorial hours.
+  - Dedicated system repository: [`D:\RepoTools\GitHub\uitm-systems\uitm-timetable`](file:///D:/RepoTools/GitHub/uitm-systems/uitm-timetable) (`web/public/api/groups/K.json`).
   - Class Group: `KCDIM1445E` | Campus: `K` (UiTM Kampus Sungai Petani).
   - **IML302 Class Schedule:**
     - **Monday 10:00 AM – 12:00 PM:** Room **TEC1** (Face-to-Face Lecture & Practical Lab).
-    - **Monday 04:00 PM – 05:00 PM:** **BLENDED** (Online Guided Learning / Tutorial).
-  - Summary reference document: `References/ACADEMIC_CALENDAR_AND_TIMETABLE.md`.
+    - **Monday 04:00 PM – 05:00 PM:** **BLENDED** (Online Guided Learning / Tutorial via uFuture).
+  - Summary reference document: [`References/ACADEMIC_CALENDAR_AND_TIMETABLE.md`](References/ACADEMIC_CALENDAR_AND_TIMETABLE.md).
+
 
 
