@@ -116,13 +116,18 @@ When assisting with the Group Project, strictly adhere to the project framework:
   - Official HEA Source: [UiTM HEA Academic Calendar](https://hea.uitm.edu.my/index.php/calendars/academic-calendar) (Approved by 327 UiTM Senate / Updated 10 February 2026).
   - Campus classification: **Group A (Kedah Campus)** — academic week runs Sunday to Thursday.
   - Semester reference: **Session 2026/2027, Semester I [20264]** (Commenced **Sunday, 27 September 2026**).
+  - **Operational Delivery Context for Semester 20264:**
+    - Although the university calendar commenced on 27 September 2026, **scheduled classes for Weeks 1 and 2 were officially cancelled due to campus/faculty events**.
+    - **Monday, 12 October 2026 (Week 3)** is the cohort's **actual first class meeting (Meeting 1)**.
+    - Dr. Nizam will use this opening session for course orientation, Scheme of Work distribution, kicking off **Chapter 1 (Introduction to Reference & Information Services)**, reminding students on the **Entrance Survey**, and introducing the **Individual Assignment (30%)**.
+    - Stay alert for any assignment deadline adjustments Dr. Nizam may announce relative to the standard Week 6 date.
   - **Calibrated 14-Week Calendar & Assessment Schedule (Group A):**
-    - **Week 1 (27 Sep – 1 Oct 2026):** Semester Commencement, Orientation & Entrance Survey.
-    - **Week 2 (4 Oct – 8 Oct 2026):** Chapter 1 (cont.), Entrance Survey deadline.
-    - **Week 3 (11 Oct – 15 Oct 2026):** **[CURRENT TEMPORAL ANCHOR]** First active lecture sessions; Chapter 2; Individual Assignment briefed.
+    - **Week 1 (27 Sep – 1 Oct 2026):** Semester Commencement *(Classes cancelled due to campus events)*.
+    - **Week 2 (4 Oct – 8 Oct 2026):** University Week 2 *(Classes cancelled due to campus events)*.
+    - **Week 3 (11 Oct – 15 Oct 2026):** **[CURRENT TEMPORAL ANCHOR & FIRST CLASS MEETING]** Kickoff lecture (12 Oct @ TEC1); Course Orientation; Chapter 1 & 2; Entrance Survey follow-up; Individual Assignment briefed.
     - **Week 4 (18 Oct – 22 Oct 2026):** Chapter 3: Evaluation of Reference Services.
     - **Week 5 (25 Oct – 29 Oct 2026):** Chapter 4: Ready Reference Sources.
-    - **Week 6 (1 Nov – 5 Nov 2026):** Chapter 5: Search Strategy | ⏰ **DUE: Individual Assignment (30%)**.
+    - **Week 6 (1 Nov – 5 Nov 2026):** Chapter 5: Search Strategy | ⏰ **DUE: Individual Assignment (30%)** *(or per lecturer's announced extension)*.
     - **Week 7 (8 Nov – 12 Nov 2026):** Chapter 6: Social Media vs Traditional Analytics | Group Project Briefing.
     - **Week 8 (15 Nov – 19 Nov 2026):** Chapter 7: Seven Layers (Part 1: Text, Action, Network Analytics).
     - **Week 9 (22 Nov – 26 Nov 2026):** Chapter 7: Seven Layers (Part 2: Mobile, Hyperlink, Search, Location Analytics).

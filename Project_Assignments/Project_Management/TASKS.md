@@ -21,8 +21,9 @@
 ## 📋 Semester Task Breakdown (Weeks 1 – 14)
 
 ### Phase 1: Orientation & Individual Assignment (A1: 30% — Due Week 6: 1–5 Nov 2026)
-- [x] Complete UiTM Course Entrance Survey (Weeks 1–2: 27 Sep – 8 Oct 2026)
-- [x] Attend Course Orientation & review Scheme of Work with **Dr. Sharunizam Shari**
+- [ ] Complete UiTM Course Entrance Survey on uFuture (Deadline: Weeks 2–3)
+- [ ] Attend **First Class Meeting (12 Oct @ TEC1)**: Course Orientation & review Scheme of Work with **Dr. Sharunizam Shari**
+- [ ] Chapter 1 Kickoff: Introduction to Reference and Information Services (Week 3: 11–15 Oct 2026)
 - [ ] Attend Individual Assignment Briefing (Week 3: 11–15 Oct 2026)
 - [ ] Select two electronic databases (e.g. via PTAR e-Resources) for evaluation (Week 3: 11–15 Oct 2026)
 - [ ] Independent Learning: Literature search and source evaluation drafting (Week 4: 18–22 Oct 2026, 2h)
@@ -30,7 +31,7 @@
 - [ ] Formulate and execute advanced Boolean search queries (with screenshots) (Week 5: 25–29 Oct 2026)
 - [ ] Calculate precision and recall metrics and draft analytical reflections (Week 5: 25–29 Oct 2026)
 - [ ] Finalize, proofread, format, and compile full **Individual Assignment Report** (Week 6: 1–5 Nov 2026)
-- [ ] ⏰ **Submit Individual Assignment (30%) online by Week 6 (1–5 Nov 2026)**
+- [ ] ⏰ **Submit Individual Assignment (30%) online by Week 6 (1–5 Nov 2026)** *(or per lecturer's announced extension)*
 
 ### Phase 2: Group Project Setup & Seven Layers Analytics (Due Week 14: 3–7 Jan 2027)
 - [ ] Attend Group Project Briefing (Week 7: 8–12 Nov 2026)

@@ -35,14 +35,17 @@ All official academic session milestones, lecture blocks, semester breaks, and e
 
 ### Detailed Week-by-Week Calendar (Group A — Kedah)
 
+> **Operational Delivery Context:**  
+> Scheduled classes in **Week 1** and **Week 2** were officially cancelled due to campus/faculty events. **Monday, 12 October 2026 (Week 3)** serves as the cohort's **actual first class meeting (Meeting 1)** with Dr. Sharunizam ("SS").
+
 | Week | Date Range (Group A) | Status / Target | Key Course Milestones (IML302) |
 |:---:|:---:|:---:|:---|
-| **Week 1** | 27 Sep – 1 Oct 2026 | Past | Chapter 1: Course Orientation, Scheme of Work distribution, Entrance Survey |
-| **Week 2** | 4 Oct – 8 Oct 2026 | Past | Chapter 1 (cont.): Electronic reference services history, Entrance Survey deadline |
-| **Week 3** | **11 Oct – 15 Oct 2026** | **📍 CURRENT WEEK** | **Kickoff of active lectures & labs (Room TEC1); Chapter 2; Individual Assignment briefing** |
-| **Week 4** | 18 Oct – 22 Oct 2026 | Upcoming | Chapter 3: Evaluation of Reference Services; Independent literature searching |
+| **Week 1** | 27 Sep – 1 Oct 2026 | Cancelled | Semester Commencement *(Class cancelled due to campus events)* |
+| **Week 2** | 4 Oct – 8 Oct 2026 | Cancelled | University Week 2 *(Class cancelled due to campus events)* |
+| **Week 3** | **11 Oct – 15 Oct 2026** | **📍 FIRST CLASS MEETING** | **Actual First Class (12 Oct @ TEC1); Course Orientation & SoW; Chapter 1 Kickoff; Entrance Survey follow-up; Individual Assignment introduced** |
+| **Week 4** | 18 Oct – 22 Oct 2026 | Upcoming | Chapter 2 & Chapter 3: Electronic Resources & Reference Evaluation; Literature search |
 | **Week 5** | 25 Oct – 29 Oct 2026 | Upcoming | Chapter 4: Ready Reference Sources; Drafting comparative matrix |
-| **Week 6** | **1 Nov – 5 Nov 2026** | **Critical Milestone** | Chapter 5: Search Strategy \| ⏰ **DUE: Individual Assignment (30%)** |
+| **Week 6** | **1 Nov – 5 Nov 2026** | **Critical Milestone** | Chapter 5: Search Strategy \| ⏰ **DUE: Individual Assignment (30%)** *(monitor for lecturer updates)* |
 | **Week 7** | 8 Nov – 12 Nov 2026 | Upcoming | Chapter 6: Social Media vs. Traditional Analytics \| **Group Project Briefing** |
 | **Week 8** | 15 Nov – 19 Nov 2026 | Upcoming | Chapter 7: Seven Layers (Part 1: Text, Action, Network Analytics); Library case study selection |
 | **Week 9** | 22 Nov – 26 Nov 2026 | Upcoming | Chapter 7: Seven Layers (Part 2: Mobile, Hyperlink, Search, Location Analytics); Data harvesting |
