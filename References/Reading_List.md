@@ -6,21 +6,23 @@
 
 ---
 
-## 📚 Core Recommended Textbooks
+## 📚 Core Recommended Textbooks (Full-Text Academic Dossiers)
 
-1. **Cassell, K. A., & Hiremath, U. (2023).**  
-   *Reference and information services: An introduction* (5th ed.). Chicago: ALA Neal-Schuman.  
-   * **Key Focus:** Comprehensive overview of traditional and electronic reference services, reference interview methodologies, evaluation of ready reference sources, and digital virtual desks.
-   * **Relevance:** Chapters 1, 2, 3, 4, and 5 of IML302.
+> 💡 **Full Text Access:** Click the titles below to open the complete multi-chapter study dossiers containing theoretical frameworks, formulas, step-by-step methodologies, and course assignment mappings.
 
-2. **Khan, G. F. (2015).**  
-   *Seven layers of social media analytics: Mining business insights from social media text, actions, networks, hyperlinks, apps, search engine, and location data.* CreateSpace Independent Publishing Platform.  
-   * **Key Focus:** Detailed conceptual and methodological framework for extracting, analyzing, and deriving actionable intelligence across seven distinct layers of social media data.
-   * **Relevance:** Chapters 6, 7, and 8 of IML302 (Foundational text for Group Project).
+1. 📄 [**Cassell, K. A., & Hiremath, U. (2023). Reference and Information Services: An Introduction (5th ed.) — Full-Text Study Dossier**](Readings/Cassell_Hiremath_2023_Reference_and_Information_Services.md)  
+   *Chicago: ALA Neal-Schuman.*  
+   * **Key Focus:** Comprehensive coverage of reference interview methodologies, RUSA behavioral guidelines, ready-reference evaluation, virtual digital reference desks, and assessment metrics.  
+   * **Direct Relevance:** Chapters 1, 2, 3, 4, and 5 of IML302; primary theoretical foundation for Individual Project (Digital Reference Desk Setup & Evaluation).
+
+2. 📄 [**Khan, G. F. (2015). Seven Layers of Social Media Analytics: Mining Business Insights — Full-Text Study Dossier**](Readings/Khan_2015_Seven_Layers_of_Social_Media_Analytics.md)  
+   *CreateSpace Independent Publishing Platform.*  
+   * **Key Focus:** In-depth methodological manual covering all seven layers of social media analytics: Text Analytics (NLP & Sentiment), Action Analytics (Engagement), Network Analytics (SNA & Gephi metrics), Hyperlink Analytics, Mobile App Analytics, Search Engine Analytics, and Location Analytics.  
+   * **Direct Relevance:** Chapters 6, 7, and 8 of IML302; indispensable guide for the Group Analytics Case Study & Presentation Defense.
 
 ---
 
-## 📖 Supplementary Textbooks
+## 📖 Supplementary Prescribed Textbooks
 
 1. **Wong, M. A., & Saunders, L. (Eds.). (2020).**  
    *Reference and information services: An introduction* (6th ed.). Santa Barbara: Libraries Unlimited.  
