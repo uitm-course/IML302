@@ -1,0 +1,64 @@
+{
+  "code": "IML302",
+  "title": "Digital Reference and Information Analytics",
+  "faculty": "Faculty of Information Science",
+  "programme": "Diploma in Library Informatics (IM144)",
+  "credits": 3,
+  "semester": "20264",
+  "campus": "UiTM Cawangan Kedah",
+  "domain": "library_science",
+  "assessment_model": "70CA_30Test",
+  "assessments": [
+    {
+      "id": "A1",
+      "title": "Individual Assignment (Reference Services & Search Strategy)",
+      "type": "individual_report",
+      "weight": 30,
+      "clos": ["CLO1"],
+      "due_week": 6,
+      "due_date": "2026-11-22",
+      "template_path": "Project_Assignments/Individual_Assignment_Template.md"
+    },
+    {
+      "id": "A2",
+      "title": "Final Test (Chapters 1-7)",
+      "type": "written_test",
+      "weight": 30,
+      "clos": ["CLO1", "CLO2"],
+      "due_week": 12,
+      "due_date": "2027-01-03",
+      "template_path": "Test_Preparation/Mock_Exam_Week12.md"
+    },
+    {
+      "id": "A3",
+      "title": "Group Project Report (Social Media Analytics Case Study)",
+      "type": "group_report",
+      "weight": 30,
+      "clos": ["CLO3"],
+      "due_week": 14,
+      "due_date": "2027-01-17",
+      "template_path": "Project_Assignments/Group_Project_Report_Template.md"
+    },
+    {
+      "id": "A4",
+      "title": "Group Presentation & Oral Defense",
+      "type": "oral_presentation",
+      "weight": 10,
+      "clos": ["CLO3"],
+      "due_week": 14,
+      "due_date": "2027-01-17",
+      "template_path": "Project_Assignments/Group_Presentation_Deck_Outline.md"
+    }
+  ],
+  "lecturer": {
+    "name": "Dr. Sharunizam Bin Shari",
+    "email": "nizam057@uitm.edu.my",
+    "room": "A2-1023"
+  },
+  "student": {
+    "name": "Muhamad Nasrul Bin Hussain",
+    "id": "2024620964",
+    "class_group": "KCDIM1445E",
+    "faculty_campus": "UiTM Cawangan Kedah"
+  }
+}

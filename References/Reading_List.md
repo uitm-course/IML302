@@ -6,6 +6,26 @@
 
 ---
 
+## 🎓 Official Lecturer Course Materials & Visual Media (Dr. Sharunizam Shari)
+
+> 📑 **Master Detailed Index:** See [**`LECTURE_MATERIALS_INDEX.md`**](LECTURE_MATERIALS_INDEX.md) for full summaries, pedagogical models, and assessment mappings.
+
+* **Comprehensive Study Modules:**
+  * [`Chapter 1: Reference & Information Services Module (PDF)`](Lecture_Notes/IML302_Chapter_01_Reference_and_Information_Services_Module.pdf)
+  * [`Chapter 1: Library Structure Overview — Technical vs Info Services (PDF)`](Lecture_Notes/IML302_Chapter_01_Library_Structure_Overview.pdf)
+  * [`Chapter 2: Electronic Resources for Reference Services Module (PDF)`](Lecture_Notes/IML302_Chapter_02_Electronic_Resources_Module.pdf)
+* **Official Presentation Slide Decks:**
+  * [`Topic 1: Introduction to Reference and Information Services (52 Slides PDF)`](Lecture_Slides/IML302_Chapter_01_Lecture_Slides.pdf)
+  * [`Topic 2: Electronic Resources for Reference Services (26 Slides PDF)`](Lecture_Slides/IML302_Chapter_02_Lecture_Slides.pdf)
+* **Learning-Focused Infographics & Concept Mind Maps:**
+  * [`Chapter 1 Infographic: Reference & Information Services (7 Pages PDF)`](Infographics/IML302_Chapter_01_Learning_Focused_Infographic.pdf)
+  * [`Chapter 2 Infographic: Electronic Resources & Evaluation (5 Pages PDF)`](Infographics/IML302_Chapter_02_Learning_Focused_Infographic.pdf)
+  * [`Mind Map: Library Structure (JPG)`](Mind_Maps/IML302_Chapter_01_Mindmap_Library_Structure.jpg)
+  * [`Mind Map: Chapter 1 — Reference Services (JPG)`](Mind_Maps/IML302_Chapter_01_Mindmap_Reference_Services.jpg)
+  * [`Mind Map: Chapter 2 — Electronic Resources (JPG)`](Mind_Maps/IML302_Chapter_02_Mindmap_Electronic_Resources.jpg)
+
+---
+
 ## 📚 Core Recommended Textbooks (Full-Text Academic Dossiers)
 
 > 💡 **Full Text Access:** Click the titles below to open the complete multi-chapter study dossiers containing theoretical frameworks, formulas, step-by-step methodologies, and course assignment mappings.

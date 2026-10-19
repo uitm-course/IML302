@@ -64,11 +64,17 @@ IML302/
 │       ├── 07_Seven_Layers_of_Social_Media_Analytics.md
 │       └── 08_Aligning_Analytics_with_Library_Goals.md
 ├── References/
+│   ├── LECTURE_MATERIALS_INDEX.md            ← Master index of lecturer notes & media
 │   ├── SCHEME_OF_WORK.md                     ← Full Scheme of Work & SLT distribution
 │   ├── IML302_SoW_20264 - Updated.pdf        ← Official UiTM Scheme of Work PDF
 │   ├── COURSE_GUIDELINES.md                  ← Detailed assessment instructions & rubrics
 │   ├── CLASS_ROSTER.md                       ← Cohort student roster (CDIM144)
-│   └── Reading_List.md                       ← Textbooks & reference resources
+│   ├── Reading_List.md                       ← Textbooks & reference resources
+│   ├── Lecture_Notes/                        ← Official module texts (Ch1 & Ch2)
+│   ├── Lecture_Slides/                       ← Official presentation slides (Ch1 & Ch2)
+│   ├── Infographics/                         ← Visual learning infographics (Ch1 & Ch2)
+│   ├── Mind_Maps/                            ← Conceptual mind maps (Ch1 & Ch2)
+│   └── Readings/                             ← Textbooks & research dossiers
 └── Assets/
     ├── Analytics_Charts/                     ← Charts & visualizations for project
     ├── Logos/                                ← Library & UiTM logos
@@ -134,6 +140,11 @@ cd IML302
 
 - [Scheme of Work (Syllabus & SLT)](References/SCHEME_OF_WORK.md)
 - [Official Scheme of Work PDF](References/IML302_SoW_20264%20-%20Updated.pdf)
+- [**Lecture Materials & Media Master Index**](References/LECTURE_MATERIALS_INDEX.md)
+- [Official Lecture Modules (PDF)](References/Lecture_Notes/)
+- [Official Lecture Slides (PDF)](References/Lecture_Slides/)
+- [Learning-Focused Infographics (PDF)](References/Infographics/)
+- [Conceptual Mind Maps (JPG)](References/Mind_Maps/)
 - [Academic Calendar & Class Timetable Guide](References/ACADEMIC_CALENDAR_AND_TIMETABLE.md)
 - [UiTM Academic Calendar System Repo](file:///D:/RepoTools/GitHub/uitm-systems/uitm-academic-calendar)
 - [UiTM Timetable System Repo](file:///D:/RepoTools/GitHub/uitm-systems/uitm-timetable)
