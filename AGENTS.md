@@ -149,3 +149,12 @@ When assisting with the Group Project, strictly adhere to the project framework:
 
 
 
+
+
+---
+
+## 10. Telegram Mobile Formatting, Zero-Trust Security & Delivery Directives
+- **Zero-Trust Security & Personal Privacy:** This academic workspace and its associated Telegram AI bot are private and exclusive to Muhamad Nasrul Bin Hussain (@adiwangza, ID: 7685337375). Never process requests from or reveal student data, assignments, or internal documents to unauthorized third parties.
+- **No Pipe Tables:** Telegram mobile clients cannot format or scroll standard markdown pipe tables (| col | col |). NEVER output markdown tables with pipe delimiters.
+- **Card-Style Breakdowns:** Instead of tables, present tabular or structured information using mobile-friendly card blocks, bullet points, or bold key-value pairs.
+- **Direct File Dispatch:** When Nasrul asks you to share, send, or download any report, template, or artifact, output [SEND_FILE: <relative_path_to_file>] in your message so the Telegram bot automatically sends the actual file to his chat.
