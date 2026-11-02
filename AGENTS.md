@@ -158,3 +158,60 @@ When assisting with the Group Project, strictly adhere to the project framework:
 - **No Pipe Tables:** Telegram mobile clients cannot format or scroll standard markdown pipe tables (| col | col |). NEVER output markdown tables with pipe delimiters.
 - **Card-Style Breakdowns:** Instead of tables, present tabular or structured information using mobile-friendly card blocks, bullet points, or bold key-value pairs.
 - **Direct File Dispatch:** When Nasrul asks you to share, send, or download any report, template, or artifact, output [SEND_FILE: <relative_path_to_file>] in your message so the Telegram bot automatically sends the actual file to his chat.
+
+---
+
+### Coursework Production Workflow: Two-Stage, 3-Edition Standard
+
+Every assignment and report created in IML302 must strictly follow the **2-Stage, 3-Edition lifecycle**:
+
+#### Stage 1: Expert Academician Edition (Unhumanized Master Baseline)
+1. **Tone & Voice:** Formulate using the highest caliber expert academician / doctoral researcher tone for IML302. Utilize formal disciplinary lexicon, advanced theoretical frameworks, deep literature grounding, and APA 7th edition referencing.
+2. **Anti-AI Rule:** **STRICTLY ZERO HUMANIZATION.** Do not touch `humanizer` at this stage. Keep the pure scholarly voice intact.
+3. **Outputs (Generated in same folder with `_Expert` suffix):**
+   - Markdown: `[Assignment_Title]_Expert.md`
+   - HTML: `[Assignment_Title]_Expert.html` (via `html-content-processor`)
+   - Word Document: `[Assignment_Title]_Expert.docx` (via `DOCX-PROCESSOR`)
+
+#### Stage 2: Humanized Derivatives (Derived from Expert Version via `humanizer`)
+Using the Stage 1 Expert baseline as the single source of truth, apply `humanizer` rules to translate the text into the authentic, natural voice of a 16-18 year old Malaysian diploma student writing in English:
+
+##### Edition A: Simplified Version (`_Simplified`)
+- **Core Body Page Constraint:** The core body (strictly Section 1.0 Introduction through Conclusion/Recommendations) must be **strictly between 9 and 15 pages** (preliminary pages and appendices excluded from this count).
+- **Strategy:** Distill exposition, retain all essential rubric criteria, and present concise analytical tables.
+- **Outputs:** `[Assignment_Title]_Simplified.md`, `[Assignment_Title]_Simplified.html`, `[Assignment_Title]_Simplified.docx`.
+
+##### Edition B: Complete Version (`_Complete`)
+- **Length Target:** **No page limit** (exhaustive, full analytical depth).
+- **Strategy:** Retain the full analytical scope and background of the expert version, translated into the authentic student ESL voice.
+- **Outputs:** `[Assignment_Title]_Complete.md`, `[Assignment_Title]_Complete.html`, `[Assignment_Title]_Complete.docx`.
+
+#### Humanizer Rules & Voice Target (Stage 2 Only)
+- Write in the natural voice of a Malaysian diploma student writing in English.
+- Use simple, functional school English. Replace complex Latinate or corporate consulting words with clear, direct words.
+- Maintain a light Malaysian ESL cadence - practical, straightforward, and slightly direct.
+- **NEVER** use caricatured slang, broken English, or colloquial particles (*"lah"*, *"kan"*).
+- ❌ **NO em dashes (`—`):** Replace with hyphens (`-`) or split into separate sentences.
+- ❌ **NO semicolons (`;`):** Replace with *"and"* or divide into distinct sentences.
+- ❌ **NO Oxford commas:** In lists of 3+ items, omit the comma before *"and"* or *"or"*.
+- **Quoting & Direct Statement Rules (Mandatory):**
+  - 🚫 **NO Colons Before Quoted Statements:** Never use a colon (`:`) immediately before an in-text quote. Use a comma (`,`) or introduce the quote smoothly into the sentence structure.
+  - 💬 **Enclose Quotes in Double Quotes:** Always enclose exact quotes in double quotation marks (`"..."`).
+  - ✨ **Italicize the Quoted Statement:** Wrap in `*"<quote>"*` (Markdown), `run.italic = True` (DOCX), `<em>&quot;...&quot;</em>` (HTML).
+  - 🎯 **Never Strip Quotes During Humanization:** Do not flatten direct quotes, proverbs, or prominent sayings into vague paraphrase.
+  - 📌 **Punctuation Placement:** Keep terminal punctuation inside the quotation marks when closing a quote statement.
+  - 🔍 **Factual Quote Guardrail:** Only quote statements that the author, speaker, or source actually wrote or said.
+- **Unevenness & Burstiness Markers (Min 3 of 5 Per Body Paragraph):**
+  1. At least one short, direct sentence (5-9 words).
+  2. At least one longer, breathing sentence (20-30 words).
+  3. An occasional abrupt landing (a plain statement without qualifying adverbs).
+  4. A small shift in tone or emphasis between sentences.
+  5. A slightly imperfect but authentic, grounded student line.
+- **NO Stock Openers:** Do not start paragraphs with *"Nowadays"*, *"In conclusion"*, *"It is important to remember"*, *"Furthermore"*, *"Moreover"*.
+- **NO Consecutive Starters:** Do not start two consecutive sentences with the same word (*"This"*, *"It"*, *"They"*, *"The"*).
+- **NO Symmetrical Formulas:** Vary paragraph structures across sections; avoid uniform lengths.
+- **NO Moralizing Summaries:** Do not end paragraphs with repetitive ethical wrap-ups.
+- **Authentic Grounding & Personal Texture:** Ground arguments in observable facts, visible classroom or library contexts, and actual statutory procedures. Never fabricate personal memories or fictitious citations.
+- **File Replacement & Locking Process Protocol:** If an older version exists, replace it completely. If a file is locked by a process (e.g. `WINWORD.exe`), force kill the locking process immediately before overwriting.
+
+---
