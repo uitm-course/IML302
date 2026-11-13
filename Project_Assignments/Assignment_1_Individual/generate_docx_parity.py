@@ -6,8 +6,9 @@ from docx.oxml import parse_xml
 from docx.oxml.ns import nsdecls
 from pathlib import Path
 
-DOCX_PATH = Path(r"d:\GitHub\uitm-course\IML302\Project_Assignments\Assignment_1_Individual\IML302_Assignment1_USM_Expert.docx")
-FIG_DIR = Path(r"d:\GitHub\uitm-course\IML302\Project_Assignments\Assignment_1_Individual\figures")
+BASE_DIR = Path(__file__).resolve().parent
+DOCX_PATH = BASE_DIR / "IML302_Assignment1_USM_Expert.docx"
+FIG_DIR = BASE_DIR / "figures" 
 
 def set_cell_background(cell, fill_hex):
     tcPr = cell._tc.get_or_add_tcPr()
@@ -110,7 +111,7 @@ def build_docx():
         r_f1.font.size = Pt(9)
         r_f1.font.color.rgb = RGBColor(120, 120, 120)
         add_footer_page_number(r_f1)
-        r_f2 = fp.add_run(" | IML302 Individual Assignment — Perpustakaan Hamzah Sendut (USM)")
+        r_f2 = fp.add_run(" | IML302 Individual Assignment - Perpustakaan Hamzah Sendut (USM)")
         r_f2.font.name = "Arial"
         r_f2.font.size = Pt(9)
         r_f2.font.color.rgb = RGBColor(150, 150, 150)
@@ -214,7 +215,7 @@ def build_docx():
     r_tp1.font.bold = True
     r_tp1.font.size = Pt(13)
     
-    r_tp2 = tp.add_run("PREPARED BY:\nMUHAMAD NASRUL BIN HUSSAIN (2024620964)\n\nGROUP KCDIM1445E\n\nCDIM144 — DIPLOMA IN LIBRARY INFORMATICS\nFACULTY OF INFORMATION SCIENCE\nUNIVERSITI TEKNOLOGI MARA (UiTM)\nKEDAH BRANCH")
+    r_tp2 = tp.add_run("PREPARED BY:\nMUHAMAD NASRUL BIN HUSSAIN (2024620964)\n\nGROUP KCDIM1445E\n\nCDIM144 - DIPLOMA IN LIBRARY INFORMATICS\nFACULTY OF INFORMATION SCIENCE\nUNIVERSITI TEKNOLOGI MARA (UiTM)\nKEDAH BRANCH")
     r_tp2.font.size = Pt(11)
 
     doc.add_page_break()
