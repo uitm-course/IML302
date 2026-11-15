@@ -11,20 +11,37 @@
 
 ## 📑 1. Master Inventory of Course Notes & Visual Media
 
-This index catalogs the official instructional packages prepared and distributed by Dr. Sharunizam Shari for **Chapter 1** (Introduction to Reference and Information Services) and **Chapter 2** (Electronic Resources for Reference Services).
+This index catalogs the official instructional packages prepared and distributed by Dr. Sharunizam Shari for **Chapter 1** (Introduction to Reference and Information Services), **Chapter 2** (Electronic Resources for Reference Services), **Chapter 3** (Evaluation of Reference Services), **Chapter 4** (Ready Reference Sources: Handbooks, Manuals & Directories), **Chapter 5** (Search Strategy), and **Chapter 6** (Reference and Social Media vs. Traditional Analytics).
 
 | Category | Item / Document Title | Original Source Name | Target Repository File Path | Format & Extent | CLO & Week |
 |:---|:---|:---|:---|:---:|:---:|
 | **Lecture Module** | **Chapter 1: Reference & Information Services Module** | `Chapter 1 - 5.pdf` | [`Lecture_Notes/IML302_Chapter_01_Reference_and_Information_Services_Module.pdf`](Lecture_Notes/IML302_Chapter_01_Reference_and_Information_Services_Module.pdf) | PDF (28 pages, 283 KB) | CLO1 (W1–W2) |
 | **Lecture Module** | **Library Structure Overview (Technical vs Info Services)** | `Chapter 1 - 1.pdf` | [`Lecture_Notes/IML302_Chapter_01_Library_Structure_Overview.pdf`](Lecture_Notes/IML302_Chapter_01_Library_Structure_Overview.pdf) | PDF (3 pages, 207 KB) | CLO1 (W1) |
 | **Lecture Module** | **Chapter 2: Electronic Resources for Reference Services Module** | `IML302 Chapter 2 - 3.pdf` | [`Lecture_Notes/IML302_Chapter_02_Electronic_Resources_Module.pdf`](Lecture_Notes/IML302_Chapter_02_Electronic_Resources_Module.pdf) | PDF (13 pages, 173 KB) | CLO1 (W3) |
+| **Lecture Module** | **Chapter 3: Evaluation of Reference Services Module** | `IML302 Chapter 3 - 3 Comprehensive Notes.pdf` | [`Lecture_Notes/IML302_Chapter_03_Evaluation_of_Reference_Services_Module.pdf`](Lecture_Notes/IML302_Chapter_03_Evaluation_of_Reference_Services_Module.pdf) | PDF (14 pages, 188 KB) | CLO1 (W4) |
+| **Lecture Module** | **Chapter 4: Ready Reference Sources Module** | `IML302 Chapter 4 - 3 Comprehensive Notes.pdf` | [`Lecture_Notes/IML302_Chapter_04_Ready_Reference_Sources_Module.pdf`](Lecture_Notes/IML302_Chapter_04_Ready_Reference_Sources_Module.pdf) | PDF (10 pages, 168 KB) | CLO1 (W5) |
+| **Lecture Module** | **Chapter 5: Search Strategy Module** | `IML302 Chapter 5 - 3 Comprehensive Notes.pdf` | [`Lecture_Notes/IML302_Chapter_05_Search_Strategy_Module.pdf`](Lecture_Notes/IML302_Chapter_05_Search_Strategy_Module.pdf) | PDF (20 pages, 356 KB) | CLO1 (W6) |
+| **Lecture Module** | **Chapter 6: Social Media vs Traditional Analytics Module** | `IML302 Chapter 6 - 3 Comprehensive Notes.pdf` | [`Lecture_Notes/IML302_Chapter_06_Social_Media_vs_Traditional_Analytics_Module.pdf`](Lecture_Notes/IML302_Chapter_06_Social_Media_vs_Traditional_Analytics_Module.pdf) | PDF (5 pages, 143 KB) | CLO2 (W7) |
 | **Lecture Slides** | **Topic 1 Presentation Deck: Intro to Reference Services** | `Chapter 1 - 3.pdf` | [`Lecture_Slides/IML302_Chapter_01_Lecture_Slides.pdf`](Lecture_Slides/IML302_Chapter_01_Lecture_Slides.pdf) | PDF (52 slides, 207 KB) | CLO1 (W1–W2) |
 | **Lecture Slides** | **Topic 2 Presentation Deck: Electronic Resources** | `IML302 Chapter 2 - 2.pdf` | [`Lecture_Slides/IML302_Chapter_02_Lecture_Slides.pdf`](Lecture_Slides/IML302_Chapter_02_Lecture_Slides.pdf) | PDF (26 slides, 1.09 MB) | CLO1 (W3) |
+| **Lecture Slides** | **Topic 3 Presentation Deck: Evaluation of Reference Services** | `IML302 Chapter 3 - 2 Lecture Notes.pdf` | [`Lecture_Slides/IML302_Chapter_03_Lecture_Slides.pdf`](Lecture_Slides/IML302_Chapter_03_Lecture_Slides.pdf) | PDF (34 slides, 508 KB) | CLO1 (W4) |
+| **Lecture Slides** | **Topic 4 Presentation Deck: Handbooks, Manuals & Directories** | `IML302 Chapter 4 - 2 Lecture Notes.pdf` | [`Lecture_Slides/IML302_Chapter_04_Lecture_Slides.pdf`](Lecture_Slides/IML302_Chapter_04_Lecture_Slides.pdf) | PDF (28 slides, 1.70 MB) | CLO1 (W5) |
+| **Lecture Slides** | **Topic 5 Presentation Deck: Search Strategy** | `IML302 Chapter 5 - 2 Lecture Notes.pdf` | [`Lecture_Slides/IML302_Chapter_05_Lecture_Slides.pdf`](Lecture_Slides/IML302_Chapter_05_Lecture_Slides.pdf) | PDF (15 slides, 663 KB) | CLO1 (W6) |
+| **Lecture Slides** | **Topic 6 Presentation Deck: Social Media vs Traditional Analytics** | `IML302 Chapter 6 - 2 Lecture Notes.pdf` | [`Lecture_Slides/IML302_Chapter_06_Lecture_Slides.pdf`](Lecture_Slides/IML302_Chapter_06_Lecture_Slides.pdf) | PDF (10 slides, 15.4 MB) | CLO2 (W7) |
 | **Infographic** | **Chapter 1 Learning-Focused Infographic** | `IML302_Chapter_1_Learning_Focused_Infographic.pdf` | [`Infographics/IML302_Chapter_01_Learning_Focused_Infographic.pdf`](Infographics/IML302_Chapter_01_Learning_Focused_Infographic.pdf) | PDF (7 pages, 19.3 MB) | CLO1 (W1–W2) |
 | **Infographic** | **Chapter 2 Learning-Focused Infographic** | `IML302_Chapter_2_Learning_Focused_Infographic.pdf` | [`Infographics/IML302_Chapter_02_Learning_Focused_Infographic.pdf`](Infographics/IML302_Chapter_02_Learning_Focused_Infographic.pdf) | PDF (5 pages, 13.1 MB) | CLO1 (W3) |
+| **Infographic** | **Chapter 3 Learning-Focused Infographic** | `IML302 Chapter 3 - 4 Infographic.pdf` | [`Infographics/IML302_Chapter_03_Learning_Focused_Infographic.pdf`](Infographics/IML302_Chapter_03_Learning_Focused_Infographic.pdf) | PDF (5 pages, 10.7 MB) | CLO1 (W4) |
+| **Infographic** | **Chapter 4 Learning-Focused Infographic** | `IML302 Chapter 4 - 4 Infographic.pdf` | [`Infographics/IML302_Chapter_04_Learning_Focused_Infographic.pdf`](Infographics/IML302_Chapter_04_Learning_Focused_Infographic.pdf) | PDF (1 page, 11.5 MB) | CLO1 (W5) |
+| **Infographic** | **Chapter 5 Learning-Focused Infographic** | `IML302 Chapter 5 - 4 Infographic.pdf` | [`Infographics/IML302_Chapter_05_Learning_Focused_Infographic.pdf`](Infographics/IML302_Chapter_05_Learning_Focused_Infographic.pdf) | PDF (7 pages, 18.0 MB) | CLO1 (W6) |
+| **Infographic** | **Chapter 6 Learning-Focused Infographic** | `IML302 Chapter 6 - 4 Infographic.pdf` | [`Infographics/IML302_Chapter_06_Learning_Focused_Infographic.pdf`](Infographics/IML302_Chapter_06_Learning_Focused_Infographic.pdf) | PDF (5 pages, 3.96 MB) | CLO2 (W7) |
 | **Mind Map** | **Mind Map: Library Structure (Technical vs Information)** | `-6247041679227556145_121.jpg` | [`Mind_Maps/IML302_Chapter_01_Mindmap_Library_Structure.jpg`](Mind_Maps/IML302_Chapter_01_Mindmap_Library_Structure.jpg) | High-Res JPG (58 KB) | CLO1 (W1) |
 | **Mind Map** | **Mind Map: Chapter 1 — Reference & Information Services** | `-6247041679227556146_121.jpg` | [`Mind_Maps/IML302_Chapter_01_Mindmap_Reference_Services.jpg`](Mind_Maps/IML302_Chapter_01_Mindmap_Reference_Services.jpg) | High-Res JPG (103 KB) | CLO1 (W1–W2) |
 | **Mind Map** | **Mind Map: Chapter 2 — Electronic Resources & Evaluation** | `-6247041679227556147_121.jpg` | [`Mind_Maps/IML302_Chapter_02_Mindmap_Electronic_Resources.jpg`](Mind_Maps/IML302_Chapter_02_Mindmap_Electronic_Resources.jpg) | High-Res JPG (68 KB) | CLO1 (W3) |
+| **Mind Map** | **Mind Map: Chapter 3 — Evaluation of Reference Services** | `IML302 Chapter 3 - 1 Mindmap.png` | [`Mind_Maps/IML302_Chapter_03_Mindmap_Evaluation_of_Reference_Services.png`](Mind_Maps/IML302_Chapter_03_Mindmap_Evaluation_of_Reference_Services.png) | High-Res PNG (3.70 MB) | CLO1 (W4) |
+| **Mind Map** | **Mind Map: Chapter 4 — Ready Reference Sources (PNG)** | `IML302 Chapter 4 - 1 Mindmap.png` | [`Mind_Maps/IML302_Chapter_04_Mindmap_Ready_Reference_Sources.png`](Mind_Maps/IML302_Chapter_04_Mindmap_Ready_Reference_Sources.png) | Ultra-Res PNG (322 KB) | CLO1 (W5) |
+| **Mind Map** | **Mind Map: Chapter 4 — Ready Reference Sources (Legacy JPG)** | `media_1794705087247_2551e52b.jpg` | [`Mind_Maps/IML302_Chapter_04_Mindmap_Ready_Reference_Sources.jpg`](Mind_Maps/IML302_Chapter_04_Mindmap_Ready_Reference_Sources.jpg) | JPG (87 KB) | CLO1 (W5) |
+| **Mind Map** | **Mind Map: Chapter 5 — Search Strategy** | `IML302 Chapter 5 - 1 Mindmap.png` | [`Mind_Maps/IML302_Chapter_05_Mindmap_Search_Strategy.png`](Mind_Maps/IML302_Chapter_05_Mindmap_Search_Strategy.png) | High-Res PNG (180 KB) | CLO1 (W6) |
+| **Mind Map** | **Mind Map: Chapter 6 — Social Media vs Traditional Analytics** | `IML302 Chapter 6 - 1 Mindmap.png` | [`Mind_Maps/IML302_Chapter_06_Mindmap_Social_Media_vs_Traditional_Analytics.png`](Mind_Maps/IML302_Chapter_06_Mindmap_Social_Media_vs_Traditional_Analytics.png) | Ultra-Res PNG (2.02 MB) | CLO2 (W7) |
 
 ---
 
@@ -223,13 +240,189 @@ When selecting and subscribing to commercial databases, libraries evaluate:
 
 ---
 
-## 🎯 4. Course Assessment & CLO Alignment Matrix
+## ⚖️ 4. Pedagogical Synthesis: Chapter 3 — Evaluation of Reference Services
+
+### 4.1 Purpose and Dimensions of Reference Evaluation
+Evaluation in reference services establishes service value, determines operational efficiency, and aligns service delivery with current and emergent user needs. It is structured around the **Evaluation Triad**:
+- **Effectiveness:** Measures the extent to which reference services achieve intended outcomes and resolve patron inquiries.
+- **Efficiency:** Gauges resource consumption (staff time, budget, software overhead) involved in service delivery.
+- **Relevance:** Assesses whether services remain tailored to changing user demographics and technological shifts.
+
+### 4.2 The Input-Output-Outcome Continuum
+```mermaid
+flowchart LR
+    In["1. Inputs<br>(Resources Invested)"] --> Out["2. Outputs<br>(Services Delivered)"]
+    Out --> Oc["3. Outcomes<br>(Long-Term Impact)"]
+    
+    In -.->|Staff & Collections| Out
+    Out -.->|Transactions & Literacy| Oc
+```
+- **Inputs:** Staff qualifications, skills, and collection quality (both print and electronic subscriptions).
+- **Outputs:** Volume of inquiries handled across channels (in-person, telephone, chat), accuracy of responses, and instructional sessions conducted.
+- **Outcomes:** Patron information satisfaction, enhancements in lifelong information literacy, and empowerment in independent research.
+
+### 4.3 Three Levels of Reference Evaluation
+
+#### Level 1: Evaluation of Resources
+- **Reference Collections:** Assessed by currency, frequency of use, and reputation in standard bibliographies. Balances collection size (small enough for staff mastery, large enough to resolve a high proportion of queries).
+- **Electronic Resources & OPAC:** Evaluated via usability testing, content authority, technical reliability, and **Transaction Log Analysis (TLA)** to track user search query patterns and zero-hit searches.
+- **Reference Staff:** Evaluates professional qualifications, approachability, and job performance through self-evaluation, peer observation, and **Management by Objectives (MBO)**.
+
+#### Level 2: Evaluation of Reference Transactions
+> **Katherine Emerson's Definition:** *"An information contact that involves the use, recommendation, interpretation, or instruction in the use of one or more information sources, or knowledge of such sources, by a member of the reference or information staff."*
+
+- **Core Dimensions:** Accuracy of information, clarity of communication, and timeliness.
+- **Techniques:**
+  - *Unobtrusive Testing (Mystery Shopper):* Proxy patrons ask standardized questions with pre-established answers without staff knowledge. Captures natural performance, but raises serious ethical/privacy concerns and only tests simple factual queries.
+  - *Obtrusive Testing (User Surveys):* Questionnaires distributed to patrons. Highly transparent, but vulnerable to **response bias** and subjective overestimation of satisfaction.
+  - *Compilation of Reference Statistics:* Oldest practice; tallies transaction volume to optimize staff scheduling and justify funding, but cannot measure interaction quality or whether the user was genuinely helped.
+  - *Hernon & McClure Benchmark (1986):* Unobtrusive testing revealed reference librarians answer factual inquiries correctly only **50% to 55%** of the time.
+
+#### Level 3: Evaluation of Reference Services (Holistic Impact)
+- Assesses whether the reference department meets overall institutional and community objectives.
+- Utilizes community surveys (surveying users and non-users), telephone polls, focus groups, and interviews with key community informants to identify underserved segments and guide strategic planning.
+
+### 4.4 Chapter 3 Conceptual Mind Map
+The conceptual architecture of Chapter 3 is visualized below:
+
+![IML302 Chapter 3 Mind Map](Mind_Maps/IML302_Chapter_03_Mindmap_Evaluation_of_Reference_Services.png)
+
+---
+
+## 📖 5. Pedagogical Synthesis: Chapter 4 — Ready Reference Sources: Handbooks, Manuals, and Directories
+
+### 5.1 Ready Reference in the Digital Era
+Ready reference materials provide fast, authoritative, and structured data for fact-checking, verification, and instructional guidance. Digital transformation enables real-time updates and faceted searches, mitigating the rapid obsolescence of print volumes.
+
+### 5.2 Handbooks vs. Manuals
+
+```mermaid
+flowchart TD
+    subgraph Handbooks["Handbooks (Compendiums of Facts)"]
+        H1["Compact single-volume compendium of domain knowledge"]
+        H2["Organizes formulas, tables, standards, and guidelines"]
+        H3["Examples: PDR, Chicago Manual of Style, CRC Handbook"]
+    end
+
+    subgraph Manuals["Manuals (Procedural & Operational)"]
+        M1["Step-by-step instructions on operating machinery or software"]
+        M2["Procedural troubleshooting, maintenance, and technical steps"]
+        M3["Examples: Merck Manual, Laboratory Equipment Manuals"]
+    end
+```
+
+- **Core Characteristics:** Concise format (tables, bullet points, charts), field-specific utility (law, medicine, engineering), and dynamic/frequently updated content.
+- **Six Evaluation Criteria for Handbooks & Manuals:**
+  1. *Accuracy:* Expert peer review and verifiable formulas.
+  2. *Indexing:* Detailed, consistent, and cross-referenced index complementing arrangement.
+  3. *Format:* Logical structural flow and clear visual hierarchy.
+  4. *Currency:* Revision frequency and publication date.
+  5. *Comprehensiveness:* Exhaustive coverage within stated scope.
+  6. *Uniqueness:* Proprietary data synthesis or distinctive instructional approaches.
+
+### 5.3 Directories
+
+> **Definition:** Systematic lists of persons or organizations (arranged alphabetically, geographically, or by classified category) providing contact details, affiliations, officers, and organizational functions.
+
+#### The Five Primary Categories of Directories
+1. **Local Directories:** Telephone directories, Yellow Pages, and White Pages (e.g., *Yellow Pages Malaysia*, *Whitepages.my*) for local resident and commercial contacts.
+2. **Specialized Directories:** Focus on targeted demographics or organization types (e.g., *Directory of Native American Women*, *The Official Museum Directory*).
+3. **Educational Directories:** Institutional profiles, faculty credentials, and accreditation (e.g., *The Europa World of Learning*, *General Education Online*).
+4. **Trade & Business Directories:** Profiles of corporate entities by sector or revenue (e.g., *Directory of Malaysia 1000 Companies*, *The Blue Pages*).
+5. **Governmental Directories:** Administrative leadership, diplomatic missions, and civil service hierarchies (e.g., *Worldwide Government Directory with Intergovernmental Organizations*, *Encyclopedia of Associations*).
+
+#### Seven Evaluation Criteria for Directories
+1. *Arrangement* (alphabetical, classified, geographic)
+2. *Currency* (update frequency, vital for rapidly degrading contact data)
+3. *Scope* (who, what, and where boundaries)
+4. *Comprehensiveness* (completeness within defined scope)
+5. *Accuracy* (verified addresses, phone numbers, and executive names)
+6. *Format* (legibility, running headers, digital search responsiveness)
+7. *Indexes* (personal name, geographic, organization, and subject indexes)
+
+### 5.4 Chapter 4 Conceptual Mind Map
+The conceptual architecture of Chapter 4 is visualized below:
+
+![IML302 Chapter 4 Mind Map](Mind_Maps/IML302_Chapter_04_Mindmap_Ready_Reference_Sources.png)
+
+---
+
+## 🔍 6. Pedagogical Synthesis: Chapter 5 — Search Strategy
+
+### 6.1 Definition & Foundational Role of Search Strategy
+A search strategy is a systematically planned query pathway and structured logic designed to retrieve pertinent information while filtering irrelevant noise from retrieval systems, discovery layers, and bibliographic databases. Without a structured strategy, searching becomes erratic trial-and-error that wastes user and librarian time.
+
+### 6.2 Carter Alexander's 6-Step Systematic Search Model (1941)
+Developed by library pioneer Carter Alexander, this model provides the foundational framework for reference search procedures:
+1. **Clarifying the Question:** Conducting the reference interview, dissecting core conceptual facets, and establishing user parameters (depth, language, publication date boundaries).
+2. **Selecting the Materials:** Identifying the appropriate catalogs, indexing services, abstracting databases, or ready-reference collections best suited for the query.
+3. **Prioritising the Sources Identified:** Ranking target resources by authority, relevance, and historical coverage before executing the search.
+4. **Locating the Sources:** Determining shelf call numbers for physical monographs or access protocols/URLs for institutional electronic subscriptions.
+5. **Searching the Selected Materials:** Applying precise retrieval syntax, index browsing, controlled vocabulary terms (MeSH, LCSH), and Boolean operators.
+6. **Evaluating Search Results:** Assessing the relevance, comprehensiveness, and credibility of retrieved citations against the patron's initial inquiry, modifying query terms if needed.
+
+### 6.3 Methods in Search Strategy: Manual vs. Computer-Assisted
+* **Manual Search:** Browsing physical card catalogs, printed indexes, bibliographies, and book indexes. Essential for legacy, retrospective, and un-digitized materials; provides high contextual tactile awareness but is time-consuming.
+* **Computer-Assisted Search:** Executing queries via OPAC, web discovery engines, and subscribed bibliographic databases. Offers rapid retrieval across massive datasets, field limiting (by author, title, publication year), truncation (`*`, `?`), proximity operators, and Boolean combinations (`AND`, `OR`, `NOT`).
+* **Hybrid Approach:** Expert reference librarians combine both methods—using computer-assisted searches for rapid initial bibliographies and manual searches for retrospective verification and cross-referencing.
+
+### 6.4 Bibliographic Search Strategies: Specific-to-General vs. General-to-Specific
+* **Specific-to-General (Known-Item / Precision-First):** Begins with highly specific parameters (exact title, ISBN, author name, specific technical keyword). If results are zero or insufficient, the query expands to broader subject headings. Ideal for ready-reference, verification, and directional questions.
+* **General-to-Specific (Exploratory / High Recall-First):** Begins with broad categorical concepts or parent disciplines, progressively narrowing results through faceted filters, subheadings, date ranges, and boolean `AND` conjunctions. Ideal for multidisciplinary research queries, literature reviews, and thesis topic formulations.
+
+### 6.5 Types of Reference Questions & Search Adaptation
+* **Directional Questions:** Inquiries regarding library physical layout, department locations, operating hours, and printing services (no bibliographic search required).
+* **Ready Reference Questions:** Fast factual questions (dates, statistics, definitions) requiring 1–2 verified authoritative sources.
+* **Specific-Search Questions:** Requests for specific citations, monographs on a defined subject, or statistical tables for a course assignment.
+* **Research Questions:** Multi-faceted, in-depth academic inquiries requiring synthesis across multiple disciplines, databases, and retrospective collections.
+
+### 6.6 Chapter 5 Conceptual Mind Map
+The conceptual architecture of Chapter 5 is visualized below:
+
+![IML302 Chapter 5 Mind Map](Mind_Maps/IML302_Chapter_05_Mindmap_Search_Strategy.png)
+
+---
+
+## 📊 7. Pedagogical Synthesis: Chapter 6 — Reference & Social Media vs. Traditional Analytics
+
+### 7.1 What is Social Media Analytics in Modern Information Agencies?
+Social media analytics is the systematic practice of gathering, processing, and analyzing conversation, engagement, sentiment, and interaction data across digital networking platforms (e.g., Facebook, Instagram, X/Twitter, YouTube, TikTok) to extract actionable intelligence for library service improvement, collection development, and patron engagement.
+
+### 7.2 Core Purposes of Social Media Analytics in Libraries
+1. **Understanding Patron Sentiment:** Uncovering authentic patron perceptions, frustrations, and compliments regarding library facilities and services.
+2. **Evaluating Campaign Engagement:** Measuring the reach, click-through rates, and interaction levels for library literacy workshops, book exhibitions, and webinars.
+3. **Optimizing Service Delivery:** Identifying peak user interaction hours to align online reference desk staffing (Ask a Librarian / chat services).
+4. **Demonstrating Institutional Value:** Providing data-backed evidence of library community impact to university management, funding bodies, and accreditation auditors.
+
+### 7.3 Traditional Library Analytics vs. Social Media Analytics
+* **Traditional Analytics (Operational & Retrospective):**
+  - *Metrics:* Physical gate counts, monograph circulation/checkouts, interlibrary loan (ILL) tallies, OPAC search volume, and reference desk tick sheets.
+  - *Strengths:* Concrete historical baseline of physical facility and print collection usage.
+  - *Limitations:* Retrospective (lagging indicators), strictly operational, oblivious to patron emotions/sentiment, ignores off-campus/unauthenticated community interactions, and measures volume rather than relationship quality.
+* **Social Media Analytics (Dynamic & Conversational):**
+  - *Metrics:* Sentiment polarity, engagement rates, share of voice, reach, click-throughs, network influence centrality, and geographic engagement nodes.
+  - *Strengths:* Real-time, qualitative sentiment discovery, reveals non-user perceptions, and measures two-way conversational relationships.
+  - *Limitations:* Algorithmic volatility across third-party platforms, presence of spam/bots, and potential demographic bias (skewed towards younger digital cohorts).
+
+### 7.4 Case Study: Merbok Public Library (*Perpustakaan Awam Merbok*)
+The lecture notes highlight the practical transformation of Merbok Public Library (Kedah):
+* Transitioning from manual logbooks and physical ledger tallies to social media engagement analytics.
+* Utilizing Facebook and Instagram analytics to identify local community reading preferences, promote rural digital literacy clinics, and track youth participation in library STEM initiatives.
+
+### 7.5 Chapter 6 Conceptual Mind Map
+The conceptual architecture of Chapter 6 is visualized below:
+
+![IML302 Chapter 6 Mind Map](Mind_Maps/IML302_Chapter_06_Mindmap_Social_Media_vs_Traditional_Analytics.png)
+
+---
+
+## 🎯 8. Course Assessment & CLO Alignment Matrix
 
 | Course Component | Associated Chapter Topics | Relevant Reference Materials | Target Weight |
 |:---|:---|:---|:---:|
-| **Individual Assignment (A1)**<br>*(Due Week 6)* | **Chapter 1 & Chapter 2**<br>Reference services taxonomy, evaluating ready-reference sources, internet evaluation criteria, database search strategy. | • [`IML302_Chapter_01_Reference_and_Information_Services_Module.pdf`](Lecture_Notes/IML302_Chapter_01_Reference_and_Information_Services_Module.pdf)<br>• [`IML302_Chapter_02_Electronic_Resources_Module.pdf`](Lecture_Notes/IML302_Chapter_02_Electronic_Resources_Module.pdf)<br>• [`IML302_Chapter_02_Learning_Focused_Infographic.pdf`](Infographics/IML302_Chapter_02_Learning_Focused_Infographic.pdf) | **30% (CLO1)** |
-| **Final Test (A2)**<br>*(Week 12, Face-to-Face)* | **Chapters 1 – 7**<br>All theoretical concepts: Green's 1876 principles, categories of reference services, 13 features of e-collections, 9 web evaluation criteria, database types. | • [`Lecture_Slides/`](Lecture_Slides/) (Both decks)<br>• [`Infographics/`](Infographics/) (Visual memory anchors)<br>• [`Mind_Maps/`](Mind_Maps/) (Concept schematics) | **30% (CLO1, CLO2)** |
-| **Group Project (A3 & A4)**<br>*(Due Week 14)* | **Chapter 2 & Chapters 6–8**<br>Electronic reference channels, database metrics, social media analytics 7 layers applied to an academic library. | • [`Cassell & Hiremath Dossier`](Readings/Cassell_Hiremath_2023_Reference_and_Information_Services.md)<br>• [`Khan 7 Layers Dossier`](Readings/Khan_2015_Seven_Layers_of_Social_Media_Analytics.md) | **40% (CLO3)** |
+| **Individual Assignment (A1)**<br>*(Due Week 6)* | **Chapters 1, 2, 3, 4 & 5**<br>Reference services taxonomy, evaluating ready-reference sources (handbooks, manuals, directories), 6 standard evaluation criteria, Hernon & McClure 55% rule, database search strategy (Carter Alexander model, Boolean logic). | • [`Lecture_Notes/`](Lecture_Notes/) (Modules Ch1–Ch5)<br>• [`Lecture_Slides/`](Lecture_Slides/) (Slides Ch1–Ch5)<br>• [`Infographics/`](Infographics/) (Visual guides Ch1–Ch5)<br>• [`Mind_Maps/`](Mind_Maps/) (Concept maps Ch1–Ch5) | **30% (CLO1)** |
+| **Final Test (A2)**<br>*(Week 12, Face-to-Face)* | **Chapters 1 – 7**<br>All theoretical concepts: Green's 1876 principles, categories of reference services, 13 features of e-collections, 9 web evaluation criteria, 3 levels of reference evaluation, handbooks vs manuals, directory types, Carter Alexander 6 steps, manual vs computer search, traditional vs social media analytics, 7 layers of analytics. | • [`Lecture_Slides/`](Lecture_Slides/) (All decks Ch1–Ch6)<br>• [`Lecture_Notes/`](Lecture_Notes/) (All modules Ch1–Ch6)<br>• [`Infographics/`](Infographics/) (Visual memory anchors)<br>• [`Mind_Maps/`](Mind_Maps/) (Concept schematics) | **30% (CLO1, CLO2)** |
+| **Group Project (A3 & A4)**<br>*(Due Week 14)* | **Chapter 2 & Chapters 6–8**<br>Electronic reference channels, database metrics, traditional vs social media analytics (Chapter 6), G.F. Khan's Seven Layers of Social Media Analytics applied to an academic library case study. | • [`IML302_Chapter_06_Social_Media_vs_Traditional_Analytics_Module.pdf`](Lecture_Notes/IML302_Chapter_06_Social_Media_vs_Traditional_Analytics_Module.pdf)<br>• [`Cassell & Hiremath Dossier`](Readings/Cassell_Hiremath_2023_Reference_and_Information_Services.md)<br>• [`Khan 7 Layers Dossier`](Readings/Khan_2015_Seven_Layers_of_Social_Media_Analytics.md) | **40% (CLO3)** |
 
 ---
 

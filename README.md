@@ -70,10 +70,10 @@ IML302/
 │   ├── COURSE_GUIDELINES.md                  ← Detailed assessment instructions & rubrics
 │   ├── CLASS_ROSTER.md                       ← Cohort student roster (CDIM144)
 │   ├── Reading_List.md                       ← Textbooks & reference resources
-│   ├── Lecture_Notes/                        ← Official module texts (Ch1 & Ch2)
-│   ├── Lecture_Slides/                       ← Official presentation slides (Ch1 & Ch2)
+│   ├── Lecture_Notes/                        ← Official module texts (Ch1 – Ch4)
+│   ├── Lecture_Slides/                       ← Official presentation slides (Ch1 – Ch4)
 │   ├── Infographics/                         ← Visual learning infographics (Ch1 & Ch2)
-│   ├── Mind_Maps/                            ← Conceptual mind maps (Ch1 & Ch2)
+│   ├── Mind_Maps/                            ← Conceptual mind maps (Ch1, Ch2 & Ch4)
 │   └── Readings/                             ← Textbooks & research dossiers
 └── Assets/
     ├── Analytics_Charts/                     ← Charts & visualizations for project

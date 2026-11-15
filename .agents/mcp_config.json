@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gemini-browser": {
+      "command": "D:\\GitHub\\nas-tools\\gemini-browser\\publish\\GeminiBrowser.exe",
+      "args": [
+        "--mcp"
+      ],
+      "timeoutSeconds": 300
+    }
+  }
+}
