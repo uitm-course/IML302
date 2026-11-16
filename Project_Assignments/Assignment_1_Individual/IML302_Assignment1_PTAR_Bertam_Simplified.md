@@ -127,40 +127,36 @@ The findings indicate that PTAR Kampus Bertam successfully connects students to 
 
 ### 1.1 Institutional Context and History of PTAR Kampus Bertam
 
-Academic libraries organize scholarly resources for higher education. In healthcare education, students need direct access to verified clinical research, pharmacopoeias and medical textbooks. This report evaluates the information reference operations at Perpustakaan Tun Abdul Razak (PTAR), Universiti Teknologi MARA (UiTM) Cawangan Pulau Pinang Kampus Bertam.
+Academic libraries support tertiary education. Located in Bertam Perdana, Kepala Batas, Perpustakaan Tun Abdul Razak (PTAR) Kampus Bertam opened in July 2011 to serve the Faculty of Pharmacy and Faculty of Health Sciences (Universiti Teknologi MARA Pulau Pinang, 2026). The library operates in Blok Perpustakaan (see Figure 1), accommodating 122 users with study areas, book loans, carrels and printing facilities (Universiti Teknologi MARA Library, 2026a).
 
-Located in Bertam Perdana, Kepala Batas, UiTM Kampus Bertam opened in July 2011 to support health disciplines (Universiti Teknologi MARA Pulau Pinang, 2026). The campus hosts the Faculty of Pharmacy, offering the only public university Diploma in Pharmacy (PH110) in Malaysia. It also houses the Faculty of Health Sciences, which runs diploma programmes in Medical Laboratory Technology, Environmental Health, Nursing, Physiotherapy and Occupational Therapy.
+![Figure 1. Blok Perpustakaan Exterior](figures_ptar_bertam/fig1_ptar_bertam_building.jpg)
 
-The library operates in a dedicated building called Blok Perpustakaan (see Figure 1). It accommodates 122 users with study areas, computer terminals, print medical collections, book loans, self-check machines, quiet carrels and printing facilities (Universiti Teknologi MARA Library, 2026a). While daily physical counter services follow campus hours, online database subscriptions are managed centrally by PTAR Shah Alam across all 34 UiTM branches.
-
-![Figure 1. Architectural Exterior of Blok Perpustakaan, PTAR UiTM Cawangan Pulau Pinang Kampus Bertam](figures_ptar_bertam/fig1_ptar_bertam_building.jpg)
-
-*Figure 1. Architectural Exterior of Blok Perpustakaan, PTAR UiTM Cawangan Pulau Pinang Kampus Bertam*
+*Figure 1. Blok Perpustakaan Exterior*
 
 ### 1.2 Organizational Structure and Reference Operations
 
-Reference services are managed by Timbalan Ketua Pustakawan Puan Nurhayati Binti Hassan across three units (see Figure 2) (Universiti Teknologi MARA Pulau Pinang, 2026). Senior Library Assistant Puan Naziraqh Binti Azizan handles frontline guidance in the Research, Learning and Reference Unit. Staff guide students to credible medical literature and manage borrowing rules across student tiers (see Figure 3) (Cassell & Hiremath, 2023). Operating with one Senior Librarian and support assistants creates service queues during busy assignment weeks (Bopp & Smith, 2011).
+Reference services are managed by Timbalan Ketua Pustakawan Puan Nurhayati Binti Hassan across three units (see Figure 2) (Universiti Teknologi MARA Pulau Pinang, 2026). Senior Library Assistant Puan Naziraqh Binti Azizan handles frontline guidance. Staff assist healthcare students with clinical literature and manage loan quotas across student tiers (see Figure 3) (Cassell & Hiremath, 2023).
 
-![Figure 2. Operational Organization and Functional Service Units of PTAR Kampus Bertam](figures_ptar_bertam/fig2_ptar_service_units.png)
+![Figure 2. Operational Units of PTAR Kampus Bertam](figures_ptar_bertam/fig2_ptar_service_units.png)
 
-*Figure 2. Operational Organization and Functional Service Units of PTAR Kampus Bertam*
+*Figure 2. Operational Units of PTAR Kampus Bertam*
 
-![Figure 3. PTAR Loan Eligibility and Borrowing Entitlement Regulations](figures_ptar_bertam/fig10_ptar_borrowing_eligibility.jpg)
+![Figure 3. PTAR Borrowing Entitlements](figures_ptar_bertam/fig10_ptar_borrowing_eligibility.jpg)
 
-*Figure 3. PTAR Loan Eligibility and Borrowing Entitlement Regulations*
+*Figure 3. PTAR Borrowing Entitlements*
 
 ### 1.3 Objectives and Analytical Scope
 
 This study evaluates PTAR Kampus Bertam through three goals:
-1. Assess the operations of Research Consultations, Kelas Kemahiran Maklumat (KKM) and Inter-Library Loan (SPP).
-2. Review the authority and utility of ClinicalKey, Scopus and UiTM IR.
-3. Analyze the technical setup of PERMATA Search, EZproxy and Chat With Librarian analytics.
+1. Assess Research Consultations, user instruction (KKM) and Inter-Library Loan (SPP).
+2. Review clinical databases (ClinicalKey, ScienceDirect), Scopus and internal archives (UiTM IR, EQPS).
+3. Analyze PERMATA Search discovery, EZproxy authentication and Chat With Librarian analytics.
 
 ## 2.0 INFORMATION REFERENCE SERVICES
 
 ### 2.1 Diagnostic Research Consultation and Multi-Channel Reference
 
-Students receive reference assistance at the ground-floor counter in Blok Perpustakaan (see Figure 4) or online through Chat With Librarian (Universiti Teknologi MARA Pulau Pinang, 2026). Inquiries follow Katz's (2001) four levels, ranging from simple directional checks and book loan limits to specific article lookups and detailed research searches. Wan Dollah and Singh (2010) observed that chat handles quick lookups well, while complex searches require direct discussion. Reference staff follow RUSA behavioral guidelines to probe user needs through active listening and systematic questioning (American Library Association, 2023). When students ask broad questions like "antibiotic resistance", staff use the PICO framework to build search terms in MeSH and Emtree (Hernon & McClure, 1987). Mohd Azmi et al. (2017) observed that academic librarians must pay close attention during chat interviews to avoid missing patron needs. Counter service is limited to weekday office hours, meaning students in hospital rotations must use online queues.
+Students receive reference assistance at the ground-floor counter in Blok Perpustakaan (see Figure 4) or online through Chat With Librarian (Universiti Teknologi MARA Pulau Pinang, 2026). Inquiries follow Katz's (2001) four levels, ranging from simple directional checks and book loan limits to specific article lookups and detailed research searches. Wan Dollah and Singh (2010) observed that chat handles quick lookups well, while complex searches require direct discussion. Reference staff follow RUSA behavioral guidelines to probe user needs through active listening and systematic questioning (American Library Association, 2023). When students ask broad questions like "antibiotic resistance", staff use the PICO framework to build search terms in MeSH and Emtree (Hernon & McClure, 1987). This interview step clarifies clinical concepts and removes communication barriers before searching begins. Reference librarians follow up by demonstrating how to combine search keywords systematically. Mohd Azmi et al. (2017) observed that academic librarians must pay close attention during chat interviews to avoid missing patron needs. Counter service is limited to weekday office hours, meaning students in hospital rotations must use online queues.
 
 ![Figure 4. PTAR Kampus Bertam Reference and Service Operating Hours Schedule](figures_ptar_bertam/fig3_ptar_operating_hours.png)
 
@@ -196,7 +192,7 @@ Following reference theory, the collection at PTAR Kampus Bertam is organized in
 
 ### 3.1 Clinical Point-of-Care and Full-Text Biomedical Databases: ClinicalKey and ScienceDirect
 
-Subscribed by UiTM centrally, ClinicalKey and ScienceDirect from Elsevier form the core biomedical collection (see Figure 6) (Elsevier, 2024; Universiti Teknologi MARA Library, 2026c). ClinicalKey serves as the main point-of-care tool with drug monographs, medical textbooks and clinical practice guidelines. It helps pharmacy and nursing students check drug interactions and dosage calculations quickly. Meanwhile, ScienceDirect provides peer-reviewed research papers in pharmacology, toxicology and health sciences. Staff guide students to these tools for clinical projects. Tri-Agif et al. (2016) showed students continue using e-books when they find them useful and simple to navigate. Because Blok Perpustakaan has 122 seats, digital books on ClinicalKey allow students to study off campus. Unsubscribed journals require inter-library loans.
+Subscribed by UiTM centrally, ClinicalKey and ScienceDirect from Elsevier form the core biomedical collection (see Figure 6) (Elsevier, 2024; Universiti Teknologi MARA Library, 2026c). ClinicalKey serves as the main point-of-care tool with drug monographs, medical textbooks and clinical practice guidelines. It provides interactive drug interaction checkers and clinical dosage calculators, helping pharmacy and nursing students verify prescriptions during laboratory training. Meanwhile, ScienceDirect provides peer-reviewed research papers in pharmacology, toxicology and health sciences. Staff guide students to these tools for clinical projects. Tri-Agif et al. (2016) showed students continue using e-books when they find them useful and simple to navigate. Because Blok Perpustakaan has 122 seats, digital books on ClinicalKey allow students to study off campus. Unsubscribed journals require inter-library loans.
 
 ![Figure 6. ScienceDirect and ClinicalKey Health Database Interface on PTAR E-Resources](figures_ptar_bertam/fig5_sciencedirect_interface.png)
 
@@ -204,7 +200,7 @@ Subscribed by UiTM centrally, ClinicalKey and ScienceDirect from Elsevier form t
 
 ### 3.2 Multidisciplinary Citation and Bibliometric Index: Scopus
 
-PTAR Bertam provides access to Scopus (Elsevier), indexing over 25,000 peer-reviewed journals (see Figure 7) (Elsevier, 2024). Reference staff teach diploma students how to search using field tags like `TITLE-ABS-KEY` and proximity operators like `W/n` and `PRE/n`. The database provides journal ratings like CiteScore and SJR, helping students identify reputable journals and avoid predatory publishers. Because Scopus indexes summaries rather than full text, students use UiTM's OpenURL link resolver to jump from citations to subscribed PDF articles.
+PTAR Bertam provides access to Scopus (Elsevier), indexing over 25,000 peer-reviewed journals (see Figure 7) (Elsevier, 2024). Reference staff teach diploma students how to search using field tags like `TITLE-ABS-KEY` and proximity operators like `W/n` and `PRE/n`. The database provides journal ratings like CiteScore and SJR, helping students identify reputable journals and avoid predatory publishers. Because Scopus indexes summaries rather than full text, students use UiTM's OpenURL link resolver to jump from citations to subscribed PDF articles. Students also trace citation networks forward and backward to discover seminal medical studies, follow emerging healthcare trends and examine author h-index metrics to evaluate researcher authority.
 
 ![Figure 7. Scopus (Elsevier) Multidisciplinary Citation and Abstract Database Interface](figures_ptar_bertam/fig6_scopus_interface.png)
 
@@ -234,7 +230,7 @@ The library uses two internal systems: UiTM Institutional Repository (UiTM IR, a
 
 ### 4.1 Unified Discovery Layer and ILS Integration: PERMATA Search
 
-The central discovery tool is PERMATA Search (permata.uitm.edu.my) (see Figure 9) (Universiti Teknologi MARA Library, 2026b). It indexes records from the library catalog, digital repositories and subscribed publisher databases across all 34 UiTM branches. Students can check book availability at Blok Perpustakaan, renew loans and export citations into EndNote. However, it lacks hierarchical MeSH keyword browsing. This means broad searches return large result lists, so staff teach students to use specialized medical databases directly for clinical topics.
+The central discovery tool is PERMATA Search (permata.uitm.edu.my) (see Figure 9) (Universiti Teknologi MARA Library, 2026b). It indexes records from the library catalog, digital repositories and subscribed publisher databases across all 34 UiTM branches. The system runs on cloud infrastructure and connects directly with UiTM's integrated library system through MARC21 bibliographic records and automated OAI-PMH harvesting. Students can check book availability at Blok Perpustakaan, renew physical loans and export citations into EndNote. The faceted search interface allows students to filter results by publication year, resource format and campus location. However, it lacks hierarchical MeSH keyword browsing. This means broad searches return large result lists, so staff teach students to use specialized medical databases directly for clinical topics.
 
 ![Figure 9. PERMATA Search AI-Powered Unified Discovery Portal at permata.uitm.edu.my](figures_ptar_bertam/fig8_permata_search.png)
 
@@ -242,7 +238,7 @@ The central discovery tool is PERMATA Search (permata.uitm.edu.my) (see Figure 9
 
 ### 4.2 Identity Management and Proxy Middleware: EZproxy, SSO and MyKM
 
-Because health students study from hostels or hospital training sites, PTAR uses EZproxy and Single Sign-On (SSO) through MyKM (mykm.uitm.edu.my) and library.uitm.edu.my (see Figure 10) (Universiti Teknologi MARA Library, 2026a, 2026c). When a student logs in, the proxy verifies their account against UiTM's directory servers. For IP-authenticated publisher platforms, the EZproxy server rewrites the link so external publishers recognize the request as coming from UiTM. Platforms with SAML 2.0 send secure verification tokens without exposing student passwords. This provides 24-hour off-campus access, although students searching via Google Scholar must configure library links.
+Because health students study from hostels or hospital training sites, PTAR uses EZproxy and Single Sign-On (SSO) through MyKM (mykm.uitm.edu.my) and library.uitm.edu.my (see Figure 10) (Universiti Teknologi MARA Library, 2026a, 2026c). When a student logs in, the proxy verifies their account against UiTM's central directory servers using LDAP protocol. For IP-authenticated publisher platforms, the EZproxy server rewrites the resource link so external publishers recognize the incoming request as an authorized UiTM session. Platforms with SAML 2.0 send secure verification tokens without exposing student passwords. This provides 24-hour off-campus access, although students searching via Google Scholar must configure library links.
 
 ![Figure 10. Official UiTM Library Web Portal Featuring Central Digital Services and Live Chat](figures_ptar_bertam/fig9_ptar_main_portal.png)
 
@@ -250,7 +246,7 @@ Because health students study from hostels or hospital training sites, PTAR uses
 
 ### 4.3 Virtual Reference Management and Usage Analytics: Chat With Librarian and Project COUNTER
 
-PTAR uses specialized communication tools to support digital reference services (Universiti Teknologi MARA Library, 2026a). The Chat With Librarian tool connects students to librarians in real time and turns after-hours inquiries into help tickets. To track usage, PTAR follows the Project COUNTER Release 5.1 standard (2025). Librarians harvest reports using the RESTful SUSHI protocol, analyzing the Title Master Report and Platform Master Report. Staff track metrics like `Total_Item_Investigations` for article views, `Unique_Item_Requests` for full PDF downloads, `Unique_Title_Requests` to normalize multi-chapter e-book usage and `No_License` access denials for unsubscribed titles. These metrics show student journal demand and help justify subscription renewals.
+PTAR uses specialized communication tools to support digital reference services (Universiti Teknologi MARA Library, 2026a). The Chat With Librarian tool connects students to librarians in real time and turns after-hours inquiries into help tickets. To track usage, PTAR follows the Project COUNTER Release 5.1 standard (2025). Librarians harvest reports using the RESTful SUSHI protocol, analyzing the Title Master Report and Platform Master Report. Staff track metrics like `Total_Item_Investigations` for article views, `Unique_Item_Requests` for full PDF downloads, `Unique_Title_Requests` to normalize multi-chapter e-book usage and `No_License` access denials for unsubscribed titles. Analyzing these metrics alongside cost-per-use calculations demonstrates student journal demand and helps justify annual subscription renewals for medical databases.
 
 **Table 3**
 
@@ -266,19 +262,18 @@ PTAR uses specialized communication tools to support digital reference services 
 
 ## 5.0 CONCLUSION AND STRATEGIC RECOMMENDATIONS
 
-### 5.1 Synthesis of Empirical Findings, Reflection and Operational Limitations
+### 5.1 Synthesis of Findings and Reflection
 
-This study shows that PTAR Kampus Bertam operates as an active information center for pharmacy and allied health students. Reference staff play an essential part in student academic success and fair library access. By helping diploma students find clinical research and by offering 24-hour off-campus access, the reference team ensures students can study effectively from campus or hospital postings. Even so, the branch faces challenges like a small reference team, voluntary KKM attendance and broad discovery results. Quarterly records show Bertam handled 818 service units in early 2024 and grew to 930 units in 2025 (Universiti Teknologi MARA Library, 2025).
+This study demonstrates that PTAR Kampus Bertam serves as an essential information center for pharmacy and health sciences students. Reference staff play a critical role in supporting academic success and equitable library accessibility. By guiding diploma students to verified clinical research and enabling 24-hour remote access, the reference team ensures students learn effectively across campus and hospital postings. Operational records show Bertam handled 818 service units in early 2024, expanding to 930 units in 2025 (Universiti Teknologi MARA Library, 2025).
 
-### 5.2 Strategic Recommendations for Health Sciences Reference Excellence
+### 5.2 Strategic Recommendations
 
-To improve reference performance, three practical steps are recommended:
+To enhance reference excellence, three actionable measures are proposed:
+1. **Compulsory KKM sessions:** Partner with faculty to make KKM workshops mandatory, addressing documented 34.7% low health literacy among pharmacy undergraduates (Blebil et al., 2022).
+2. **Local inter-library partnerships:** Establish direct document delivery with the neighboring USM IPPT Library to share costly medical resources.
+3. **Structured chat triage:** Integrate PICO clinical prompts into live chat and promote browser link tools for smoother off-campus access (Mohd Azmi et al., 2017).
 
-1. **Compulsory KKM workshops:** In response to data showing 34.7% low digital health literacy among Malaysian pharmacy students (Blebil et al., 2022) and 92.0% search engine reliance (Htay et al., 2022), the library should partner with faculty leaders to make KKM attendance a compulsory module for all diploma cohorts.
-2. **Local Bertam library sharing:** The library should build an active document delivery connection with the nearby USM IPPT Library to share expensive medical serials.
-3. **Structured chat templates:** To address reference communication gaps identified in local studies (Mohd Azmi et al., 2017), the library should add PICO-based clinical search prompts to the online chat tool and promote browser link tools to make off-campus access smoother.
-
-With these steps, PTAR Kampus Bertam will continue to support clinical learning and academic excellence across its healthcare diploma programmes.
+These enhancements will ensure PTAR Kampus Bertam continues to empower healthcare students toward academic and clinical excellence.
 
 ## REFERENCES
 
