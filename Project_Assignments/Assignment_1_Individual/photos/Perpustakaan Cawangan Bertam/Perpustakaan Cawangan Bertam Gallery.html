@@ -1,0 +1,1071 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perpustakaan Cawangan Bertam - Photo Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0b0f19;
+            --card-bg: #151d30;
+            --text-primary: #f3f4f6;
+            --text-secondary: #9ca3af;
+            --accent: #3b82f6;
+            --accent-hover: #60a5fa;
+            --border: #243049;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            padding: 40px 20px;
+            line-height: 1.6;
+        }
+
+        header {
+            max-width: 1200px;
+            margin: 0 auto 40px auto;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(to right, #60a5fa, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: var(--text-secondary);
+            font-size: 1.1rem;
+        }
+
+        .search-container {
+            max-width: 500px;
+            margin: 0 auto 40px auto;
+            display: flex;
+            gap: 10px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 12px 20px;
+            border-radius: 30px;
+            border: 1px solid var(--border);
+            background-color: var(--card-bg);
+            color: var(--text-primary);
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .search-input:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 10px rgba(59, 130, 246, 0.3);
+        }
+
+        .gallery-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+            gap: 30px;
+        }
+
+        .gallery-card {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .gallery-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            border-color: var(--accent);
+        }
+
+        .img-container {
+            width: 100%;
+            height: 240px;
+            overflow: hidden;
+            background-color: #000;
+            position: relative;
+            cursor: pointer;
+        }
+
+        .img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .gallery-card:hover .img-container img {
+            transform: scale(1.05);
+        }
+
+        .card-content {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+
+        .filename {
+            font-weight: 600;
+            color: var(--text-primary);
+            font-size: 1.1rem;
+            margin-bottom: 6px;
+            word-break: break-all;
+        }
+
+        .metadata {
+            display: flex;
+            gap: 12px;
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+        }
+
+        .meta-tag {
+            background-color: rgba(59, 130, 246, 0.1);
+            color: var(--accent-hover);
+            padding: 2px 8px;
+            border-radius: 4px;
+            border: 1px solid rgba(59, 130, 246, 0.2);
+        }
+
+        .caption {
+            font-size: 0.95rem;
+            color: var(--text-primary);
+            margin-top: auto;
+            border-top: 1px solid var(--border);
+            padding-top: 12px;
+        }
+
+        /* Lightbox modal styling */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+            justify-content: center;
+            align-items: center;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .lightbox.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .lightbox-content {
+            max-width: 90%;
+            max-height: 80%;
+            position: relative;
+        }
+
+        .lightbox-content img {
+            max-width: 100%;
+            max-height: 80vh;
+            border-radius: 8px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.5);
+        }
+
+        .lightbox-close {
+            position: absolute;
+            top: -40px;
+            right: 0;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            background: none;
+            border: none;
+        }
+
+        .lightbox-caption {
+            color: white;
+            text-align: center;
+            margin-top: 15px;
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Perpustakaan Cawangan Bertam</h1>
+    <p>Photo Evidence & Caption Gallery</p>
+</header>
+
+<div class="search-container">
+    <input type="text" id="search" class="search-input" placeholder="Search images or captions..." oninput="filterGallery()">
+</div>
+
+<div class="gallery-grid" id="galleryGrid">
+
+    <div class="gallery-card" data-filename="IMG_20260506_144216.jpg" data-caption="Registration terminal located at the entrance where staff and students are required to enter their ID to record visitor count.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144216.jpg', 'Registration terminal located at the entrance where staff and students are required to enter their ID to record visitor count.')">
+            <img src="IMG_20260506_144216.jpg" alt="IMG_20260506_144216.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144216.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.39 MB</span>
+                <span class="meta-tag">GPS: 5.53125, 100.47456</span>
+            </div>
+            <div class="caption">Registration terminal located at the entrance where staff and students are required to enter their ID to record visitor count.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144222.jpg" data-caption="The main circulation counter of the library where patrons can borrow, return, and renew books.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144222.jpg', 'The main circulation counter of the library where patrons can borrow, return, and renew books.')">
+            <img src="IMG_20260506_144222.jpg" alt="IMG_20260506_144222.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144222.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.22 MB</span>
+                <span class="meta-tag">GPS: 5.53125, 100.47456</span>
+            </div>
+            <div class="caption">The main circulation counter of the library where patrons can borrow, return, and renew books.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144229.jpg" data-caption="An educational exhibition display board titled 'Types of Phile', showcasing various terms for lovers of specific things (e.g., bibliophile, heliophile).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144229.jpg', 'An educational exhibition display board titled 'Types of Phile', showcasing various terms for lovers of specific things (e.g., bibliophile, heliophile).')">
+            <img src="IMG_20260506_144229.jpg" alt="IMG_20260506_144229.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144229.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.02 MB</span>
+                <span class="meta-tag">GPS: 5.53125, 100.47456</span>
+            </div>
+            <div class="caption">An educational exhibition display board titled 'Types of Phile', showcasing various terms for lovers of specific things (e.g., bibliophile, heliophile).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144235.jpg" data-caption="A leisure area where patrons can sit comfortably on couches and watch television.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144235.jpg', 'A leisure area where patrons can sit comfortably on couches and watch television.')">
+            <img src="IMG_20260506_144235.jpg" alt="IMG_20260506_144235.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144235.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.67 MB</span>
+                <span class="meta-tag">GPS: 5.53125, 100.47456</span>
+            </div>
+            <div class="caption">A leisure area where patrons can sit comfortably on couches and watch television.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144239.jpg" data-caption="The wide lobby area located between the main entrance and the library's circulation counter.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144239.jpg', 'The wide lobby area located between the main entrance and the library's circulation counter.')">
+            <img src="IMG_20260506_144239.jpg" alt="IMG_20260506_144239.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144239.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.81 MB</span>
+                <span class="meta-tag">GPS: 5.53124, 100.47454</span>
+            </div>
+            <div class="caption">The wide lobby area located between the main entrance and the library's circulation counter.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144246.jpg" data-caption="A library notice board titled 'Aktiviti PTAR' displaying posters, information literacy class announcements, and library services information.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144246.jpg', 'A library notice board titled 'Aktiviti PTAR' displaying posters, information literacy class announcements, and library services information.')">
+            <img src="IMG_20260506_144246.jpg" alt="IMG_20260506_144246.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144246.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.06 MB</span>
+                <span class="meta-tag">GPS: 5.53124, 100.47454</span>
+            </div>
+            <div class="caption">A library notice board titled 'Aktiviti PTAR' displaying posters, information literacy class announcements, and library services information.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144259.jpg" data-caption="A wall display gallery titled 'Kenali TYT Pulau Pinang' showing the profiles and biodata of the Yang di-Pertua Negeri (Governors) of Penang.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144259.jpg', 'A wall display gallery titled 'Kenali TYT Pulau Pinang' showing the profiles and biodata of the Yang di-Pertua Negeri (Governors) of Penang.')">
+            <img src="IMG_20260506_144259.jpg" alt="IMG_20260506_144259.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144259.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.07 MB</span>
+                <span class="meta-tag">GPS: 5.53108, 100.47473</span>
+            </div>
+            <div class="caption">A wall display gallery titled 'Kenali TYT Pulau Pinang' showing the profiles and biodata of the Yang di-Pertua Negeri (Governors) of Penang.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144308.jpg" data-caption="An empty lobby/waiting area in front of the library's Computer Lab.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144308.jpg', 'An empty lobby/waiting area in front of the library's Computer Lab.')">
+            <img src="IMG_20260506_144308.jpg" alt="IMG_20260506_144308.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144308.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.29 MB</span>
+                <span class="meta-tag">GPS: 5.53108, 100.47473</span>
+            </div>
+            <div class="caption">An empty lobby/waiting area in front of the library's Computer Lab.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144312.jpg" data-caption="A promotional banner standing beside the library's circulation counter.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144312.jpg', 'A promotional banner standing beside the library's circulation counter.')">
+            <img src="IMG_20260506_144312.jpg" alt="IMG_20260506_144312.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144312.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.69 MB</span>
+                <span class="meta-tag">GPS: 5.53108, 100.47473</span>
+            </div>
+            <div class="caption">A promotional banner standing beside the library's circulation counter.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144343.jpg" data-caption="A view of computer terminals and study desks inside the library's Computer Lab.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144343.jpg', 'A view of computer terminals and study desks inside the library's Computer Lab.')">
+            <img src="IMG_20260506_144343.jpg" alt="IMG_20260506_144343.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144343.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.92 MB</span>
+                <span class="meta-tag">GPS: 5.53115, 100.47472</span>
+            </div>
+            <div class="caption">A view of computer terminals and study desks inside the library's Computer Lab.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144345.jpg" data-caption="Another view of the study stations and computers inside the library's Computer Lab.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144345.jpg', 'Another view of the study stations and computers inside the library's Computer Lab.')">
+            <img src="IMG_20260506_144345.jpg" alt="IMG_20260506_144345.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144345.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.42 MB</span>
+                <span class="meta-tag">GPS: 5.53107, 100.47485</span>
+            </div>
+            <div class="caption">Another view of the study stations and computers inside the library's Computer Lab.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144348.jpg" data-caption="Computer workstations and seating inside the library's Computer Lab.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144348.jpg', 'Computer workstations and seating inside the library's Computer Lab.')">
+            <img src="IMG_20260506_144348.jpg" alt="IMG_20260506_144348.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144348.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.59 MB</span>
+                <span class="meta-tag">GPS: 5.53107, 100.47485</span>
+            </div>
+            <div class="caption">Computer workstations and seating inside the library's Computer Lab.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144511.jpg" data-caption="A framed piece of graffiti art hanging on the library wall.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144511.jpg', 'A framed piece of graffiti art hanging on the library wall.')">
+            <img src="IMG_20260506_144511.jpg" alt="IMG_20260506_144511.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144511.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 4.33 MB</span>
+                <span class="meta-tag">GPS: 5.53112, 100.47477</span>
+            </div>
+            <div class="caption">A framed piece of graffiti art hanging on the library wall.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144542.jpg" data-caption="A printed guide table explaining the Library of Congress Classification (LCC) system.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144542.jpg', 'A printed guide table explaining the Library of Congress Classification (LCC) system.')">
+            <img src="IMG_20260506_144542.jpg" alt="IMG_20260506_144542.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144542.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.47 MB</span>
+                <span class="meta-tag">GPS: 5.53105, 100.47483</span>
+            </div>
+            <div class="caption">A printed guide table explaining the Library of Congress Classification (LCC) system.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144554.jpg" data-caption="The reference desk filled with gifts and tokens from a library event.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144554.jpg', 'The reference desk filled with gifts and tokens from a library event.')">
+            <img src="IMG_20260506_144554.jpg" alt="IMG_20260506_144554.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144554.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.17 MB</span>
+                <span class="meta-tag">GPS: 5.53105, 100.47483</span>
+            </div>
+            <div class="caption">The reference desk filled with gifts and tokens from a library event.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144559.jpg" data-caption="Fun game props displayed on a table for library activities.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144559.jpg', 'Fun game props displayed on a table for library activities.')">
+            <img src="IMG_20260506_144559.jpg" alt="IMG_20260506_144559.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144559.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.85 MB</span>
+                <span class="meta-tag">GPS: 5.53105, 100.47483</span>
+            </div>
+            <div class="caption">Fun game props displayed on a table for library activities.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144605.jpg" data-caption="Another view of the fun game props and activity materials on display.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144605.jpg', 'Another view of the fun game props and activity materials on display.')">
+            <img src="IMG_20260506_144605.jpg" alt="IMG_20260506_144605.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144605.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.04 MB</span>
+                <span class="meta-tag">GPS: 5.52759, 100.47391</span>
+            </div>
+            <div class="caption">Another view of the fun game props and activity materials on display.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144614.jpg" data-caption="Banners displaying mental health awareness and suicide prevention guidelines from the Ministry of Health.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144614.jpg', 'Banners displaying mental health awareness and suicide prevention guidelines from the Ministry of Health.')">
+            <img src="IMG_20260506_144614.jpg" alt="IMG_20260506_144614.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144614.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.17 MB</span>
+                <span class="meta-tag">GPS: 5.52759, 100.47391</span>
+            </div>
+            <div class="caption">Banners displaying mental health awareness and suicide prevention guidelines from the Ministry of Health.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144619.jpg" data-caption="A leisure reading area furnished with a carrom board table.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144619.jpg', 'A leisure reading area furnished with a carrom board table.')">
+            <img src="IMG_20260506_144619.jpg" alt="IMG_20260506_144619.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144619.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.61 MB</span>
+                <span class="meta-tag">GPS: 5.53103, 100.47491</span>
+            </div>
+            <div class="caption">A leisure reading area furnished with a carrom board table.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144635.jpg" data-caption="Closer view of the library's leisure area showing a carrom board table and seating.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144635.jpg', 'Closer view of the library's leisure area showing a carrom board table and seating.')">
+            <img src="IMG_20260506_144635.jpg" alt="IMG_20260506_144635.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144635.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.15 MB</span>
+                <span class="meta-tag">GPS: 5.53103, 100.47491</span>
+            </div>
+            <div class="caption">Closer view of the library's leisure area showing a carrom board table and seating.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144638.jpg" data-caption="A leisure area set up with a traditional Malay Congkak game board.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144638.jpg', 'A leisure area set up with a traditional Malay Congkak game board.')">
+            <img src="IMG_20260506_144638.jpg" alt="IMG_20260506_144638.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144638.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.39 MB</span>
+                <span class="meta-tag">GPS: 5.53110, 100.47475</span>
+            </div>
+            <div class="caption">A leisure area set up with a traditional Malay Congkak game board.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144643.jpg" data-caption="Two students playing hopscotch (Tengteng) on a taped grid layout in the library's indoor leisure area.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144643.jpg', 'Two students playing hopscotch (Tengteng) on a taped grid layout in the library's indoor leisure area.')">
+            <img src="IMG_20260506_144643.jpg" alt="IMG_20260506_144643.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144643.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.15 MB</span>
+                <span class="meta-tag">GPS: 5.53110, 100.47475</span>
+            </div>
+            <div class="caption">Two students playing hopscotch (Tengteng) on a taped grid layout in the library's indoor leisure area.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144651.jpg" data-caption="The stage area decorated with green curtains and floral arrangements, featuring the words 'Library Community Engagement @ PTAR Bertam'.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144651.jpg', 'The stage area decorated with green curtains and floral arrangements, featuring the words 'Library Community Engagement @ PTAR Bertam'.')">
+            <img src="IMG_20260506_144651.jpg" alt="IMG_20260506_144651.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144651.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.57 MB</span>
+                <span class="meta-tag">GPS: 5.53110, 100.47475</span>
+            </div>
+            <div class="caption">The stage area decorated with green curtains and floral arrangements, featuring the words 'Library Community Engagement @ PTAR Bertam'.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144702.jpg" data-caption="Closed double doors leading to the 'Koleksi Akses Terhad' (Restricted Access Collection) and syllabus materials room.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144702.jpg', 'Closed double doors leading to the 'Koleksi Akses Terhad' (Restricted Access Collection) and syllabus materials room.')">
+            <img src="IMG_20260506_144702.jpg" alt="IMG_20260506_144702.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144702.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.72 MB</span>
+                <span class="meta-tag">GPS: 5.53110, 100.47475</span>
+            </div>
+            <div class="caption">Closed double doors leading to the 'Koleksi Akses Terhad' (Restricted Access Collection) and syllabus materials room.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144705.jpg" data-caption="Closed double doors leading to the 'Bayt As-Sofwah'.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144705.jpg', 'Closed double doors leading to the 'Bayt As-Sofwah'.')">
+            <img src="IMG_20260506_144705.jpg" alt="IMG_20260506_144705.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144705.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.70 MB</span>
+                <span class="meta-tag">GPS: 5.53110, 100.47475</span>
+            </div>
+            <div class="caption">Closed double doors leading to the 'Bayt As-Sofwah'.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144708.jpg" data-caption="A comfortable leisure and lounge seating area featuring red armchairs, black ottomans, and a coffee table on a purple rug.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144708.jpg', 'A comfortable leisure and lounge seating area featuring red armchairs, black ottomans, and a coffee table on a purple rug.')">
+            <img src="IMG_20260506_144708.jpg" alt="IMG_20260506_144708.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144708.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.07 MB</span>
+                <span class="meta-tag">GPS: 5.53106, 100.47497</span>
+            </div>
+            <div class="caption">A comfortable leisure and lounge seating area featuring red armchairs, black ottomans, and a coffee table on a purple rug.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_144711.jpg" data-caption="Another view of the open lounge and leisure seating area with red and black armchairs arranged around a green rug.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_144711.jpg', 'Another view of the open lounge and leisure seating area with red and black armchairs arranged around a green rug.')">
+            <img src="IMG_20260506_144711.jpg" alt="IMG_20260506_144711.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_144711.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 4.08 MB</span>
+                <span class="meta-tag">GPS: 5.53106, 100.47497</span>
+            </div>
+            <div class="caption">Another view of the open lounge and leisure seating area with red and black armchairs arranged around a green rug.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145024.jpg" data-caption="Closed door leading to Bilik Diskusi 1 (Al-Razi).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145024.jpg', 'Closed door leading to Bilik Diskusi 1 (Al-Razi).')">
+            <img src="IMG_20260506_145024.jpg" alt="IMG_20260506_145024.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145024.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.16 MB</span>
+                <span class="meta-tag">GPS: 5.53101, 100.47490</span>
+            </div>
+            <div class="caption">Closed door leading to Bilik Diskusi 1 (Al-Razi).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145028.jpg" data-caption="Closed door leading to Bilik Diskusi 2 (Al-Kindi).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145028.jpg', 'Closed door leading to Bilik Diskusi 2 (Al-Kindi).')">
+            <img src="IMG_20260506_145028.jpg" alt="IMG_20260506_145028.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145028.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.10 MB</span>
+                <span class="meta-tag">GPS: 5.53101, 100.47490</span>
+            </div>
+            <div class="caption">Closed door leading to Bilik Diskusi 2 (Al-Kindi).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145050.jpg" data-caption="Interior view of Bilik Diskusi 1 (Al-Razi) featuring study tables and blue chairs.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145050.jpg', 'Interior view of Bilik Diskusi 1 (Al-Razi) featuring study tables and blue chairs.')">
+            <img src="IMG_20260506_145050.jpg" alt="IMG_20260506_145050.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145050.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.51 MB</span>
+                <span class="meta-tag">GPS: 5.53104, 100.47497</span>
+            </div>
+            <div class="caption">Interior view of Bilik Diskusi 1 (Al-Razi) featuring study tables and blue chairs.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145110.jpg" data-caption="A guidelines and rules poster for Bilik Diskusi 2 (Al-Kindi) posted on the door.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145110.jpg', 'A guidelines and rules poster for Bilik Diskusi 2 (Al-Kindi) posted on the door.')">
+            <img src="IMG_20260506_145110.jpg" alt="IMG_20260506_145110.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145110.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.12 MB</span>
+                <span class="meta-tag">GPS: 5.53105, 100.47497</span>
+            </div>
+            <div class="caption">A guidelines and rules poster for Bilik Diskusi 2 (Al-Kindi) posted on the door.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145116.jpg" data-caption="Interior view of Bilik Diskusi 2 (Al-Kindi) featuring a study table and chairs near a window.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145116.jpg', 'Interior view of Bilik Diskusi 2 (Al-Kindi) featuring a study table and chairs near a window.')">
+            <img src="IMG_20260506_145116.jpg" alt="IMG_20260506_145116.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145116.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.64 MB</span>
+                <span class="meta-tag">GPS: 5.53105, 100.47497</span>
+            </div>
+            <div class="caption">Interior view of Bilik Diskusi 2 (Al-Kindi) featuring a study table and chairs near a window.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145140.jpg" data-caption="An individual study carrel desk.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145140.jpg', 'An individual study carrel desk.')">
+            <img src="IMG_20260506_145140.jpg" alt="IMG_20260506_145140.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145140.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.97 MB</span>
+                <span class="meta-tag">GPS: 5.53104, 100.47498</span>
+            </div>
+            <div class="caption">An individual study carrel desk.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145151.jpg" data-caption="A row of individual study carrel desks in the quiet study area.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145151.jpg', 'A row of individual study carrel desks in the quiet study area.')">
+            <img src="IMG_20260506_145151.jpg" alt="IMG_20260506_145151.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145151.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.67 MB</span>
+                <span class="meta-tag">GPS: 5.53104, 100.47497</span>
+            </div>
+            <div class="caption">A row of individual study carrel desks in the quiet study area.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145157.jpg" data-caption="Closed door leading to Bilik Diskusi 3 (Al-Biruni).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145157.jpg', 'Closed door leading to Bilik Diskusi 3 (Al-Biruni).')">
+            <img src="IMG_20260506_145157.jpg" alt="IMG_20260506_145157.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145157.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.16 MB</span>
+                <span class="meta-tag">GPS: 5.53104, 100.47497</span>
+            </div>
+            <div class="caption">Closed door leading to Bilik Diskusi 3 (Al-Biruni).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145217.jpg" data-caption="Magazine and Journal library reading area.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145217.jpg', 'Magazine and Journal library reading area.')">
+            <img src="IMG_20260506_145217.jpg" alt="IMG_20260506_145217.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145217.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.04 MB</span>
+                <span class="meta-tag">GPS: 5.53101, 100.47486</span>
+            </div>
+            <div class="caption">Magazine and Journal library reading area.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145230.jpg" data-caption="Compiled and bound volumes of magazines and journals on display shelves.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145230.jpg', 'Compiled and bound volumes of magazines and journals on display shelves.')">
+            <img src="IMG_20260506_145230.jpg" alt="IMG_20260506_145230.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145230.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.33 MB</span>
+                <span class="meta-tag">GPS: 5.53101, 100.47486</span>
+            </div>
+            <div class="caption">Compiled and bound volumes of magazines and journals on display shelves.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145239.jpg" data-caption="An emergency exit door with glowing green exit signage above it.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145239.jpg', 'An emergency exit door with glowing green exit signage above it.')">
+            <img src="IMG_20260506_145239.jpg" alt="IMG_20260506_145239.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145239.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.53 MB</span>
+                <span class="meta-tag">GPS: 5.53093, 100.47489</span>
+            </div>
+            <div class="caption">An emergency exit door with glowing green exit signage above it.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145254.jpg" data-caption="Door leading to the OKU (disabled-accessible) toilet.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145254.jpg', 'Door leading to the OKU (disabled-accessible) toilet.')">
+            <img src="IMG_20260506_145254.jpg" alt="IMG_20260506_145254.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145254.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.38 MB</span>
+                <span class="meta-tag">GPS: 5.53093, 100.47489</span>
+            </div>
+            <div class="caption">Door leading to the OKU (disabled-accessible) toilet.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145259.jpg" data-caption="A study area featuring a lot of individual carrel desks.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145259.jpg', 'A study area featuring a lot of individual carrel desks.')">
+            <img src="IMG_20260506_145259.jpg" alt="IMG_20260506_145259.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145259.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.55 MB</span>
+                <span class="meta-tag">GPS: 5.53088, 100.47468</span>
+            </div>
+            <div class="caption">A study area featuring a lot of individual carrel desks.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145308.jpg" data-caption="Open bookshelves containing the library's collection.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145308.jpg', 'Open bookshelves containing the library's collection.')">
+            <img src="IMG_20260506_145308.jpg" alt="IMG_20260506_145308.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145308.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 4.29 MB</span>
+                <span class="meta-tag">GPS: 5.53088, 100.47468</span>
+            </div>
+            <div class="caption">Open bookshelves containing the library's collection.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145343.jpg" data-caption="Open Shelves Collection Signboard for RAK 1. Call number range: AG 243 .E4 2010 – HE 4211 .W27 2012 (Left) and HF 1595.6 .G56 2003 – PL 5139 .L96 2012 (Right).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145343.jpg', 'Open Shelves Collection Signboard for RAK 1. Call number range: AG 243 .E4 2010 – HE 4211 .W27 2012 (Left) and HF 1595.6 .G56 2003 – PL 5139 .L96 2012 (Right).')">
+            <img src="IMG_20260506_145343.jpg" alt="IMG_20260506_145343.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145343.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.19 MB</span>
+                <span class="meta-tag">GPS: 5.53091, 100.47481</span>
+            </div>
+            <div class="caption">Open Shelves Collection Signboard for RAK 1. Call number range: AG 243 .E4 2010 – HE 4211 .W27 2012 (Left) and HF 1595.6 .G56 2003 – PL 5139 .L96 2012 (Right).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145350.jpg" data-caption="Open Shelves Collection Signboard for RAK 2. Call number range: PL 5139 .M35 2011 – QA 276.12 .W45 1995 (Left) and QA 276.4 .E87 2012 – QH 447 .L773 2002 (Right).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145350.jpg', 'Open Shelves Collection Signboard for RAK 2. Call number range: PL 5139 .M35 2011 – QA 276.12 .W45 1995 (Left) and QA 276.4 .E87 2012 – QH 447 .L773 2002 (Right).')">
+            <img src="IMG_20260506_145350.jpg" alt="IMG_20260506_145350.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145350.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.16 MB</span>
+                <span class="meta-tag">GPS: 5.53091, 100.47481</span>
+            </div>
+            <div class="caption">Open Shelves Collection Signboard for RAK 2. Call number range: PL 5139 .M35 2011 – QA 276.12 .W45 1995 (Left) and QA 276.4 .E87 2012 – QH 447 .L773 2002 (Right).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145406.jpg" data-caption="Open Shelves Collection Signboard for RAK 3. Call number range: QH 450 .G3268 2005 – QP 517 .P76 G66 2007 (Left) and QP 518.3 .B563 2003 – QU 4 .S644m 2005 (Right).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145406.jpg', 'Open Shelves Collection Signboard for RAK 3. Call number range: QH 450 .G3268 2005 – QP 517 .P76 G66 2007 (Left) and QP 518.3 .B563 2003 – QU 4 .S644m 2005 (Right).')">
+            <img src="IMG_20260506_145406.jpg" alt="IMG_20260506_145406.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145406.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.01 MB</span>
+                <span class="meta-tag">GPS: 5.53092, 100.47483</span>
+            </div>
+            <div class="caption">Open Shelves Collection Signboard for RAK 3. Call number range: QH 450 .G3268 2005 – QP 517 .P76 G66 2007 (Left) and QP 518.3 .B563 2003 – QU 4 .S644m 2005 (Right).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145414.jpg" data-caption="Open Shelves Collection Signboard for RAK 4. Call number range: QU 13 N964 2008 – QV 25 D794 2004 (Left) and QV 25 E71m 2005 – QV 735 D794 2010 (Right).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145414.jpg', 'Open Shelves Collection Signboard for RAK 4. Call number range: QU 13 N964 2008 – QV 25 D794 2004 (Left) and QV 25 E71m 2005 – QV 735 D794 2010 (Right).')">
+            <img src="IMG_20260506_145414.jpg" alt="IMG_20260506_145414.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145414.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.76 MB</span>
+                <span class="meta-tag">GPS: 5.53092, 100.47483</span>
+            </div>
+            <div class="caption">Open Shelves Collection Signboard for RAK 4. Call number range: QU 13 N964 2008 – QV 25 D794 2004 (Left) and QV 25 E71m 2005 – QV 735 D794 2010 (Right).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145420.jpg" data-caption="Open Shelves Collection Signboard for RAK 5. Call number range: QV 735 H425m 2009 – QV 785 C718 2005 (Left) and QV 785 D794 2005 – QZ 52 G816m 2007 (Right).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145420.jpg', 'Open Shelves Collection Signboard for RAK 5. Call number range: QV 735 H425m 2009 – QV 785 C718 2005 (Left) and QV 785 D794 2005 – QZ 52 G816m 2007 (Right).')">
+            <img src="IMG_20260506_145420.jpg" alt="IMG_20260506_145420.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145420.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.60 MB</span>
+                <span class="meta-tag">GPS: 5.53092, 100.47483</span>
+            </div>
+            <div class="caption">Open Shelves Collection Signboard for RAK 5. Call number range: QV 735 H425m 2009 – QV 785 C718 2005 (Left) and QV 785 D794 2005 – QZ 52 G816m 2007 (Right).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145433.jpg" data-caption="Open Shelves Collection Signboard for RAK 6. Call number range: QZ 52 M592 2008 – W 18.2 .T941m 2007 (Left) and W 20.5 B348c 2002 – WA 590 S832h 2008 (Right).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145433.jpg', 'Open Shelves Collection Signboard for RAK 6. Call number range: QZ 52 M592 2008 – W 18.2 .T941m 2007 (Left) and W 20.5 B348c 2002 – WA 590 S832h 2008 (Right).')">
+            <img src="IMG_20260506_145433.jpg" alt="IMG_20260506_145433.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145433.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.21 MB</span>
+                <span class="meta-tag">GPS: 5.53080, 100.47467</span>
+            </div>
+            <div class="caption">Open Shelves Collection Signboard for RAK 6. Call number range: QZ 52 M592 2008 – W 18.2 .T941m 2007 (Left) and W 20.5 B348c 2002 – WA 590 S832h 2008 (Right).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145440.jpg" data-caption="Open Shelves Collection Signboard for RAK 7. Call number range: WA 670 C517 2012 – WB 537 U72 1995 (Left) and WB 541 A2371p 2008 – WG 210 I33 2007 (Right).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145440.jpg', 'Open Shelves Collection Signboard for RAK 7. Call number range: WA 670 C517 2012 – WB 537 U72 1995 (Left) and WB 541 A2371p 2008 – WG 210 I33 2007 (Right).')">
+            <img src="IMG_20260506_145440.jpg" alt="IMG_20260506_145440.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145440.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.80 MB</span>
+                <span class="meta-tag">GPS: 5.53080, 100.47467</span>
+            </div>
+            <div class="caption">Open Shelves Collection Signboard for RAK 7. Call number range: WA 670 C517 2012 – WB 537 U72 1995 (Left) and WB 541 A2371p 2008 – WG 210 I33 2007 (Right).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145448.jpg" data-caption="Open Shelves Collection Signboard for RAK 8. Call number range: WG 300 B212d 2004 – WM 290 C466p 2007 (Left) and WM 402 E937 2012 – Z 679 .S73 2011 (Right).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145448.jpg', 'Open Shelves Collection Signboard for RAK 8. Call number range: WG 300 B212d 2004 – WM 290 C466p 2007 (Left) and WM 402 E937 2012 – Z 679 .S73 2011 (Right).')">
+            <img src="IMG_20260506_145448.jpg" alt="IMG_20260506_145448.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145448.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.21 MB</span>
+                <span class="meta-tag">GPS: 5.53094, 100.47484</span>
+            </div>
+            <div class="caption">Open Shelves Collection Signboard for RAK 8. Call number range: WG 300 B212d 2004 – WM 290 C466p 2007 (Left) and WM 402 E937 2012 – Z 679 .S73 2011 (Right).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145609.jpg" data-caption="Reference Collection Signboard for RAK 11. Call number range: RUJ W 13 M5272 2004 – RUJ WD 301 094 2006 (Left) and RUJ WE 39 .G658t 2001 – RUJ WY 154 .C319c 2007 (Right).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145609.jpg', 'Reference Collection Signboard for RAK 11. Call number range: RUJ W 13 M5272 2004 – RUJ WD 301 094 2006 (Left) and RUJ WE 39 .G658t 2001 – RUJ WY 154 .C319c 2007 (Right).')">
+            <img src="IMG_20260506_145609.jpg" alt="IMG_20260506_145609.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145609.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.54 MB</span>
+                <span class="meta-tag">GPS: 5.53109, 100.47500</span>
+            </div>
+            <div class="caption">Reference Collection Signboard for RAK 11. Call number range: RUJ W 13 M5272 2004 – RUJ WD 301 094 2006 (Left) and RUJ WE 39 .G658t 2001 – RUJ WY 154 .C319c 2007 (Right).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145616.jpg" data-caption="Reference Collection Signboard for RAK 10. Call number range: RUJ QV 15 .D73 2005 – RUJ QV 738 .FA1 386215 2013 (Left) and RUJ QV 738 FA1 M298 2009 – RUJ W 13 .E56 2003 (Right).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145616.jpg', 'Reference Collection Signboard for RAK 10. Call number range: RUJ QV 15 .D73 2005 – RUJ QV 738 .FA1 386215 2013 (Left) and RUJ QV 738 FA1 M298 2009 – RUJ W 13 .E56 2003 (Right).')">
+            <img src="IMG_20260506_145616.jpg" alt="IMG_20260506_145616.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145616.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 2.48 MB</span>
+                <span class="meta-tag">GPS: 5.53109, 100.47500</span>
+            </div>
+            <div class="caption">Reference Collection Signboard for RAK 10. Call number range: RUJ QV 15 .D73 2005 – RUJ QV 738 .FA1 386215 2013 (Left) and RUJ QV 738 FA1 M298 2009 – RUJ W 13 .E56 2003 (Right).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145644.jpg" data-caption="The Reference Area of the library.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145644.jpg', 'The Reference Area of the library.')">
+            <img src="IMG_20260506_145644.jpg" alt="IMG_20260506_145644.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145644.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.09 MB</span>
+                <span class="meta-tag">GPS: 5.53102, 100.47494</span>
+            </div>
+            <div class="caption">The Reference Area of the library.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145703.jpg" data-caption="The Open Shelves Collection Area.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145703.jpg', 'The Open Shelves Collection Area.')">
+            <img src="IMG_20260506_145703.jpg" alt="IMG_20260506_145703.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145703.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.51 MB</span>
+                <span class="meta-tag">GPS: 5.53103, 100.47496</span>
+            </div>
+            <div class="caption">The Open Shelves Collection Area.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145757.jpg" data-caption="Inside the Bayt As-Sofwah room (Rumah Ngaji).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145757.jpg', 'Inside the Bayt As-Sofwah room (Rumah Ngaji).')">
+            <img src="IMG_20260506_145757.jpg" alt="IMG_20260506_145757.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145757.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.41 MB</span>
+                <span class="meta-tag">GPS: 5.53111, 100.47499</span>
+            </div>
+            <div class="caption">Inside the Bayt As-Sofwah room (Rumah Ngaji).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145809.jpg" data-caption="Close-up of the library's electronic security gates (RFID/magnetic sensors) near the exit door.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145809.jpg', 'Close-up of the library's electronic security gates (RFID/magnetic sensors) near the exit door.')">
+            <img src="IMG_20260506_145809.jpg" alt="IMG_20260506_145809.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145809.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.37 MB</span>
+                <span class="meta-tag">GPS: 5.53111, 100.47499</span>
+            </div>
+            <div class="caption">Close-up of the library's electronic security gates (RFID/magnetic sensors) near the exit door.</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145824.jpg" data-caption="Another view inside the Bayt As-Sofwah room (Rumah Ngaji).">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145824.jpg', 'Another view inside the Bayt As-Sofwah room (Rumah Ngaji).')">
+            <img src="IMG_20260506_145824.jpg" alt="IMG_20260506_145824.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145824.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 3.50 MB</span>
+                <span class="meta-tag">GPS: 5.53110, 100.47500</span>
+            </div>
+            <div class="caption">Another view inside the Bayt As-Sofwah room (Rumah Ngaji).</div>
+        </div>
+    </div>
+    
+    <div class="gallery-card" data-filename="IMG_20260506_145848.jpg" data-caption="Another view of the stage area decorated for 'Library Community Engagement @ PTAR Bertam'.">
+        <div class="img-container" onclick="openLightbox('IMG_20260506_145848.jpg', 'Another view of the stage area decorated for 'Library Community Engagement @ PTAR Bertam'.')">
+            <img src="IMG_20260506_145848.jpg" alt="IMG_20260506_145848.jpg" loading="lazy">
+        </div>
+        <div class="card-content">
+            <div class="filename">IMG_20260506_145848.jpg</div>
+            <div class="metadata">
+                <span class="meta-tag">Size: 4.11 MB</span>
+                <span class="meta-tag">GPS: 5.53108, 100.47493</span>
+            </div>
+            <div class="caption">Another view of the stage area decorated for 'Library Community Engagement @ PTAR Bertam'.</div>
+        </div>
+    </div>
+    
+</div>
+
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <div class="lightbox-content" onclick="event.stopPropagation()">
+        <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+        <img id="lightboxImg" src="" alt="Zoomed view">
+        <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+</div>
+
+<script>
+    function filterGallery() {
+        const query = document.getElementById('search').value.toLowerCase();
+        const cards = document.querySelectorAll('.gallery-card');
+        
+        cards.forEach(card => {
+            const filename = card.getAttribute('data-filename').toLowerCase();
+            const caption = card.getAttribute('data-caption').toLowerCase();
+            
+            if (filename.includes(query) || caption.includes(query)) {
+                card.style.display = 'flex';
+            } else {
+                card.style.display = 'none';
+            }
+        });
+    }
+
+    function openLightbox(src, caption) {
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightboxImg');
+        const lightboxCaption = document.getElementById('lightboxCaption');
+        
+        lightboxImg.src = src;
+        lightboxCaption.innerText = caption;
+        lightbox.classList.add('active');
+    }
+
+    function closeLightbox() {
+        const lightbox = document.getElementById('lightbox');
+        lightbox.classList.remove('active');
+    }
+</script>
+
+</body>
+</html>

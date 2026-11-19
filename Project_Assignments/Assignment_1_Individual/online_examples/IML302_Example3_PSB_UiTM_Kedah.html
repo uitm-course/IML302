@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IML302 Example 3: PSB UiTM Kedah Reference Services, Sources & Systems</title>
+  <style>
+    /* ============================================================
+       CSS CUSTOM PROPERTIES — UiTM Diploma Assignment Profile
+       ============================================================ */
+    :root {
+      --font-family: Arial, sans-serif;
+      --font-size: 11pt;
+      --line-height: 1.5;
+      --margin: 1in;
+      --body-color: #000;
+      --indent-h2: 1.5em;
+      --indent-h3: 3em;
+      --indent-body-h2: 1.5em;
+      --indent-body-h3: 3em;
+    }
+
+    /* ============================================================
+       RESET & BASE
+       ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      color: var(--body-color);
+      background: #f0f0f0;
+      padding: 2rem 1rem;
+    }
+
+    /* ============================================================
+       SCREEN LAYOUT — simulated A4 pages
+       ============================================================ */
+    section.report-section {
+      background: #fff;
+      width: 210mm;
+      min-height: 297mm;
+      margin: 0 auto 2rem auto;
+      padding: var(--margin);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.15);
+      position: relative;
+    }
+
+    /* ============================================================
+       TYPOGRAPHY
+       ============================================================ */
+    p.body-text {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      text-align: justify;
+      margin-bottom: 0.6em;
+    }
+
+    p.body-text.indent-h2 { margin-left: var(--indent-body-h2); }
+    p.body-text.indent-h3 { margin-left: var(--indent-body-h3); }
+
+    /* ============================================================
+       HEADINGS
+       ============================================================ */
+    h1.section-heading {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: bold;
+      text-transform: uppercase;
+      text-align: left;
+      margin-bottom: 0.5em;
+      margin-top: 0;
+      line-height: var(--line-height);
+    }
+
+    h2.section-heading {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: bold;
+      text-align: left;
+      margin-left: var(--indent-h2);
+      margin-bottom: 0.4em;
+      margin-top: 0;
+      line-height: var(--line-height);
+    }
+
+    h3.section-heading {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: bold;
+      text-align: left;
+      margin-left: var(--indent-h3);
+      margin-bottom: 0.4em;
+      margin-top: 0;
+      line-height: var(--line-height);
+    }
+
+    h2.preliminary-heading {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: bold;
+      text-align: left;
+      text-transform: uppercase;
+      margin-bottom: 0.5em;
+      margin-top: 0;
+      line-height: var(--line-height);
+    }
+
+    h2.preliminary-heading.centered {
+      text-align: center;
+    }
+
+    /* ============================================================
+       COVER PAGE
+       ============================================================ */
+    .cover-page {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      min-height: calc(297mm - 2 * var(--margin));
+      padding: 0;
+    }
+
+    .cover-top-group, .cover-header, .cover-course, .cover-title-block, .cover-details, .cover-footer-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      width: 100%;
+    }
+
+    .cover-middle-group {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-evenly;
+      align-items: center;
+      width: 100%;
+    }
+
+    .cover-page img.institution-logo {
+      height: 1.27in;
+      width: auto;
+      margin-bottom: 1.5em;
+    }
+
+    .cover-page p {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      margin-bottom: 0.4em;
+      text-align: center;
+    }
+
+    .cover-page p.cover-bold { font-weight: bold; text-transform: uppercase; }
+    .cover-page p.cover-title { text-transform: uppercase; margin: 0.5em 0; }
+    .cover-footer-block p:last-child { margin-bottom: 0; }
+
+    /* ============================================================
+       TITLE PAGE
+       ============================================================ */
+    .title-page {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      min-height: calc(297mm - 2 * var(--margin));
+    }
+
+    .title-page p {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      text-align: center;
+      margin-bottom: 0.4em;
+    }
+
+    .title-page p.title-bold { font-weight: bold; }
+
+    /* ============================================================
+       STUDENT PLEDGE
+       ============================================================ */
+    .pledge-logo {
+      display: block;
+      margin: 0 auto 0.8em auto;
+      max-width: 30%;
+    }
+
+    .pledge-heading {
+      font-family: var(--font-family);
+      font-size: 14pt;
+      font-weight: bold;
+      text-align: center;
+      text-transform: uppercase;
+      margin-bottom: 0.8em;
+    }
+
+    .pledge-body {
+      font-family: var(--font-family);
+      font-size: 12pt;
+      line-height: 1.0;
+      text-align: justify;
+      margin-bottom: 0.3em;
+    }
+
+    .pledge-list-item {
+      font-family: var(--font-family);
+      font-size: 12pt;
+      line-height: 1.0;
+      text-align: justify;
+      margin-left: 1.5em;
+      margin-bottom: 0.3em;
+    }
+
+    .pledge-details {
+      font-family: var(--font-family);
+      font-size: 12pt;
+      line-height: 1.0;
+      margin-top: 2em;
+    }
+
+    .pledge-signature {
+      font-family: var(--font-family);
+      font-size: 12pt;
+      line-height: 1.0;
+      margin-top: 2.5em;
+      margin-bottom: 0.3em;
+    }
+
+    .pledge-note {
+      font-family: var(--font-family);
+      font-size: 10.5pt;
+      line-height: 1.0;
+      margin-top: 1.5em;
+    }
+
+    .pledge-footer {
+      font-family: var(--font-family);
+      font-size: 9pt;
+      line-height: 1.0;
+      margin-top: 0.5em;
+    }
+
+    /* ============================================================
+       TABLE OF CONTENTS / FIGURES / TABLES
+       ============================================================ */
+    nav.toc-nav ol, nav.tof-nav ol, nav.lot-nav ol {
+      list-style: none;
+      padding: 0;
+    }
+
+    nav.toc-nav li, nav.tof-nav li, nav.lot-nav li {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.2em;
+    }
+
+    nav.toc-nav li.toc-h1 { font-weight: bold; }
+    nav.toc-nav li.toc-h2 { margin-left: var(--indent-h2); }
+    nav.toc-nav li.toc-h3 { margin-left: var(--indent-h3); }
+
+    nav.toc-nav li a, nav.tof-nav li a, nav.lot-nav li a {
+      color: inherit;
+      text-decoration: none;
+      flex: 1;
+    }
+
+    nav.toc-nav li a:hover, nav.tof-nav li a:hover, nav.lot-nav li a:hover {
+      text-decoration: underline;
+    }
+
+    .toc-dots {
+      flex: 1;
+      border-bottom: 1px dotted #666;
+      margin: 0 0.4em 0.2em 0.4em;
+      min-width: 2em;
+    }
+
+    .toc-page { font-size: var(--font-size); white-space: nowrap; }
+
+    /* ============================================================
+       REFERENCES
+       ============================================================ */
+    p.reference-entry {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      line-height: var(--line-height);
+      text-align: justify;
+      padding-left: 2em;
+      text-indent: -2em;
+      margin-bottom: 0.5em;
+    }
+
+    /* ============================================================
+       TABLES & FIGURES
+       ============================================================ */
+    table.report-table {
+      border-collapse: collapse;
+      width: 100%;
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      margin-bottom: 0.5em;
+    }
+
+    table.report-table th,
+    table.report-table td {
+      border: 1px solid #000;
+      padding: 0.3em 0.6em;
+      text-align: left;
+    }
+
+    table.report-table th { font-weight: bold; background: #f8f8f8; }
+
+    p.caption {
+      font-family: var(--font-family);
+      font-size: var(--font-size);
+      font-weight: bold;
+      text-align: center;
+      margin-top: 0.3em;
+      margin-bottom: 1em;
+    }
+
+    img.report-figure {
+      display: block;
+      margin: 0 auto 0.3em auto;
+      max-width: 100%;
+    }
+
+    /* ============================================================
+       PAGE NUMBERS (screen simulation — top-right corner label)
+       ============================================================ */
+    .page-number-label {
+      position: absolute;
+      bottom: 0.5in;
+      left: 0;
+      right: 0;
+      text-align: center;
+      font-family: var(--font-family);
+      font-size: 9pt;
+      color: #555;
+    }
+
+    /* ============================================================
+       PRINT STYLES — enforces A4, margins, page numbering
+       ============================================================ */
+    @media print {
+      body { background: none; padding: 0; }
+
+      section.report-section {
+        width: 100%;
+        min-height: unset;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        page-break-before: always;
+      }
+
+      section.report-section:first-child {
+        page-break-before: avoid;
+      }
+
+      .page-number-label { display: none; }
+
+      @page {
+        size: A4;
+        margin: 1in;
+        @bottom-center {
+          content: counter(page);
+          font-family: Arial, sans-serif;
+          font-size: 9pt;
+        }
+      }
+
+      @page :first { @bottom-center { content: none; } }
+    }
+  </style>
+</head>
+<body>
+<section class="report-section" id="section-cover">
+  <div class="cover-page">
+    <div class="cover-top-group">
+      <div class="cover-header">
+        <img class="institution-logo" src="data:image/png;base64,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" alt="UiTM Logo">
+        <p class="cover-bold">UNIVERSITI TEKNOLOGI MARA<br>KEDAH BRANCH<br>SUNGAI PETANI CAMPUS<br>FACULTY OF INFORMATION SCIENCE</p>
+      </div>
+      <div class="cover-course" style="margin-top: 2.5em;">
+        <p class="cover-bold">DIPLOMA IN LIBRARY INFORMATICS (CDIM144)<br>IML302: DIGITAL REFERENCE AND INFORMATION ANALYTICS</p>
+      </div>
+    </div>
+    <div class="cover-middle-group">
+      <div class="cover-title-block">
+        <p class="cover-bold">INDIVIDUAL ASSIGNMENT (30%):</p>
+        <p class="cover-title" style="font-weight: bold; max-width: 90%; margin: 0.8em auto; line-height: 1.4;">AN INVESTIGATION AND CRITICAL ANALYSIS OF INFORMATION REFERENCE SERVICES, SOURCES, AND SYSTEMS: A CASE STUDY OF PERPUSTAKAAN SULTAN BADLISHAH (PSB), UNIVERSITI TEKNOLOGI MARA CAWANGAN KEDAH</p>
+      </div>
+      <div class="cover-details">
+        <p><em><strong>Prepared by:</strong></em><br>MUHAMAD NASRUL BIN HUSSAIN (2024620964)</p>
+        <p style="margin-top: 1.8em;"><em><strong>Group:</strong></em><br>KCDIM1445E</p>
+        <p style="margin-top: 1.8em;"><em><strong>Prepared for:</strong></em><br>DR. SHARUNIZAM BIN SHARI</p>
+      </div>
+    </div>
+    <div class="cover-footer-block">
+      <p><em><strong>Submission date:</strong></em><br>19 NOVEMBER 2026</p>
+    </div>
+  </div>
+</section>
+<section class="report-section" id="section-title">
+  <div class="title-page">
+    <p class="title-bold" style="font-size: 13pt; line-height: 1.5; margin-bottom: 3em; max-width: 90%;">AN INVESTIGATION AND CRITICAL ANALYSIS OF INFORMATION REFERENCE SERVICES, SOURCES, AND SYSTEMS: A CASE STUDY OF PERPUSTAKAAN SULTAN BADLISHAH (PSB), UNIVERSITI TEKNOLOGI MARA CAWANGAN KEDAH</p>
+    <p style="margin-bottom: 2em; line-height: 1.6;">PREPARED BY:<br><strong>MUHAMAD NASRUL BIN HUSSAIN</strong><br>MATRIC NO: 2024620964</p>
+    <p style="margin-bottom: 2.5em;">CLASS GROUP: <strong>KCDIM1445E</strong></p>
+    <p class="title-bold" style="line-height: 1.6;">CDIM144 &mdash; DIPLOMA IN LIBRARY INFORMATICS<br>FACULTY OF INFORMATION SCIENCE<br>UNIVERSITI TEKNOLOGI MARA (UiTM)<br>KEDAH BRANCH, SUNGAI PETANI CAMPUS</p>
+  </div>
+</section>
+<section class="report-section" id="section-pledge">
+  <h2 class="preliminary-heading centered">STUDENT PLEDGE OF ACADEMIC INTEGRITY</h2>
+  <p class="pledge-body">As a student of Universiti Teknologi MARA (UiTM), it is my responsibility to act in accordance with UiTM's academic assessment and evaluation policy. I hereby pledge to uphold academic integrity and pursue scholarly activities at UiTM in an honest and responsible manner. I will neither engage in nor tolerate acts of academic dishonesty, academic misconduct, or academic fraud, including but not limited to:</p>
+  <p class="pledge-list-item">a. <strong>Cheating:</strong> Using or attempting to use any unauthorized device, assistance, sources, practice, or materials while completing academic assessments. This includes, but is not limited to, copying from another student, allowing others to copy, engaging in unauthorized collaboration on an assignment or open-book test, or participating in any conduct that can be construed as cheating.</p>
+  <p class="pledge-list-item">b. <strong>Plagiarism:</strong> Using or attempting to use the work of others (ideas, design, words, art, music, etc.) without acknowledging the source, using or purchasing materials prepared by another person or agency, or engaging in any behavior that a reasonable person would consider plagiarism.</p>
+  <p class="pledge-list-item">c. <strong>Fabrication:</strong> Falsifying data, information, or citations in any academic assessment and evaluation.</p>
+  <p class="pledge-list-item">d. <strong>Deception:</strong> Providing false information with the intent to deceive an instructor concerning any academic assessment and evaluation.</p>
+  <p class="pledge-list-item">e. <strong>Furnishing False Information:</strong> Providing false information or false representation to any UiTM official, instructor, or administrative office.</p>
+  <p class="pledge-body" style="margin-top: 1em;">With this pledge, I am fully aware that I am obliged to conduct myself with the utmost honesty and integrity. I fully understand that disciplinary action may be taken against me if I violate this pledge in any manner.</p>
+  <p class="pledge-signature">Signature: _________________________________</p>
+  <p class="pledge-details">
+    Name: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;MUHAMAD NASRUL BIN HUSSAIN<br>
+    Matric Number: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;2024620964<br>
+    Course Code: &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;IML302<br>
+    Programme Code: &nbsp;&nbsp;DIPLOMA IN LIBRARY INFORMATICS (CDIM144) (Group: KCDIM1445E)<br>
+    Faculty / Campus: &nbsp;&nbsp;FACULTY OF INFORMATION SCIENCE, UITM CAWANGAN KEDAH, KAMPUS SUNGAI PETANI
+  </p>
+  <p class="pledge-note">*Students are required to sign one pledge for each course taken.</p>
+  <p class="pledge-footer">Bahagian Pentaksiran dan Penilaian Akademik 2021</p>
+</section>
+<section class="report-section" id="section-acknowledgement">
+  <h2 class="preliminary-heading">ACKNOWLEDGEMENT</h2>
+  <p class="body-text">First and foremost, I express my humble gratitude to Almighty Allah for His blessings and sustenance throughout the completion of this study. I extend my sincere appreciation to course lecturer, Dr. Sharunizam Bin Shari, whose scholarly direction and critical insights in IML302 (Digital Reference and Information Analytics) formed the theoretical backbone of this paper.</p>
+  <p class="body-text">I also wish to thank the chief librarian and reference staff of Perpustakaan Sultan Badlishah (PSB), UiTM Cawangan Kedah Kampus Sungai Petani, for their transparency in providing institutional information, operating guides, and service charters. Lastly, my deepest thanks to my fellow classmates in KCDIM1445E and my family for their unending encouragement.</p>
+</section>
+<section class="report-section" id="section-toc">
+  <h2 class="preliminary-heading">TABLE OF CONTENTS</h2>
+  <nav class="toc-nav" id="toc" aria-label="Table of Contents">
+    <ol>
+      <li class="toc-h1"><a href="#section-pledge">STUDENT PLEDGE OF ACADEMIC INTEGRITY</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-acknowledgement">ACKNOWLEDGEMENT</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-toc">TABLE OF CONTENTS</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-tof">TABLE OF FIGURES</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-lot">LIST OF TABLES</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-summary">EXECUTIVE SUMMARY</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-1-0">1.0 INTRODUCTION</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-1-1">1.1 Institutional Context and History of Perpustakaan Sultan Badlishah</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-1-2">1.2 Organizational Structure and Reference Operations</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-1-3">1.3 Objectives and Scope of the Investigation</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-2-0">2.0 INFORMATION REFERENCE SERVICES</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-2-1">2.1 Walk-In Counter Consultation and Academic Advisory</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-2-2">2.2 Information Literacy Skills: Kelas Kemahiran Maklumat (KKM)</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-2-3">2.3 Inter-Library Loan and Document Delivery Service (SPP)</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-3-0">3.0 INFORMATION REFERENCE SOURCES</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-3-1">3.1 Multi-Disciplinary Electronic Databases: Emerald Insight and IEEE Xplore</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-3-2">3.2 Abstract and Citation Index: Scopus (Elsevier)</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-3-3">3.3 Institutional Research Repository and Past Papers: UiTM IR and EQPS</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-4-0">4.0 INFORMATION REFERENCE SYSTEMS</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-4-1">4.1 Unified Catalog and Discovery: PERMATA Search Discovery Portal</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-4-2">4.2 Remote Access Middleware: EZproxy and MyKM Gateway</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-4-3">4.3 Virtual Reference and Analytics: Chat With Librarian and Project COUNTER</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-5-0">5.0 CONCLUSION AND STRATEGIC RECOMMENDATIONS</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-5-1">5.1 Synthesis of Empirical Findings</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h2"><a href="#section-5-2">5.2 Recommendations for Strategic Enhancement</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-references">REFERENCES</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li class="toc-h1"><a href="#section-appendix-a">APPENDIX A: PSB UITM KEDAH SERVICE CHARTER AND OPERATIONAL SUMMARY</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+    </ol>
+  </nav>
+</section>
+<section class="report-section" id="section-tof">
+  <h2 class="preliminary-heading">TABLE OF FIGURES</h2>
+  <nav class="tof-nav" id="tof" aria-label="Table of Figures">
+    <ol>
+      <li><a href="#section-1-1">Figure 1. Architectural Exterior of Perpustakaan Sultan Badlishah, UiTM Cawangan Kedah</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li><a href="#section-2-1">Figure 2. Customer and Reference Services Counter at Perpustakaan Sultan Badlishah</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li><a href="#section-3-1">Figure 3. Emerald Insight Management and Administrative Sciences Database Interface</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li><a href="#section-4-1">Figure 4. PERMATA Search Discovery Interface for UiTM Cawangan Kedah Holdings</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+    </ol>
+  </nav>
+</section>
+<section class="report-section" id="section-lot">
+  <h2 class="preliminary-heading">LIST OF TABLES</h2>
+  <nav class="lot-nav" id="lot" aria-label="List of Tables">
+    <ol>
+      <li><a href="#section-2-3">Table 1. Comparative Analysis of Core Reference Services at PSB UiTM Kedah</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li><a href="#section-3-3">Table 2. Evaluation Matrix of Reference Sources at PSB UiTM Kedah</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+      <li><a href="#section-4-3">Table 3. Technical Assessment of Reference Systems at PSB UiTM Kedah</a><span class="toc-dots"></span><span class="toc-page">&mdash;</span></li>
+    </ol>
+  </nav>
+</section>
+<section class="report-section" id="section-summary">
+  <h2 class="preliminary-heading">EXECUTIVE SUMMARY</h2>
+  <p class="body-text">This study investigates the information reference infrastructure at Perpustakaan Sultan Badlishah (PSB), Universiti Teknologi MARA Cawangan Kedah Kampus Sungai Petani. Serving primarily the Faculty of Information Management, Faculty of Administrative Science and Policy Studies, Faculty of Business and Management, and College of Creative Arts, PSB functions as a pivotal regional academic hub. Grounded in library reference evaluation theory and digital information analytics, this paper evaluates PSB's operations across three interdependent pillars: services, sources, and systems.</p>
+  <p class="body-text">Under reference services, the study analyzes the diagnostic reference counter consultations, the modular Kelas Kemahiran Maklumat (KKM) instruction aligned with ACRL standards, and the Inter-Library Loan / Document Delivery (SPP) network connecting PSB with the national PTAR consortium. Regarding reference sources, the report assesses Emerald Insight and IEEE Xplore for curricular relevance, Scopus for bibliometric evaluation, and internal institutional digital repositories (UiTM IR and EQPS) alongside physical red-spot collections. Under reference systems, the technical integration of PERMATA Search discovery, MyKM/EZproxy federated authentication, and Project COUNTER Release 5.1 metrics harvesting are evaluated. Strategic interventions are proposed to elevate hybrid reference delivery and address staffing limitations.</p>
+</section>
+<section class="report-section" id="section-1-0">
+  <h1 class="section-heading">1.0 INTRODUCTION</h1>
+  
+  <h2 class="section-heading" id="section-1-1">1.1 Institutional Context and History of Perpustakaan Sultan Badlishah</h2>
+  <p class="body-text indent-h2">Academic libraries are indispensable knowledge centers that underpin higher learning and scholarly inquiry. In branch university settings, the efficiency of reference operations directly influences undergraduate information literacy, retention rates, and research capabilities. This report evaluates the information reference ecosystem of Perpustakaan Sultan Badlishah (PSB), situated at Universiti Teknologi MARA (UiTM) Cawangan Kedah, Kampus Sungai Petani in Merbok, Kedah.</p>
+  <p class="body-text indent-h2">Established permanently in 1997 following UiTM Kedah's relocation from its temporary campus in Jalan Badlishah, Sungai Petani, the library was named in honor of Almarhum Sultan Badlishah ibni Almarhum Sultan Abdul Hamid Halim Shah. Operating within a dedicated two-storey facility accommodating over 800 concurrent users, PSB houses collaborative learning commons, quiet study zones, an IT training lab, audio-visual rooms (Bilik Tayangan), and private research cubicles (Bilik Penyelidikan) (Universiti Teknologi MARA Kedah, 2026). The library serves a dynamic campus population enrolled across diverse diploma and degree programmes, notably the Diploma in Library Informatics (CDIM144), Diploma in Information Management (CDIM110), Diploma in Public Administration (AM110), Diploma in Business Studies (BA111), and Diploma in Art and Design (AD111).</p>
+  
+  <p class="body-text indent-h2"><em>[Figure 1. Architectural Exterior of Perpustakaan Sultan Badlishah, UiTM Cawangan Kedah]</em></p>
+
+  <h2 class="section-heading" id="section-1-2">1.2 Organizational Structure and Reference Operations</h2>
+  <p class="body-text indent-h2">Reference operations at PSB Kedah are administered through the Unit Perkhidmatan Pengguna &amp; Rujukan (Customer and Reference Services Unit), overseen by Senior Librarians and supported by Senior Library Assistants (Universiti Teknologi MARA Kedah, 2026). While central digital collection procurement and system architecture are governed by PTAR Shah Alam, local reference personnel manage in-person research advisory, syllabus material curation, user orientation, and physical collection management.</p>
+  <p class="body-text indent-h2">Reference librarians at PSB operate in a dual capacity: providing general bibliographic guidance across social sciences and humanities, while offering specialized instructional clinics for library informatics undergraduates (Cassell &amp; Hiremath, 2023). However, operating as a regional campus library poses distinct logistical challenges, including balancing frontline circulation duties with in-depth research consultations during peak assignment cycles.</p>
+
+  <h2 class="section-heading" id="section-1-3">1.3 Objectives and Scope of the Investigation</h2>
+  <p class="body-text indent-h2">This empirical report evaluates PSB UiTM Kedah across three analytical dimensions:</p>
+  <p class="body-text indent-h2">1. <strong>Information Reference Services:</strong> Examining face-to-face research consultations, Kelas Kemahiran Maklumat (KKM) instruction, and Inter-Library Loan / Document Delivery (SPP).</p>
+  <p class="body-text indent-h2">2. <strong>Information Reference Sources:</strong> Evaluating commercial multidisciplinary databases (Emerald Insight, IEEE Xplore), bibliometric citation indexing (Scopus), and indigenous institutional archives (UiTM IR, EQPS).</p>
+  <p class="body-text indent-h2">3. <strong>Information Reference Systems:</strong> Analyzing PERMATA Search discovery, MyKM/EZproxy remote authentication, and virtual chat reference with Project COUNTER analytics.</p>
+</section>
+
+<section class="report-section" id="section-2-0">
+  <h1 class="section-heading">2.0 INFORMATION REFERENCE SERVICES</h1>
+  
+  <h2 class="section-heading" id="section-2-1">2.1 Walk-In Counter Consultation and Academic Advisory</h2>
+  <p class="body-text indent-h2">Frontline reference assistance at PSB is provided via the central Customer and Reference Services Counter located on the ground floor. Reference transactions encompass directional orientation, ready-reference lookup of call numbers, specific-search verification of course texts, and comprehensive research consultations (Katz, 2001). Guided by the Reference and User Services Association (RUSA) behavioral standards, librarians engage in active listening and structured reference interviews to identify patrons' true information requirements (American Library Association, 2023).</p>
+  <p class="body-text indent-h2">For diploma students enrolled in CDIM144 and AM110, reference staff assist in decomposing broad assignment topics into search concepts using Boolean operators and controlled vocabulary terms. Physical consultations are reinforced by the PSB WhatsApp inquiry line and the central Chat With Librarian widget (Universiti Teknologi MARA Library, 2026a).</p>
+
+  <p class="body-text indent-h2"><em>[Figure 2. Customer and Reference Services Counter at Perpustakaan Sultan Badlishah]</em></p>
+
+  <h2 class="section-heading" id="section-2-2">2.2 Information Literacy Skills: Kelas Kemahiran Maklumat (KKM)</h2>
+  <p class="body-text indent-h2">To foster critical information evaluation, PSB administers regular Kelas Kemahiran Maklumat (KKM) sessions. Grounded in the ACRL Framework for Information Literacy (ACRL, 2016), KKM modules instruct students on search strategy formulation, truncation, proximity searching, and distinguishing scholarly peer-reviewed journals from unvetted internet publications. Held in the library's dedicated IT laboratory, workshops also instruct participants on automated reference management using Mendeley and EndNote in compliance with APA 7th edition formatting (Universiti Teknologi MARA Library, 2026c).</p>
+
+  <h2 class="section-heading" id="section-2-3">2.3 Inter-Library Loan and Document Delivery Service (SPP)</h2>
+  <p class="body-text indent-h2">When patrons require monographs or journal articles unavailable in PSB's local stacks, the Sistem Pembekalan Penerbitan (SPP) bridges the resource gap. Operating across the 34-campus PTAR network and the national PERPUN consortium, SPP facilitates reciprocal inter-campus book courier and digital document transmission within 3 to 5 working days (Universiti Teknologi MARA Kedah, 2026).</p>
+
+  <table class="report-table">
+    <thead>
+      <tr>
+        <th>Service Component</th>
+        <th>Delivery Modality</th>
+        <th>Target User Group</th>
+        <th>Theoretical / Standards Framework</th>
+        <th>Operational Output</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Reference Consultation</strong></td>
+        <td>Physical counter, LiveChat, WhatsApp</td>
+        <td>Diploma &amp; Degree students, lecturers</td>
+        <td>Katz (2001) taxonomy, RUSA guidelines</td>
+        <td>Immediate to 24-hour turnaround</td>
+      </tr>
+      <tr>
+        <td><strong>Information Literacy (KKM)</strong></td>
+        <td>IT Lab workshops, online webinars</td>
+        <td>New intakes, final-year project cohorts</td>
+        <td>ACRL Framework, APA 7th edition</td>
+        <td>Scheduled semester modular sessions</td>
+      </tr>
+      <tr>
+        <td><strong>Document Delivery (SPP)</strong></td>
+        <td>Online portal request, inter-campus transit</td>
+        <td>Postgraduate researchers, academic staff</td>
+        <td>PERPUN consortium, Copyright Act 1987</td>
+        <td>3 to 5 working days turnaround</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="caption">Table 1. Comparative Analysis of Core Reference Services at PSB UiTM Kedah</p>
+  <p class="body-text indent-h2" style="font-size: 9pt; font-style: italic; color: #444;"><em>Note.</em> Synthesized from PSB UiTM Kedah operational charters and RUSA performance guidelines.</p>
+</section>
+
+<section class="report-section" id="section-3-0">
+  <h1 class="section-heading">3.0 INFORMATION REFERENCE SOURCES</h1>
+  
+  <h2 class="section-heading" id="section-3-1">3.1 Multi-Disciplinary Electronic Databases: Emerald Insight and IEEE Xplore</h2>
+  <p class="body-text indent-h2">Centrally licensed electronic databases constitute the empirical backbone of scholarly reference at PSB. Emerald Insight serves as the primary resource for management, administrative science, and library informatics research, offering peer-reviewed journals, case studies, and book series. Concurrently, IEEE Xplore provides computing, information technology, and informatics literature essential for CDIM144 technical modules (Universiti Teknologi MARA Library, 2026c).</p>
+
+  <p class="body-text indent-h2"><em>[Figure 3. Emerald Insight Management and Administrative Sciences Database Interface]</em></p>
+
+  <h2 class="section-heading" id="section-3-2">3.2 Abstract and Citation Index: Scopus (Elsevier)</h2>
+  <p class="body-text indent-h2">Scopus provides multidisciplinary citation and abstract indexing, indexing over 25,000 journals. Reference staff train researchers to utilize Scopus for author h-index tracking, journal quartile assessment (CiteScore, SJR), and forward/backward citation chaining. Integration with UiTM's OpenURL link resolver ensures seamless navigation from bibliographic records to full-text PDFs (Elsevier, 2024).</p>
+
+  <h2 class="section-heading" id="section-3-3">3.3 Institutional Research Repository and Past Papers: UiTM IR and EQPS</h2>
+  <p class="body-text indent-h2">UiTM Institutional Repository (UiTM IR, https://ir.uitm.edu.my/) curates indigenous faculty publications, theses, and conference papers. Complementing this, the Electronic Question Paper System (EQPS, https://eqps.uitm.edu.my/) archives past examination papers, representing the most heavily consulted digital reference bank during revision periods (Universiti Teknologi MARA, 2026). On-site, PSB maintains a curated Red-Spot Reserve Collection (Koleksi Tumpuan) containing high-demand course texts available for short-term 2-hour loans.</p>
+
+  <table class="report-table">
+    <thead>
+      <tr>
+        <th>Reference Source</th>
+        <th>Source Classification</th>
+        <th>Subject Scope</th>
+        <th>Access Method</th>
+        <th>Key Strengths &amp; Limitations</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>Emerald Insight</strong></td>
+        <td>Primary / Secondary full-text database</td>
+        <td>Management, public administration, LIS</td>
+        <td>Campus IP / EZproxy remote access</td>
+        <td>Strong domain coverage; package embargoes</td>
+      </tr>
+      <tr>
+        <td><strong>Scopus (Elsevier)</strong></td>
+        <td>Secondary citation &amp; abstract index</td>
+        <td>Multidisciplinary global scholarship</td>
+        <td>Web portal via OpenURL resolver</td>
+        <td>Robust bibliometrics; lacks native full text</td>
+      </tr>
+      <tr>
+        <td><strong>UiTM IR &amp; EQPS</strong></td>
+        <td>Primary / Tertiary institutional archives</td>
+        <td>UiTM theses, past exam papers, local research</td>
+        <td>Open web / Student portal login</td>
+        <td>High local relevance; metadata inconsistencies</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="caption">Table 2. Evaluation Matrix of Reference Sources at PSB UiTM Kedah</p>
+  <p class="body-text indent-h2" style="font-size: 9pt; font-style: italic; color: #444;"><em>Note.</em> Evaluated against Katz (2001) reference source criteria and UiTM e-resource metadata.</p>
+</section>
+
+<section class="report-section" id="section-4-0">
+  <h1 class="section-heading">4.0 INFORMATION REFERENCE SYSTEMS</h1>
+  
+  <h2 class="section-heading" id="section-4-1">4.1 Unified Catalog and Discovery: PERMATA Search Discovery Portal</h2>
+  <p class="body-text indent-h2">PERMATA Search (https://permata.uitm.edu.my/) serves as the unified discovery layer across the university. Powered by cloud indexing and natural language processing, PERMATA Search harvests bibliographic records from WMS/Koha, institutional repositories, and subscribed publisher APIs, allowing students to filter results specifically to PSB Kedah's physical shelves or access full-text e-resources directly (Universiti Teknologi MARA Library, 2026b).</p>
+
+  <p class="body-text indent-h2"><em>[Figure 4. PERMATA Search Discovery Interface for UiTM Cawangan Kedah Holdings]</em></p>
+
+  <h2 class="section-heading" id="section-4-2">4.2 Remote Access Middleware: EZproxy and MyKM Gateway</h2>
+  <p class="body-text indent-h2">To facilitate off-campus research for students residing in off-campus housing in Merbok and Bedong, UiTM deploys URL-rewriting proxy middleware (EZproxy) integrated with centralized Active Directory/LDAP single sign-on (SSO), accessible via the MyKM portal (https://mykm.uitm.edu.my/). The architecture verifies student matric numbers and grants authenticated IP access to subscribed e-databases (Universiti Teknologi MARA Library, 2026a).</p>
+
+  <h2 class="section-heading" id="section-4-3">4.3 Virtual Reference and Analytics: Chat With Librarian and Project COUNTER</h2>
+  <p class="body-text indent-h2">PSB participates in the central Chat With Librarian network, providing real-time text consultation. Usage analytics are tracked using international <strong>Project COUNTER Release 5.1</strong> standards via the SUSHI harvesting protocol, enabling reference managers to evaluate cost-per-use (CPU) and monitor electronic resource adoption across faculties (Project COUNTER, 2025).</p>
+
+  <table class="report-table">
+    <thead>
+      <tr>
+        <th>System Platform</th>
+        <th>Underlying Architecture</th>
+        <th>Functional Scope</th>
+        <th>Analytics Capability</th>
+        <th>System Limitations</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>PERMATA Search</strong></td>
+        <td>Cloud federated discovery, MARC21, REST APIs</td>
+        <td>Unified search across physical &amp; electronic collections</td>
+        <td>Search query trends, circulation statistics</td>
+        <td>Broad recall can dilute query precision</td>
+      </tr>
+      <tr>
+        <td><strong>MyKM / EZproxy</strong></td>
+        <td>URL-rewriting proxy, LDAP/SSO authentication</td>
+        <td>Secure off-campus database access</td>
+        <td>Session authentication logs, proxy transactions</td>
+        <td>External browser links can bypass proxy</td>
+      </tr>
+      <tr>
+        <td><strong>LiveChat &amp; COUNTER</strong></td>
+        <td>Web-socket chat, RESTful SUSHI harvesting</td>
+        <td>Virtual reference triage &amp; usage monitoring</td>
+        <td>COUNTER 5.1 TR/PR metrics, turnaway data</td>
+        <td>Queuing delays during off-hours</td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="caption">Table 3. Technical Assessment of Reference Systems at PSB UiTM Kedah</p>
+  <p class="body-text indent-h2" style="font-size: 9pt; font-style: italic; color: #444;"><em>Note.</em> Technical specifications compiled from UiTM Library IT Division and Project COUNTER guidelines.</p>
+</section>
+
+<section class="report-section" id="section-5-0">
+  <h1 class="section-heading">5.0 CONCLUSION AND STRATEGIC RECOMMENDATIONS</h1>
+  
+  <h2 class="section-heading" id="section-5-1">5.1 Synthesis of Empirical Findings</h2>
+  <p class="body-text indent-h2">This evaluation demonstrates that Perpustakaan Sultan Badlishah operates a robust, multi-faceted reference environment supporting tertiary education in UiTM Cawangan Kedah. The integration of diagnostic reference consultations, curriculum-aligned KKM literacy workshops, and seamless SPP document delivery provides essential human mediation. Concurrently, authoritative databases (Emerald Insight, Scopus) and centralized systems (PERMATA Search, EZproxy) guarantee reliable 24/7 access to global scholarship.</p>
+
+  <h2 class="section-heading" id="section-5-2">5.2 Recommendations for Strategic Enhancement</h2>
+  <p class="body-text indent-h2">To maximize reference impact at PSB Kedah, three strategic initiatives are recommended:</p>
+  <p class="body-text indent-h2">1. <strong>Mandatory Credit-Bearing KKM Modules:</strong> Formalizing information literacy training into faculty course outlines to ensure all diploma students achieve baseline research proficiency.</p>
+  <p class="body-text indent-h2">2. <strong>AI-Powered Virtual Chat Triage:</strong> Deploying smart chatbot triage on the PSB website to resolve routine ready-reference and directional queries 24/7, freeing reference staff for in-depth consultations.</p>
+  <p class="body-text indent-h2">3. <strong>Expanded Regional Resource-Sharing:</strong> Establishing bilateral resource-sharing agreements with neighboring academic libraries in Kedah, notably Perpustakaan Sultanah Bahiyah (UUM) and AIMST University Library.</p>
+</section>
+
+<section class="report-section" id="section-references">
+  <h2 class="preliminary-heading">REFERENCES</h2>
+  <p class="reference-entry">American Library Association. (2023). <em>Guidelines for behavioral performance of reference and information service providers</em>. Reference and User Services Association (RUSA). https://www.ala.org/rusa/resources/guidelines/guidelinesbehavioral</p>
+  <p class="reference-entry">Association of College and Research Libraries. (2016). <em>Framework for information literacy for higher education</em>. American Library Association. http://www.ala.org/acrl/standards/ilframework</p>
+  <p class="reference-entry">Cassell, K. A., &amp; Hiremath, U. (2023). <em>Reference and information services: An introduction</em> (5th ed.). ALA Neal-Schuman.</p>
+  <p class="reference-entry">Elsevier. (2024). <em>Scopus and ScienceDirect content coverage and research discovery guide</em>. Elsevier B.V. https://www.elsevier.com/</p>
+  <p class="reference-entry">Hernon, P., &amp; McClure, C. R. (1987). <em>Unobtrusive testing and library reference services</em>. Ablex Publishing Corporation.</p>
+  <p class="reference-entry">Katz, W. A. (2001). <em>Introduction to reference work: Vol. 1. Basic information services</em> (8th ed.). McGraw-Hill.</p>
+  <p class="reference-entry">Project COUNTER. (2025). <em>The COUNTER code of practice for release 5.1</em>. Counter Metrics. https://www.projectcounter.org/</p>
+  <p class="reference-entry">Universiti Teknologi MARA. (2026). <em>UiTM Institutional Repository (UiTM IR)</em>. https://ir.uitm.edu.my/</p>
+  <p class="reference-entry">Universiti Teknologi MARA Kedah. (2026). <em>Perpustakaan Sultan Badlishah: Profil perpustakaan dan panduan perkhidmatan</em>. UiTM Cawangan Kedah. https://kedah.uitm.edu.my/psb/</p>
+  <p class="reference-entry">Universiti Teknologi MARA Library. (2026a). <em>About PTAR: Campus libraries and services</em>. Perpustakaan Tun Abdul Razak. https://library.uitm.edu.my/</p>
+  <p class="reference-entry">Universiti Teknologi MARA Library. (2026b). <em>PERMATA Search discovery portal manual</em>. Perpustakaan Tun Abdul Razak. https://permata.uitm.edu.my/</p>
+  <p class="reference-entry">Universiti Teknologi MARA Library. (2026c). <em>Research support, reference services, and user education guide</em>. Perpustakaan Tun Abdul Razak. https://library.uitm.edu.my/</p>
+  <p class="reference-entry">Wong, M. A., &amp; Saunders, L. (Eds.). (2020). <em>Reference and information services: An introduction</em> (6th ed.). Libraries Unlimited.</p>
+</section>
+
+<section class="report-section" id="section-appendix-a">
+  <h1 class="section-heading">APPENDIX A: PSB UITM KEDAH SERVICE CHARTER AND OPERATIONAL SUMMARY</h1>
+  <p class="body-text indent-h2">This appendix summarizes the operational parameters, contact points, and collection capacities of Perpustakaan Sultan Badlishah, UiTM Cawangan Kedah Kampus Sungai Petani.</p>
+  <p class="body-text indent-h2">&bull; <strong>Operating Hours:</strong> Sunday – Wednesday: 8:30 AM – 4:45 PM | Thursday: 8:30 AM – 3:15 PM | Friday &amp; Saturday: Closed.</p>
+  <p class="body-text indent-h2">&bull; <strong>Seating Capacity:</strong> 850 concurrent seats including quiet carrels, collaborative lounge, and 24-hour reading annex.</p>
+  <p class="body-text indent-h2">&bull; <strong>Reference Contact:</strong> Unit Perkhidmatan Pengguna &amp; Rujukan, PSB UiTM Kedah. Email: <code>psbkedah@uitm.edu.my</code> | Telephone: 04-4562411.</p>
+</section>
+</body>
+</html>
