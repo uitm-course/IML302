@@ -53,6 +53,46 @@
     document.getElementById("fcPct").textContent = `${pct}%`;
   }
 
+  function saveFcPosition() {
+    if (!state.cards.length) return;
+    state.progress.positions.flashcards = {
+      index: state.index,
+      order: state.order,
+      definitionFirst: state.definitionFirst,
+      chapter: document.getElementById("fcChapterFilter").value,
+      diff: document.getElementById("fcDiffFilter").value,
+      status: document.getElementById("fcStatusFilter").value,
+      search: document.getElementById("fcSearch").value,
+    };
+    Core.saveProgress(state.progress);
+  }
+
+  function restoreFcPosition() {
+    const saved = state.progress.positions && state.progress.positions.flashcards;
+    if (!saved || typeof saved !== "object") return;
+    if (Array.isArray(saved.order) && saved.order.length === state.cards.length) {
+      state.order = saved.order;
+    }
+    if (typeof saved.definitionFirst === "boolean") {
+      state.definitionFirst = saved.definitionFirst;
+      document.getElementById("fcSwapChk").checked = saved.definitionFirst;
+    }
+    if (saved.chapter) {
+      const sel = document.getElementById("fcChapterFilter");
+      if (Array.from(sel.options).some((o) => o.value === saved.chapter)) sel.value = saved.chapter;
+    }
+    if (saved.diff) {
+      const sel = document.getElementById("fcDiffFilter");
+      if (Array.from(sel.options).some((o) => o.value === saved.diff)) sel.value = saved.diff;
+    }
+    if (saved.status) {
+      const sel = document.getElementById("fcStatusFilter");
+      if (Array.from(sel.options).some((o) => o.value === saved.status)) sel.value = saved.status;
+    }
+    if (typeof saved.search === "string") document.getElementById("fcSearch").value = saved.search;
+    if (typeof saved.index === "number" && saved.index >= 0) state.index = saved.index;
+  }
+
   function render() {
     renderStats();
     const list = getFilteredCards();
@@ -62,12 +102,14 @@
     if (!list.length) {
       nav.classList.add("hidden");
       stage.innerHTML = `<div class="empty-state">No flashcards match your current filters.</div>`;
+      saveFcPosition();
       return;
     }
 
     nav.classList.remove("hidden");
     if (state.index >= list.length) state.index = list.length - 1;
     if (state.index < 0) state.index = 0;
+    saveFcPosition();
     const card = list[state.index];
     const status = state.progress.flashcards[card.id] || "unseen";
 
@@ -79,6 +121,8 @@
     const showDef = state.definitionFirst ? !state.flipped : state.flipped;
     const sideLabel = showDef ? "Definition" : "Term";
     const bodyText = showDef ? card.definition : card.term;
+    const speakId = `fc_${card.id}_${showDef ? "def" : "term"}`;
+    const isSpeaking = Core.tts.getActiveId() === speakId;
     const statusLabel = status === "known"
       ? `<span class="mif-checkmark"></span> Known`
       : status === "review"
@@ -97,16 +141,33 @@
         </div>
         <div class="flashcard-body">${Core.escapeHtml(bodyText)}</div>
         <div class="flashcard-meta">
-          <span class="quiz-hint">Click card or press Space to flip · 1 Still Learning · 2 Got It · ←/→ Navigate</span>
+          <span class="quiz-hint">Space flip · V read · 1 Still Learning · 2 Got It · ←/→ Navigate</span>
         </div>
       </button>
 
       <div class="flashcard-actions" style="margin-top:12px;">
         <button id="fcMarkReviewBtn" class="btn btn-secondary" type="button"><span class="mif-loop2"></span> 1 · Still Learning</button>
-        <button id="fcFlipBtn" class="btn btn-ghost" type="button"><span class="mif-refresh"></span> Space · Flip Card</button>
+        <button id="fcSpeakBtn" class="btn btn-ghost speak-btn ${isSpeaking ? "speaking" : ""}" data-speak-id="${speakId}" type="button"><span class="${isSpeaking ? "mif-stop" : "mif-volume-high"}"></span> ${isSpeaking ? "Stop" : "V · Read"}</button>
+        <button id="fcFlipBtn" class="btn btn-ghost" type="button"><span class="mif-refresh"></span> Space · Flip</button>
         <button id="fcMarkKnownBtn" class="btn btn-primary" type="button"><span class="mif-checkmark"></span> 2 · Got It</button>
       </div>
     `;
+  }
+
+  function speakCurrentCard() {
+    const list = getFilteredCards();
+    const card = list[state.index];
+    if (!card) return;
+    const showDef = state.definitionFirst ? !state.flipped : state.flipped;
+    const bodyText = showDef ? card.definition : card.term;
+    const speakId = `fc_${card.id}_${showDef ? "def" : "term"}`;
+    Core.tts.toggle(speakId, bodyText, state.progress.tts);
+  }
+
+  function maybeAutoRead() {
+    Core.tts.stop();
+    if (!state.progress.tts.autoRead) return;
+    speakCurrentCard();
   }
 
   function markCard(status) {
@@ -120,12 +181,34 @@
       state.flipped = false;
     }
     render();
+    maybeAutoRead();
   }
 
   function init(data) {
     state.cards = data.cards || [];
     Core.applyTheme(state.progress, state.progress.theme || "light");
     Core.registerServiceWorker();
+    Core.tts.subscribe((activeId) => {
+      const btn = document.getElementById("fcSpeakBtn");
+      if (!btn) return;
+      const isMe = activeId && btn.dataset.speakId === activeId;
+      btn.classList.toggle("speaking", !!isMe);
+      btn.innerHTML = isMe
+        ? `<span class="mif-stop"></span> Stop`
+        : `<span class="mif-volume-high"></span> V · Read`;
+    });
+
+    const autoChk = document.getElementById("fcAutoReadChk");
+    if (autoChk) {
+      autoChk.checked = !!state.progress.tts.autoRead;
+      autoChk.disabled = !Core.tts.isSupported();
+      autoChk.addEventListener("change", (e) => {
+        state.progress.tts.autoRead = e.target.checked;
+        Core.saveProgress(state.progress);
+        if (e.target.checked) maybeAutoRead();
+        else Core.tts.stop();
+      });
+    }
     document.getElementById("fcTotalPill").textContent = `${state.cards.length} Cards`;
 
     const chapters = Array.from(new Set(state.cards.map((c) => c.chapter))).sort((a, b) => a - b);
@@ -134,6 +217,7 @@
       `<option value="all">All Chapters (${chapters.length})</option>` +
       chapters.map((ch) => `<option value="${ch}">Chapter ${ch}</option>`).join("");
 
+    restoreFcPosition();
     render();
 
     document.getElementById("themeToggleBtn").addEventListener("click", () => {
@@ -173,6 +257,7 @@
         state.index -= 1;
         state.flipped = false;
         render();
+        maybeAutoRead();
       }
     });
     document.getElementById("fcNextBtn").addEventListener("click", () => {
@@ -181,13 +266,17 @@
         state.index += 1;
         state.flipped = false;
         render();
+        maybeAutoRead();
       }
     });
 
     document.getElementById("fcStage").addEventListener("click", (e) => {
-      if (e.target.closest("#fcFlipCard") || e.target.closest("#fcFlipBtn")) {
+      if (e.target.closest("#fcSpeakBtn")) {
+        speakCurrentCard();
+      } else if (e.target.closest("#fcFlipCard") || e.target.closest("#fcFlipBtn")) {
         state.flipped = !state.flipped;
         render();
+        maybeAutoRead();
       } else if (e.target.closest("#fcMarkReviewBtn")) {
         markCard("review");
       } else if (e.target.closest("#fcMarkKnownBtn")) {
@@ -201,6 +290,9 @@
         e.preventDefault();
         state.flipped = !state.flipped;
         render();
+        maybeAutoRead();
+      } else if (e.key.toLowerCase() === "v") {
+        speakCurrentCard();
       } else if (e.key === "1") {
         markCard("review");
       } else if (e.key === "2") {
@@ -209,12 +301,14 @@
         state.index -= 1;
         state.flipped = false;
         render();
+        maybeAutoRead();
       } else if (e.key === "ArrowRight") {
         const list = getFilteredCards();
         if (state.index < list.length - 1) {
           state.index += 1;
           state.flipped = false;
           render();
+          maybeAutoRead();
         }
       }
     });

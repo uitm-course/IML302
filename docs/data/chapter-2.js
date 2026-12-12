@@ -8,17 +8,17 @@ window.IML302_CHAPTER = {
     "mcqCount": 65
   },
   "topics": [
-    "Impact of Information Technology, Definition & Purpose of E-Resources",
+    "Impact of Information Technology & Role of Electronic Resources",
     "The 13 Major Features of Electronic Collections",
     "The Internet as a Resource: Discovery, Roles & Limitations",
     "Nine Evaluation Criteria for Internet Resources",
-    "Databases: Definition, Reference Databases & Source Databases",
-    "Database Selection Criteria & Digital Era Challenges"
+    "Databases: Purpose, Reference Databases & Source Databases",
+    "Database Evaluation Criteria & Digital Era Challenges"
   ],
   "sectionA": [
     {
       "number": 1,
-      "topic": "Impact of Information Technology, Definition & Purpose of E-Resources",
+      "topic": "Impact of Information Technology & Role of Electronic Resources",
       "question": "How has the advent of information technology fundamentally transformed library reference services?",
       "options": {
         "A": "It restricted collections strictly to physical reading rooms.",
@@ -27,125 +27,125 @@ window.IML302_CHAPTER = {
         "D": "It replaced all online catalogs with printed card drawers."
       },
       "answer": "B",
-      "explanation": "Extended reach beyond physical boundaries; digital access standard; reshapes infrastructure, staff skills, and planning",
+      "explanation": "Information technology extended libraries beyond physical boundaries, making digital access a standard expectation and requiring updates to infrastructure, staff skills, and strategic planning.",
       "wrongExplanations": {
-        "A": "Information technology actually removed physical reading-room boundaries by enabling remote 24/7 digital access rather than restricting collections.",
-        "C": "IT shifted librarians toward interactive digital discovery, instruction, and query consultation instead of eliminating their professional role.",
-        "D": "Online catalogs (OPACs) replaced printed card drawers, not the reverse."
+        "A": "Information technology actually extended library reach beyond physical reading-room boundaries by facilitating global digital access rather than restricting collections.",
+        "C": "IT reshaped the skill sets required by library professionals and adapted reference services rather than eliminating librarians' roles.",
+        "D": "Digital transformation introduced electronic discovery and online access rather than replacing online catalogs with printed card drawers."
       }
     },
     {
       "number": 2,
-      "topic": "Impact of Information Technology, Definition & Purpose of E-Resources",
-      "question": "According to the Chapter 2 Mind Map, which **THREE (3)** shifts illustrate how technology changed information access for users?",
+      "topic": "Impact of Information Technology & Role of Electronic Resources",
+      "question": "Which specific adjustments has the digital shift required from libraries according to Section 2.1 of the Chapter 2 Module?",
       "options": {
-        "A": "Slower delivery, print-only monographs, and desktop-only terminals",
-        "B": "Faster access anytime and anywhere, shift from print to digital resources, and mobile access via smartphones/tablets",
-        "C": "Elimination of remote access, manual indexing, and postal delivery",
-        "D": "Fee-only access, reduced database variety, and physical card catalogs"
+        "A": "Upgrading library infrastructure, developing new staff skill sets, and aligning strategic planning with users' digital habits",
+        "B": "Closing all reference desks and halting user assistance",
+        "C": "Replacing computer networks with manual filing cabinets",
+        "D": "Prohibiting faculty and students from accessing materials outside the building"
       },
-      "answer": "B",
-      "explanation": "Faster access anytime/anywhere, print-to-digital shift, mobile access via smartphones/tablets",
+      "answer": "A",
+      "explanation": "Section 2.1 explains that the shift to digital access necessitated changes in library infrastructure, skill sets required by library professionals, and strategic planning aligned with users' digital habits.",
       "wrongExplanations": {
-        "A": "Technology produced faster retrieval, digital resources, and mobile device access rather than slower print-only or desktop-locked delivery.",
-        "C": "Remote access expanded through networks while automated indexing replaced manual processes and electronic transmission replaced postal delivery.",
-        "D": "Digital transformation widened database variety and replaced card catalogs rather than enforcing fee-only access and shrinking options."
+        "B": "Reference services adapted to accommodate users who expect digital access as a standard service rather than closing reference desks.",
+        "C": "Libraries modernized their infrastructure for digital delivery instead of replacing computer networks with manual filing cabinets.",
+        "D": "Electronic resources allow authorized faculty and students to access collections remotely regardless of physical location."
       }
     },
     {
       "number": 3,
-      "topic": "Impact of Information Technology, Definition & Purpose of E-Resources",
-      "question": "Which set of library innovations is specifically identified in the Chapter 2 Mind Map under **Impact on Libraries**?",
+      "topic": "Impact of Information Technology & Role of Electronic Resources",
+      "question": "According to Slide 2 of the Chapter 2 Lecture Slides, how has the evolution of information technology affected society, libraries, and reference services?",
       "options": {
-        "A": "Physical binding, card sorting, manual stampers, and bookmobiles",
-        "B": "Online catalogs (OPAC), digital libraries and e-books, virtual reference services (chat/email), and self-service borrowing systems",
-        "C": "Microfilm readers, fax machines, postal mail, and typewriters",
-        "D": "Interlibrary shipping crates and print-only encyclopedias"
+        "A": "It affected only commercial publishing houses while leaving library workflows unchanged.",
+        "B": "It reduced the importance of reference services by eliminating user information needs.",
+        "C": "It changed every aspect of individual and organizational life, transformed libraries entering the electronic age, and brought major changes across reference services.",
+        "D": "It limited information technology adoption strictly to back-office accounting."
       },
-      "answer": "B",
-      "explanation": "Online catalogs OPAC, digital libraries & e-books, virtual reference chat/email, self-service borrowing",
+      "answer": "C",
+      "explanation": "Slide 2 emphasizes that IT evolution changed every aspect of individual and organizational life, transformed libraries entering the electronic age, and brought major changes across reference services.",
       "wrongExplanations": {
-        "A": "Physical binding, card sorting, manual stampers, and bookmobiles are traditional manual library operations rather than IT-driven innovations.",
-        "C": "Microfilm readers, fax machines, postal mail, and typewriters represent older analog equipment, not modern digital library innovations.",
-        "D": "Interlibrary shipping crates and print-only encyclopedias reflect physical pre-digital distribution rather than the Mind Map's IT impacts."
+        "A": "Slide 2 emphasizes that IT evolution changed every aspect of individual and organizational life and transformed libraries and reference services, not just publishers.",
+        "B": "Information technology transformed almost every aspect of reference services rather than reducing their importance or eliminating user needs.",
+        "D": "IT advancement brought wide-ranging changes across library reference services rather than being limited to back-office accounting."
       }
     },
     {
       "number": 4,
-      "topic": "Impact of Information Technology, Definition & Purpose of E-Resources",
-      "question": "What practical example does the Chapter 2 Mind Map provide to illustrate student behavior resulting from the impact of information technology?",
+      "topic": "Impact of Information Technology & Role of Electronic Resources",
+      "question": "Why do university communities rely heavily on electronic resources such as e-journals, e-books, and online databases according to Section 2.1?",
       "options": {
-        "A": "Students rely exclusively on print almanacs in reference rooms.",
-        "B": "Students use Google Scholar instead of only physical journals.",
-        "C": "Students borrow only hardcopy encyclopedias via postal mail.",
-        "D": "Students avoid electronic databases completely."
+        "A": "Because they can only be consulted inside closed-stack reading rooms during office hours",
+        "B": "Because they eliminate the need for any computer hardware or electronic devices",
+        "C": "Because they are permanently exempt from publisher licensing agreements",
+        "D": "Because they provide convenience, speed, and seamless remote access to support academic and research needs regardless of user location"
       },
-      "answer": "B",
-      "explanation": "The Chapter 2 Mind Map uses students relying on Google Scholar instead of physical print journals as a concrete example of how IT reshaped patron information-seeking behavior.",
+      "answer": "D",
+      "explanation": "Section 2.1 notes that electronic resources are vital for supporting university communities because they provide convenience, speed, and seamless remote access regardless of user location.",
       "wrongExplanations": {
-        "A": "The Mind Map highlights students turning to online discovery tools like Google Scholar rather than relying solely on print almanacs.",
-        "C": "Borrowing hardcopy encyclopedias by post contradicts the digital shift toward instant online academic search habits.",
-        "D": "Rather than avoiding electronic databases, modern students heavily favor digital search platforms over print-only journals."
+        "A": "E-resources support remote access from various devices rather than restricting consultation to closed-stack reading rooms during office hours.",
+        "B": "Electronic resources are digital materials that specifically require computer hardware, networks, or mobile devices for electronic access.",
+        "C": "Electronic resources remain governed by publisher licensing restrictions, which library proxy services help navigate for authorized users."
       }
     },
     {
       "number": 5,
-      "topic": "Impact of Information Technology, Definition & Purpose of E-Resources",
-      "question": "How are **electronic resources (e-resources)** defined in Chapter 2?",
+      "topic": "Impact of Information Technology & Role of Electronic Resources",
+      "question": "Which combination accurately represents the format and core examples of **electronic resources (e-resources)** described in Section 2.1?",
       "options": {
-        "A": "Printed reference books stored in closed stacks",
-        "B": "Materials encoded in digital format that are accessed, manipulated, and transmitted electronically through computer hardware, networks, and mobile devices",
-        "C": "Handwritten archival manuscripts that cannot be digitized",
-        "D": "Physical audio cassettes used only inside library booths"
+        "A": "Digital-format materials accessible electronically through various devices, including e-journals, e-books, and online databases",
+        "B": "Printed reference monographs and bound newspaper volumes stored in physical stacks",
+        "C": "Handwritten archival ledgers requiring physical preservation in temperature-controlled vaults",
+        "D": "Microfilm reels and analog audio cassettes played solely on standalone library machines"
       },
-      "answer": "B",
-      "explanation": "Digital-format materials accessed, manipulated, and transmitted electronically via hardware/networks/mobile devices",
+      "answer": "A",
+      "explanation": "Electronic resources are materials in digital format accessible electronically through various devices, encompassing staples such as e-journals, e-books, and online databases.",
       "wrongExplanations": {
-        "A": "Printed reference books in closed stacks are physical print holdings rather than digitally encoded materials.",
-        "C": "Un-digitized handwritten manuscripts remain analog archival items until they are converted into digital format.",
-        "D": "Physical audio cassettes played inside library booths are analog media rather than networked digital e-resources."
+        "B": "Printed reference monographs and bound newspaper volumes in physical stacks are traditional print holdings rather than digital e-resources.",
+        "C": "Handwritten archival ledgers in vaults are analog physical artifacts rather than electronically accessible digital materials.",
+        "D": "Microfilm reels and analog audio cassettes played on standalone machines are analog media rather than networked electronic resources."
       }
     },
     {
       "number": 6,
-      "topic": "Impact of Information Technology, Definition & Purpose of E-Resources",
-      "question": "Which technical infrastructure enables faculty, students, and staff to access licensed library e-resources remotely despite publisher licensing restrictions?",
+      "topic": "Impact of Information Technology & Role of Electronic Resources",
+      "question": "Which institutional mechanism enables faculty, students, and staff to access licensed library electronic resources remotely regardless of their physical location?",
       "options": {
-        "A": "Physical turnstile gates",
-        "B": "Library proxy and authentication services (such as EZproxy, RemoteXs, OpenAthens, and Shibboleth)",
-        "C": "Manual circulation stamps",
-        "D": "Postal interlibrary loan envelopes"
+        "A": "Physical turnstile gates at library entrances",
+        "B": "Manual circulation date stamps at the lending counter",
+        "C": "Library proxy services that navigate licensing restrictions",
+        "D": "Postal interlibrary loan shipping labels"
       },
-      "answer": "B",
-      "explanation": "Library proxy/authentication services: EZproxy, RemoteXs, OpenAthens, Shibboleth",
+      "answer": "C",
+      "explanation": "Section 2.1 explains that remote access to electronic resources is underpinned by library proxy services that navigate licensing restrictions for faculty, students, and staff.",
       "wrongExplanations": {
-        "A": "Physical turnstile gates control building entry at the library doors and cannot authenticate remote off-campus database logins.",
-        "C": "Manual circulation stamps record physical book due dates at a desk rather than verifying remote electronic access rights.",
-        "D": "Postal interlibrary loan envelopes ship physical items between libraries rather than unlocking licensed online platforms."
+        "A": "Physical turnstile gates control building entry at library doors and cannot authenticate off-campus users through publisher licensing.",
+        "B": "Manual circulation date stamps record due dates on physical items rather than providing remote authentication to electronic collections.",
+        "D": "Postal interlibrary loan shipping labels move physical volumes between institutions rather than unlocking licensed digital databases."
       }
     },
     {
       "number": 7,
-      "topic": "Impact of Information Technology, Definition & Purpose of E-Resources",
-      "question": "According to the Chapter 2 Mind Map (*Why Electronic Resources Matter*), which of the following is **NOT** one of the four stated reasons why e-resources matter?",
+      "topic": "Impact of Information Technology & Role of Electronic Resources",
+      "question": "According to Section 2.1, what ongoing role do electronic resources play as libraries respond to technological advancements?",
       "options": {
-        "A": "Supports education and research",
-        "B": "Saves time and improves global communication",
-        "C": "Helps decision making",
-        "D": "Guarantees physical print preservation without electricity"
+        "A": "They restrict library services to local walk-in borrowers only.",
+        "B": "They eliminate the need for libraries to plan strategically or manage licensing.",
+        "C": "They replace all digital access with physical print acquisitions.",
+        "D": "They shape the future of library services by ensuring libraries remain essential and effective hubs of information in the digital age."
       },
       "answer": "D",
-      "explanation": "Guarantees physical print preservation without electricity — not in Mind Map",
+      "explanation": "Section 2.1 concludes that electronic resources play a pivotal role in shaping the future of library services so libraries remain essential and effective hubs of information in the digital age.",
       "wrongExplanations": {
-        "A": "Supporting education and research is explicitly listed in the Chapter 2 Mind Map as one of the core reasons e-resources matter.",
-        "B": "Saving time and improving global communication is one of the stated benefits under Why Electronic Resources Matter in the Mind Map.",
-        "C": "Helping decision making is one of the four stated reasons why electronic resources matter in the Chapter 2 Mind Map."
+        "A": "Electronic resources broaden library access globally rather than restricting services solely to local walk-in borrowers.",
+        "B": "Libraries still need strategic planning, infrastructure upgrades, and digital rights management as electronic resources expand.",
+        "C": "Electronic resources expand digital access in response to technological advancements rather than replacing digital tools with print."
       }
     },
     {
       "number": 8,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "Which feature of electronic collections breaks down geographical boundaries so that a researcher anywhere in the world can access a university library's digital repository 24/7?",
+      "question": "Which feature of electronic collections breaks down geographical boundaries so that a researcher anywhere in the world can access a university library's digital repository?",
       "options": {
         "A": "Less Bulky than Paper",
         "B": "Globalized Reach",
@@ -153,35 +153,35 @@ window.IML302_CHAPTER = {
         "D": "Online Users Tracking"
       },
       "answer": "B",
-      "explanation": "Globalized Reach means digital collections break geographical barriers so authorized users can access scholarly materials from anywhere at any time.",
+      "explanation": "Globalized Reach means electronic collections can be accessed from anywhere in the world, breaking down geographical barriers and extending library impact to an international audience.",
       "wrongExplanations": {
-        "A": "Less Bulky than Paper concerns saving physical floor and shelf space inside the library rather than worldwide 24/7 remote access.",
-        "C": "Buying and Selling on the WWW refers to online vendor procurement, renewals, and Patron-Driven Acquisition rather than global researcher access.",
-        "D": "Online Users Tracking refers to analyzing usage metrics like COUNTER reports rather than removing geographical access barriers."
+        "A": "Less Bulky than Paper concerns saving physical floor and shelf space inside the library rather than worldwide remote accessibility.",
+        "C": "Buying and Selling on the WWW refers to acquiring and divesting digital collections in an online marketplace rather than global researcher access.",
+        "D": "Online Users Tracking refers to analyzing usage patterns of digital resources rather than removing geographical access barriers."
       }
     },
     {
       "number": 9,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "Unlike a physical textbook that can only be checked out by one patron at a time, multiple students can read the same digital textbook concurrently for coursework. Which feature is this?",
+      "question": "Unlike a physical textbook that can only be checked out by one patron at a time, multiple students can read the same e-book concurrently for coursework. Which feature is this?",
       "options": {
         "A": "Speedy Delivery",
-        "B": "Simultaneous Access",
-        "C": "Easy to Revise, Manipulate, and Merge",
-        "D": "Enhance R&D Effectively"
+        "B": "Easy to Revise, Manipulate, and Merge",
+        "C": "Simultaneous Access",
+        "D": "Enhance R&D Effectively and Efficiently"
       },
-      "answer": "B",
-      "explanation": "Simultaneous Access allows multiple patrons to read the same digital file concurrently without waiting for one physical copy to be returned (subject to vendor licensing).",
+      "answer": "C",
+      "explanation": "Simultaneous Access allows multiple users to read the same digital resource at the same time, eliminating physical single-copy borrowing limits and wait times.",
       "wrongExplanations": {
-        "A": "Speedy Delivery describes fast electronic transmission of files over the Internet rather than concurrent multi-user reading.",
-        "C": "Easy to Revise, Manipulate, and Merge describes updating figures and combining digital files rather than simultaneous patron access.",
-        "D": "Enhance R&D Effectively focuses on accelerating scholarly innovation rather than allowing multiple students to read one file concurrently."
+        "A": "Speedy Delivery describes rapid electronic transmission of requested documents over the Internet rather than concurrent reading by multiple students.",
+        "B": "Easy to Revise, Manipulate, and Merge describes updating figures and combining digital documents rather than simultaneous access.",
+        "D": "Enhance R&D Effectively and Efficiently focuses on accelerating scientific study and innovation rather than concurrent e-book access."
       }
     },
     {
       "number": 10,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "A librarian emails a digital copy of a journal article or shares a secure download link via an LMS like uFuture without any loss in visual or textual quality. Which feature does this illustrate?",
+      "question": "A librarian distributes copies of an electronic article to users via email or through secure download links without any degradation of quality. Which feature does this illustrate?",
       "options": {
         "A": "Easy to Copy, Store, and Disseminate",
         "B": "Less Bulky than Paper",
@@ -189,35 +189,35 @@ window.IML302_CHAPTER = {
         "D": "Online Users Tracking"
       },
       "answer": "A",
-      "explanation": "Easy to Copy, Store, and Disseminate highlights how digital files can be duplicated, archived, emailed, or shared on an LMS like uFuture rapidly without physical wear.",
+      "explanation": "Easy to Copy, Store, and Disseminate highlights how digital files are easily replicated and distributed without quality degradation via email or secure download links.",
       "wrongExplanations": {
-        "B": "Less Bulky than Paper deals with eliminating physical shelf-storage space rather than emailing or sharing quality-intact digital files.",
-        "C": "Buying and Selling on the WWW addresses online library purchasing and subscription commerce rather than file dissemination via an LMS.",
-        "D": "Online Users Tracking involves monitoring downloads and sessions through usage analytics rather than distributing articles without wear."
+        "B": "Less Bulky than Paper deals with eliminating physical shelf-storage requirements rather than emailing or downloading quality-intact files.",
+        "C": "Buying and Selling on the WWW addresses acquiring or offering redundant collections online rather than sharing articles with users.",
+        "D": "Online Users Tracking involves monitoring usage patterns through analytics rather than distributing article copies without degradation."
       }
     },
     {
       "number": 11,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "A researcher updates a dataset with newly released statistics, merges information from multiple digital files into a customized report, and exports citations into reference management software. Which feature is demonstrated?",
+      "question": "A researcher updates a digital document with the latest available information, edits sections, and integrates data from various sources to create a customized report. Which feature is demonstrated?",
       "options": {
         "A": "Simultaneous Access",
-        "B": "Easy to Revise, Manipulate, and Merge",
-        "C": "Globalized Reach",
-        "D": "Generate Satisfaction Among Users"
+        "B": "Globalized Reach",
+        "C": "Generate Satisfaction Among Users",
+        "D": "Easy to Revise, Manipulate, and Merge"
       },
-      "answer": "B",
-      "explanation": "Easy to Revise, Manipulate, and Merge reflects how electronic data can be updated with new figures, combined into custom reports, and exported to citation managers.",
+      "answer": "D",
+      "explanation": "Easy to Revise, Manipulate, and Merge reflects how electronic documents can be updated with the latest data, edited, or merged with other sources into customized reports.",
       "wrongExplanations": {
-        "A": "Simultaneous Access refers to multiple patrons reading the same resource at once rather than editing datasets and exporting citations.",
-        "C": "Globalized Reach describes borderless 24/7 retrieval across distances rather than updating, merging, and exporting digital data.",
-        "D": "Generate Satisfaction Among Users describes patron contentment from fast, convenient retrieval rather than data manipulation workflows."
+        "A": "Simultaneous Access refers to multiple patrons using the same resource concurrently rather than editing and merging documents.",
+        "B": "Globalized Reach describes borderless access from anywhere in the world rather than revising and combining data into custom reports.",
+        "C": "Generate Satisfaction Among Users describes patron contentment resulting from convenience and speed rather than data manipulation."
       }
     },
     {
       "number": 12,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "Because e-collections do not require physical shelf space, a university library reduces its physical storage footprint and converts former stack areas into collaborative learning hubs and computer labs. Which feature is this?",
+      "question": "Because digital collections do not require extensive shelf areas or physical storage facilities, a library lowers its physical footprint and utilizes floor space more efficiently for other needs. Which feature is this?",
       "options": {
         "A": "Less Bulky than Paper",
         "B": "Speedy Delivery",
@@ -225,53 +225,53 @@ window.IML302_CHAPTER = {
         "D": "Online Users Tracking"
       },
       "answer": "A",
-      "explanation": "Less Bulky than Paper reduces physical shelf-space demands, letting libraries convert former stack areas into collaborative study hubs and computer labs.",
+      "explanation": "Less Bulky than Paper reduces the need for extensive shelf areas and storage facilities, lowering the library's physical footprint and freeing space for other needs.",
       "wrongExplanations": {
-        "B": "Speedy Delivery focuses on rapid online article transmission rather than freeing physical stack areas for learning hubs.",
+        "B": "Speedy Delivery focuses on rapid online document delivery rather than freeing extensive shelf areas and storage facilities.",
         "C": "Add Value to Services describes interactive digital enhancements like hyperlinks and multimedia rather than saving physical building space.",
-        "D": "Online Users Tracking involves gathering usage statistics such as COUNTER reports rather than reducing physical shelf footprints."
+        "D": "Online Users Tracking involves gathering usage behavior data rather than lowering the library's physical storage footprint."
       }
     },
     {
       "number": 13,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "Instead of waiting weeks for physical interlibrary loan shipping or book purchasing, a researcher receives a requested electronic article over the Internet within seconds. Which feature does this demonstrate?",
+      "question": "Instead of waiting for physical acquisition through interlibrary loans or purchases, a researcher obtains a digital document over the Internet within seconds of requesting it. Which feature does this demonstrate?",
       "options": {
         "A": "Less Bulky than Paper",
-        "B": "Speedy Delivery",
-        "C": "Buying and Selling on the WWW",
+        "B": "Buying and Selling on the WWW",
+        "C": "Speedy Delivery",
         "D": "Simultaneous Access"
       },
-      "answer": "B",
-      "explanation": "Speedy Delivery eliminates physical shipping delays by transmitting digital articles over the Internet within seconds.",
+      "answer": "C",
+      "explanation": "Speedy Delivery eliminates wait times of physical interlibrary loans or purchases by delivering digital documents over the Internet within seconds of request.",
       "wrongExplanations": {
-        "A": "Less Bulky than Paper refers to saving shelf space in the library rather than how fast an interlibrary article arrives online.",
-        "C": "Buying and Selling on the WWW covers commercial acquisition and license renewals rather than instantaneous document delivery.",
-        "D": "Simultaneous Access enables concurrent viewing by multiple readers rather than eliminating multi-week postal shipping delays."
+        "A": "Less Bulky than Paper refers to saving physical shelf space rather than how fast an interlibrary or purchased item arrives online.",
+        "B": "Buying and Selling on the WWW covers online acquisition and divestment of collections rather than instantaneous document delivery.",
+        "D": "Simultaneous Access enables concurrent viewing by multiple users rather than eliminating physical shipping wait times."
       }
     },
     {
       "number": 14,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "Which feature of electronic collections refers to interactive enhancements beyond print, such as searchable text, hyperlinked bibliographies, multimedia clips, citation generators, embedded translation tools, and integrated social media?",
+      "question": "Which feature of electronic collections refers to added functionalities beyond traditional print, such as searchable text, hyperlinked bibliographies, multimedia content, interactive tools, and integrated social media?",
       "options": {
         "A": "Save User's Time",
-        "B": "Add Value to Services",
-        "C": "Less Bulky than Paper",
-        "D": "Online Users Tracking"
+        "B": "Less Bulky than Paper",
+        "C": "Online Users Tracking",
+        "D": "Add Value to Services"
       },
-      "answer": "B",
-      "explanation": "Add Value to Services captures interactive digital extras not possible in print—full-text search, hyperlinks, multimedia, citation export, translation, and social sharing.",
+      "answer": "D",
+      "explanation": "Add Value to Services captures digital functionalities beyond print, including searchable text, hyperlinked bibliographies, multimedia content, interactive tools, and integrated social media.",
       "wrongExplanations": {
-        "A": "Save User's Time focuses on rapid search filtering to locate items quickly rather than multimedia and interactive citation tools.",
-        "C": "Less Bulky than Paper pertains to physical storage reduction rather than searchable text, hyperlinks, and embedded translation features.",
-        "D": "Online Users Tracking measures patron usage via analytics rather than enriching resources with interactive digital extras."
+        "A": "Save User's Time focuses on advanced search filters locating items quickly rather than hyperlinked bibliographies and multimedia tools.",
+        "B": "Less Bulky than Paper pertains to physical storage reduction rather than searchable text, hyperlinks, and integrated social media.",
+        "C": "Online Users Tracking measures patron usage patterns via analytics rather than enriching resources with interactive tools."
       }
     },
     {
       "number": 15,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "Advanced search functions—such as Boolean keywords, author/subject limits, and indexed metadata filters—allow users to pinpoint exact items in seconds without manually browsing print volumes. Which feature is this?",
+      "question": "Advanced search capabilities and filters allow users to pinpoint specific information quickly using keywords, authors, or subjects without physically browsing through multiple volumes. Which feature is this?",
       "options": {
         "A": "Save User's Time",
         "B": "Buying and Selling on the WWW",
@@ -279,71 +279,71 @@ window.IML302_CHAPTER = {
         "D": "Less Bulky than Paper"
       },
       "answer": "A",
-      "explanation": "Save User's Time comes from Boolean operators, keyword searches, and metadata facets that locate exact items in seconds instead of manual volume browsing.",
+      "explanation": "Save User's Time comes from advanced search capabilities and filters using keywords, authors, or subjects to pinpoint exact information without manually browsing volumes.",
       "wrongExplanations": {
-        "B": "Buying and Selling on the WWW refers to e-resource procurement and licensing workflows rather than rapid Boolean searching.",
-        "C": "Promote Interaction with Remote Users focuses on virtual reference chat and webinars rather than metadata search speed.",
-        "D": "Less Bulky than Paper addresses physical floor-space savings rather than saving researchers' time through indexed search filters."
+        "B": "Buying and Selling on the WWW refers to online acquisition and divestment of collections rather than rapid keyword and subject searching.",
+        "C": "Promote Interaction with Remote Users focuses on virtual reference desks and webinars rather than search-filter speed.",
+        "D": "Less Bulky than Paper addresses physical storage savings rather than saving users' time through advanced search filters."
       }
     },
     {
       "number": 16,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "When convenience, rapid retrieval, and enhanced digital tools result in immediate gratification at the point of need and higher resource usage rates, which feature is achieved?",
+      "question": "When convenience, accessibility, and enhanced digital features lead to higher patron contentment and increased usage rates across a comprehensive range of resources, which feature is achieved?",
       "options": {
-        "A": "Generate Satisfaction Among Users",
-        "B": "Easy to Copy, Store, and Disseminate",
+        "A": "Easy to Copy, Store, and Disseminate",
+        "B": "Generate Satisfaction Among Users",
         "C": "Less Bulky than Paper",
         "D": "Buying and Selling on the WWW"
       },
-      "answer": "A",
-      "explanation": "Generate Satisfaction Among Users arises when 24/7 convenience, fast retrieval, and rich tools fulfill patron needs immediately at the point of need.",
+      "answer": "B",
+      "explanation": "Generate Satisfaction Among Users occurs when convenience, accessibility, and enhanced features make information easier to obtain, boosting patron satisfaction and usage rates.",
       "wrongExplanations": {
-        "B": "Easy to Copy, Store, and Disseminate describes duplicating and sharing files without wear rather than patron satisfaction outcomes.",
-        "C": "Less Bulky than Paper relates to physical shelf-space savings rather than immediate point-of-need gratification.",
-        "D": "Buying and Selling on the WWW deals with vendor commerce and PDA rather than user satisfaction from fast retrieval."
+        "A": "Easy to Copy, Store, and Disseminate describes replicating and sharing files without quality loss rather than patron satisfaction outcomes.",
+        "C": "Less Bulky than Paper relates to physical shelf-space savings rather than higher satisfaction and increased usage rates.",
+        "D": "Buying and Selling on the WWW deals with acquiring and divesting digital resources rather than user satisfaction from convenience."
       }
     },
     {
       "number": 17,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "A library uses online vendor platforms to streamline subscription ordering, automate license renewals, apply Patron-Driven Acquisition (PDA), and divest redundant digital resources to other institutions. Which feature is this?",
+      "question": "A library acquires digital collections online and offers redundant resources to other institutions via online platforms, participating in a vast and accessible educational marketplace. Which feature is this?",
       "options": {
         "A": "Globalized Reach",
-        "B": "Buying and Selling on the WWW",
-        "C": "Simultaneous Access",
+        "B": "Simultaneous Access",
+        "C": "Buying and Selling on the WWW",
         "D": "Speedy Delivery"
       },
-      "answer": "B",
-      "explanation": "Buying and Selling on the WWW covers online vendor acquisition, automated license renewals, Patron-Driven Acquisition (PDA), and digital divestment.",
+      "answer": "C",
+      "explanation": "Buying and Selling on the WWW describes using vast online marketplaces to acquire digital collections quickly and offer redundant resources to other institutions.",
       "wrongExplanations": {
-        "A": "Globalized Reach describes worldwide 24/7 user access rather than online vendor ordering, renewals, and PDA workflows.",
-        "C": "Simultaneous Access refers to concurrent multi-user reading permissions rather than purchasing and divesting digital subscriptions.",
-        "D": "Speedy Delivery describes rapid transmission of requested files to patrons rather than library acquisition commerce."
+        "A": "Globalized Reach describes worldwide access across geographical boundaries rather than buying and selling digital collections online.",
+        "B": "Simultaneous Access refers to concurrent multi-user access permissions rather than acquiring or offering redundant collections online.",
+        "D": "Speedy Delivery describes rapid transmission of requested files to researchers rather than marketplace acquisition and divestment."
       }
     },
     {
       "number": 18,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "Hosting webinars, virtual reference help desks, live chat support, and online consultations for patrons who cannot physically visit the library exemplifies which feature?",
+      "question": "Offering webinars, virtual reference services, online tutorials, virtual help desks, and online consultations to reach users who cannot physically visit the library exemplifies which feature?",
       "options": {
         "A": "Less Bulky than Paper",
-        "B": "Promote Interaction with Remote Users",
-        "C": "Easy to Revise, Manipulate, and Merge",
-        "D": "Buying and Selling on the WWW"
+        "B": "Easy to Revise, Manipulate, and Merge",
+        "C": "Buying and Selling on the WWW",
+        "D": "Promote Interaction with Remote Users"
       },
-      "answer": "B",
-      "explanation": "Promote Interaction with Remote Users refers to webinars, live chat help desks, and virtual consultations connecting librarians with off-campus patrons.",
+      "answer": "D",
+      "explanation": "Promote Interaction with Remote Users uses digital platforms—webinars, virtual reference services, online tutorials, virtual help desks, and online consultations—to reach off-campus users.",
       "wrongExplanations": {
-        "A": "Less Bulky than Paper concerns reducing physical stack space rather than live virtual interactions with off-campus patrons.",
-        "C": "Easy to Revise, Manipulate, and Merge describes updating and combining data files rather than hosting webinars and live chat desks.",
-        "D": "Buying and Selling on the WWW addresses subscription purchasing and renewals rather than virtual reference consultations."
+        "A": "Less Bulky than Paper concerns reducing physical stack space rather than interactive virtual services for remote patrons.",
+        "B": "Easy to Revise, Manipulate, and Merge describes updating and combining digital documents rather than webinars and online consultations.",
+        "C": "Buying and Selling on the WWW addresses acquiring and divesting collections online rather than virtual help desks and tutorials."
       }
     },
     {
       "number": 19,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "A library examines **COUNTER reports** (downloads, search sessions, and turnaways) to calculate cost-per-use, understand user behavior, and justify annual database budget allocations. Which feature is this?",
+      "question": "A library uses analytics to track usage patterns of its digital resources, gathering valuable data on user behavior and preferences to improve services and resource allocation. Which feature is this?",
       "options": {
         "A": "Online Users Tracking",
         "B": "Simultaneous Access",
@@ -351,137 +351,137 @@ window.IML302_CHAPTER = {
         "D": "Globalized Reach"
       },
       "answer": "A",
-      "explanation": "Online Users Tracking uses analytics such as COUNTER reports (downloads, sessions, turnaways) to measure cost-per-use and justify subscription renewals.",
+      "explanation": "Online Users Tracking uses analytics to monitor digital resource usage patterns, providing data on user behavior and preferences to improve services and resource allocation.",
       "wrongExplanations": {
-        "B": "Simultaneous Access governs how many patrons can open a resource concurrently rather than measuring usage through COUNTER analytics.",
-        "C": "Add Value to Services refers to interactive media and citation tools rather than calculating cost-per-use from download logs.",
-        "D": "Globalized Reach describes worldwide availability across geographic boundaries rather than tracking search sessions and turnaways."
+        "B": "Simultaneous Access governs concurrent reading by multiple patrons rather than tracking usage behavior through analytics.",
+        "C": "Add Value to Services refers to hyperlinked bibliographies and multimedia tools rather than analyzing usage patterns for resource allocation.",
+        "D": "Globalized Reach describes worldwide availability across geographical limits rather than monitoring user preferences with analytics."
       }
     },
     {
       "number": 20,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "Which feature highlights how electronic collections provide comprehensive, up-to-date scholarly materials that accelerate scientific study, academic scholarship, productivity, and institutional innovation?",
+      "question": "Which feature highlights how electronic collections provide researchers with immediate access to comprehensive, up-to-date materials essential for scientific study, academic scholarship, productivity, and innovation?",
       "options": {
         "A": "Less Bulky than Paper",
-        "B": "Enhance R&D Effectively and Efficiently",
-        "C": "Buying and Selling on the WWW",
+        "B": "Buying and Selling on the WWW",
+        "C": "Enhance R&D Effectively and Efficiently",
         "D": "Easy to Copy, Store, and Disseminate"
       },
-      "answer": "B",
-      "explanation": "Enhance R&D Effectively and Efficiently describes how fast, comprehensive scholarly e-collections fuel scientific discovery, research output, and innovation.",
+      "answer": "C",
+      "explanation": "Enhance R&D Effectively and Efficiently describes how immediate access to comprehensive, up-to-date e-collections fuels scientific study, academic scholarship, productivity, and innovation.",
       "wrongExplanations": {
-        "A": "Less Bulky than Paper addresses physical space savings rather than accelerating scholarly productivity and innovation.",
-        "C": "Buying and Selling on the WWW covers online subscription purchasing rather than fueling scientific research and development.",
-        "D": "Easy to Copy, Store, and Disseminate focuses on replicating and sharing files rather than driving institutional R&D output."
+        "A": "Less Bulky than Paper addresses physical space savings rather than accelerating scientific study and academic scholarship.",
+        "B": "Buying and Selling on the WWW covers online collection transactions rather than fueling research and development output.",
+        "D": "Easy to Copy, Store, and Disseminate focuses on replicating and sharing files rather than driving R&D productivity and innovation."
       }
     },
     {
       "number": 21,
       "topic": "The 13 Major Features of Electronic Collections",
-      "question": "Which statement accurately captures a constraint on **Simultaneous Multi-User Access** noted in Chapter 2?",
+      "question": "How do **Easy to Revise, Manipulate, and Merge** and **Online Users Tracking** respectively support library operations and research according to Section 2.2?",
       "options": {
-        "A": "It is legally prohibited for all university e-books.",
-        "B": "Concurrent user access remains subject to vendor licensing models (e.g., single-user vs. multi-user/unlimited licenses).",
-        "C": "It only applies to physical print periodicals.",
-        "D": "Digital files degrade in quality after ten simultaneous views."
+        "A": "The first restricts digital files to read-only printouts; the second blocks remote patrons from downloading articles.",
+        "B": "The first eliminates physical shelf space; the second converts digital files into print interlibrary loans.",
+        "C": "Both features exclusively manage online buying and selling of redundant physical furniture.",
+        "D": "The first enables updating, editing, and merging data into customized reports; the second analyzes usage patterns to guide service improvements and resource allocation."
       },
-      "answer": "B",
-      "explanation": "Concurrent user access remains subject to vendor licensing models",
+      "answer": "D",
+      "explanation": "Section 2.2 explains that Easy to Revise, Manipulate, and Merge enables updating and combining data into custom reports, while Online Users Tracking analyzes usage patterns to guide services and resource allocation.",
       "wrongExplanations": {
-        "A": "Simultaneous access is widely available for university e-books whenever the library purchases multi-user or unlimited licenses.",
-        "C": "Simultaneous multi-user access is a feature of electronic collections, whereas print periodicals can only be read by one borrower at a time.",
-        "D": "Digital files replicate without physical degradation regardless of how many patrons view them simultaneously."
+        "A": "Neither feature restricts files to printouts or blocks remote downloads; both enhance digital manipulation and data-driven service planning.",
+        "B": "Eliminating physical shelf space is Less Bulky than Paper, and converting files into print loans contradicts Speedy Delivery.",
+        "C": "Managing online buying and selling is covered under Buying and Selling on the WWW rather than data manipulation or usage tracking."
       }
     },
     {
       "number": 22,
       "topic": "The Internet as a Resource: Discovery, Roles & Limitations",
-      "question": "In the Chapter 2 Lecture Slides, how is the **Internet** described structurally, and what are the **TWO (2)** primary ways to discover resources on the World Wide Web?",
+      "question": "Referred to on Slide 4 as the \"network of all the other networks,\" which communication and sharing activities does the Internet enable, and what are the **TWO (2)** primary ways to discover resources on the World Wide Web (Slide 3)?",
       "options": {
-        "A": "As a standalone campus LAN; OPACs and card catalogs",
-        "B": "As the \"network of all the other networks\"; Web search engines and Web directories",
-        "C": "As a commercial publisher archive; postal directories and fax indexes",
-        "D": "As a static CD-ROM network; telephone hotlines and flyers"
+        "A": "Email, online chat, interlinked web pages, and sharing documents/websites on the WWW; Web search engines and Web directories",
+        "B": "Only campus LAN file transfers; card catalogs and physical indexes",
+        "C": "Postal correspondence and fax transmission; telephone directories and printed flyers",
+        "D": "Offline CD-ROM playback; circulation desks and barcode scanners"
       },
-      "answer": "B",
-      "explanation": "\"Network of all the other networks\"; Web search engines and Web directories",
+      "answer": "A",
+      "explanation": "Slide 4 describes the Internet as the 'network of all the other networks' enabling email, online chat, interlinked web pages, and sharing documents/websites, while Slide 3 identifies Web search engines and Web directories as the two primary WWW discovery tools.",
       "wrongExplanations": {
-        "A": "The Internet is a global network of interconnected networks, not a standalone campus LAN, and Web discovery relies on search engines and directories.",
-        "C": "The Internet is not merely a commercial publisher archive, and Web discovery uses search engines and directories instead of postal or fax indexes.",
-        "D": "The Internet is dynamic and globally networked rather than a static CD-ROM system discovered via telephone hotlines."
+        "B": "Slide 4 describes the Internet as enabling email, online chat, interlinked web pages, and document sharing globally, discovered via Web search engines and Web directories.",
+        "C": "Postal correspondence, fax transmission, telephone directories, and printed flyers are offline print/analog mechanisms rather than WWW discovery tools.",
+        "D": "Offline CD-ROM playback and barcode scanners are local standalone mechanisms rather than global WWW communication and discovery."
       }
     },
     {
       "number": 23,
       "topic": "The Internet as a Resource: Discovery, Roles & Limitations",
-      "question": "Which **FOUR (4)** major roles/functions of the Internet in facilitating library activities are identified in the Chapter 2 Module and Slide 5?",
+      "question": "Which **FOUR (4)** major roles and functions of the Internet in facilitating library activities are identified in Section 2.3 and Slide 5?",
       "options": {
         "A": "Acquisitions, physical binding, shelving, and security gating",
-        "B": "Library catalogue, reference resources and databases, electronic mail (email), and discussion groups / social media",
-        "C": "Microfilming, photocopying, print archiving, and fine collection",
+        "B": "Microfilming, photocopying, print archiving, and fine collection",
+        "C": "Library catalogue, reference resources and databases, electronic mail (email), and discussion groups / social media",
         "D": "Hardware repair, campus shuttle scheduling, cafeteria menus, and payroll"
       },
-      "answer": "B",
-      "explanation": "Library catalogue, reference resources & databases, electronic mail, discussion groups/social media",
+      "answer": "C",
+      "explanation": "Section 2.3 and Slide 5 identify four major Internet roles in libraries: Library Catalogue, Reference Resources and Databases, Electronic Mail (Email), and Discussion Groups and Social Media.",
       "wrongExplanations": {
-        "A": "Physical binding, shelving, and security gating are manual on-site library operations rather than Internet-facilitated functions.",
-        "C": "Microfilming, photocopying, print archiving, and fine collection represent traditional analog tasks outside the four Internet roles.",
-        "D": "Campus shuttle scheduling, cafeteria menus, and payroll are general campus administration tasks, not library Internet roles."
+        "A": "Acquisitions, physical binding, shelving, and security gating are traditional physical library operations rather than Internet-facilitated functions.",
+        "B": "Microfilming, photocopying, print archiving, and fine collection represent traditional analog tasks outside the four Internet roles.",
+        "D": "Hardware repair, campus shuttle scheduling, cafeteria menus, and payroll are general operational tasks, not library Internet roles."
       }
     },
     {
       "number": 24,
       "topic": "The Internet as a Resource: Discovery, Roles & Limitations",
-      "question": "How does **Electronic Mail (Email)** function as an Internet resource in libraries according to Chapter 2?",
+      "question": "How does **Electronic Mail (Email)** function as an Internet resource in libraries according to Section 2.3?",
       "options": {
         "A": "Only for internal IT server error logs",
-        "B": "As a critical communication channel delivering circulation notices, newsletters (new acquisitions, events, hours), and responses to reference questions",
+        "B": "As a critical communication channel delivering circulation notices, responses to reference questions, and newsletters on new acquisitions, events, or service hours",
         "C": "Exclusively as a replacement for bibliographic databases",
         "D": "Only for external commercial advertising"
       },
       "answer": "B",
-      "explanation": "Delivers circulation notices, newsletters, updates, and responses to reference questions",
+      "explanation": "Section 2.3 states that email serves as a critical communication channel delivering personalized circulation notices, replies to reference questions, and newsletters on acquisitions, events, or hours.",
       "wrongExplanations": {
-        "A": "Libraries use email actively for patron-facing reference replies, notices, and newsletters, not merely internal IT error logs.",
-        "C": "Email serves as a communication channel and does not replace structured bibliographic databases.",
-        "D": "Libraries use email for official circulation alerts, service updates, and reference inquiries rather than commercial advertising."
+        "A": "Libraries use email actively for patron-facing reference replies, circulation notices, and newsletters rather than merely internal IT error logs.",
+        "C": "Email serves as a communication channel for updates and reference replies and does not replace structured bibliographic databases.",
+        "D": "Libraries use email for personalized circulation notices, reference responses, and service newsletters rather than commercial advertising."
       }
     },
     {
       "number": 25,
       "topic": "The Internet as a Resource: Discovery, Roles & Limitations",
-      "question": "Which example in the Chapter 2 Module illustrates the library's use of **Discussion Groups and Social Media**?",
+      "question": "Which example in Section 2.3 illustrates the library's use of **Discussion Groups and Social Media**?",
       "options": {
         "A": "Sending overdue fine invoices via registered postal mail",
-        "B": "Creating a Facebook group for a summer reading program where participants discuss books and engage with librarians",
-        "C": "Printing physical flyers for shelf stacks",
-        "D": "Installing barcode scanners at the circulation counter"
+        "B": "Printing physical flyers for shelf stacks",
+        "C": "Installing barcode scanners at the circulation counter",
+        "D": "Creating a Facebook group for a summer reading program where participants discuss books, share insights, and engage with librarians"
       },
-      "answer": "B",
-      "explanation": "The Chapter 2 Module illustrates Discussion Groups & Social Media with a library creating a Facebook group for a summer reading program to engage readers.",
+      "answer": "D",
+      "explanation": "Section 2.3 illustrates Discussion Groups and Social Media with a library creating a Facebook group for a summer reading program where participants discuss books and engage with librarians.",
       "wrongExplanations": {
         "A": "Mailing overdue invoices by registered post is offline physical correspondence rather than interactive social media engagement.",
-        "C": "Printing physical flyers for shelf stacks is a static print notice rather than an online discussion group.",
-        "D": "Barcode scanners at the circulation counter process physical checkouts and do not foster online reader discussions."
+        "B": "Printing physical flyers for shelf stacks is a static print notice rather than an online discussion group or social media community.",
+        "C": "Barcode scanners at the circulation counter process physical checkouts and do not foster online reader discussions."
       }
     },
     {
       "number": 26,
       "topic": "The Internet as a Resource: Discovery, Roles & Limitations",
-      "question": "According to the Chapter 2 Mind Map, which set correctly lists the **three general advantages** of the Internet as a resource?",
+      "question": "How does the **online library catalogue** function as an Internet-based resource for patrons according to Section 2.3?",
       "options": {
-        "A": "Zero privacy risks, guaranteed peer review, and permanent URLs",
-        "B": "Easy access, low cost, and wide variety of sources",
-        "C": "Centralized editorial board, zero advertisements, and offline stability",
-        "D": "Automatic academic citation verification and mandatory peer review"
+        "A": "It acts as a principal discovery tool enabling users to search collections remotely, reserve books, check study room availability, and download digital copies without visiting physically.",
+        "B": "It restricts patrons to browsing card drawers inside the library building.",
+        "C": "It sends automated overdue fine notices exclusively through postal mail.",
+        "D": "It serves solely as a staff-only inventory spreadsheet for physical binding supplies."
       },
-      "answer": "B",
-      "explanation": "The Chapter 2 Mind Map identifies easy access, low cost, and wide variety of sources as the three general advantages of the Internet as a reference resource.",
+      "answer": "A",
+      "explanation": "Section 2.3 explains that the online library catalogue is a principal discovery tool letting patrons search remotely, reserve books, check study room availability, and download digital copies.",
       "wrongExplanations": {
-        "A": "The Internet carries privacy risks, unvetted non-peer-reviewed pages, and unstable URLs subject to link rot.",
-        "C": "The Internet lacks a centralized editorial board, contains abundant ads/clickbait, and operates online rather than offline.",
-        "D": "Open web pages have no automatic citation verification or mandatory peer review before publication."
+        "B": "The online library catalogue allows remote searching and access rather than restricting patrons to physical card drawers inside the building.",
+        "C": "Circulation notices and updates are delivered via Electronic Mail rather than the catalogue sending postal fine notices.",
+        "D": "The online library catalogue serves patrons as a principal resource-discovery tool rather than an internal binding inventory spreadsheet."
       }
     },
     {
@@ -490,40 +490,40 @@ window.IML302_CHAPTER = {
       "question": "Under the Web limitation **\"Proliferation of 'Junk'\"**, what creates the core difficulty for researchers?",
       "options": {
         "A": "Every website undergoes strict scholarly peer review before publication.",
-        "B": "Quantity versus quality—anyone can be an author or publisher without centralized authority, editorial review, or content standards, allowing opinion to pose as fact.",
+        "B": "Quantity versus quality—anyone can be an author or publisher without centralized authority, editorial review, or content/format standards, allowing opinion to pose as fact.",
         "C": "There are too few websites on the Internet to search effectively.",
         "D": "All Internet content is locked inside university repositories."
       },
       "answer": "B",
-      "explanation": "Quantity vs. quality; no centralized authority/editorial review/standards; opinion posing as fact",
+      "explanation": "Slide 7 and Section 2.3 explain that Proliferation of 'Junk' stems from quantity versus quality: anyone can publish without centralized authority, editorial review, or content standards, allowing opinion to pose as fact.",
       "wrongExplanations": {
-        "A": "Most open websites undergo no scholarly peer review, which is why low-quality and unvetted claims proliferate online.",
-        "C": "The problem is information overload and an excess of unvetted sites, not a scarcity of websites.",
-        "D": "Only a fraction of scholarly material sits inside university repositories, while anyone can freely publish on the open web."
+        "A": "Most open websites undergo no editorial review or peer review before inclusion, allowing low-quality and erroneous claims to proliferate.",
+        "C": "The challenge is an overwhelming quantity of low-quality sites making quality searches difficult, not a shortage of websites.",
+        "D": "Anyone can act as an author or publisher on the open web without centralized control, whereas university repositories hold curated collections."
       }
     },
     {
       "number": 28,
       "topic": "The Internet as a Resource: Discovery, Roles & Limitations",
-      "question": "Why does the Web suffer from **\"Limited Free Information\"** as described in Slide 8 and the Module?",
+      "question": "Why does the Web suffer from **\"Limited Free Information\"** as described in Slide 8 and Section 2.3?",
       "options": {
         "A": "Governments banned all free academic websites worldwide.",
-        "B": "Commercial enterprises (database developers and publishers) market products via the web, and as value is added and intellectual property is protected, fewer high-quality sites remain free.",
-        "C": "Open Access journals charge higher paywalls than commercial publishers.",
+        "B": "Open Access publishers charge higher paywalls than commercial database developers.",
+        "C": "Commercial enterprises (database developers and publishers) market products via the web, and as value is added and intellectual property is protected, fewer high-quality sites remain free.",
         "D": "Free sites cannot display text or images."
       },
-      "answer": "B",
-      "explanation": "Commercial developers/publishers market via web; value added + IP protection means fewer sites remain free",
+      "answer": "C",
+      "explanation": "Slide 8 and Section 2.3 note that commercial database developers and publishers market products via the web, protecting intellectual property and placing high-value scholarly content behind paywalls.",
       "wrongExplanations": {
-        "A": "Governments have not banned free academic websites; rather, commercial publishers restrict high-value content behind paywalls.",
-        "C": "Open Access journals provide free scholarly access, whereas commercial publishers and database vendors impose subscription paywalls.",
-        "D": "Free websites routinely display text and images; the limitation refers to high-value, curated databases requiring paid access."
+        "A": "Governments have not banned free academic sites; rather, commercial developers and publishers protect intellectual property behind paid access.",
+        "B": "Slide 8 explains that commercial database developers and publishers market products via the web and fewer sites remain free as value is added.",
+        "D": "Free websites routinely display text and images; the limitation refers to high-value scholarly databases requiring subscriptions or fees."
       }
     },
     {
       "number": 29,
       "topic": "The Internet as a Resource: Discovery, Roles & Limitations",
-      "question": "Which limitation of the Web is characterized by typographical/grammatical errors, poor layout, and the risk that data integrity has been compromised (altered intentionally or during storage/transmission), leading unwary users to use false data (e.g., unqualified health advice)?",
+      "question": "Which limitation of the Web is characterized by typographical/grammatical errors, poor layout, and the risk that data integrity has been compromised (altered intentionally or during storage/transmission), leading unwary users to rely on false data (such as unqualified health advice)?",
       "options": {
         "A": "Few Quality Control",
         "B": "Limited Free Information",
@@ -531,161 +531,161 @@ window.IML302_CHAPTER = {
         "D": "Simultaneous Access"
       },
       "answer": "A",
-      "explanation": "Few Quality Control warns that unvetted web pages often suffer from errors, poor editing, and compromised data integrity—making medical or technical misinformation risky.",
+      "explanation": "Few Quality Control warns that unvetted web pages lack formal curation and may suffer from typos, poor layout, and altered or compromised data integrity—posing risks such as unqualified medical advice.",
       "wrongExplanations": {
         "B": "Limited Free Information concerns commercial paywalls restricting access rather than typographical errors or altered data integrity.",
-        "C": "Speedy Delivery is an advantage of electronic collections describing fast online transmission, not a Web limitation.",
+        "C": "Speedy Delivery is a beneficial feature of electronic collections describing fast online transmission, not a Web limitation.",
         "D": "Simultaneous Access is a beneficial feature enabling concurrent reading rather than a quality-control hazard."
       }
     },
     {
       "number": 30,
       "topic": "The Internet as a Resource: Discovery, Roles & Limitations",
-      "question": "What does **\"link rot\"** under **Unstable Information** refer to?",
+      "question": "How does **\"link rot\"** under **Unstable Information** disrupt library research guides and user access?",
       "options": {
-        "A": "Computer viruses that physically melt hard drives",
-        "B": "Web sites changing locations without a \"forwarding address\" or disappearing altogether, leaving cited URLs and research-guide links broken or outdated",
-        "C": "High-speed fiber optic cables degrading outdoors",
-        "D": "Bibliographic databases converting into print editions"
+        "A": "Computer viruses physically melt library hard drives.",
+        "B": "High-speed fiber optic cables degrade outdoors.",
+        "C": "Bibliographic databases convert into print editions.",
+        "D": "Websites change locations without a \"forwarding address\" or disappear altogether, leaving cited URLs and research-guide links broken or outdated and requiring extra staff work."
       },
-      "answer": "B",
-      "explanation": "Web sites changing location with no \"forwarding address\" or disappearing, breaking links",
+      "answer": "D",
+      "explanation": "Section 2.3 and Slide 10 define link rot as transient websites moving without a 'forwarding address' or disappearing altogether, leaving research-guide links broken and creating extra staff update work.",
       "wrongExplanations": {
-        "A": "Link rot refers to broken or moved URLs on the web, not physical malware damaging computer hard drives.",
-        "C": "Link rot is a digital addressing problem with vanished webpages rather than physical degradation of fiber optic cables.",
-        "D": "Bibliographic databases moving online does not cause link rot; vanished or relocated webpages without redirects do."
+        "A": "Link rot refers to moved or vanished webpages leaving broken URLs, not computer viruses physically damaging hard drives.",
+        "B": "Link rot is a digital addressing problem caused by transient webpages changing location or disappearing, not cable degradation.",
+        "C": "Bibliographic databases converting to print does not describe link rot, which occurs when web pages move without redirection or disappear."
       }
     },
     {
       "number": 31,
       "topic": "The Internet as a Resource: Discovery, Roles & Limitations",
-      "question": "Which tools should a reference librarian use to counter **Information Instability (\"link rot\")** and **Paywall Barriers**, respectively?",
+      "question": "According to Section 2.3 of the Chapter 2 Module, what essential response do the Web's quality, instability, and verification challenges demand from libraries and librarians?",
       "options": {
-        "A": "Social media polls and anonymous blogs",
-        "B": "Persistent identifiers (DOIs, handles, permalinks) / Wayback Machine for link rot; library proxy authentication (EZproxy) / DOAJ for paywalls",
-        "C": "Deleting all online research guides and returning to card catalogs",
-        "D": "Ignoring broken citations and disabling OPAC access"
+        "A": "Removing all Internet access terminals and reverting strictly to print-only collections",
+        "B": "Emphasizing information literacy skills and guiding users with tools and education to identify, evaluate, and use information effectively",
+        "C": "Allowing users to cite anonymous blogs without evaluating credibility or authorship",
+        "D": "Prohibiting patrons from accessing online databases such as JSTOR or PubMed"
       },
       "answer": "B",
-      "explanation": "DOIs/handles/permalinks & Wayback Machine for link rot; EZproxy & DOAJ for paywalls",
+      "explanation": "Section 2.3 concludes that Web limitations underscore the importance of information literacy skills and librarians' critical role in providing tools and education to evaluate information effectively.",
       "wrongExplanations": {
-        "A": "Social media polls and anonymous blogs worsen verification and instability problems instead of resolving link rot or paywalls.",
-        "C": "Abandoning online research guides for card catalogs removes digital access rather than fixing broken links or paywalls.",
-        "D": "Ignoring broken citations and disabling OPACs degrades reference service instead of mitigating instability and access barriers."
+        "A": "Removing Internet terminals and reverting to print-only collections undermines modern remote access instead of building user literacy.",
+        "C": "Allowing patrons to cite unverified blogs ignores the critical need to evaluate authorship, credentials, and accuracy.",
+        "D": "Prohibiting access to scholarly databases like JSTOR or PubMed would block credible peer-reviewed resources that counter web junk."
       }
     },
     {
       "number": 32,
       "topic": "The Internet as a Resource: Discovery, Roles & Limitations",
-      "question": "Under **Verification of Information**, why may a valuable website still be disregarded or hard to evaluate by researchers?",
+      "question": "Under **Verification of Information**, why may a website still be disregarded or difficult for researchers to evaluate?",
       "options": {
         "A": "Because it is always written by Nobel laureates",
-        "B": "Because it is not \"published\" or authorized by a reputable source, web anonymity obscures authorship/origins, and many similar sites make locating the authentic one difficult",
-        "C": "Because every webpage carries a verified ISBN",
+        "B": "Because every webpage carries a verified ISBN",
+        "C": "Because it is not \"published\" or authorized by a reputable source, web anonymity obscures authorship and origins, and many similar sites make locating the right one difficult",
         "D": "Because search engines prohibit academic queries"
       },
-      "answer": "B",
-      "explanation": "Not \"published\"/authorized by reputable source, anonymity hides origins, hard to locate among similar sites",
+      "answer": "C",
+      "explanation": "Slide 11 and Section 2.3 explain that verification is difficult because unvetted sites are not formally published by reputable bodies, web anonymity obscures authorship/origins, and many similar sites complicate discovery.",
       "wrongExplanations": {
-        "A": "Valuable websites are created by diverse authors and are difficult to verify precisely because credentials are often unclear, not guaranteed Nobel-level.",
-        "C": "Webpages generally lack ISBNs and formal publishing metadata, making authoritative verification difficult.",
-        "D": "Search engines readily index academic queries; the obstacle is obscured authorship and indistinguishable look-alike sites."
+        "A": "Verification challenges exist precisely because web authors are often anonymous or unverified, not because all sites are written by Nobel laureates.",
+        "B": "Webpages generally lack formal publishing authorization or verified identifiers, making it difficult to trace their origins.",
+        "D": "Search engines readily process academic queries; the difficulty stems from lack of formal publication authority, anonymity, and look-alike sites."
       }
     },
     {
       "number": 33,
       "topic": "The Internet as a Resource: Discovery, Roles & Limitations",
-      "question": "Which additional Web limitations appear specifically on the Chapter 2 Mind Map alongside two core evaluation questions?",
+      "question": "According to Slide 10, besides websites vanishing without a \"forwarding address,\" what academic and practical risks arise from **Unstable Information** on the Internet?",
       "options": {
-        "A": "Microfilm scratches and shelf collapse",
-        "B": "Fake news, outdated information, information overload, ads and clickbait, and security/privacy risks (\"Is this website trustworthy?\" & \"Who created this information?\")",
-        "C": "Excessive peer review and overly strict editorial boards",
-        "D": "Lack of HTML hyperlinks and slow postal transit"
+        "A": "Mandatory peer review and excessive editorial delays",
+        "B": "Permanent URL stability and guaranteed factual verification",
+        "C": "Automatic copyright clearance for every public webpage",
+        "D": "Uncertain source reliability, unstable timeliness, negligent use resulting in plagiarism, and incorrect interpretation or inappropriate use of information"
       },
-      "answer": "B",
-      "explanation": "Fake news, outdated info, info overload, ads/clickbait, security/privacy risks + two trustworthiness/creator questions",
+      "answer": "D",
+      "explanation": "Slide 10 highlights that Unstable Information brings uncertain reliability, unstable timeliness, negligent Internet use resulting in plagiarism, and incorrect interpretation or inappropriate use of data.",
       "wrongExplanations": {
-        "A": "Microfilm scratches and shelf collapse are physical storage hazards rather than Web limitations on the Chapter 2 Mind Map.",
-        "C": "The open web suffers from a lack of peer review and editorial oversight, not excessive editorial strictness.",
-        "D": "HTML hyperlinks and instant online transmission are core web capabilities, whereas slow postal transit is an offline constraint."
+        "A": "The open web lacks mandatory peer review and editorial boards, which contributes to uncertain reliability rather than editorial delays.",
+        "B": "Slide 10 explicitly notes that timeliness is unstable and websites frequently disappear or relocate without a forwarding address.",
+        "C": "Public webpages do not carry automatic copyright clearance; moreover, negligent use of Internet sources can result in plagiarism."
       }
     },
     {
       "number": 34,
       "topic": "Nine Evaluation Criteria for Internet Resources",
-      "question": "In the Study Note's structured grouping of the **9 Evaluation Criteria for Internet Resources**, which **FIVE (5)** criteria belong under **\"Check the Information\"** (Information Quality)?",
+      "question": "Which **FOUR (4)** diagnostic questions are listed on Slide 12 under the **Accuracy** criterion for evaluating an Internet resource?",
       "options": {
-        "A": "Design & Layout, Navigability, Style & Functionality, Access/Workability, Cost",
-        "B": "Accuracy, Authority, Objectivity, Currency, Content Relevancy",
-        "C": "Format, Scope, Arrangement, Uniqueness, Needs of Users",
-        "D": "Simultaneous Access, Speedy Delivery, Globalized Reach, Added Value, R&D"
+        "A": "Whether information is accurate, whether content origin is documented, whether it is factual or opinion, and whether political or ideological bias exists",
+        "B": "Ease of use, search ability, connectivity, and cost/charging policy",
+        "C": "Whether the navigation menu is distinct, simple, consistent, and clickable",
+        "D": "Whether the resource is available in print, CD-ROM, audio, or video formats"
       },
-      "answer": "B",
-      "explanation": "The 9 Internet Evaluation Criteria split into 5 'Check the Information' criteria (Accuracy, Authority, Objectivity, Currency, Content Relevancy) and 4 'Check the User Experience' criteria.",
+      "answer": "A",
+      "explanation": "Slide 12 lists four diagnostic questions under Accuracy: whether information is accurate, whether content origin is documented, whether it is factual or opinion, and whether political or ideological bias exists.",
       "wrongExplanations": {
-        "A": "Design & Layout, Navigability, Style & Functionality, and Access/Workability are the four 'Check the User Experience' criteria, not Information Quality.",
-        "C": "Format, Scope, Arrangement, Uniqueness, and Needs of Users are library database selection criteria rather than the 9 Internet evaluation criteria.",
-        "D": "Simultaneous Access, Speedy Delivery, Globalized Reach, Added Value, and R&D are features of electronic collections, not web evaluation criteria."
+        "B": "Ease of use, search ability, connectivity, and cost/charging policy are the four sub-factors listed under Access / Workability on Slide 14.",
+        "C": "Distinct, simple, consistent, and clickable are descriptors of an ideal menu under Navigability on Slide 14 rather than Accuracy.",
+        "D": "Availability in print, CD-ROM, or other formats falls under Content / Relevancy on Slide 14 rather than Accuracy."
       }
     },
     {
       "number": 35,
       "topic": "Nine Evaluation Criteria for Internet Resources",
-      "question": "What does the Chapter 2 Study Note's Memory Anchor *\"Design quality is not evidence quality\"* warn users against?",
+      "question": "Under the **Design and Layout** criterion in Section 2.4, why does a clean layout with clear headings matter when evaluating an Internet resource?",
       "options": {
-        "A": "Assuming that an aesthetically polished, visually attractive website automatically presents truthful, unbiased, or verified evidence",
-        "B": "Using clean headings and legible typography in academic websites",
-        "C": "Checking whether hyperlinks on a webpage actually work",
-        "D": "Preferring peer-reviewed journals over personal blogs"
+        "A": "It automatically proves the author holds medical or academic qualifications.",
+        "B": "It directly affects readability and the user's ability to understand content and quickly locate needed information.",
+        "C": "It guarantees that the resource is updated daily and free of commercial bias.",
+        "D": "It converts an unverified personal blog into a peer-reviewed journal database."
       },
-      "answer": "A",
-      "explanation": "Polished visual design does not guarantee truthful, unbiased, or verified evidence",
+      "answer": "B",
+      "explanation": "Section 2.4 states that Design and Layout directly affects readability and comprehension, with clean layouts and clear headings helping users locate information quickly.",
       "wrongExplanations": {
-        "B": "Clean headings and legible typography are positive Design & Layout qualities that the Study Note supports rather than warns against.",
-        "C": "Checking whether hyperlinks work is a recommended Navigability and Functionality check, not a trap warned against by the anchor.",
-        "D": "Preferring peer-reviewed journals over personal blogs reflects sound Authority evaluation rather than being misled by visual polish."
+        "A": "Author qualifications and institutional credibility are evaluated under Authority rather than Design and Layout.",
+        "C": "Update frequency and bias detection fall under Currency and Objectivity rather than clean visual layout and headings.",
+        "D": "Visual polish cannot transform an unverified personal blog into a peer-reviewed journal database; Authority must still be checked."
       }
     },
     {
       "number": 36,
       "topic": "Nine Evaluation Criteria for Internet Resources",
-      "question": "When evaluating an online historical article by cross-referencing its dates and statistics against established official reports and reference books, which criterion are you applying?",
+      "question": "When evaluating an online historical article by cross-referencing its dates and events against established historical databases or books, which criterion are you applying?",
       "options": {
         "A": "Navigability",
-        "B": "Accuracy",
-        "C": "Design and Layout",
+        "B": "Design and Layout",
+        "C": "Accuracy",
         "D": "Access / Workability"
       },
-      "answer": "B",
-      "explanation": "Accuracy verifies whether facts, dates, and statistics are error-free and cross-checkable against authoritative official reports and reference sources.",
+      "answer": "C",
+      "explanation": "Cross-referencing historical dates and events against established historical databases or books applies Accuracy, which verifies factual correctness against trusted sources.",
       "wrongExplanations": {
-        "A": "Navigability assesses menus, search boxes, and ease of moving across pages rather than verifying historical dates and statistics.",
-        "C": "Design and Layout examines typography, visual hierarchy, and layout rather than factual cross-referencing against official reports.",
-        "D": "Access / Workability evaluates connectivity, searchability, and cost/login barriers rather than factual accuracy."
+        "A": "Navigability assesses menus and ease of moving through a website rather than verifying historical dates and events against trusted books.",
+        "B": "Design and Layout examines visual readability and clear headings rather than factual cross-referencing against historical databases.",
+        "D": "Access / Workability evaluates connectivity, searchability, and charging policy rather than factual correctness."
       }
     },
     {
       "number": 37,
       "topic": "Nine Evaluation Criteria for Internet Resources",
-      "question": "Checking whether a webpage is the official site of a recognized organization, identifying the author's qualifications and professional affiliations (e.g., a medical doctor versus an anonymous blogger), and inspecting the domain evaluates which criterion?",
+      "question": "Checking whether a webpage is the official site of a recognized organization, identifying the author's qualifications and professional affiliations, and assessing the publisher's reputation and domain evaluates which criterion?",
       "options": {
         "A": "Currency",
-        "B": "Authority",
-        "C": "Navigability",
-        "D": "Style and Functionality"
+        "B": "Navigability",
+        "C": "Style and Functionality",
+        "D": "Authority"
       },
-      "answer": "B",
-      "explanation": "Authority inspects who authored or sponsors the page, their qualifications/credentials, and whether it comes from a credible institutional domain.",
+      "answer": "D",
+      "explanation": "Checking official organizational status, author qualifications/affiliations, publisher reputation, and domain evaluates Authority (Slide 12 and Section 2.4).",
       "wrongExplanations": {
-        "A": "Currency checks publication dates, updating frequency, and active links rather than author credentials or institutional domains.",
-        "C": "Navigability examines site menus and link structure rather than who wrote or sponsors the webpage.",
-        "D": "Style and Functionality assesses writing tone, multimedia performance, and mobile compatibility rather than author qualifications."
+        "A": "Currency checks regular updating and maintenance commitment rather than author qualifications, institutional affiliation, or publisher reputation.",
+        "B": "Navigability examines site menus and ease of movement rather than who produced or sponsors the website.",
+        "C": "Style and Functionality assesses writing tone and whether technical tools enhance use without distraction rather than author credentials."
       }
     },
     {
       "number": 38,
       "topic": "Nine Evaluation Criteria for Internet Resources",
-      "question": "Assessing whether an online climate-change article separates fact from opinion/propaganda, avoids emotion-rousing words, discloses funding sources, or is trying to sell a product tests which criterion?",
+      "question": "Assessing whether an online climate-change site separates fact from opinion or propaganda, uses language free of emotion-rousing words, and discloses funding sources or political/commercial agendas tests which criterion?",
       "options": {
         "A": "Objectivity",
         "B": "Currency",
@@ -693,11 +693,11 @@ window.IML302_CHAPTER = {
         "D": "Access / Workability"
       },
       "answer": "A",
-      "explanation": "Objectivity checks for balance, fairness, undisclosed sponsorship, commercial sales bias, or emotional/propagandistic language.",
+      "explanation": "Testing whether a site separates fact from opinion/propaganda, avoids emotion-rousing words, and discloses funding or political/commercial agendas evaluates Objectivity.",
       "wrongExplanations": {
-        "B": "Currency measures how recently a page was published or updated rather than detecting commercial bias or propaganda.",
-        "C": "Design and Layout evaluates visual readability and ad clutter rather than separating factual evidence from emotional opinion.",
-        "D": "Access / Workability evaluates ease of use, connectivity, and fee requirements rather than funding disclosures or bias."
+        "B": "Currency measures timeliness and up-to-dateness rather than detecting funding sources, emotion-rousing words, or political bias.",
+        "C": "Design and Layout evaluates visual readability and headings rather than distinguishing fact from opinion or propaganda.",
+        "D": "Access / Workability evaluates ease of use, connectivity, and charging policies rather than impartiality or hidden agendas."
       }
     },
     {
@@ -706,16 +706,16 @@ window.IML302_CHAPTER = {
       "question": "Which **THREE (3)** diagnostic questions from Slide 13 specifically measure **Currency**?",
       "options": {
         "A": "Are facts documented; is it opinion; is there political bias?",
-        "B": "How reliable is regular updating; does the host show commitment to maintain and stabilize the resource; does the site evolve over time or is one visit sufficient?",
+        "B": "How reliable is regular updating; does the host show commitment to maintain and stabilize the resource; does the site evolve over time or would one visit be sufficient?",
         "C": "Is the menu clickable; is the layout clean; does it require a login?",
         "D": "Is the publisher recognized; what are the author's credentials; is it unique?"
       },
       "answer": "B",
-      "explanation": "Reliable updating; host commitment to maintain/stabilize; site evolution vs. one visit sufficient",
+      "explanation": "Slide 13 measures Currency through three questions: reliability of regular updating, host commitment to maintain and stabilize the resource, and whether the site evolves over time or one visit suffices.",
       "wrongExplanations": {
-        "A": "Fact documentation, opinion versus fact, and political bias are diagnostic questions for Accuracy and Objectivity rather than Currency.",
-        "C": "Clickable menus, clean layouts, and login requirements measure Navigability, Design, and Access rather than Currency.",
-        "D": "Publisher recognition, author credentials, and uniqueness assess Authority and Content Relevancy rather than Currency."
+        "A": "Fact documentation, opinion versus fact, and political bias are diagnostic questions from Slide 12 under Accuracy rather than Currency.",
+        "C": "Clickable menus, clean layouts, and login requirements relate to Navigability, Design, and Access rather than Currency.",
+        "D": "Publisher recognition, author credentials, and uniqueness assess Authority and Content / Relevancy rather than Currency."
       }
     },
     {
@@ -724,16 +724,16 @@ window.IML302_CHAPTER = {
       "question": "Under **Content / Relevancy**, what does **\"Uniqueness\"** examine according to Slide 14?",
       "options": {
         "A": "Whether the site uses bright neon colors",
-        "B": "Whether the content is original or derived from other sources (and whether it is available in other forms such as print or CD-ROM)",
-        "C": "Whether the website requires a paid subscription",
+        "B": "Whether the website requires a paid subscription",
+        "C": "Whether the content is original or derived from other sources (and whether it is available in other forms such as print or CD-ROM)",
         "D": "Whether the font size exceeds 16 points"
       },
-      "answer": "B",
-      "explanation": "Original vs. derived from other sources; availability in print/CD-ROM",
+      "answer": "C",
+      "explanation": "Slide 14 explains that Uniqueness under Content / Relevancy checks whether content is original or derived from other sources, as well as whether it is available in print or CD-ROM formats.",
       "wrongExplanations": {
-        "A": "Color choices fall under Design and Layout rather than Content / Relevancy's Uniqueness check.",
-        "C": "Paid subscription requirements are evaluated under Access / Workability (cost/charging policy) rather than Content Uniqueness.",
-        "D": "Font size pertains to typography and legibility under Design and Layout rather than whether content is original or available elsewhere."
+        "A": "Color schemes fall under Design and Layout rather than Content / Relevancy's Uniqueness check.",
+        "B": "Paid subscription policies are evaluated under Access / Workability (cost/charging policy) rather than Content Uniqueness.",
+        "D": "Font size pertains to readability under Design and Layout rather than whether content is original or derived from other sources."
       }
     },
     {
@@ -742,40 +742,40 @@ window.IML302_CHAPTER = {
       "question": "Slide 14 lists specific descriptors for an ideal **Navigability** menu. Which list matches Slide 14?",
       "options": {
         "A": "Hidden, complex, inconsistent, static, and broken",
-        "B": "Distinct, simple, consistent, familiar, interactive, ordered, accessible, clickable, and easy to interpret visual",
-        "C": "Paid, encrypted, offline, and unindexed",
-        "D": "Emotion-rousing, commercial, and pop-up driven"
+        "B": "Paid, encrypted, offline, and unindexed",
+        "C": "Emotion-rousing, commercial, and pop-up driven",
+        "D": "Distinct, simple, consistent, familiar, interactive, ordered, accessible, clickable, and easy to interpret visual"
       },
-      "answer": "B",
-      "explanation": "Distinct, simple, consistent, familiar, interactive, ordered, accessible, clickable, easy to interpret visual",
+      "answer": "D",
+      "explanation": "Slide 14 characterizes an ideal Navigability menu as distinct, simple, consistent, familiar, interactive, ordered, accessible, clickable, and visually easy to interpret.",
       "wrongExplanations": {
         "A": "Hidden, complex, inconsistent, static, and broken describe poor navigation traits that fail Slide 14's Navigability standards.",
-        "C": "Paid, encrypted, offline, and unindexed relate to Access / Workability barriers rather than ideal menu navigability.",
-        "D": "Emotion-rousing, commercial, and pop-up driven reflect Objectivity bias and intrusive Design flaws rather than Navigability."
+        "B": "Paid, encrypted, offline, and unindexed relate to Access / Workability barriers rather than ideal menu navigability.",
+        "C": "Emotion-rousing, commercial, and pop-up driven reflect Objectivity bias and distracting design rather than Slide 14's menu descriptors."
       }
     },
     {
       "number": 42,
       "topic": "Nine Evaluation Criteria for Internet Resources",
-      "question": "Evaluating whether an online encyclopedia uses a straightforward academic tone, has working embedded videos/images/hyperlinks, and is mobile-friendly relates to which criterion?",
+      "question": "Evaluating whether an online encyclopedia maintains a straightforward, academic style and provides functional hyperlinks to related topics without distracting from the content relates to which criterion?",
       "options": {
-        "A": "Authority",
-        "B": "Style and Functionality",
+        "A": "Style and Functionality",
+        "B": "Authority",
         "C": "Currency",
         "D": "Objectivity"
       },
-      "answer": "B",
-      "explanation": "Style and Functionality covers tone/readability alongside technical working elements such as embedded multimedia, active hyperlinks, and mobile compatibility.",
+      "answer": "A",
+      "explanation": "Section 2.4 illustrates Style and Functionality with an online encyclopedia maintaining a straightforward, academic style and functional hyperlinks that enhance use without distracting from content.",
       "wrongExplanations": {
-        "A": "Authority evaluates author credentials and publisher reputation rather than academic tone, multimedia playback, or mobile responsiveness.",
-        "C": "Currency checks update frequency and site maintenance rather than language style or working embedded videos.",
-        "D": "Objectivity examines balance and hidden bias rather than technical media functionality and tone."
+        "B": "Authority evaluates author credentials and publisher reputation rather than academic writing style and functional hyperlinks.",
+        "C": "Currency checks update reliability and maintenance commitment rather than appropriateness of style and non-distracting functionality.",
+        "D": "Objectivity examines impartiality and hidden agendas rather than style appropriateness and working hyperlinks."
       }
     },
     {
       "number": 43,
       "topic": "Nine Evaluation Criteria for Internet Resources",
-      "question": "Which **FOUR (4)** sub-factors define **Access / Workability** on Slide 14?",
+      "question": "Which **FOUR (4)** sub-factors are examined under **Access / Workability** on Slide 14?",
       "options": {
         "A": "Accuracy, Authority, Objectivity, and Currency",
         "B": "Ease of use, Search ability, Connectivity, and Cost/charging policy",
@@ -783,70 +783,70 @@ window.IML302_CHAPTER = {
         "D": "Uniqueness, Format, Scope, and Arrangement"
       },
       "answer": "B",
-      "explanation": "Slide 14 breaks Access / Workability down into four sub-factors: Ease of use, Search ability, Connectivity, and Cost/charging policy.",
+      "explanation": "Slide 14 evaluates Access / Workability across four sub-factors: Ease of use, Search ability, Connectivity, and Cost/charging policy.",
       "wrongExplanations": {
-        "A": "Accuracy, Authority, Objectivity, and Currency are four Information Quality criteria, not sub-factors of Access / Workability.",
+        "A": "Accuracy, Authority, Objectivity, and Currency are content-evaluation criteria on Slides 12–13, not sub-factors of Access / Workability.",
         "C": "Globalized reach, Simultaneous access, Speedy delivery, and R&D are features of electronic collections rather than Access sub-factors.",
-        "D": "Uniqueness, Format, Scope, and Arrangement are database selection criteria rather than Slide 14's Access / Workability sub-factors."
+        "D": "Uniqueness belongs to Content / Relevancy, while Format, Scope, and Arrangement are online database evaluation criteria on Slide 25."
       }
     },
     {
       "number": 44,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
-      "question": "What is the foundational definition of a **database** in Section 2.5.1?",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
+      "question": "How do library **databases** function to support academic research according to Section 2.5.1?",
       "options": {
-        "A": "An unorganized folder of random webpage screenshots",
-        "B": "An electronic filing system—an organized collection of structured information or data stored electronically in a computer system for rapid access, search, and retrieval",
-        "C": "A physical shelf of uncataloged newspapers",
-        "D": "A social media chat thread without search filters"
+        "A": "By storing unorganized webpage screenshots without search fields",
+        "B": "By locking physical newspapers in uncataloged basement shelves",
+        "C": "By organizing structured information electronically for rapid access, search, and retrieval using parameters such as keyword, subject, author, or title",
+        "D": "By restricting queries exclusively to face-to-face librarian interviews"
       },
-      "answer": "B",
-      "explanation": "Electronic filing system / organized collection of structured info stored electronically for quick search & retrieval",
+      "answer": "C",
+      "explanation": "Section 2.5.1 explains that databases organize structured information electronically for rapid, precise access, search, and retrieval using parameters like keyword, subject, author, or title.",
       "wrongExplanations": {
-        "A": "Random webpage screenshots lack the structured organization and searchable indexing that define a database.",
-        "C": "A physical shelf of uncataloged newspapers is an analog, unindexed collection rather than an electronic filing system.",
-        "D": "A social media chat thread without filters is unstructured messaging rather than an organized, searchable database."
+        "A": "Unorganized webpage screenshots lack the structured organization and searchable indexing that characterize a database.",
+        "B": "Uncataloged physical newspapers in a basement are an unindexed analog collection rather than an electronic filing system.",
+        "D": "A database supports targeted queries by keyword, subject, author, or title rather than restricting inquiries to face-to-face interviews."
       }
     },
     {
       "number": 45,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
       "question": "What is the fundamental distinction between a **Reference Database** and a **Source Database**?",
       "options": {
         "A": "Reference databases contain complete full-text articles; Source databases contain only citations.",
-        "B": "Reference databases act as pointers/navigators (citations, abstracts, catalog holdings, directory contacts) directing users to external materials, whereas Source databases contain the complete original documents or primary data directly.",
-        "C": "Reference databases are always free; Source databases are always print-only.",
-        "D": "Reference databases store only TIFF images; Source databases store only email newsletters."
+        "B": "Reference databases are always free; Source databases are always print-only.",
+        "C": "Reference databases store only TIFF images; Source databases store only email newsletters.",
+        "D": "Reference databases act as navigational aids (citations, abstracts, catalog holdings, directory contacts) directing users to external sources, whereas Source databases house original documents or primary data directly."
       },
-      "answer": "B",
-      "explanation": "Reference = pointers/citations/catalogs/contacts; Source = complete original documents or primary data",
+      "answer": "D",
+      "explanation": "Section 2.5.2 distinguishes Reference Databases (navigational aids offering citations, abstracts, holdings, or contacts) from Source Databases (primary repositories housing original documents or data directly).",
       "wrongExplanations": {
-        "A": "This reverses the definitions: Source databases supply full-text or primary data directly, whereas Reference databases contain pointers and citations.",
-        "C": "Both Reference and Source databases can be either subscription-based or open access, and both exist electronically.",
-        "D": "Reference databases index citations, holdings, and directories rather than TIFF images, while Source databases hold full-text, numeric, and multimedia data."
+        "A": "This reverses the two categories: Source databases house original documents or primary data directly, whereas Reference databases point to external sources.",
+        "B": "Both Reference and Source databases exist electronically and may be either free or subscription-based.",
+        "C": "Reference databases hold citations, abstracts, holdings, and directory contacts rather than TIFF images, while Source databases hold full-text, numeric, and multimedia content."
       }
     },
     {
       "number": 46,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
-      "question": "In contrast to traditional library catalogue entries, what do a large proportion of records in **Bibliographic Databases** describe?",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
+      "question": "In contrast to library catalogue entries, what do a large proportion of records in **Bibliographic Databases** describe?",
       "options": {
-        "A": "Physical building floor plans",
-        "B": "Analytics (such as individual journal articles and conference papers) rather than complete monographs, enriched with keywords, subject classification terms, or abstracts",
+        "A": "Analytics (such as individual articles and conference papers) rather than complete monographs, enriched with keywords, subject classification terms, or abstracts",
+        "B": "Physical building floor plans",
         "C": "Only librarian office phone numbers",
         "D": "Only raw TIFF photographs without metadata"
       },
-      "answer": "B",
-      "explanation": "Analytics like articles/conference papers rather than complete monographs, with keywords/subject terms/abstracts",
+      "answer": "A",
+      "explanation": "Slide 16 explains that unlike library catalogues, bibliographic databases largely describe analytics (articles, conference papers) rather than complete monographs, enriched with keywords, classification terms, or abstracts.",
       "wrongExplanations": {
-        "A": "Bibliographic databases index scholarly publications rather than architectural floor plans of library buildings.",
-        "C": "Office phone numbers belong in directory or referral databases rather than bibliographic article-indexing databases.",
-        "D": "Raw TIFF photographs without metadata belong to image databases rather than keyword- and abstract-enriched bibliographic records."
+        "B": "Bibliographic databases index published literature such as journal articles and conference papers rather than building floor plans.",
+        "C": "Office phone numbers belong in referral or directory databases rather than keyword- and abstract-rich bibliographic databases.",
+        "D": "Raw TIFF photographs without metadata belong to image databases rather than bibliographic databases describing analytics."
       }
     },
     {
       "number": 47,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
       "question": "According to Slide 17, how have bibliographic databases evolved in two major directions?",
       "options": {
         "A": "Into print card drawers and fax machines",
@@ -855,71 +855,71 @@ window.IML302_CHAPTER = {
         "D": "Into physical interlibrary shipping warehouses"
       },
       "answer": "B",
-      "explanation": "Evolved into full-text digital libraries or converged into disciplinary search engine systems like Chemical Abstracts / Entrez at NCBI",
+      "explanation": "Slide 17 shows bibliographic databases evolving along two paths: into full-text digital libraries, or converging with non-bibliographic databases into disciplinary search systems like Chemical Abstracts or Entrez at NCBI.",
       "wrongExplanations": {
         "A": "Bibliographic databases advanced digitally into full-text libraries and disciplinary search systems rather than reverting to card drawers or fax machines.",
-        "C": "Academic bibliographic databases evolved into scholarly full-text platforms and cross-database engines, not pop-up ad networks.",
-        "D": "Bibliographic evolution moved toward integrated online discovery rather than physical shipping warehouses."
+        "C": "Scholarly bibliographic databases evolved into full-text platforms and converged disciplinary systems, not commercial pop-up ad networks.",
+        "D": "Bibliographic evolution moved toward integrated cross-database search systems rather than physical shipping warehouses."
       }
     },
     {
       "number": 48,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
-      "question": "What is **Entrez** (cited on Slide 17)?",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
+      "question": "How does **Entrez** (cited on Slide 17) illustrate the convergence of bibliographic and non-bibliographic scholarly databases?",
       "options": {
-        "A": "A Canadian business phone directory",
-        "B": "The Global Query Cross-Database Search System allowing users to search many discrete health science databases at the NCBI website",
-        "C": "A trademark registration system at the US Patent & Trademark Office",
-        "D": "A United Nations disability statistics portal"
+        "A": "It operates solely as a Canadian business phone directory.",
+        "B": "It registers commercial trademarks at the US Patent & Trademark Office.",
+        "C": "It functions as a Global Query Cross-Database Search System allowing users to search many discrete health science databases at the NCBI website.",
+        "D": "It compiles United Nations disability statistics."
       },
-      "answer": "B",
-      "explanation": "Global Query Cross-Database Search System for discrete health science databases at NCBI",
+      "answer": "C",
+      "explanation": "Slide 17 cites Entrez as a Global Query Cross-Database Search System that exemplifies convergence by letting users search discrete health science databases at the NCBI website.",
       "wrongExplanations": {
-        "A": "The Canada Business Directory List is a referral/directory database, whereas Entrez searches NCBI health science databases.",
-        "C": "USPTO trademarks are covered by TRADEMARKSCAN, not NCBI's Entrez health-science cross-database search system.",
-        "D": "United Nations disability statistics are housed in DISTAT rather than Entrez."
+        "A": "The Canada Business Directory List is a directory/address database, whereas Entrez searches discrete health science databases at NCBI.",
+        "B": "US trademarks are covered by TRADEMARKSCAN rather than NCBI's Entrez cross-database health science system.",
+        "D": "United Nations disability statistics are compiled in DISTAT rather than Entrez."
       }
     },
     {
       "number": 49,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
       "question": "Which bibliographic database listed on Slide 18 specifically provides access to research-related information on **human impacts to the environment**?",
       "options": {
         "A": "AMED",
         "B": "LISTA",
-        "C": "GreenFILE",
-        "D": "BIOSIS Previews"
+        "C": "BIOSIS Previews",
+        "D": "GreenFILE"
       },
-      "answer": "C",
-      "explanation": "GreenFILE (Slide 18) is a specialized bibliographic database covering research on human impacts to the environment (whereas LISTA covers library science and AMED covers allied medicine).",
+      "answer": "D",
+      "explanation": "Slide 18 describes GreenFILE as a bibliographic database providing access to research-related information on human impacts to the environment.",
       "wrongExplanations": {
-        "A": "AMED (Allied & Alternative Medicine Database) covers complementary and allied health literature rather than human environmental impacts.",
-        "B": "LISTA (Library, Information Science & Technology Abstracts) covers librarianship and information science rather than environmental research.",
-        "D": "BIOSIS Previews covers broad life sciences and biomedical research rather than specifically focusing on human impacts to the environment."
+        "A": "AMED (Allied & Alternative Medicine Database) covers complementary and allied medicine rather than human impacts to the environment.",
+        "B": "LISTA (Library Science & Technology Abstract) covers library and information science rather than environmental research.",
+        "C": "BIOSIS Previews contains journal citations from Biological Abstracts rather than specifically focusing on human impacts to the environment."
       }
     },
     {
       "number": 50,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
-      "question": "Match the bibliographic database on Slide 18 to its correct scope: **AMED** and **LISTA** cover, respectively:",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
+      "question": "Match each bibliographic database on Slide 18 to its correct scope: **AMED** and **LISTA** cover, respectively:",
       "options": {
-        "A": "Astronomy & Mathematics; Law & Economics",
-        "B": "Allied & Alternative Medicine Database; Library (Information) Science & Technology Abstracts",
+        "A": "Allied & Alternative Medicine Database; Library Science & Technology Abstract",
+        "B": "Astronomy & Mathematics; Law & Economics",
         "C": "Agricultural Machinery; Linguistic Studies",
         "D": "Art History; Logistics & Trade"
       },
-      "answer": "B",
-      "explanation": "AMED = Allied & Alternative Medicine Database; LISTA = Library [Information] Science & Technology Abstracts",
+      "answer": "A",
+      "explanation": "Slide 18 lists AMED as the Allied & Alternative Medicine Database and LISTA as Library Science & Technology Abstract.",
       "wrongExplanations": {
-        "A": "AMED covers allied and alternative medicine rather than astronomy, and LISTA covers library and information science rather than law.",
-        "C": "Neither AMED nor LISTA focuses on agricultural machinery or linguistic studies; they cover allied medicine and library/information science.",
-        "D": "AMED and LISTA index allied healthcare and library science literature, not art history or logistics."
+        "B": "AMED covers allied and alternative medicine rather than astronomy, and LISTA covers library science and technology rather than law.",
+        "C": "Neither AMED nor LISTA focuses on agricultural machinery or linguistic studies; they cover allied medicine and library science.",
+        "D": "AMED and LISTA index allied medicine and library science literature rather than art history or logistics."
       }
     },
     {
       "number": 51,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
-      "question": "Which database is described in the Module as a **Catalogue Database** that serves as an inventory of library holdings worldwide (books, music, videos, articles) without providing detailed content beyond standard bibliographic information?",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
+      "question": "Which database is described in Section 2.5.2 as a **Catalogue Database** that enables users to search for books, music, videos, and articles in libraries worldwide without providing detailed content beyond standard bibliographic information?",
       "options": {
         "A": "ScienceDirect",
         "B": "WorldCat",
@@ -927,17 +927,17 @@ window.IML302_CHAPTER = {
         "D": "FAOSTAT"
       },
       "answer": "B",
-      "explanation": "WorldCat is a Catalogue Database acting as a global inventory of library holdings rather than a full-text article repository.",
+      "explanation": "Section 2.5.2 cites WorldCat as a Catalogue Database functioning as an inventory of library holdings worldwide without detailed content summaries beyond standard bibliographic data.",
       "wrongExplanations": {
-        "A": "ScienceDirect is a full-text source database providing complete journal articles and e-books rather than a global holdings catalogue.",
+        "A": "ScienceDirect is a full-text source database providing complete journal articles and book chapters rather than a global holdings catalogue.",
         "C": "ChemSpider is a chemical structure/image database rather than a library catalogue of books, music, and videos.",
         "D": "FAOSTAT is a numeric agricultural statistics database rather than an inventory of worldwide library holdings."
       }
     },
     {
       "number": 52,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
-      "question": "Which **Referral / Directory Database** listed on Slide 24 provides biographical profiles of **120,000 medical practitioners** in the UK health sector?",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
+      "question": "Which **Directory / Address Database** listed on Slide 24 provides biographical profiles of **120,000 medical practitioners** in the UK health sector?",
       "options": {
         "A": "Gale Directory Library",
         "B": "Canada Business Directory List",
@@ -945,70 +945,70 @@ window.IML302_CHAPTER = {
         "D": "Singapore Business Database"
       },
       "answer": "C",
-      "explanation": "The Medical Directory (Slide 24) is a Referral/Directory database profiling 120,000 medical practitioners in the UK health sector.",
+      "explanation": "Slide 24 identifies Medical Directory as a directory/address database for the UK health sector containing biographical profiles of 120,000 medical practitioners.",
       "wrongExplanations": {
-        "A": "Gale Directory Library provides broad reference directories of organizations and publishers rather than profiling 120,000 UK medical practitioners.",
-        "B": "Canada Business Directory List compiles Canadian business listings rather than UK health-sector physicians.",
-        "D": "Singapore Business Database lists commercial enterprises in Singapore rather than medical practitioners in the United Kingdom."
+        "A": "Gale Directory Library provides broad references to companies, publishers, and associations rather than profiling 120,000 UK medical practitioners.",
+        "B": "Canada Business Directory List compiles Canadian business listings rather than UK health-sector medical practitioners.",
+        "D": "Singapore Business Database lists business enterprises in Singapore rather than medical practitioners in the UK health sector."
       }
     },
     {
       "number": 53,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
-      "question": "Which of the following correctly classifies **Gale Directory Library**, **Yellow Pages**, and **LinkedIn directories**?",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
+      "question": "Which category of databases includes **Gale Directory Library**, **Canada Business Directory List**, and **Singapore Business Database**?",
       "options": {
         "A": "Numeric Databases",
-        "B": "Referral / Directory / Address Databases",
-        "C": "Multimedia / Image Databases",
-        "D": "Full-Text Journal Databases"
+        "B": "Multimedia / Image Databases",
+        "C": "Full-Text Journal Databases",
+        "D": "Referral / Directory / Address Databases"
       },
-      "answer": "B",
-      "explanation": "Gale Directory Library, Yellow Pages, and LinkedIn directories all point users to contact details and profiles of people or organizations, classifying them as Referral / Directory / Address Databases.",
+      "answer": "D",
+      "explanation": "Gale Directory Library (Section 2.5.2), Canada Business Directory List, and Singapore Business Database (Slide 24) are Referral / Directory / Address Databases connecting users with organizations and businesses.",
       "wrongExplanations": {
-        "A": "Numeric Databases store quantitative statistical or scientific datasets rather than contact profiles and organizational directories.",
-        "C": "Multimedia / Image Databases host photographs, audio, and video assets rather than business or professional address listings.",
-        "D": "Full-Text Journal Databases provide complete scholarly articles rather than directory pointers to people and companies."
+        "A": "Numeric Databases store quantitative statistical or scientific datasets rather than organizational and business contact listings.",
+        "B": "Multimedia / Image Databases host chemical structures, trademarks, TIFF images, audio, and video rather than directory listings.",
+        "C": "Full-Text Journal Databases provide complete scholarly articles rather than directory references to companies and specialists."
       }
     },
     {
       "number": 54,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
       "question": "Which group of **Full-Text Database** examples from Slide 20 represents **E-Book** platforms?",
       "options": {
-        "A": "Harvard Business Review and ProQuest",
-        "B": "NetLibrary, Book24x7, SIAM, SCI-TECHnetBASE, and CAB eBOOK",
+        "A": "NetLibrary, Book24x7, SIAM, SCI-TECHnetBASE, and CAB eBOOK",
+        "B": "Harvard Business Review and ProQuest",
         "C": "Academic American Encyclopaedia and Britannica Online",
         "D": "Stat-USA, UNSD, and COMTRADE"
       },
-      "answer": "B",
-      "explanation": "NetLibrary, Book24x7, SIAM, SCI-TECHnetBASE, and CAB eBOOK are all Full-Text E-Book platforms listed on Slide 20 (whereas ScienceDirect/JSTOR are journal/article full-text databases).",
+      "answer": "A",
+      "explanation": "Slide 20 lists NetLibrary, Book24x7, SIAM, SCI-TECHnetBASE, and CAB eBOOK as Full-Text E-Book database examples.",
       "wrongExplanations": {
-        "A": "Harvard Business Review and ProQuest represent periodical/article full-text sources rather than dedicated e-book platforms.",
-        "C": "Academic American Encyclopaedia and Britannica Online are online reference encyclopedias rather than the e-book platforms listed on Slide 20.",
-        "D": "Stat-USA, UNSD, and COMTRADE are statistical numeric databases rather than full-text e-book collections."
+        "B": "Harvard Business Review and ProQuest are listed on Slide 20 under Journal file examples rather than E-Book platforms.",
+        "C": "Academic American Encyclopaedia and Britannica Online are listed on Slide 20 under General information sources rather than E-Book platforms.",
+        "D": "Stat-USA, UNSD, and COMTRADE are statistical numeric databases on Slide 21 rather than full-text e-book platforms."
       }
     },
     {
       "number": 55,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
       "question": "On Slide 20, **Lexis-Nexis** is categorized as a general full-text information source primarily providing what?",
       "options": {
         "A": "Active US trademark images",
-        "B": "Full-text articles from newspapers, magazines, and other publications (and legal/news content)",
+        "B": "Full-text articles from newspapers, magazines, and other publications",
         "C": "DNA forensic profiles",
         "D": "Over 26 million chemical structures"
       },
       "answer": "B",
-      "explanation": "Full-text articles from newspapers, magazines, and other publications",
+      "explanation": "Slide 20 categorizes Lexis-Nexis under general full-text information sources providing full-text articles from newspapers, magazines, and other publications.",
       "wrongExplanations": {
-        "A": "Active US trademark images are provided by TRADEMARKSCAN rather than Lexis-Nexis.",
+        "A": "Active registered US trademark images are provided by TRADEMARKSCAN rather than Lexis-Nexis.",
         "C": "DNA forensic profiles are stored in CODIS (a scientific numeric database), not Lexis-Nexis.",
-        "D": "Over 26 million chemical structures are hosted in ChemSpider, whereas Lexis-Nexis supplies full-text news, magazine, and legal content."
+        "D": "Over 26 million chemical structures are hosted in ChemSpider, whereas Slide 20 notes Lexis-Nexis provides full-text articles from newspapers, magazines, and other publications."
       }
     },
     {
       "number": 56,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
       "question": "Which statistical **Numeric Database** on Slide 21 is operated by the **International Labour Office (ILO) Department of Statistics**?",
       "options": {
         "A": "COMTRADE",
@@ -1017,70 +1017,70 @@ window.IML302_CHAPTER = {
         "D": "FAOSTAT"
       },
       "answer": "C",
-      "explanation": "LABORSTA (Slide 21) is the statistical Numeric Database operated by the International Labour Office (ILO) Department of Statistics.",
+      "explanation": "Slide 21 describes LABORSTA as a statistical numeric database on labor statistics operated by the International Labour Office (ILO) Department of Statistics.",
       "wrongExplanations": {
-        "A": "COMTRADE provides United Nations commercial trade statistics rather than International Labour Office labor data.",
-        "B": "DISTAT compiles United Nations disability statistics rather than ILO labor statistics.",
-        "D": "FAOSTAT covers Food and Agriculture Organization statistics rather than International Labour Office statistics."
+        "A": "COMTRADE provides United Nations commercial trade statistics rather than International Labour Office labor statistics.",
+        "B": "DISTAT is the United Nations Disability Statistics Database rather than the ILO labor statistics database.",
+        "D": "FAOSTAT is the Food and Agriculture Statistical Database rather than the ILO Department of Statistics database."
       }
     },
     {
       "number": 57,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
-      "question": "Match the United Nations / US statistical **Numeric Databases** on Slide 21 to their subjects: **Stat-USA**, **DISTAT**, and **COMTRADE** cover, respectively:",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
+      "question": "Match the statistical **Numeric Databases** on Slide 21 to their subjects: **Stat-USA**, **DISTAT**, and **COMTRADE** cover, respectively:",
       "options": {
-        "A": "US imports/exports; UN disability statistics; UN commercial trade statistics",
-        "B": "US census maps; agricultural yields; labor strikes",
-        "C": "Chemical structures; DNA indexes; fingerprint scans",
-        "D": "UK doctors; Singapore businesses; Canadian companies"
+        "A": "US census maps; agricultural yields; labor strikes",
+        "B": "Chemical structures; DNA indexes; fingerprint scans",
+        "C": "UK doctors; Singapore businesses; Canadian companies",
+        "D": "US imports/exports; UN disability statistics; UN commercial trade statistics"
       },
-      "answer": "A",
-      "explanation": "Stat-USA = US imports/exports; DISTAT = UN disability stats; COMTRADE = UN commercial trade stats",
+      "answer": "D",
+      "explanation": "Slide 21 matches Stat-USA to US import/export statistics, DISTAT to UN disability statistics, and COMTRADE to UN commercial trade statistics.",
       "wrongExplanations": {
-        "B": "Stat-USA, DISTAT, and COMTRADE focus on US trade, UN disability stats, and UN commercial trade rather than census maps or agriculture.",
-        "C": "Chemical structures, DNA indexes, and fingerprint scans belong to ChemFinder/ChemSpider, CODIS, and IAFIS rather than these three economic/social datasets.",
-        "D": "UK doctors, Singapore businesses, and Canadian companies are directory database entries, not UN/US statistical numeric databases."
+        "A": "Stat-USA, DISTAT, and COMTRADE cover US imports/exports, UN disability stats, and UN commercial trade rather than census maps or labor strikes.",
+        "B": "Chemical structures, DNA indexes, and fingerprint scans belong to ChemFinder/ChemSpider, CODIS, and IAFIS rather than these three statistical databases.",
+        "C": "UK doctors, Singapore businesses, and Canadian companies are directory/address database entries rather than statistical numeric databases."
       }
     },
     {
       "number": 58,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
       "question": "Which **THREE (3)** examples represent **scientific Numeric Databases** on Slide 22?",
       "options": {
-        "A": "World Bank Open Data, DOSM, and IMF eLibrary",
-        "B": "CODIS (Combined DNA Index System), IAFIS (Integrated Automated Fingerprint Identification System), and ChemFinder",
-        "C": "Scopus, Web of Science, and ERIC",
-        "D": "Britannica Online, JSTOR, and ScienceDirect"
+        "A": "CODIS (Combined DNA Index System), IAFIS (Integrated Automated Fingerprint Identification System), and ChemFinder",
+        "B": "World Bank Open Data, Stat-USA, and UNSD",
+        "C": "PubMed, GreenFILE, and AMED",
+        "D": "Britannica Online, Harvard Business Review, and ScienceDirect"
       },
-      "answer": "B",
-      "explanation": "CODIS (DNA), IAFIS (fingerprints), and ChemFinder (chemical data) are the three scientific Numeric Databases featured on Slide 22.",
+      "answer": "A",
+      "explanation": "Slide 22 lists CODIS (Combined DNA Index System), IAFIS (Integrated Automated Fingerprint Identification System), and ChemFinder as scientific numeric database examples.",
       "wrongExplanations": {
-        "A": "World Bank Open Data, DOSM, and IMF eLibrary are socio-economic and demographic numeric databases rather than scientific forensic/chemical systems.",
-        "C": "Scopus, Web of Science, and ERIC are bibliographic databases containing citations and abstracts rather than scientific numeric databases.",
-        "D": "Britannica Online, JSTOR, and ScienceDirect are full-text encyclopedia and journal source databases rather than Slide 22's scientific numeric examples."
+        "B": "World Bank Open Data, Stat-USA, and UNSD are statistical numeric databases on economic and trade indicators rather than Slide 22's scientific data examples.",
+        "C": "PubMed, GreenFILE, and AMED are bibliographic reference databases rather than scientific numeric databases.",
+        "D": "Britannica Online, Harvard Business Review, and ScienceDirect are full-text source databases rather than Slide 22's scientific numeric examples."
       }
     },
     {
       "number": 59,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
-      "question": "Why is the U.S. National Library of Medicine's **MEDLINE (via PubMed)** cited in the Module (page 10) as an example of a **Text-Numeric Database**?",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
+      "question": "Why is the U.S. National Library of Medicine's **MEDLINE (via PubMed)** cited in Section 2.5.2 as an example of a **Text-Numeric Database**?",
       "options": {
         "A": "Because it only contains TIFF images of hospital buildings.",
-        "B": "Because it blends textual information (abstracts and keywords) with numerical data (such as dosage amounts in pharmacology studies or statistical results in clinical trials).",
+        "B": "Because it combines textual information (abstracts and keywords) with numerical data (such as dosage amounts in pharmacology studies or statistical results in clinical trials).",
         "C": "Because it only stores company phone numbers.",
         "D": "Because it provides exclusively audio podcasts."
       },
       "answer": "B",
-      "explanation": "Textual abstracts/keywords + numeric dosage amounts/clinical trial statistics",
+      "explanation": "Section 2.5.2 cites MEDLINE (via PubMed) as a Text-Numeric Database because it combines textual abstracts and keywords with numeric pharmacology dosages or clinical trial statistics.",
       "wrongExplanations": {
-        "A": "MEDLINE stores medical citations, abstracts, and quantitative clinical figures rather than TIFF images of hospital buildings.",
-        "C": "Company phone numbers belong to referral/directory databases rather than MEDLINE's biomedical literature and clinical data.",
-        "D": "MEDLINE indexes biomedical literature with text and numeric findings rather than serving exclusively audio podcasts."
+        "A": "MEDLINE stores medical abstracts, keywords, and clinical figures rather than TIFF images of hospital buildings.",
+        "C": "Company phone numbers belong to referral/directory databases rather than MEDLINE's biomedical literature and numeric trial data.",
+        "D": "MEDLINE indexes biomedical literature with text and quantitative findings rather than serving exclusively audio podcasts."
       }
     },
     {
       "number": 60,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
       "question": "Which **Image Database** on Slide 23 provides free, fast access to **more than 26 million chemical structures**, properties, and associated information?",
       "options": {
         "A": "TRADEMARKSCAN",
@@ -1089,101 +1089,101 @@ window.IML302_CHAPTER = {
         "D": "EBSCOHost Image Collection"
       },
       "answer": "C",
-      "explanation": "ChemSpider (Slide 23) is a chemical structure/image database offering free access to over 26 million chemical structures and properties.",
+      "explanation": "Slide 23 identifies ChemSpider as a free chemical structure/image database providing fast access to more than 26 million structures, properties, and associated information.",
       "wrongExplanations": {
-        "A": "TRADEMARKSCAN covers active registered US trademarks and service marks rather than millions of chemical structures.",
-        "B": "USC-SIPI Image Database holds digitized research images in TIFF format rather than chemical structures.",
-        "D": "EBSCOHost Image Collection provides general editorial and historical photographs rather than 26 million chemical structures."
+        "A": "TRADEMARKSCAN covers active registered US trademarks and service marks rather than over 26 million chemical structures.",
+        "B": "USC-SIPI Image Database holds digitized images in TIFF format rather than chemical structures.",
+        "D": "EBSCOHost Image Collection is an image collection rather than a database of over 26 million chemical structures."
       }
     },
     {
       "number": 61,
-      "topic": "Databases: Definition, Reference Databases & Source Databases",
-      "question": "How do **TRADEMARKSCAN**, **USC-SIPI Image Database**, and **Smithsonian Open Access** differ in their multimedia/image contents?",
+      "topic": "Databases: Purpose, Reference Databases & Source Databases",
+      "question": "How do **TRADEMARKSCAN**, **USC-SIPI Image Database**, and **Smithsonian Open Access** differ in their image and multimedia contents?",
       "options": {
-        "A": "TRADEMARKSCAN covers active registered trademarks/service marks at the US Patent & Trademark Office; USC-SIPI holds digitized images in TIFF format; Smithsonian Open Access offers millions of 2D/3D images, sound recordings, and videos.",
-        "B": "All three exclusively store corporate financial spreadsheets.",
-        "C": "TRADEMARKSCAN stores DNA profiles; USC-SIPI stores ILO labor stats; Smithsonian stores UK medical biographies.",
-        "D": "None of them contain visual media."
+        "A": "All three exclusively store corporate financial spreadsheets.",
+        "B": "TRADEMARKSCAN stores DNA profiles; USC-SIPI stores ILO labor stats; Smithsonian stores UK medical biographies.",
+        "C": "None of them contain visual media.",
+        "D": "TRADEMARKSCAN covers active registered trademarks/service marks at the US Patent & Trademark Office; USC-SIPI holds digitized images in TIFF format; Smithsonian Open Access offers millions of 2D/3D images, sound recordings, and videos."
       },
-      "answer": "A",
-      "explanation": "TRADEMARKSCAN = USPTO marks; USC-SIPI = digitized TIFF images; Smithsonian Open Access = 2D/3D images, audio, videos",
+      "answer": "D",
+      "explanation": "Slide 23 and Section 2.5.2 distinguish TRADEMARKSCAN (active USPTO trademarks/service marks), USC-SIPI (digitized TIFF images), and Smithsonian Open Access (2D/3D images, sound recordings, and videos).",
       "wrongExplanations": {
-        "B": "These three collections host trademarks, TIFF test images, and museum 2D/3D/AV media, not corporate financial spreadsheets.",
-        "C": "DNA profiles, ILO labor stats, and UK medical biographies belong to CODIS, LABORSTA, and Medical Directory rather than these image collections.",
-        "D": "All three are visual/multimedia source databases specifically rich in images or audio-visual records."
+        "A": "These three collections host trademarks, TIFF images, and museum 2D/3D/audio/video resources, not corporate financial spreadsheets.",
+        "B": "DNA profiles, ILO labor stats, and UK medical biographies belong to CODIS, LABORSTA, and Medical Directory rather than these image/multimedia databases.",
+        "C": "All three are image and multimedia source databases specifically centered on visual or audio-visual media."
       }
     },
     {
       "number": 62,
-      "topic": "Database Selection Criteria & Digital Era Challenges",
-      "question": "On Slide 25 (*Exercise*), **NINE (9)** criteria are listed to evaluate online databases. Which criterion specifically assesses the search architecture—such as Boolean logic, wildcards, proximity operators, MeSH/thesaurus integration, and facet filters?",
+      "topic": "Database Evaluation Criteria & Digital Era Challenges",
+      "question": "Which set correctly identifies **SIX (6)** of the nine criteria listed on Slide 25 (*Exercise*) for evaluating online databases?",
       "options": {
-        "A": "Format",
-        "B": "Arrangement (and Indexing)",
-        "C": "Cost",
-        "D": "Authority"
+        "A": "Format, Scope, Authority, Accuracy, Arrangement, and Uniqueness",
+        "B": "Link rot, Proliferation of junk, Plagiarism, Anonymity, Paywalls, and Bias",
+        "C": "Globalized reach, Speedy delivery, Paper bulk, Email, Chat, and Turnstiles",
+        "D": "Physical binding, Shelving, Photocopying, Postage, Faxing, and Microfilm"
       },
-      "answer": "B",
-      "explanation": "Arrangement (and Indexing) evaluates how records are structured and searchable—including Boolean logic, wildcards, proximity operators, controlled vocabularies (MeSH), and filters.",
+      "answer": "A",
+      "explanation": "Slide 25 lists nine criteria to evaluate online databases: Format, Scope, Authority, Accuracy, Arrangement, Special features, Needs of users, Cost, and Uniqueness.",
       "wrongExplanations": {
-        "A": "Format evaluates delivery platforms, mobile app support, and API capabilities rather than search syntax and controlled vocabularies.",
-        "C": "Cost examines subscription pricing, FTE models, and concurrent user licensing rather than Boolean search architecture.",
-        "D": "Authority assesses the publisher or aggregator's reputation and scholarly rigor rather than indexing and search operators."
+        "B": "Link rot, proliferation of junk, plagiarism, anonymity, paywalls, and bias are Internet limitations from Section 2.3 rather than Slide 25's evaluation criteria.",
+        "C": "Globalized reach, speedy delivery, and paper bulk are features of electronic collections, while email and chat are communication tools.",
+        "D": "Physical binding, shelving, photocopying, postage, faxing, and microfilm are traditional analog library operations rather than online database criteria."
       }
     },
     {
       "number": 63,
-      "topic": "Database Selection Criteria & Digital Era Challenges",
-      "question": "Which database evaluation criterion measures the **proportion of exclusive, non-duplicated indexed content** a database provides compared to the library's existing holdings?",
+      "topic": "Database Evaluation Criteria & Digital Era Challenges",
+      "question": "When a library evaluates an online database using Slide 25's criteria, which **TWO (2)** criteria examine whether the resource aligns with patrons' actual information requirements and avoids duplicating existing holdings?",
       "options": {
-        "A": "Special Features",
-        "B": "Uniqueness",
-        "C": "Needs of Users",
-        "D": "Format"
+        "A": "Format and Arrangement",
+        "B": "Needs of users and Uniqueness",
+        "C": "Cost and Special features",
+        "D": "Authority and Accuracy"
       },
       "answer": "B",
-      "explanation": "Uniqueness measures how much proprietary, non-duplicated content a database adds beyond collections the library already subscribes to.",
+      "explanation": "On Slide 25, Needs of users checks alignment with patron information requirements, while Uniqueness assesses whether the database adds non-duplicated content.",
       "wrongExplanations": {
-        "A": "Special Features evaluates value-added tools like SDI alerts, citation exports, and translation rather than content overlap.",
-        "C": "Needs of Users assesses how well a database supports local curriculum and research priorities rather than duplication rates.",
-        "D": "Format examines web, mobile, and API delivery modes rather than the exclusivity of indexed titles."
+        "A": "Format and Arrangement examine delivery mode and how records are organized rather than patron requirements or content duplication.",
+        "C": "Cost and Special features assess pricing and added functionalities rather than user needs alignment and non-duplication.",
+        "D": "Authority and Accuracy evaluate producer credibility and data reliability rather than whether content duplicates existing holdings."
       }
     },
     {
       "number": 64,
-      "topic": "Database Selection Criteria & Digital Era Challenges",
-      "question": "Under **Special Features** and **Cost & Licensing** in database selection (Study Note 2.6), which pair of examples is accurate?",
+      "topic": "Database Evaluation Criteria & Digital Era Challenges",
+      "question": "Comparing Slide 25's online database evaluation list with Section 2.4's Internet resource evaluation criteria, which **TWO (2)** core quality criteria appear explicitly by name in **BOTH** frameworks?",
       "options": {
-        "A": "Special Features = TIFF images; Cost = DOI links",
-        "B": "Special Features = SDI alerting services, RIS/BibTeX/EndNote exports, and translation; Cost & Licensing = FTE pricing, concurrent user limits (1U vs. Unlimited), and multi-campus rights",
-        "C": "Special Features = shelf labels; Cost = print binding glue",
-        "D": "Special Features = pop-up ads; Cost = link rot"
+        "A": "Arrangement and Uniqueness",
+        "B": "Cost and Navigability",
+        "C": "Authority and Accuracy",
+        "D": "Special features and Objectivity"
       },
-      "answer": "B",
-      "explanation": "Special Features = SDI, RIS/BibTeX/EndNote exports, translation; Cost/Licensing = FTE pricing, 1U vs. Unlimited, multi-campus rights",
+      "answer": "C",
+      "explanation": "Both Slide 25 (online database evaluation) and Section 2.4 (Internet resource evaluation) explicitly include Authority and Accuracy as core evaluation criteria.",
       "wrongExplanations": {
-        "A": "TIFF images belong to image databases and DOIs are persistent identifiers, neither of which accurately pairs Special Features with Cost & Licensing.",
-        "C": "Shelf labels and binding glue are physical print processing supplies rather than digital database features or licensing terms.",
-        "D": "Pop-up ads and link rot are negative web limitations rather than value-added database features or licensing models."
+        "A": "Arrangement and Uniqueness are Slide 25 database evaluation criteria, whereas Section 2.4 uses Navigability and Content/Relevancy (which checks uniqueness as a sub-question).",
+        "B": "Cost is on Slide 25 (and a sub-factor under Access/Workability in 2.4), while Navigability is only in Section 2.4.",
+        "D": "Special features appears only on Slide 25, while Objectivity appears only in Section 2.4."
       }
     },
     {
       "number": 65,
-      "topic": "Database Selection Criteria & Digital Era Challenges",
+      "topic": "Database Evaluation Criteria & Digital Era Challenges",
       "question": "According to Section 2.6 (*Conclusion*) of the Module, what dual role do libraries play as **gatekeepers** in the digital era, and what ongoing challenges must they navigate?",
       "options": {
         "A": "Eliminating all digital tools to save money",
-        "B": "Curating electronic content to balance comprehensiveness with academic rigor/quality control (avoiding misinformation), while navigating data preservation, Digital Rights Management (DRM), and mitigating the digital divide to advocate for equitable access",
-        "C": "Restricting internet access strictly to library staff",
-        "D": "Selling patron search histories to commercial advertisers"
+        "B": "Restricting internet access strictly to library staff",
+        "C": "Selling patron search histories to commercial advertisers",
+        "D": "Curating electronic content to balance comprehensiveness with academic rigor/quality control (avoiding misinformation), while navigating data preservation, Digital Rights Management (DRM), and mitigating the digital divide to advocate for equitable access"
       },
-      "answer": "B",
-      "explanation": "Gatekeeper balancing comprehensiveness & quality control; managing DRM, data preservation, digital divide, equitable access",
+      "answer": "D",
+      "explanation": "Section 2.6 highlights libraries' gatekeeper role balancing comprehensiveness with quality control to curb misinformation, while managing data preservation, DRM, and the digital divide for equitable access.",
       "wrongExplanations": {
-        "A": "Libraries embrace digital tools as curated gatekeepers to broaden access rather than eliminating e-resources to cut costs.",
-        "C": "Libraries champion equitable digital access for patrons and communities rather than locking the internet to staff only.",
-        "D": "Selling patron search histories violates library confidentiality ethics and patron privacy rather than reflecting their gatekeeper role."
+        "A": "Libraries embrace electronic resources to enrich research and education rather than eliminating digital tools to save money.",
+        "B": "Libraries advocate for equitable access so all users benefit from the digital revolution rather than restricting the internet to staff.",
+        "C": "Selling patron search histories contradicts libraries' commitment to quality control, integrity, and equitable public service."
       }
     }
   ]

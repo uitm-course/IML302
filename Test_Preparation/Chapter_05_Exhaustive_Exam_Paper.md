@@ -1,8 +1,8 @@
 # Exhaustive Chapter 5 Exam Paper (No Section C) — IML302
 
 > **Course:** Digital Reference and Information Analytics (IML302)  
-> **Scope:** Chapter 5 Only — *Search Strategy and Information Retrieval* (Exhaustive Coverage: Zero Points Left Untouched)  
-> **Sources Covered:** `IML302_Chapter_05_Search_Strategy_Module.pdf`, `IML302_Chapter_05_Lecture_Slides.pdf`, `IML302_Chapter_05_Mindmap_Search_Strategy.png`, and `05_Search_Strategy_and_Information_Retrieval.md`  
+> **Scope:** Chapter 5 Only — *Search Strategy* (Exhaustive Coverage: Zero Points Left Untouched)  
+> **Sources Covered:** `IML302_Chapter_05_Search_Strategy_Module.pdf` and `IML302_Chapter_05_Lecture_Slides.pdf`  
 > **Structure:**  
 > * **Section A:** 55 Multiple Choice Questions (55 Marks — 1 Mark Each)  
 > * **Section B:** 15 Structured Questions (150 Marks — 10 Marks Each)  
@@ -14,7 +14,7 @@
 ## SECTION A: MULTIPLE CHOICE QUESTIONS (55 MARKS)
 *(1 Mark Each — Answer ALL 55 Questions)*
 
-### Concept, Definitions, Elements & Importance of Search Strategy
+### Concept, Elements & Importance of Search Strategy
 **1.** What is the fundamental difference between an **unplanned search** and a **planned search** in reference work?  
 A) An unplanned search always uses subscribed databases, while a planned search uses only print books.  
 B) An unplanned search relies on luck by typing a few words and scanning the first page, whereas a planned search succeeds by design through systematic understanding, source selection, and evaluation.  
@@ -27,11 +27,11 @@ B) Information overload, misinformation, and AI-generated content require a plan
 C) Modern discovery systems prohibit the use of keywords.  
 D) Users are required to memorize Library of Congress call numbers before logging in.  
 
-**3.** Which pair of complementary definitions describes a **search strategy** in reference services?  
-A) A cataloguing rule and a shelf-labelling standard  
-B) A **process** for finding answers in the fastest, most efficient way, and a **comprehensive plan** for finding information  
-C) A commercial database licence and an inter-library loan receipt  
-D) A user survey and a circulation statistic  
+**3.** How do the two complementary perspectives of a **search strategy**—as a **process** and as a **comprehensive plan**—work together in reference practice?  
+A) The process perspective applies only to print encyclopaedias, whereas the comprehensive plan applies only to AI chatbots.  
+B) The process perspective replaces the need to clarify the patron's question, whereas the plan focuses solely on shelf-reading.  
+C) The plan perspective guides thinking before searching (need, form, existence, location, organisation, retrieval), while the process perspective guides fast, efficient execution while searching.  
+D) Both perspectives require librarians to read every volume in the reference collection before answering any query.  
 
 **4.** Which **THREE (3)** adjectives describe the essential character of a good search strategy?  
 A) Random, rigid, and automated  
@@ -82,11 +82,11 @@ C) Computers automatically delete irrelevant search results.
 D) Librarians should hide controversial materials from undergraduate students.  
 
 ### Carter Alexander's Model (1936): Six Steps of Searching
-**12.** Who proposed the classic **six-step model of searching** in **1936** that laid out the steps for conducting a manual search in a reference collection?  
-A) William A. Katz  
-B) George Boole  
-C) Carter Alexander  
-D) Samuel Swett Green  
+**12.** Why does **Carter Alexander's (1936) six-step search model**, originally designed for manual searching in a reference collection, remain foundational in modern libraries?  
+A) Its logical sequence—from clarifying the question to selecting, prioritising, locating, searching, and evaluating—still underpins modern database and AI-assisted searching.  
+B) It mandates that librarians avoid all electronic databases and rely solely on printed card catalogues.  
+C) It eliminates the need for a reference interview whenever an online discovery system is available.  
+D) It restricts every reference inquiry to a single-step lookup in a general encyclopaedia.  
 
 **13.** What is the **most important structural feature** of Carter Alexander's six-step model?  
 A) It is strictly linear and stops forever after Step 5.  
@@ -146,12 +146,12 @@ D) Alphabetical title order and number of authors
 A) Technical clinical trial datasets in PubMed  
 B) A reliable consumer health portal such as **MyHEALTH** (Ministry of Health Malaysia) or an up-to-date general encyclopaedia using plain language  
 C) A doctoral thesis in pharmacology  
-D) A printed chemical abstracts index from 1975  
+D) A specialised printed medical abstracts volume written for clinical researchers  
 
-**23.** Which **THREE (3)** questions define **Step 4 (Locating the Sources)**?  
+**23.** Which **THREE (3)** location checks guide the librarian during **Step 4 (Locating the Sources)**?  
 A) Are they peer-reviewed? Are they cited? Are they open access?  
 B) Are they in the reference area? Are they held by the library (via OPAC/discovery)? Is it necessary to contact another location or refer the user elsewhere (e.g., another UiTM branch, ILL, PNM, Arkib Negara Malaysia, or DOSM)?  
-C) What is the precision score? What is the recall score? Which Boolean operator is best?  
+C) What is the publication year? What is the Boolean operator? Which truncation symbol is used?  
 D) Is the term a Broader Term? Is it a Narrower Term? Is it a Related Term?  
 
 **24.** What key practical insight is highlighted under **Step 4 (Locating the Sources)**?  
@@ -219,7 +219,7 @@ D) EBSCOhost
 A) They cannot suggest keywords or summarise literature.  
 B) They can produce inaccurate or **fabricated references**, so outputs must always be verified against authoritative sources.  
 C) They only search printed card catalogues.  
-D) They guarantee 100% precision and 100% recall automatically.  
+D) They verify every reference automatically against Scopus and Web of Science.  
 
 **35.** Which limitation of **computer-assisted search** occurs when retrieving isolated records or snippets causes users to miss the broader conceptual overview of a topic?  
 A) Physical presence requirement  
@@ -227,84 +227,84 @@ B) Loss of context
 C) Fixed publication currency  
 D) Single-user physical bottleneck  
 
-### Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics
-**36.** In the Information Retrieval (IR) process, why must a patron's natural language question be translated during **query formulation**?  
-A) Because databases operate on formal indexing languages, controlled vocabularies, and Boolean mathematical logic rather than conversational prose.  
-B) Because patrons are prohibited from speaking at the reference desk.  
-C) Because search engines only accept Roman numerals.  
-D) Because stop words must be repeated three times in every query.  
+### Computer-Assisted Search Techniques & Comparing Search Methods
+**36.** How do **full-text databases** (such as ScienceDirect, Emerald Insight, and EBSCOhost) differ from **bibliographic and citation databases** (such as Scopus, Web of Science, and MyCite) in computer-assisted searching?  
+A) Full-text databases contain only open-access UiTM theses, whereas citation databases contain only printed gazettes.  
+B) Full-text databases cannot filter results by publication year, whereas citation databases display full e-book chapters automatically.  
+C) Full-text databases only search physical shelf call numbers, whereas citation databases only index newspaper advertisements.  
+D) Full-text databases provide the complete text of articles and e-books, whereas bibliographic and citation databases focus on journal literature searching, citation tracking, and metadata filtering.  
 
-**37.** Which words are **stop words** that should be discarded during **Step 1 (Concept Breakdown)** of search strategy formulation?  
-A) *social, media, addiction*  
-B) *the, in, of, on, what, how*  
-C) *academic, performance, GPA*  
-D) *university, students, undergraduates*  
+**37.** Which advantage of **computer-assisted search** is especially essential for **distance and off-campus learners**?  
+A) Fixed publication currency that never changes after printing  
+B) Physical shelf browsing around a call number  
+C) Remote access from anywhere at any time (24/7)  
+D) Zero dependence on internet connectivity or licences  
 
-**38.** Who developed the mathematical **Boolean logic** (`AND`, `OR`, `NOT`) that underpins modern database searching?  
-A) Carter Alexander (1880–1941)  
-B) George Boole (1815–1864)  
-C) William A. Katz (1924–2004)  
-D) Samuel Swett Green (1837–1918)  
+**38.** Which statement accurately describes the function of the three **Boolean operators** (`AND`, `OR`, `NOT`) in computer-assisted searching?  
+A) `AND` narrows a search (`e-books AND academic libraries`), `OR` broadens it (`e-books OR electronic books`), and `NOT` excludes terms (`virus NOT computer`).  
+B) `AND` broadens a search by adding synonyms, `OR` excludes unwanted concepts, and `NOT` restricts results to peer-reviewed titles.  
+C) `AND`, `OR`, and `NOT` are physical shelf classification codes used to arrange printed yearbooks chronologically.  
+D) `AND` replaces truncation symbols, `OR` checks single-character spellings, and `NOT` forces exact adjacent phrase order.  
 
-**39.** Which Boolean operator performs **intersection**—retrieving documents containing **both** keywords, **narrowing** the search, and increasing **Precision**?  
-A) `OR`  
-B) `AND`  
-C) `NOT`  
-D) `*`  
+**39.** A student wants articles covering either *e-books* or *electronic books* so relevant studies using different terminology are not missed. Which computer-assisted search query should the student run?  
+A) `e-books NOT electronic books`  
+B) `e-books OR electronic books`  
+C) `e-books AND electronic books`  
+D) `"e-books NOT electronic books"`  
 
-**40.** Which Boolean operator performs **union**—retrieving documents containing **either** term or **both**, **broadening** the search, and increasing **Recall**?  
-A) `AND`  
-B) `NOT`  
-C) `OR`  
-D) `TI()`  
+**40.** Why does **phrase searching** using quotation marks (such as `"digital reference services"`) improve search accuracy in a database?  
+A) It searches only the author's surname in an institutional repository.  
+B) It substitutes a single character inside a word to catch spelling variants.  
+C) It expands a root word stem to match all possible suffix endings.  
+D) It keeps the enclosed words together in exact order rather than matching them scattered separately across a record.  
 
-**41.** Why must the Boolean **`NOT` / `AND NOT`** operator (such as `jaguar NOT car`) be used with caution?  
-A) It automatically switches the database to manual search mode.  
-B) It risks inadvertently eliminating relevant documents (for example, an article comparing a jungle jaguar's speed to a Jaguar car).  
-C) It broadens search results infinitely.  
-D) It replaces parentheses in nested queries.  
+**41.** In computer-assisted searching, how does **field searching** (limiting a search to the title, author, abstract, or subject field) improve search results?  
+A) It forces the database to search every word in the full text of unrelated books.  
+B) It disables all controlled vocabulary headings in the library catalogue.  
+C) It increases precision by restricting matches to specific, high-relevance parts of each record.  
+D) It converts a digital database query into a manual card catalogue lookup.  
 
 **42.** What will the **truncation** query `librar*` retrieve in a supporting database?  
 A) Only the exact singular word *library*  
-B) Words sharing the root stem *librar* with multiple endings, such as *library, libraries, librarian, librarians,* and *librarianship*  
+B) Words sharing the root stem *librar* with multiple endings, such as *library, libraries, librarian,* and *librarianship*  
 C) Only books located in the reference area  
-D) Single-character variations such as *labrar*  
+D) Single-character variations such as *woman* and *women*  
 
-**43.** Which search operator replaces a **single character** within or at the end of a word to capture spelling variants such as `wom?n` (*woman/women*) or `colo?r` (*color/colour*)?  
-A) Phrase searching (`""`)  
-B) Wildcard (`?` or `#`)  
-C) Nesting parentheses (`()`)  
-D) Field tag (`AU`)  
+**43.** Which search technique uses a symbol inside a word—such as `wom?n`—to retrieve spelling variants like *woman* and *women*?  
+A) Phrase searching  
+B) Wildcard  
+C) Filters and limits  
+D) Controlled vocabulary  
 
-**44.** Why are **nesting parentheses `()`** essential in the query `("information literacy" OR "digital literacy") AND (curriculum OR syllabus)`?  
-A) To turn off Boolean logic in Google Scholar  
-B) To group `OR` synonym sets so they are evaluated before the `AND` operator combines the concepts  
-C) To restrict the search strictly to author names  
-D) To exclude both *curriculum* and *syllabus*  
+**44.** Why is using a database's **controlled vocabulary** (its own subject headings or thesaurus terms) valuable in computer-assisted searching?  
+A) It retrieves records consistently regardless of the different words individual authors use.  
+B) It automatically generates APA citations without verifying the source.  
+C) It guarantees that every result will be available in open-access full text without a licence.  
+D) It removes the need to clarify the user's question in Step 1.  
 
-**45.** Which **field limiting** command restricts a search specifically to the **Subject Descriptor** field?  
-A) `TI("academic libraries")`  
-B) `AU("academic libraries")`  
-C) `SU("academic libraries")`  
-D) `"academic libraries"*`  
+**45.** When comparing **manual search** and **computer-assisted search**, why is **browsability and context** rated as **stronger** in manual search?  
+A) Manual indexes update daily and search millions of records in seconds.  
+B) Manual sources allow remote 24/7 access for off-campus learners.  
+C) Manual catalogues automatically link forward citations using *"Cited by"* counts.  
+D) Printed reference works and library shelves group related entries and items side by side, whereas digital searches often display separate records.  
 
-**46.** What is the exact formula for **Precision** in Information Retrieval?  
-A) $\frac{\text{Total Number of Documents Retrieved}}{\text{Number of Relevant Documents Retrieved}} \times 100\%$  
-B) $\frac{\text{Number of Relevant Documents Retrieved}}{\text{Total Number of Documents Retrieved}} \times 100\%$  
-C) $\frac{\text{Number of Relevant Documents Retrieved}}{\text{Total Number of Relevant Documents Existing in the Database}} \times 100\%$  
-D) $\frac{\text{Total Relevant Documents in Database}}{\text{Total Documents in Database}} \times 100\%$  
+**46.** How do skilled reference librarians **combine manual and computer-assisted search methods** as complementary tools?  
+A) They always run identical queries twice in print and online, then discard the print results.  
+B) They restrict manual searching exclusively to directional queries about library opening hours.  
+C) They may start with a printed encyclopaedia to grasp terminology before searching databases for recent articles, or identify a key book in a database and consult it in print.  
+D) They prohibit students from consulting print books once a discovery system is installed.  
 
-**47.** A database contains **200** relevant articles on digital reference. A librarian's search retrieves **50** articles in total, of which **40** are relevant. What are the **Precision** and **Recall** of this search?  
-A) Precision = 20%, Recall = 80%  
-B) Precision = 80%, Recall = 20%  
-C) Precision = 40%, Recall = 50%  
-D) Precision = 80%, Recall = 25%  
+**47.** During **Step 1 (Clarifying the Question)**, why does the librarian ask about the **use of the information** and **who will use it** (e.g., whether the user is asking on behalf of a lecturer, manager, or family member)?  
+A) Because the intended use (class presentation, policy paper, court case, or curiosity) and the end user's needs determine the required standards of authority and depth.  
+B) Because librarians are required to charge different database fees depending on the patron's occupation.  
+C) Because institutional repositories only allow lecturers to read theses and dissertations.  
+D) Because directional questions require three weeks of research whenever asked on behalf of a manager.  
 
-**48.** How do adding synonyms with **`OR`** and applying **truncation (`*`)** affect the inverse trade-off between Recall and Precision?  
-A) Decreases Recall and increases Precision  
-B) **Increases Recall** and typically **decreases Precision** (more documents retrieved, higher noise)  
-C) Increases both Precision and Recall to 100%  
-D) Has no effect on either Precision or Recall  
+**48.** What is the main **limitation** of the **specific-to-general** bibliographic search approach?  
+A) It cannot be used in modern OPACs that feature clickable subject headings.  
+B) It forces the searcher to begin with a broad thesaurus term even when they already hold a key book.  
+C) Its results depend heavily on the quality of the starting item and its indexing, so poor indexing or narrow coverage can cause important material to be missed.  
+D) It only retrieves articles published before Carter Alexander proposed his 1936 model.  
 
 ### Bibliographic Searching Strategies & Katz's Reference Question Types
 **49.** A student already knows one useful book—*Introduction to Reference Work* by William A. Katz—looks up its OPAC record, clicks on its subject heading *Reference services (Libraries)*, and locates similar books by other authors. Which bibliographic search strategy is this?  
@@ -319,11 +319,11 @@ B) Forward citation chaining
 C) Alphabetical thesaurus browsing  
 D) Stop-word elimination  
 
-**51.** In the **general-to-specific approach**, what is a **syndetic structure**?  
-A) A broken hyperlink in a library discovery system  
-B) The network of relationships between terms in a thesaurus or subject heading list (BT, NT, RT, USE/UF) providing a logical map of a subject's concepts and vocabulary  
-C) A list of stop words excluded from Boolean queries  
-D) A floor plan showing library call number ranges  
+**51.** How does the **syndetic structure** of a controlled vocabulary support a searcher using the **general-to-specific approach**?  
+A) It repairs broken hyperlinks inside a library discovery system.  
+B) It maps relationships between terms (BT, NT, RT, USE/UF) so the searcher can navigate from a broad topic to the exact level of specificity needed.  
+C) It deletes outdated records from printed yearbooks and directories.  
+D) It lists physical floor plans showing call number ranges in the library building.  
 
 **52.** In a controlled vocabulary's syndetic structure, which relationship directs a searcher from a **non-preferred term** to the **authorised term** (for example, *Electronic books* → *E-books*)?  
 A) Broader Term (BT)  
@@ -356,7 +356,7 @@ D) General-to-specific thesaurus question
 
 ### Question 1: Concept of Search Strategy, Digital Context & Related Terms (10 Marks)
 (a) Contrast an **unplanned search** with a **planned search**, and explain **THREE (3)** digital-era challenges that make a planned search strategy essential today. *(4 Marks)*  
-(b) State the **two complementary definitions** of a search strategy (*as a process* and *as a comprehensive plan*) and list the **THREE (3)** defining characteristics of a good strategy. *(3 Marks)*  
+(b) Explain the **two complementary perspectives** of a search strategy (*as a process* and *as a comprehensive plan*) and describe the **THREE (3)** characteristics of a good strategy. *(3 Marks)*  
 (c) Distinguish clearly among **Search Strategy**, **Search Technique**, and **Search Tool**, providing one concrete example for each. *(3 Marks)*  
 
 ### Question 2: Elements & Importance of a Search Strategy (10 Marks)
@@ -377,58 +377,60 @@ D) General-to-specific thesaurus question
 (c) Describe the **FOUR (4) possible actions** that may result from **Step 6 (Evaluating the Process and Repeating if Necessary)**, including an example follow-up question. *(4 Marks)*  
 
 ### Question 6: Manual Search Method (10 Marks)
-(a) Define **manual search** and identify **FIVE (5) physical access points** used to navigate printed reference works. *(3 Marks)*  
+(a) Explain how a **manual search** is conducted, naming **FOUR (4)** types of printed reference sources and **FIVE (5)** physical access points used to enter them. *(3 Marks)*  
 (b) Explain **FOUR (4) advantages** of manual search (e.g., *Browsability, Context and overview, Authority, Access to older and local materials, No dependence on technology*). *(4 Marks)*  
 (c) Explain **THREE (3) limitations** of manual search (*Time-consuming, Limited access points, Currency, Physical access*) and give one example of when a student should start with a manual source. *(3 Marks)*  
 
 ### Question 7: Computer-Assisted Search Method (10 Marks)
-(a) Define **computer-assisted search** and explain **FIVE (5)** out of the six categories of digital tools used (*OPACs & discovery systems, Bibliographic & citation databases, Full-text databases, Search engines & scholarly search engines, Institutional repositories, AI-assisted tools*), naming at least one real example for each and noting the key caveat for AI-assisted tools. *(5 Marks)*  
+(a) Explain **FIVE (5)** out of the six categories of digital tools used in **computer-assisted searching** (*OPACs & discovery systems, Bibliographic & citation databases, Full-text databases, Search engines & scholarly search engines, Institutional repositories, AI-assisted tools*), naming at least one real example for each and noting the key caveat for AI-assisted tools. *(5 Marks)*  
 (b) State **THREE (3) advantages** and **TWO (2) limitations** of computer-assisted searching. *(5 Marks)*  
 
 ### Question 8: Comparing and Combining Manual & Computer-Assisted Search (10 Marks)
 (a) Compare **Manual Search** and **Computer-Assisted Search** across **SIX (6)** dimensions (*Typical tools, Speed, Access points, Currency, Browsing and context, Access / Best used for*). *(6 Marks)*  
 (b) Explain why manual and computer-assisted search methods are **complementary rather than competing**, illustrating **TWO (2) practical workflows** where a librarian combines both methods in sequence. *(4 Marks)*  
 
-### Question 9: Electronic Search Strategy Formulation (5-Step IR Process) (10 Marks)
-(a) Explain the conceptual gap between **Information Need** and **Query Formulation** in Information Retrieval systems. *(2 Marks)*  
-(b) List all **FIVE (5) steps** of formulating an electronic search strategy. *(2.5 Marks)*  
-(c) Apply **Step 1 (Concept Breakdown)** and **Step 2 (Synonym Expansion)** to the natural-language topic: *"The impact of social media addiction on the academic performance of university students"*, identifying stop words to discard, the **three (3) core concepts**, and at least **two (2) search terms/synonyms** per concept. *(5.5 Marks)*  
+### Question 9: Computer-Assisted Search Techniques & Query Refinement (10 Marks)
+(a) Explain how the **THREE (3) Boolean operators** (`AND`, `OR`, `NOT`) function in computer-assisted searching, providing the exact search example from the Chapter 5 module for each. *(3 Marks)*  
+(b) Explain **FOUR (4) additional search techniques** used in computer-assisted searching (*Truncation and wildcards, Phrase searching, Field searching, Controlled vocabulary*), including an example or explanation of how each improves retrieval. *(5 Marks)*  
+(c) Explain how **filters and limits** manage large result sets in computer-assisted searching, listing **FOUR (4)** common limit criteria and illustrating with the AI literacy student example. *(2 Marks)*  
 
-### Question 10: Boolean Logic & Advanced Search Operators (10 Marks)
-(a) Explain the **THREE (3) Boolean logic operators** (`AND`, `OR`, `NOT` / `AND NOT`) attributed to **George Boole (1815–1864)**, stating for each: its set-theory function (*Intersection, Union, Exclusion*), its effect on result size and Precision/Recall, and one search example. *(4.5 Marks)*  
-(b) Explain **FIVE (5) advanced search operators and syntax techniques** (*Phrase searching, Truncation, Wildcards, Nesting parentheses, Field limiting*) with exact syntax symbols and an example for each. *(5.5 Marks)*  
+### Question 10: Managing Limitations of Computer-Assisted & AI-Assisted Searching (10 Marks)
+(a) Explain **FOUR (4) limitations** of computer-assisted searching (*Information overload, Dependence on search skills, Variable quality, Cost and access, Loss of context*). *(4 Marks)*  
+(b) Explain how **search engines / scholarly search engines** (e.g., Google, Google Scholar) and **AI-assisted tools** (generative AI chatbots and AI research assistants) support searching, and describe the specific **weakness or risk** associated with each. *(4 Marks)*  
+(c) Describe **TWO (2) corrective actions** a librarian takes during **Step 5 (Searching the Selected Materials)** when a database search initially returns mostly outdated or unsuitable results. *(2 Marks)*  
 
-### Question 11: Precision vs. Recall Metrics & The Inverse Trade-Off (10 Marks)
-(a) Write the exact mathematical formulas for **Precision** and **Recall**. *(2 Marks)*  
-(b) A UiTM library database contains **250** relevant journal articles on *"virtual reference services."* A diploma student runs a query that retrieves **80** articles, of which **60** are relevant. Calculate the student's **Precision** and **Recall** (show full workings). *(4 Marks)*  
-(c) Explain the **inverse relationship (trade-off)** between Precision and Recall, showing what happens to both metrics when a searcher:  
-* (i) Broadens a query using `OR` synonyms and truncation (`*`) *(2 Marks)*  
-* (ii) Narrows a query using additional `AND` concepts and title field limiting (`TI`) *(2 Marks)*  
+### Question 11: Choosing Bibliographic Search Approaches Across User Situations (10 Marks)
+(a) Explain why the **specific-to-general** and **general-to-specific** bibliographic search approaches are not mutually exclusive, and contrast the direction of movement in each approach. *(2 Marks)*  
+(b) Using the Chapter 5 decision framework, identify the suitable bibliographic approach (**Specific-to-General**, **General-to-Specific**, or **Both**) and explain the reasoning for each of the following **FOUR (4)** user situations:  
+* (i) The user already has a relevant book, article, or author *(2 Marks)*  
+* (ii) The user has only a broad or vague topic *(2 Marks)*  
+* (iii) The user is unfamiliar with the subject's terminology *(2 Marks)*  
+* (iv) The search needs to be comprehensive, such as for a literature review *(2 Marks)*  
 
 ### Question 12: Specific-to-General Bibliographic Search Approach (10 Marks)
-(a) Define the **specific-to-general approach** and outline its **THREE (3)-step workflow** using the *Introduction to Reference Work* (William A. Katz) example. *(4 Marks)*  
+(a) Explain the **purpose and starting point** of the **specific-to-general approach**, and outline its **THREE (3)-step workflow** using the *Introduction to Reference Work* (William A. Katz) example. *(4 Marks)*  
 (b) Explain **FOUR (4) related modern techniques** that follow specific-to-general logic (*Pearl growing, Backward citation chaining, Forward citation chaining, Shelf browsing & "similar items"*). *(4 Marks)*  
 (c) State one major **advantage** and one major **limitation** of the specific-to-general approach. *(2 Marks)*  
 
-### Question 13: General-to-Specific Approach, Syndetic Structure & Strategy Selection (10 Marks)
-(a) Define the **general-to-specific approach** and explain the **FOUR (4) syndetic structure relationships** (*BT, NT, RT, USE/UF*) in a controlled vocabulary with examples. *(5 Marks)*  
+### Question 13: General-to-Specific Approach, Syndetic Structure & Controlled Vocabularies (10 Marks)
+(a) Explain how the **general-to-specific approach** narrows a broad topic, and describe the **FOUR (4) syndetic structure relationships** (*BT, NT, RT, USE/UF*) in a controlled vocabulary with examples. *(5 Marks)*  
 (b) Identify **THREE (3) major controlled vocabularies/thesauri** (*LCSH, Sears List, MeSH, or database thesauri like ERIC/LISTA*) and explain how **alphabetical listings** and **tree (hierarchical) structures** work together to determine the correct level of specificity. *(3 Marks)*  
-(c) Indicate which bibliographic approach (**Specific-to-General**, **General-to-Specific**, or **Both**) is best suited for: (i) a user who already has a key lecturer-recommended article, and (ii) a postgraduate conducting a comprehensive literature review. *(2 Marks)*  
+(c) State **TWO (2) advantages** and **TWO (2) limitations** of the general-to-specific approach. *(2 Marks)*  
 
 ### Question 14: Katz's Classification of Reference Questions (10 Marks)
-Using **William A. Katz's** classification in *Introduction to Reference Work*, explain each of the **FOUR (4) types of reference questions** by stating its definition, one concrete example, and its best librarian response/characteristics:  
+Using **William A. Katz's** classification in *Introduction to Reference Work*, explain each of the **FOUR (4) types of reference questions** by stating **what the user seeks**, **one concrete example**, and its **characteristics and best librarian response**:  
 * (a) **Directional Questions** (including the hidden-need caution) *(2.5 Marks)*  
 * (b) **Ready Reference Questions** *(2.5 Marks)*  
 * (c) **Specific-Search Questions** (*specific needs questions*) *(2.5 Marks)*  
 * (d) **Research Questions** *(2.5 Marks)*  
 
 ### Question 15: Matching Search Strategy to Question Type & Integrated Scenario (10 Marks)
-(a) Explain why a librarian's search strategy must be **proportional** to the type of reference question, and describe the consequences of mismatching effort in **both directions** (over-searching a directional question vs. under-searching a research question). *(3 Marks)*  
-(b) A UiTM diploma student approaches the PTAR reference desk saying: *"I need information on e-book use in Malaysian academic libraries for my assignment."* Design a complete professional response covering:  
-* (i) Classification of the question type under Katz's taxonomy and justification *(1.5 Marks)*  
+(a) Explain why a librarian's search strategy must be **proportional** to the type of reference question, and describe the consequences of mismatching effort in **both directions** (treating a research question as ready reference vs. treating a directional question as research). *(3 Marks)*  
+(b) A UiTM diploma student approaches the library reference desk saying: *"I need information on e-book use in Malaysian academic libraries for my assignment."* Design a complete professional response covering:  
+* (i) Classification of the question type under Katz's classification and justification *(1.5 Marks)*  
 * (ii) Three clarifying questions from Carter Alexander's Step 1 *(1.5 Marks)*  
 * (iii) Three appropriate Malaysian/academic sources to prioritise and locate *(1.5 Marks)*  
-* (iv) A valid nested Boolean search string using phrase searching and truncation *(1.5 Marks)*  
+* (iv) Two computer-assisted search techniques (such as Boolean operators, truncation, phrase searching, or filters/limits) with concrete query examples tailored to this topic *(1.5 Marks)*  
 * (v) One Step 6 follow-up evaluation question *(1 Mark)*  
 
 ---
@@ -438,7 +440,7 @@ Using **William A. Katz's** classification in *Introduction to Reference Work*, 
 ### Section A Answer Key (1 Mark Each — 55 Marks)
 1. **B** (Unplanned relies on luck; planned succeeds by design through systematic understanding, source selection, and evaluation)
 2. **B** (Information overload, misinformation, and AI-generated content make a strategy essential as a filter)
-3. **B** (A process for fastest/most efficient answers AND a comprehensive plan for finding information)
+3. **C** (The plan perspective covers thinking before searching—need, form, existence, location, organisation, retrieval—while the process perspective covers fast, efficient execution while searching)
 4. **B** (Deliberate, systematic, and flexible)
 5. **B** (Strategy = overall plan; Technique = tactics inside a source like Boolean/truncation; Tool = source/system like OPAC/database)
 6. **C** (Defining the information need)
@@ -447,7 +449,7 @@ Using **William A. Katz's** classification in *Introduction to Reference Work*, 
 9. **B** (Optimal use of library resources)
 10. **A** (Professional accountability)
 11. **B** (Information avoidance: systematic strategy protects against user blind spots/selective bias while respecting user limits via Step 1 clarification)
-12. **C** (Carter Alexander, 1936)
+12. **A** (Its logical six-step sequence still underpins modern database and AI-assisted searching today)
 13. **B** (Cyclic, not linear — Step 6 loops back to Step 1/earlier steps until need is met or referral is made)
 14. **B** (Clarify → Select → Prioritise → Locate → Search → Evaluate and repeat)
 15. **B** (Polysemy/domain disambiguation, e.g., *virus* in medicine vs. CS; *mercury* as element, planet, or Roman god)
@@ -471,22 +473,22 @@ Using **William A. Katz's** classification in *Introduction to Reference Work*, 
 33. **B** (UiTM Institutional Repository / IR)
 34. **B** (Can produce inaccurate or fabricated references; must verify against authoritative sources)
 35. **B** (Loss of context)
-36. **A** (Databases operate on formal indexing languages, controlled vocabularies, and Boolean logic, not natural language prose)
-37. **B** (*the, in, of, on, what, how*)
-38. **B** (George Boole, 1815–1864)
-39. **B** (`AND` — intersection, narrows search, increases Precision)
-40. **C** (`OR` — union, broadens search, increases Recall)
-41. **B** (Risk of inadvertently removing relevant documents that happen to mention the excluded term)
-42. **B** (Root stem words: *library, libraries, librarian, librarians, librarianship*)
-43. **B** (Wildcard `?` or `#`)
-44. **B** (Groups `OR` terms so they evaluate before `AND`)
-45. **C** (`SU("academic libraries")`)
-46. **B** ($\frac{\text{Number of Relevant Documents Retrieved}}{\text{Total Number of Documents Retrieved}} \times 100\%$)
-47. **B** (Precision = $40/50 \times 100\% = 80\%$; Recall = $40/200 \times 100\% = 20\%$)
-48. **B** (Increases Recall, decreases Precision — yields more documents with higher noise)
+36. **D** (Full-text databases like ScienceDirect, Emerald Insight, and EBSCOhost provide complete article/e-book text; Scopus, Web of Science, and MyCite are bibliographic/citation databases)
+37. **C** (Remote access from anywhere at any time is essential for distance and off-campus learners)
+38. **A** (`AND` narrows, `OR` broadens, and `NOT` excludes terms—e.g., `e-books AND academic libraries`, `e-books OR electronic books`, `virus NOT computer`)
+39. **B** (`e-books OR electronic books` broadens the search to capture articles using either term)
+40. **D** (Quotation marks keep enclosed words together in exact order, e.g., `"digital reference services"`)
+41. **C** (Limiting a search to the title, author, abstract, or subject field increases precision)
+42. **B** (Root stem words: *library, libraries, librarian, librarianship*)
+43. **B** (Wildcard `?` retrieves single-character spelling variants such as *woman* and *women* via `wom?n`)
+44. **A** (Controlled vocabulary retrieves records consistently regardless of the different words individual authors use)
+45. **D** (Printed sources and shelves group related entries/items side by side, whereas digital results appear as separate records)
+46. **C** (They complement each other—e.g., starting in a print encyclopaedia for terminology before searching databases, or locating a key book in a database and reading it in print)
+47. **A** (Intended use and end user—such as asking on behalf of a lecturer, manager, or family member—determine required authority and depth)
+48. **C** (Depends heavily on the quality of the starting item and its indexing; poor indexing or narrow coverage may miss important material)
 49. **B** (Specific-to-general approach)
 50. **B** (Forward citation chaining)
-51. **B** (Network of relationships between terms in a thesaurus/subject heading list mapping concepts and vocabulary)
+51. **B** (Maps term relationships—BT, NT, RT, USE/UF—so the searcher can navigate from a broad concept to the exact specificity needed)
 52. **D** (USE / Used For — UF)
 53. **B** (Medical Subject Headings — MeSH)
 54. **B** (Directional question)
@@ -500,10 +502,10 @@ Using **William A. Katz's** classification in *Introduction to Reference Work*, 
 * **(a) Unplanned vs. Planned Search & Modern Digital Challenges (4m):**
   * **Unplanned vs. Planned (1m):** Unplanned searching types a few words into Google/catalogue and scans the first page hoping for luck; planned searching understands the need, selects likely sources, searches systematically, and evaluates results — succeeding by design.
   * **Three Digital-Era Challenges (3m — 1m each):** (1) *Information overload* (Google Scholar returns hundreds of thousands of hits; discovery systems index millions of records); (2) *Misinformation*; (3) *AI-generated content* (requiring strategy as a filter to reach accurate, authoritative answers).
-* **(b) Two Definitions & Three Characteristics (3m):**
-  * **Process definition (1m):** The process of finding answers to reference queries in the fastest and most efficient way (emphasising speed/efficiency at the reference desk).
-  * **Comprehensive plan definition (1m):** A comprehensive plan for finding information, including defining the need, determining form, existence, location, organisation, and retrieval (emphasising thinking before typing keywords).
-  * **Three characteristics (1m):** Deliberate (thought through in advance), systematic (follows logical steps), and flexible (revised when initial attempts fail).
+* **(b) Two Complementary Perspectives & Three Characteristics (3m):**
+  * **As a process (1m):** Finding answers to reference queries in the fastest and most efficient way (emphasising speed and efficiency at the reference desk).
+  * **As a comprehensive plan (1m):** Planning before typing keywords—defining the information need, determining form, existence, location, organisation, and how to retrieve it.
+  * **Three characteristics (1m):** Deliberate (thought through in advance), systematic (follows a logical sequence of steps), and flexible (revised when initial attempts fail).
 * **(c) Search Strategy vs. Search Technique vs. Search Tool (3m — 1m each with example):**
   * **Search Strategy:** Overall plan deciding which tools to use, in what order, and with which techniques (e.g., clarifying a diabetes query, checking MyHEALTH before Medline/PubMed).
   * **Search Technique:** Specific tactics used inside a source (e.g., Boolean `AND`/`OR`/`NOT`, truncation `librar*`, phrase searching `"digital reference"`).
@@ -567,9 +569,9 @@ Using **William A. Katz's** classification in *Introduction to Reference Work*, 
   * **Example Follow-up Question (1m):** *"Does this completely answer your question?"* OR *"Do you need only Malaysian data, or can studies from other ASEAN countries also be included?"*
 
 #### Question 6 (10 Marks)
-* **(a) Manual Search Definition & Access Points (3m):**
-  * **Definition (1m):** A search carried out using printed or physical reference sources (dictionaries, encyclopaedias, card/book catalogues, bibliographies, printed indexes/abstracts, yearbooks, handbooks).
-  * **Five Access Points (2m — 0.4m each):** Alphabetical arrangement of entries; Table of contents; Index; Cross-references (*"see"* and *"see also"*); Classification arrangement on the shelf.
+* **(a) How Manual Search is Conducted, Printed Sources & Access Points (3m):**
+  * **Conduct & Four Printed Sources (1.5m):** Carried out using printed or physical reference sources—such as dictionaries, encyclopaedias, card/book catalogues, bibliographies, printed indexes and abstracts, yearbooks, and handbooks (name any 4).
+  * **Five Physical Access Points (1.5m — 0.3m each):** Alphabetical arrangement of entries; Table of contents; Index; Cross-references (*"see"* and *"see also"*); Classification arrangement on the shelf (then reading, scanning, and comparing entries).
 * **(b) Four Advantages of Manual Search (4m — 1m each, any 4 of 5):**
   1. **Browsability:** Related entries appear side by side; shelf browsing around a call number sparks serendipitous discovery missed by keyword searches.
   2. **Context and overview:** Subject encyclopaedias/handbooks present structured, edited context before deeper searching.
@@ -581,10 +583,10 @@ Using **William A. Katz's** classification in *Introduction to Reference Work*, 
   * **Example (0.75m):** A student unfamiliar with bibliometrics checks a printed subject encyclopaedia of LIS to grasp key concepts and terminology before searching databases for recent journal articles.
 
 #### Question 7 (10 Marks)
-* **(a) Computer-Assisted Search Definition & Digital Tools (5m):**
-  * **Definition (0.5m):** Searching carried out using digital tools and electronic information systems.
+* **(a) Digital Tool Categories in Computer-Assisted Search (5m):**
+  * **Overview (0.5m):** Searching carried out using digital tools and electronic information systems.
   * **Any Five Tool Categories with Examples (4.5m — 0.9m each):**
-    1. *OPACs & discovery systems:* Identify holdings; discovery searches catalogue + subscribed e-journals/e-books via one search box (e.g., UiTM OPAC/discovery).
+    1. *OPACs & discovery systems:* Identify holdings; discovery searches catalogue + subscribed e-journals/e-books via one search box (e.g., UiTM Library catalogue / discovery system).
     2. *Bibliographic & citation databases:* **Scopus**, **Web of Science**, **MyCite** (citation tracking, subject/year/document filters).
     3. *Full-text databases:* **ScienceDirect**, **Emerald Insight**, **EBSCOhost** (complete article/e-book text).
     4. *Search engines & scholarly search engines:* **Google**, **Google Scholar** (massive coverage, though coverage/ranking not fully transparent).
@@ -608,99 +610,99 @@ Using **William A. Katz's** classification in *Introduction to Reference Work*, 
   * **Workflow 2 — Digital to Manual (1.5m):** Search an OPAC or bibliographic database to identify a key monograph or older Malaysian report/gazette, then locate and consult the physical book in print on the library shelf.
 
 #### Question 9 (10 Marks)
-* **(a) Information Need vs. Query Formulation (2m):** Users express **information needs** in conversational natural language prose [1m], whereas IR systems and bibliographic databases operate on **formal indexing languages, controlled vocabularies, and Boolean mathematical logic**, requiring systematic translation into structured queries [1m].
-* **(b) Five Steps of Electronic Search Strategy Formulation (2.5m — 0.5m each):**
-  1. Analyze the request and identify core concepts
-  2. Brainstorm synonyms, alternate spellings, and related terms
-  3. Select search operators (Boolean, truncation, nesting)
-  4. Choose the target database and execute the initial search
-  5. Evaluate results and iteratively reformulate
-* **(c) Applied Concept Breakdown & Synonym Expansion (5.5m):**
-  * **Stop Words Discarded (1m):** *The, of, on, the, of* (general stop words include *the, in, of, on, what, how*).
-  * **Three Core Concepts & Synonyms (4.5m — 1.5m per concept: 0.5m concept + 1m for ≥2 terms):**
-    * *Concept 1 (Channel / Condition):* Social media addiction → `"social media"`, `"social network*"`, `"social media addiction"`, `"problematic smartphone use"`
-    * *Concept 2 (Outcome / Metric):* Academic performance → `"academic performance"`, `GPA`, `"academic achievement"`
-    * *Concept 3 (Target Population):* University students → `"university students"`, `undergraduates`, `"college students"`
+* **(a) Three Boolean Operators (3m — 1m each):**
+  1. **`AND` (Narrows search):** Retrieves records containing both terms (e.g., `e-books AND academic libraries`).
+  2. **`OR` (Broadens search):** Retrieves records containing either term (e.g., `e-books OR electronic books`).
+  3. **`NOT` (Excludes terms):** Removes unwanted records containing the excluded term (e.g., `virus NOT computer`).
+* **(b) Four Additional Search Techniques (5m — 1.25m each):**
+  1. **Truncation and wildcards:** `librar*` retrieves *library, libraries, librarian,* and *librarianship*; `wom?n` retrieves *woman* and *women*.
+  2. **Phrase searching:** Quotation marks keep words together in exact order (e.g., `"digital reference services"`).
+  3. **Field searching:** Limiting a search to the title, author, abstract, or subject field increases precision.
+  4. **Controlled vocabulary:** Using a database's own subject headings or thesaurus terms retrieves records consistently, regardless of the different words individual authors use.
+* **(c) Filters and Limits (2m):**
+  * **Four Limit Criteria (1m — 0.25m each):** Publication year, language, document type, subject area, or country (any 4).
+  * **AI Literacy Example (1m):** A student searching Scopus, Google Scholar, or library databases for recent journal articles on AI literacy among Malaysian university students applies a **publication-year filter for the last five years** to cut out older, irrelevant hits.
 
 #### Question 10 (10 Marks)
-* **(a) Three Boolean Operators by George Boole (1815–1864) (4.5m — 1.5m each):**
-  1. **`AND` (Intersection):** Retrieves documents containing **both** terms; **narrows** search and increases Precision (e.g., `libraries AND "artificial intelligence"` or `e-books AND academic libraries`).
-  2. **`OR` (Union):** Retrieves documents containing **either** term or **both**; **broadens** search and increases Recall (e.g., `adolescents OR teenagers OR youth` or `e-books OR electronic books`).
-  3. **`NOT` / `AND NOT` (Exclusion):** Eliminates documents containing the excluded term; **narrows** search but carries risk of inadvertently removing relevant records (e.g., `jaguar NOT car` or `virus NOT computer`).
-* **(b) Five Advanced Search Operators & Syntax (5.5m — 1.1m each):**
-  1. **Phrase Searching (`""`):** Forces exact adjacent word order (e.g., `"digital reference service"`).
-  2. **Truncation (`*` or `$`):** Searches root stems with multiple endings (e.g., `librar*` → *library, libraries, librarian, librarians, librarianship*).
-  3. **Wildcards (`?` or `#`):** Replaces a single character for spelling variants (e.g., `wom?n` → *woman/women*; `colo?r` → *color/colour*).
-  4. **Nesting Parentheses (`()`):** Groups Boolean logic so `OR` expressions evaluate before `AND` (e.g., `("information literacy" OR "digital literacy") AND (curriculum OR syllabus)`).
-  5. **Field Limiting (`TI`, `AU`, `SU`):** Restricts search to specific metadata fields (e.g., `TI("virtual reference")`, `AU("Cassell, K.")`, `SU("academic libraries")`).
+* **(a) Four Limitations of Computer-Assisted Searching (4m — 1m each, any 4 of 5):**
+  1. **Information overload:** Large result sets can overwhelm users.
+  2. **Dependence on search skills:** Poorly constructed searches may produce irrelevant results or miss important material.
+  3. **Variable quality:** Web and AI sources range from authoritative to unreliable, requiring careful evaluation.
+  4. **Cost and access:** Subscription databases are expensive, and access depends on licences, infrastructure, and internet connectivity.
+  5. **Loss of context:** Retrieving isolated records or snippets can cause users to miss the broader context of a topic.
+* **(b) Search Engines vs. AI-Assisted Tools — Benefits & Risks (4m):**
+  * **Search engines & scholarly search engines (2m):** Tools like **Google** and **Google Scholar** index a very large range of web content and scholarly literature [1m], **but** their coverage and ranking methods are not fully transparent [1m].
+  * **AI-assisted tools (2m):** Generative AI chatbots and AI research assistants help users explore a topic, suggest keywords, and summarise literature [1m], **but** they can produce inaccurate or fabricated references, so outputs must always be verified against authoritative sources [1m].
+* **(c) Two Step 5 Corrective Actions (2m — 1m each):**
+  1. **Adjust query / apply filters:** Change keywords or apply a publication-date filter if a database returns mostly outdated results.
+  2. **Know when to stop and switch:** Once confident a source lacks suitable material, stop searching it and move to the next prioritised source.
 
 #### Question 11 (10 Marks)
-* **(a) Exact Formulas (2m — 1m each):**
-  * $\text{Precision} = \frac{\text{Number of Relevant Documents Retrieved}}{\text{Total Number of Documents Retrieved}} \times 100\%$
-  * $\text{Recall} = \frac{\text{Number of Relevant Documents Retrieved}}{\text{Total Number of Relevant Documents Existing in the Database}} \times 100\%$
-* **(b) Numerical Calculation (4m):**
-  * **Precision (2m):** $\frac{60}{80} \times 100\% = 0.75 \times 100\% = \mathbf{75\%}$ (1m formula substitution + 1m answer)
-  * **Recall (2m):** $\frac{60}{250} \times 100\% = 0.24 \times 100\% = \mathbf{24\%}$ (1m formula substitution + 1m answer)
-* **(c) Inverse Trade-Off Analysis (4m):**
-  * **(i) Adding `OR` synonyms and truncation (`*`) (2m):** **Increases Recall** (captures more relevant variants) and **decreases Precision** (yields larger result sets with greater irrelevant noise).
-  * **(ii) Adding mandatory `AND` concepts and `TI` field limiting (2m):** **Increases Precision** (retrieves highly focused, on-topic documents) and **decreases Recall** (misses borderline studies or relevant works whose terms appear only in the abstract/text).
+* **(a) Complementary Nature & Search Direction (2m):**
+  * **Not mutually exclusive (1m):** Experienced searchers often switch between both approaches during a single search depending on what the user brings to the search; both aim to retrieve the most relevant items with the least wasted effort.
+  * **Direction of movement (1m):** **Specific-to-general** moves **outward** from a known relevant item, whereas **general-to-specific** moves **inward** from a broad concept to a precise term.
+* **(b) Matching Four User Situations to Approaches (8m — 2m each: 1m approach + 1m reasoning):**
+  * **(i) User already has a relevant book, article, or author (2m):** **Specific-to-general** — the known item's subject headings and citations lead directly to similar items.
+  * **(ii) User has only a broad or vague topic (2m):** **General-to-specific** — a thesaurus helps narrow the broad topic down to the precise term needed.
+  * **(iii) User is unfamiliar with the subject's terminology (2m):** **General-to-specific** — the thesaurus's syndetic structure reveals the correct controlled vocabulary used by indexers.
+  * **(iv) Search needs to be comprehensive, e.g., literature review (2m):** **Both** — start broad (general-to-specific) to map the field and terminology, then use key items (specific-to-general) to chain outward.
 
 #### Question 12 (10 Marks)
-* **(a) Specific-to-General Definition, Workflow & Example (4m):**
-  * **Definition (1m):** A bibliographic search starting from an already known relevant item or topic and expanding outward to find similar items.
+* **(a) Purpose, Starting Point & Three-Step Workflow (4m):**
+  * **Purpose & Starting Point (1m):** Used when the searcher already has a known relevant item or topic in mind and expands outward from that specific item to find other items like it.
   * **Three-Step Workflow with Katz Example (3m — 1m each):**
     1. *Start with a known item:* E.g., the user knows *Introduction to Reference Work* by William A. Katz.
     2. *Examine its description:* Inspect its OPAC/database record for assigned subject headings, descriptors, keywords, and classification number (e.g., *Reference services (Libraries)*).
     3. *Use subject headings to find similar items:* Click or search under that heading to locate other books on reference services by different authors.
 * **(b) Four Related Modern Techniques (4m — 1m each):**
   1. **Pearl growing:** Using terms/descriptors discovered in one highly relevant ("pearl") record to build a stronger search retrieving more relevant records.
-  2. **Backward citation chaining:** Checking the reference list/bibliography of a known article to locate earlier foundational works.
+  2. **Backward citation chaining:** Checking the reference list of a known article to locate earlier relevant works.
   3. **Forward citation chaining:** Using *"Cited by"* in Google Scholar, Scopus, or Web of Science to find later works citing the known article.
   4. **Shelf browsing & "similar items":** Physically browsing books around the known item's call number on the shelf, or clicking *"related records"* / *"similar articles"* in databases.
 * **(c) Advantage & Limitation (2m):**
-  * **Advantage (1m):** Highly efficient and relevant because it builds outward from an item already verified as useful (and modern OPACs make headings clickable).
+  * **Advantage (1m):** Efficient and relevant because it starts from an item already known to be useful (and modern OPACs make headings clickable).
   * **Limitation (1m):** Results depend heavily on the quality of the starting item and its indexing; if poorly indexed or focused on only one aspect, important material will be missed.
 
 #### Question 13 (10 Marks)
-* **(a) General-to-Specific Definition & Syndetic Structure (5m):**
-  * **Definition (1m):** Starting with a broad topic and progressively narrowing to the exact term/concept needed—especially useful when the user lacks precise terminology.
+* **(a) Narrowing Process & Syndetic Structure (5m):**
+  * **How it narrows (1m):** Starts with a broad topic and progressively narrows down to the exact term/concept needed—especially useful when the user has only a general idea and lacks precise terminology.
   * **Four Syndetic Relationships (4m — 1m each with example):**
     1. **Broader Term (BT):** More general concept (e.g., *Health* is broader than *Consumer health information*).
     2. **Narrower Term (NT):** More specific concept (e.g., *Consumer health information* is narrower than *Health information*).
     3. **Related Term (RT):** Associated concept at a similar level (e.g., *Health literacy*).
     4. **USE / Used For (UF):** Directs from a non-preferred term to the authorised term (e.g., *Electronic books USE E-books*).
 * **(b) Controlled Vocabularies & Combined Displays (3m):**
-  * **Any Three Thesauri/Heading Lists (1.5m — 0.5m each):** **LCSH** (Library of Congress Subject Headings — academic/Malaysian university libraries), **Sears List of Subject Headings** (small/school libraries), **MeSH** (Medical Subject Headings — NLM/PubMed/MEDLINE), or **Database thesauri** (e.g., ERIC, LISTA).
-  * **Alphabetical + Tree Structure Together (1.5m):** Alphabetical listing locates a term and shows its BT, NT, and RT links [0.75m]; the tree (hierarchical) structure (notably in MeSH) displays its position from broadest category to most specific term, enabling upward/downward navigation to find the ideal specificity [0.75m].
-* **(c) Selecting the Appropriate Approach (2m — 1m each):**
-  * **(i) User has a key recommended article:** **Specific-to-General** (use its subject headings and citations to expand to similar items).
-  * **(ii) Postgraduate doing a comprehensive literature review:** **Both** (use General-to-Specific to map the field and vocabulary, then Specific-to-General to chain outward from key works).
+  * **Any Three Thesauri/Heading Lists (1.5m — 0.5m each):** **LCSH** (Library of Congress Subject Headings — widely used in academic/Malaysian university libraries), **Sears List of Subject Headings** (simpler list for small/school libraries), **MeSH** (Medical Subject Headings — U.S. National Library of Medicine, used in PubMed/MEDLINE), or **Database thesauri** (e.g., ERIC, LISTA).
+  * **Alphabetical + Tree Structure Together (1.5m):** Alphabetical listing locates a term and shows its BT, NT, and RT links [0.75m]; the tree (hierarchical) structure (notably in MeSH) displays its position from broadest category to most specific term, enabling upward/downward navigation to find the ideal specificity (e.g., narrowing *"health information"* to *"Consumer health information"*) [0.75m].
+* **(c) Advantages & Limitations of General-to-Specific Approach (2m):**
+  * **Any Two Advantages (1m — 0.5m each):** Systematic; helps users who lack subject knowledge; ensures the search uses the vocabulary that indexers actually used.
+  * **Any Two Limitations (1m — 0.5m each):** Takes more time at the start; requires familiarity with controlled vocabularies; may lag behind new terminology since thesauri are revised only periodically.
 
 #### Question 14 (10 Marks)
 * **(a) Directional Questions (2.5m):**
-  * *Definition (1m):* Ask where something is located in the library or how to use a facility/service (library itself, not information content).
-  * *Example (0.5m):* *"Where is the journal section?"*, *"Where can I print my assignment?"*, or *"How do I book a discussion room?"*
-  * *Characteristics & Caution (1m):* Answered in seconds using building/policy knowledge without consulting sources (often via signage, floor plans, FAQs, chatbots, support staff), **but** watch for hidden info needs (e.g., *"Where are the law books?"* may hide *"I need cases on cybercrime"*).
+  * *Focus / What the user seeks (1m):* Where something is located in the library or how to use a facility/service (library itself, not information content).
+  * *Example (0.5m):* *"Where is the journal section?"*, *"Where can I print my assignment?"*, *"Which floor are the Malay fiction books on?"*, or *"How do I book a discussion room?"*
+  * *Characteristics & Caution (1m):* Answered in seconds using building, service, and policy knowledge without consulting sources (often via signage, floor plans, FAQs, chatbots, support staff), **but** watch for hidden info needs (e.g., *"Where are the law books?"* may hide *"I need cases on cybercrime"*).
 * **(b) Ready Reference Questions (2.5m):**
-  * *Definition (1m):* Quick, short, factual ("quick fact" / "fact-finding") questions answered in a single reference source (dictionary, encyclopaedia, almanac, yearbook, directory, handbook).
-  * *Example (0.5m):* *"What is an ISBN?"*, *"What is the population of Kedah?"*, or *"When did Malaysia achieve independence?"*
+  * *Focus / What the user seeks (1m):* Quick, short, factual ("quick fact" / "fact-finding") answers found in a single reference source (dictionary, encyclopaedia, almanac, yearbook, directory, handbook).
+  * *Example (0.5m):* *"What is an ISBN?"*, *"Who wrote this book?"*, *"What is the population of Kedah?"*, *"What is the telephone number of Perpustakaan Negara Malaysia?"*, or *"When did Malaysia achieve independence?"*
   * *Characteristics & Response (1m):* Short search strategy (clarify briefly, select obvious authoritative current source, search, confirm; cross-check important facts against a second source).
 * **(c) Specific-Search Questions (2.5m):**
-  * *Definition (1m):* Ask for information/materials (more than a single fact) on a focused topic for an assignment, report, or presentation (*specific needs questions*).
-  * *Example (0.5m):* *"Find articles on AI literacy among university students"* or *"reports on e-book use in Malaysian academic libraries."*
-  * *Characteristics & Response (1m):* Most common in academic libraries; applies most of the 6 steps (scope clarification, selecting/prioritising catalogue/databases/Google Scholar, keyword & Boolean search, evaluation); yields a manageable set of materials and offers an opportunity to teach independent searching.
+  * *Focus / What the user seeks (1m):* Information or materials (more than a single fact) on a particular focused topic for an assignment, report, or presentation (*specific needs questions*).
+  * *Example (0.5m):* *"Find articles on AI literacy among university students"*, *"I need some books on customer service in public libraries"*, or *"Do you have any reports on e-book use in Malaysian academic libraries?"*
+  * *Characteristics & Response (1m):* Most common in academic libraries; applies most of the 6 steps (scope clarification, selecting/prioritising catalogue/databases/Google Scholar, keywords & Boolean operators, evaluation); yields a manageable set of materials and offers an opportunity to teach independent searching.
 * **(d) Research Questions (2.5m):**
-  * *Definition (1m):* Deep, extensive investigation of a topic for a thesis, dissertation, grant proposal, systematic review, policy study, or publication (postgrads, academics, researchers).
-  * *Example (0.5m):* *"Prepare a literature review on digital reference services"* or *"PhD on research collaboration in Malaysia since 2000."*
-  * *Characteristics & Response (1m):* Requires multiple search cycles, both bibliographic approaches, multiple databases, documented reproducible search strings, reference management, and critical evaluation over hours/days (often via scheduled research consultations or liaison/subject librarians).
+  * *Focus / What the user seeks (1m):* Deep, extensive investigation of a topic for a thesis, dissertation, grant proposal, systematic review, policy study, or publication (postgrads, academics, professional researchers).
+  * *Example (0.5m):* *"Prepare a literature review on digital reference services"*, *"PhD on research collaboration in Malaysia since 2000"*, or *"Find all published evidence on the impact of library outreach programmes."*
+  * *Characteristics & Response (1m):* Requires multiple search cycles, both bibliographic approaches, multiple databases, documented reproducible search strings, reference management, and critical evaluation over hours/days/several consultations (often via scheduled research consultations or liaison/subject librarians).
 
 #### Question 15 (10 Marks)
 * **(a) Proportionality & Mismatch Consequences (3m):**
-  * **Proportionality Principle (1m):** Search effort must increase proportionally with question complexity; identifying question type is an essential part of Step 1.
-  * **Mismatch Consequences (2m):** Treating a **research question as ready reference** produces a shallow, inadequate answer [1m]; treating a **directional question as research** wastes both the librarian's and user's time [1m].
+  * **Proportionality Principle (1m):** Search effort must increase proportionally with question complexity; identifying question type during the reference interview is an essential part of Step 1.
+  * **Mismatch Consequences (2m):** Treating a **research question as ready reference** produces a shallow, inadequate answer [1m]; treating a **directional question as research** wastes the user's time [1m].
 * **(b) Integrated UiTM Scenario Response (7m):**
   * **(i) Katz Classification (1.5m):** **Specific-search question** (specific needs question) — asks for a focused selection of materials/studies for an academic assignment rather than a single fact or location.
-  * **(ii) Three Step 1 Clarifying Questions (1.5m — 0.5m each):** E.g., *Recency/Time frame* (last 5 years?), *Amount & Level* (how many sources for a diploma assignment?), *Format* (journal articles, statistics, reports; English or Malay?).
-  * **(iii) Three Prioritised Sources (1.5m — 0.5m each):** E.g., UiTM Library OPAC/Discovery System (local books/theses), **MyCite** (Malaysian journals), and **Scopus** / **Google Scholar** / **Emerald Insight** (peer-reviewed LIS articles).
-  * **(iv) Nested Boolean Search String (1.5m):** E.g., `("e-book*" OR "electronic book*") AND ("academic librar*" OR "university librar*") AND Malaysia*` (0.5m phrase quotes + 0.5m truncation + 0.5m proper `OR` nesting with `AND`).
-  * **(v) Step 6 Follow-Up Evaluation Question (1m):** E.g., *"Do these articles meet your assignment requirements, or would you also like studies from neighbouring ASEAN academic libraries?"*
+  * **(ii) Three Step 1 Clarifying Questions (1.5m — 0.5m each):** *How recent?* (e.g., last 5 years); *How much?* (e.g., a few reliable sources for a diploma assignment); *What level / format?* (diploma-level, statistics/journal articles/reports, English or Malay).
+  * **(iii) Three Prioritised Sources (1.5m — 0.5m each):** **UiTM Library catalogue** (books/local materials), **MyCite** (Malaysian journals), and **Scopus** or **Google Scholar** (scholarly articles).
+  * **(iv) Two Computer-Assisted Search Techniques with Examples (1.5m — 0.75m each):** E.g., **Boolean operators & phrase searching** (`"e-book use" AND "academic libraries" AND Malaysia`), **Truncation** (`librar*` to retrieve *library, libraries*), or **Publication-year filter** (restricting to the last five years).
+  * **(v) Step 6 Follow-Up Evaluation Question (1m):** E.g., *"Does this completely answer your question, or do you need only Malaysian data rather than studies from other ASEAN countries?"*

@@ -1,327 +1,327 @@
 {
   "c2_a1": {
-    "A": "Information technology actually removed physical reading-room boundaries by enabling remote 24/7 digital access rather than restricting collections.",
-    "C": "IT shifted librarians toward interactive digital discovery, instruction, and query consultation instead of eliminating their professional role.",
-    "D": "Online catalogs (OPACs) replaced printed card drawers, not the reverse."
+    "A": "Information technology actually extended library reach beyond physical reading-room boundaries by facilitating global digital access rather than restricting collections.",
+    "C": "IT reshaped the skill sets required by library professionals and adapted reference services rather than eliminating librarians' roles.",
+    "D": "Digital transformation introduced electronic discovery and online access rather than replacing online catalogs with printed card drawers."
   },
   "c2_a2": {
-    "A": "Technology produced faster retrieval, digital resources, and mobile device access rather than slower print-only or desktop-locked delivery.",
-    "C": "Remote access expanded through networks while automated indexing replaced manual processes and electronic transmission replaced postal delivery.",
-    "D": "Digital transformation widened database variety and replaced card catalogs rather than enforcing fee-only access and shrinking options."
+    "B": "Reference services adapted to accommodate users who expect digital access as a standard service rather than closing reference desks.",
+    "C": "Libraries modernized their infrastructure for digital delivery instead of replacing computer networks with manual filing cabinets.",
+    "D": "Electronic resources allow authorized faculty and students to access collections remotely regardless of physical location."
   },
   "c2_a3": {
-    "A": "Physical binding, card sorting, manual stampers, and bookmobiles are traditional manual library operations rather than IT-driven innovations.",
-    "C": "Microfilm readers, fax machines, postal mail, and typewriters represent older analog equipment, not modern digital library innovations.",
-    "D": "Interlibrary shipping crates and print-only encyclopedias reflect physical pre-digital distribution rather than the Mind Map's IT impacts."
+    "A": "Slide 2 emphasizes that IT evolution changed every aspect of individual and organizational life and transformed libraries and reference services, not just publishers.",
+    "B": "Information technology transformed almost every aspect of reference services rather than reducing their importance or eliminating user needs.",
+    "D": "IT advancement brought wide-ranging changes across library reference services rather than being limited to back-office accounting."
   },
   "c2_a4": {
-    "A": "The Mind Map highlights students turning to online discovery tools like Google Scholar rather than relying solely on print almanacs.",
-    "C": "Borrowing hardcopy encyclopedias by post contradicts the digital shift toward instant online academic search habits.",
-    "D": "Rather than avoiding electronic databases, modern students heavily favor digital search platforms over print-only journals."
+    "A": "E-resources support remote access from various devices rather than restricting consultation to closed-stack reading rooms during office hours.",
+    "B": "Electronic resources are digital materials that specifically require computer hardware, networks, or mobile devices for electronic access.",
+    "C": "Electronic resources remain governed by publisher licensing restrictions, which library proxy services help navigate for authorized users."
   },
   "c2_a5": {
-    "A": "Printed reference books in closed stacks are physical print holdings rather than digitally encoded materials.",
-    "C": "Un-digitized handwritten manuscripts remain analog archival items until they are converted into digital format.",
-    "D": "Physical audio cassettes played inside library booths are analog media rather than networked digital e-resources."
+    "B": "Printed reference monographs and bound newspaper volumes in physical stacks are traditional print holdings rather than digital e-resources.",
+    "C": "Handwritten archival ledgers in vaults are analog physical artifacts rather than electronically accessible digital materials.",
+    "D": "Microfilm reels and analog audio cassettes played on standalone machines are analog media rather than networked electronic resources."
   },
   "c2_a6": {
-    "A": "Physical turnstile gates control building entry at the library doors and cannot authenticate remote off-campus database logins.",
-    "C": "Manual circulation stamps record physical book due dates at a desk rather than verifying remote electronic access rights.",
-    "D": "Postal interlibrary loan envelopes ship physical items between libraries rather than unlocking licensed online platforms."
+    "A": "Physical turnstile gates control building entry at library doors and cannot authenticate off-campus users through publisher licensing.",
+    "B": "Manual circulation date stamps record due dates on physical items rather than providing remote authentication to electronic collections.",
+    "D": "Postal interlibrary loan shipping labels move physical volumes between institutions rather than unlocking licensed digital databases."
   },
   "c2_a7": {
-    "A": "Supporting education and research is explicitly listed in the Chapter 2 Mind Map as one of the core reasons e-resources matter.",
-    "B": "Saving time and improving global communication is one of the stated benefits under Why Electronic Resources Matter in the Mind Map.",
-    "C": "Helping decision making is one of the four stated reasons why electronic resources matter in the Chapter 2 Mind Map."
+    "A": "Electronic resources broaden library access globally rather than restricting services solely to local walk-in borrowers.",
+    "B": "Libraries still need strategic planning, infrastructure upgrades, and digital rights management as electronic resources expand.",
+    "C": "Electronic resources expand digital access in response to technological advancements rather than replacing digital tools with print."
   },
   "c2_a8": {
-    "A": "Less Bulky than Paper concerns saving physical floor and shelf space inside the library rather than worldwide 24/7 remote access.",
-    "C": "Buying and Selling on the WWW refers to online vendor procurement, renewals, and Patron-Driven Acquisition rather than global researcher access.",
-    "D": "Online Users Tracking refers to analyzing usage metrics like COUNTER reports rather than removing geographical access barriers."
+    "A": "Less Bulky than Paper concerns saving physical floor and shelf space inside the library rather than worldwide remote accessibility.",
+    "C": "Buying and Selling on the WWW refers to acquiring and divesting digital collections in an online marketplace rather than global researcher access.",
+    "D": "Online Users Tracking refers to analyzing usage patterns of digital resources rather than removing geographical access barriers."
   },
   "c2_a9": {
-    "A": "Speedy Delivery describes fast electronic transmission of files over the Internet rather than concurrent multi-user reading.",
-    "C": "Easy to Revise, Manipulate, and Merge describes updating figures and combining digital files rather than simultaneous patron access.",
-    "D": "Enhance R&D Effectively focuses on accelerating scholarly innovation rather than allowing multiple students to read one file concurrently."
+    "A": "Speedy Delivery describes rapid electronic transmission of requested documents over the Internet rather than concurrent reading by multiple students.",
+    "B": "Easy to Revise, Manipulate, and Merge describes updating figures and combining digital documents rather than simultaneous access.",
+    "D": "Enhance R&D Effectively and Efficiently focuses on accelerating scientific study and innovation rather than concurrent e-book access."
   },
   "c2_a10": {
-    "B": "Less Bulky than Paper deals with eliminating physical shelf-storage space rather than emailing or sharing quality-intact digital files.",
-    "C": "Buying and Selling on the WWW addresses online library purchasing and subscription commerce rather than file dissemination via an LMS.",
-    "D": "Online Users Tracking involves monitoring downloads and sessions through usage analytics rather than distributing articles without wear."
+    "B": "Less Bulky than Paper deals with eliminating physical shelf-storage requirements rather than emailing or downloading quality-intact files.",
+    "C": "Buying and Selling on the WWW addresses acquiring or offering redundant collections online rather than sharing articles with users.",
+    "D": "Online Users Tracking involves monitoring usage patterns through analytics rather than distributing article copies without degradation."
   },
   "c2_a11": {
-    "A": "Simultaneous Access refers to multiple patrons reading the same resource at once rather than editing datasets and exporting citations.",
-    "C": "Globalized Reach describes borderless 24/7 retrieval across distances rather than updating, merging, and exporting digital data.",
-    "D": "Generate Satisfaction Among Users describes patron contentment from fast, convenient retrieval rather than data manipulation workflows."
+    "A": "Simultaneous Access refers to multiple patrons using the same resource concurrently rather than editing and merging documents.",
+    "B": "Globalized Reach describes borderless access from anywhere in the world rather than revising and combining data into custom reports.",
+    "C": "Generate Satisfaction Among Users describes patron contentment resulting from convenience and speed rather than data manipulation."
   },
   "c2_a12": {
-    "B": "Speedy Delivery focuses on rapid online article transmission rather than freeing physical stack areas for learning hubs.",
+    "B": "Speedy Delivery focuses on rapid online document delivery rather than freeing extensive shelf areas and storage facilities.",
     "C": "Add Value to Services describes interactive digital enhancements like hyperlinks and multimedia rather than saving physical building space.",
-    "D": "Online Users Tracking involves gathering usage statistics such as COUNTER reports rather than reducing physical shelf footprints."
+    "D": "Online Users Tracking involves gathering usage behavior data rather than lowering the library's physical storage footprint."
   },
   "c2_a13": {
-    "A": "Less Bulky than Paper refers to saving shelf space in the library rather than how fast an interlibrary article arrives online.",
-    "C": "Buying and Selling on the WWW covers commercial acquisition and license renewals rather than instantaneous document delivery.",
-    "D": "Simultaneous Access enables concurrent viewing by multiple readers rather than eliminating multi-week postal shipping delays."
+    "A": "Less Bulky than Paper refers to saving physical shelf space rather than how fast an interlibrary or purchased item arrives online.",
+    "B": "Buying and Selling on the WWW covers online acquisition and divestment of collections rather than instantaneous document delivery.",
+    "D": "Simultaneous Access enables concurrent viewing by multiple users rather than eliminating physical shipping wait times."
   },
   "c2_a14": {
-    "A": "Save User's Time focuses on rapid search filtering to locate items quickly rather than multimedia and interactive citation tools.",
-    "C": "Less Bulky than Paper pertains to physical storage reduction rather than searchable text, hyperlinks, and embedded translation features.",
-    "D": "Online Users Tracking measures patron usage via analytics rather than enriching resources with interactive digital extras."
+    "A": "Save User's Time focuses on advanced search filters locating items quickly rather than hyperlinked bibliographies and multimedia tools.",
+    "B": "Less Bulky than Paper pertains to physical storage reduction rather than searchable text, hyperlinks, and integrated social media.",
+    "C": "Online Users Tracking measures patron usage patterns via analytics rather than enriching resources with interactive tools."
   },
   "c2_a15": {
-    "B": "Buying and Selling on the WWW refers to e-resource procurement and licensing workflows rather than rapid Boolean searching.",
-    "C": "Promote Interaction with Remote Users focuses on virtual reference chat and webinars rather than metadata search speed.",
-    "D": "Less Bulky than Paper addresses physical floor-space savings rather than saving researchers' time through indexed search filters."
+    "B": "Buying and Selling on the WWW refers to online acquisition and divestment of collections rather than rapid keyword and subject searching.",
+    "C": "Promote Interaction with Remote Users focuses on virtual reference desks and webinars rather than search-filter speed.",
+    "D": "Less Bulky than Paper addresses physical storage savings rather than saving users' time through advanced search filters."
   },
   "c2_a16": {
-    "B": "Easy to Copy, Store, and Disseminate describes duplicating and sharing files without wear rather than patron satisfaction outcomes.",
-    "C": "Less Bulky than Paper relates to physical shelf-space savings rather than immediate point-of-need gratification.",
-    "D": "Buying and Selling on the WWW deals with vendor commerce and PDA rather than user satisfaction from fast retrieval."
+    "A": "Easy to Copy, Store, and Disseminate describes replicating and sharing files without quality loss rather than patron satisfaction outcomes.",
+    "C": "Less Bulky than Paper relates to physical shelf-space savings rather than higher satisfaction and increased usage rates.",
+    "D": "Buying and Selling on the WWW deals with acquiring and divesting digital resources rather than user satisfaction from convenience."
   },
   "c2_a17": {
-    "A": "Globalized Reach describes worldwide 24/7 user access rather than online vendor ordering, renewals, and PDA workflows.",
-    "C": "Simultaneous Access refers to concurrent multi-user reading permissions rather than purchasing and divesting digital subscriptions.",
-    "D": "Speedy Delivery describes rapid transmission of requested files to patrons rather than library acquisition commerce."
+    "A": "Globalized Reach describes worldwide access across geographical boundaries rather than buying and selling digital collections online.",
+    "B": "Simultaneous Access refers to concurrent multi-user access permissions rather than acquiring or offering redundant collections online.",
+    "D": "Speedy Delivery describes rapid transmission of requested files to researchers rather than marketplace acquisition and divestment."
   },
   "c2_a18": {
-    "A": "Less Bulky than Paper concerns reducing physical stack space rather than live virtual interactions with off-campus patrons.",
-    "C": "Easy to Revise, Manipulate, and Merge describes updating and combining data files rather than hosting webinars and live chat desks.",
-    "D": "Buying and Selling on the WWW addresses subscription purchasing and renewals rather than virtual reference consultations."
+    "A": "Less Bulky than Paper concerns reducing physical stack space rather than interactive virtual services for remote patrons.",
+    "B": "Easy to Revise, Manipulate, and Merge describes updating and combining digital documents rather than webinars and online consultations.",
+    "C": "Buying and Selling on the WWW addresses acquiring and divesting collections online rather than virtual help desks and tutorials."
   },
   "c2_a19": {
-    "B": "Simultaneous Access governs how many patrons can open a resource concurrently rather than measuring usage through COUNTER analytics.",
-    "C": "Add Value to Services refers to interactive media and citation tools rather than calculating cost-per-use from download logs.",
-    "D": "Globalized Reach describes worldwide availability across geographic boundaries rather than tracking search sessions and turnaways."
+    "B": "Simultaneous Access governs concurrent reading by multiple patrons rather than tracking usage behavior through analytics.",
+    "C": "Add Value to Services refers to hyperlinked bibliographies and multimedia tools rather than analyzing usage patterns for resource allocation.",
+    "D": "Globalized Reach describes worldwide availability across geographical limits rather than monitoring user preferences with analytics."
   },
   "c2_a20": {
-    "A": "Less Bulky than Paper addresses physical space savings rather than accelerating scholarly productivity and innovation.",
-    "C": "Buying and Selling on the WWW covers online subscription purchasing rather than fueling scientific research and development.",
-    "D": "Easy to Copy, Store, and Disseminate focuses on replicating and sharing files rather than driving institutional R&D output."
+    "A": "Less Bulky than Paper addresses physical space savings rather than accelerating scientific study and academic scholarship.",
+    "B": "Buying and Selling on the WWW covers online collection transactions rather than fueling research and development output.",
+    "D": "Easy to Copy, Store, and Disseminate focuses on replicating and sharing files rather than driving R&D productivity and innovation."
   },
   "c2_a21": {
-    "A": "Simultaneous access is widely available for university e-books whenever the library purchases multi-user or unlimited licenses.",
-    "C": "Simultaneous multi-user access is a feature of electronic collections, whereas print periodicals can only be read by one borrower at a time.",
-    "D": "Digital files replicate without physical degradation regardless of how many patrons view them simultaneously."
+    "A": "Neither feature restricts files to printouts or blocks remote downloads; both enhance digital manipulation and data-driven service planning.",
+    "B": "Eliminating physical shelf space is Less Bulky than Paper, and converting files into print loans contradicts Speedy Delivery.",
+    "C": "Managing online buying and selling is covered under Buying and Selling on the WWW rather than data manipulation or usage tracking."
   },
   "c2_a22": {
-    "A": "The Internet is a global network of interconnected networks, not a standalone campus LAN, and Web discovery relies on search engines and directories.",
-    "C": "The Internet is not merely a commercial publisher archive, and Web discovery uses search engines and directories instead of postal or fax indexes.",
-    "D": "The Internet is dynamic and globally networked rather than a static CD-ROM system discovered via telephone hotlines."
+    "B": "Slide 4 describes the Internet as enabling email, online chat, interlinked web pages, and document sharing globally, discovered via Web search engines and Web directories.",
+    "C": "Postal correspondence, fax transmission, telephone directories, and printed flyers are offline print/analog mechanisms rather than WWW discovery tools.",
+    "D": "Offline CD-ROM playback and barcode scanners are local standalone mechanisms rather than global WWW communication and discovery."
   },
   "c2_a23": {
-    "A": "Physical binding, shelving, and security gating are manual on-site library operations rather than Internet-facilitated functions.",
-    "C": "Microfilming, photocopying, print archiving, and fine collection represent traditional analog tasks outside the four Internet roles.",
-    "D": "Campus shuttle scheduling, cafeteria menus, and payroll are general campus administration tasks, not library Internet roles."
+    "A": "Acquisitions, physical binding, shelving, and security gating are traditional physical library operations rather than Internet-facilitated functions.",
+    "B": "Microfilming, photocopying, print archiving, and fine collection represent traditional analog tasks outside the four Internet roles.",
+    "D": "Hardware repair, campus shuttle scheduling, cafeteria menus, and payroll are general operational tasks, not library Internet roles."
   },
   "c2_a24": {
-    "A": "Libraries use email actively for patron-facing reference replies, notices, and newsletters, not merely internal IT error logs.",
-    "C": "Email serves as a communication channel and does not replace structured bibliographic databases.",
-    "D": "Libraries use email for official circulation alerts, service updates, and reference inquiries rather than commercial advertising."
+    "A": "Libraries use email actively for patron-facing reference replies, circulation notices, and newsletters rather than merely internal IT error logs.",
+    "C": "Email serves as a communication channel for updates and reference replies and does not replace structured bibliographic databases.",
+    "D": "Libraries use email for personalized circulation notices, reference responses, and service newsletters rather than commercial advertising."
   },
   "c2_a25": {
     "A": "Mailing overdue invoices by registered post is offline physical correspondence rather than interactive social media engagement.",
-    "C": "Printing physical flyers for shelf stacks is a static print notice rather than an online discussion group.",
-    "D": "Barcode scanners at the circulation counter process physical checkouts and do not foster online reader discussions."
+    "B": "Printing physical flyers for shelf stacks is a static print notice rather than an online discussion group or social media community.",
+    "C": "Barcode scanners at the circulation counter process physical checkouts and do not foster online reader discussions."
   },
   "c2_a26": {
-    "A": "The Internet carries privacy risks, unvetted non-peer-reviewed pages, and unstable URLs subject to link rot.",
-    "C": "The Internet lacks a centralized editorial board, contains abundant ads/clickbait, and operates online rather than offline.",
-    "D": "Open web pages have no automatic citation verification or mandatory peer review before publication."
+    "B": "The online library catalogue allows remote searching and access rather than restricting patrons to physical card drawers inside the building.",
+    "C": "Circulation notices and updates are delivered via Electronic Mail rather than the catalogue sending postal fine notices.",
+    "D": "The online library catalogue serves patrons as a principal resource-discovery tool rather than an internal binding inventory spreadsheet."
   },
   "c2_a27": {
-    "A": "Most open websites undergo no scholarly peer review, which is why low-quality and unvetted claims proliferate online.",
-    "C": "The problem is information overload and an excess of unvetted sites, not a scarcity of websites.",
-    "D": "Only a fraction of scholarly material sits inside university repositories, while anyone can freely publish on the open web."
+    "A": "Most open websites undergo no editorial review or peer review before inclusion, allowing low-quality and erroneous claims to proliferate.",
+    "C": "The challenge is an overwhelming quantity of low-quality sites making quality searches difficult, not a shortage of websites.",
+    "D": "Anyone can act as an author or publisher on the open web without centralized control, whereas university repositories hold curated collections."
   },
   "c2_a28": {
-    "A": "Governments have not banned free academic websites; rather, commercial publishers restrict high-value content behind paywalls.",
-    "C": "Open Access journals provide free scholarly access, whereas commercial publishers and database vendors impose subscription paywalls.",
-    "D": "Free websites routinely display text and images; the limitation refers to high-value, curated databases requiring paid access."
+    "A": "Governments have not banned free academic sites; rather, commercial developers and publishers protect intellectual property behind paid access.",
+    "B": "Slide 8 explains that commercial database developers and publishers market products via the web and fewer sites remain free as value is added.",
+    "D": "Free websites routinely display text and images; the limitation refers to high-value scholarly databases requiring subscriptions or fees."
   },
   "c2_a29": {
     "B": "Limited Free Information concerns commercial paywalls restricting access rather than typographical errors or altered data integrity.",
-    "C": "Speedy Delivery is an advantage of electronic collections describing fast online transmission, not a Web limitation.",
+    "C": "Speedy Delivery is a beneficial feature of electronic collections describing fast online transmission, not a Web limitation.",
     "D": "Simultaneous Access is a beneficial feature enabling concurrent reading rather than a quality-control hazard."
   },
   "c2_a30": {
-    "A": "Link rot refers to broken or moved URLs on the web, not physical malware damaging computer hard drives.",
-    "C": "Link rot is a digital addressing problem with vanished webpages rather than physical degradation of fiber optic cables.",
-    "D": "Bibliographic databases moving online does not cause link rot; vanished or relocated webpages without redirects do."
+    "A": "Link rot refers to moved or vanished webpages leaving broken URLs, not computer viruses physically damaging hard drives.",
+    "B": "Link rot is a digital addressing problem caused by transient webpages changing location or disappearing, not cable degradation.",
+    "C": "Bibliographic databases converting to print does not describe link rot, which occurs when web pages move without redirection or disappear."
   },
   "c2_a31": {
-    "A": "Social media polls and anonymous blogs worsen verification and instability problems instead of resolving link rot or paywalls.",
-    "C": "Abandoning online research guides for card catalogs removes digital access rather than fixing broken links or paywalls.",
-    "D": "Ignoring broken citations and disabling OPACs degrades reference service instead of mitigating instability and access barriers."
+    "A": "Removing Internet terminals and reverting to print-only collections undermines modern remote access instead of building user literacy.",
+    "C": "Allowing patrons to cite unverified blogs ignores the critical need to evaluate authorship, credentials, and accuracy.",
+    "D": "Prohibiting access to scholarly databases like JSTOR or PubMed would block credible peer-reviewed resources that counter web junk."
   },
   "c2_a32": {
-    "A": "Valuable websites are created by diverse authors and are difficult to verify precisely because credentials are often unclear, not guaranteed Nobel-level.",
-    "C": "Webpages generally lack ISBNs and formal publishing metadata, making authoritative verification difficult.",
-    "D": "Search engines readily index academic queries; the obstacle is obscured authorship and indistinguishable look-alike sites."
+    "A": "Verification challenges exist precisely because web authors are often anonymous or unverified, not because all sites are written by Nobel laureates.",
+    "B": "Webpages generally lack formal publishing authorization or verified identifiers, making it difficult to trace their origins.",
+    "D": "Search engines readily process academic queries; the difficulty stems from lack of formal publication authority, anonymity, and look-alike sites."
   },
   "c2_a33": {
-    "A": "Microfilm scratches and shelf collapse are physical storage hazards rather than Web limitations on the Chapter 2 Mind Map.",
-    "C": "The open web suffers from a lack of peer review and editorial oversight, not excessive editorial strictness.",
-    "D": "HTML hyperlinks and instant online transmission are core web capabilities, whereas slow postal transit is an offline constraint."
+    "A": "The open web lacks mandatory peer review and editorial boards, which contributes to uncertain reliability rather than editorial delays.",
+    "B": "Slide 10 explicitly notes that timeliness is unstable and websites frequently disappear or relocate without a forwarding address.",
+    "C": "Public webpages do not carry automatic copyright clearance; moreover, negligent use of Internet sources can result in plagiarism."
   },
   "c2_a34": {
-    "A": "Design & Layout, Navigability, Style & Functionality, and Access/Workability are the four 'Check the User Experience' criteria, not Information Quality.",
-    "C": "Format, Scope, Arrangement, Uniqueness, and Needs of Users are library database selection criteria rather than the 9 Internet evaluation criteria.",
-    "D": "Simultaneous Access, Speedy Delivery, Globalized Reach, Added Value, and R&D are features of electronic collections, not web evaluation criteria."
+    "B": "Ease of use, search ability, connectivity, and cost/charging policy are the four sub-factors listed under Access / Workability on Slide 14.",
+    "C": "Distinct, simple, consistent, and clickable are descriptors of an ideal menu under Navigability on Slide 14 rather than Accuracy.",
+    "D": "Availability in print, CD-ROM, or other formats falls under Content / Relevancy on Slide 14 rather than Accuracy."
   },
   "c2_a35": {
-    "B": "Clean headings and legible typography are positive Design & Layout qualities that the Study Note supports rather than warns against.",
-    "C": "Checking whether hyperlinks work is a recommended Navigability and Functionality check, not a trap warned against by the anchor.",
-    "D": "Preferring peer-reviewed journals over personal blogs reflects sound Authority evaluation rather than being misled by visual polish."
+    "A": "Author qualifications and institutional credibility are evaluated under Authority rather than Design and Layout.",
+    "C": "Update frequency and bias detection fall under Currency and Objectivity rather than clean visual layout and headings.",
+    "D": "Visual polish cannot transform an unverified personal blog into a peer-reviewed journal database; Authority must still be checked."
   },
   "c2_a36": {
-    "A": "Navigability assesses menus, search boxes, and ease of moving across pages rather than verifying historical dates and statistics.",
-    "C": "Design and Layout examines typography, visual hierarchy, and layout rather than factual cross-referencing against official reports.",
-    "D": "Access / Workability evaluates connectivity, searchability, and cost/login barriers rather than factual accuracy."
+    "A": "Navigability assesses menus and ease of moving through a website rather than verifying historical dates and events against trusted books.",
+    "B": "Design and Layout examines visual readability and clear headings rather than factual cross-referencing against historical databases.",
+    "D": "Access / Workability evaluates connectivity, searchability, and charging policy rather than factual correctness."
   },
   "c2_a37": {
-    "A": "Currency checks publication dates, updating frequency, and active links rather than author credentials or institutional domains.",
-    "C": "Navigability examines site menus and link structure rather than who wrote or sponsors the webpage.",
-    "D": "Style and Functionality assesses writing tone, multimedia performance, and mobile compatibility rather than author qualifications."
+    "A": "Currency checks regular updating and maintenance commitment rather than author qualifications, institutional affiliation, or publisher reputation.",
+    "B": "Navigability examines site menus and ease of movement rather than who produced or sponsors the website.",
+    "C": "Style and Functionality assesses writing tone and whether technical tools enhance use without distraction rather than author credentials."
   },
   "c2_a38": {
-    "B": "Currency measures how recently a page was published or updated rather than detecting commercial bias or propaganda.",
-    "C": "Design and Layout evaluates visual readability and ad clutter rather than separating factual evidence from emotional opinion.",
-    "D": "Access / Workability evaluates ease of use, connectivity, and fee requirements rather than funding disclosures or bias."
+    "B": "Currency measures timeliness and up-to-dateness rather than detecting funding sources, emotion-rousing words, or political bias.",
+    "C": "Design and Layout evaluates visual readability and headings rather than distinguishing fact from opinion or propaganda.",
+    "D": "Access / Workability evaluates ease of use, connectivity, and charging policies rather than impartiality or hidden agendas."
   },
   "c2_a39": {
-    "A": "Fact documentation, opinion versus fact, and political bias are diagnostic questions for Accuracy and Objectivity rather than Currency.",
-    "C": "Clickable menus, clean layouts, and login requirements measure Navigability, Design, and Access rather than Currency.",
-    "D": "Publisher recognition, author credentials, and uniqueness assess Authority and Content Relevancy rather than Currency."
+    "A": "Fact documentation, opinion versus fact, and political bias are diagnostic questions from Slide 12 under Accuracy rather than Currency.",
+    "C": "Clickable menus, clean layouts, and login requirements relate to Navigability, Design, and Access rather than Currency.",
+    "D": "Publisher recognition, author credentials, and uniqueness assess Authority and Content / Relevancy rather than Currency."
   },
   "c2_a40": {
-    "A": "Color choices fall under Design and Layout rather than Content / Relevancy's Uniqueness check.",
-    "C": "Paid subscription requirements are evaluated under Access / Workability (cost/charging policy) rather than Content Uniqueness.",
-    "D": "Font size pertains to typography and legibility under Design and Layout rather than whether content is original or available elsewhere."
+    "A": "Color schemes fall under Design and Layout rather than Content / Relevancy's Uniqueness check.",
+    "B": "Paid subscription policies are evaluated under Access / Workability (cost/charging policy) rather than Content Uniqueness.",
+    "D": "Font size pertains to readability under Design and Layout rather than whether content is original or derived from other sources."
   },
   "c2_a41": {
     "A": "Hidden, complex, inconsistent, static, and broken describe poor navigation traits that fail Slide 14's Navigability standards.",
-    "C": "Paid, encrypted, offline, and unindexed relate to Access / Workability barriers rather than ideal menu navigability.",
-    "D": "Emotion-rousing, commercial, and pop-up driven reflect Objectivity bias and intrusive Design flaws rather than Navigability."
+    "B": "Paid, encrypted, offline, and unindexed relate to Access / Workability barriers rather than ideal menu navigability.",
+    "C": "Emotion-rousing, commercial, and pop-up driven reflect Objectivity bias and distracting design rather than Slide 14's menu descriptors."
   },
   "c2_a42": {
-    "A": "Authority evaluates author credentials and publisher reputation rather than academic tone, multimedia playback, or mobile responsiveness.",
-    "C": "Currency checks update frequency and site maintenance rather than language style or working embedded videos.",
-    "D": "Objectivity examines balance and hidden bias rather than technical media functionality and tone."
+    "B": "Authority evaluates author credentials and publisher reputation rather than academic writing style and functional hyperlinks.",
+    "C": "Currency checks update reliability and maintenance commitment rather than appropriateness of style and non-distracting functionality.",
+    "D": "Objectivity examines impartiality and hidden agendas rather than style appropriateness and working hyperlinks."
   },
   "c2_a43": {
-    "A": "Accuracy, Authority, Objectivity, and Currency are four Information Quality criteria, not sub-factors of Access / Workability.",
+    "A": "Accuracy, Authority, Objectivity, and Currency are content-evaluation criteria on Slides 12–13, not sub-factors of Access / Workability.",
     "C": "Globalized reach, Simultaneous access, Speedy delivery, and R&D are features of electronic collections rather than Access sub-factors.",
-    "D": "Uniqueness, Format, Scope, and Arrangement are database selection criteria rather than Slide 14's Access / Workability sub-factors."
+    "D": "Uniqueness belongs to Content / Relevancy, while Format, Scope, and Arrangement are online database evaluation criteria on Slide 25."
   },
   "c2_a44": {
-    "A": "Random webpage screenshots lack the structured organization and searchable indexing that define a database.",
-    "C": "A physical shelf of uncataloged newspapers is an analog, unindexed collection rather than an electronic filing system.",
-    "D": "A social media chat thread without filters is unstructured messaging rather than an organized, searchable database."
+    "A": "Unorganized webpage screenshots lack the structured organization and searchable indexing that characterize a database.",
+    "B": "Uncataloged physical newspapers in a basement are an unindexed analog collection rather than an electronic filing system.",
+    "D": "A database supports targeted queries by keyword, subject, author, or title rather than restricting inquiries to face-to-face interviews."
   },
   "c2_a45": {
-    "A": "This reverses the definitions: Source databases supply full-text or primary data directly, whereas Reference databases contain pointers and citations.",
-    "C": "Both Reference and Source databases can be either subscription-based or open access, and both exist electronically.",
-    "D": "Reference databases index citations, holdings, and directories rather than TIFF images, while Source databases hold full-text, numeric, and multimedia data."
+    "A": "This reverses the two categories: Source databases house original documents or primary data directly, whereas Reference databases point to external sources.",
+    "B": "Both Reference and Source databases exist electronically and may be either free or subscription-based.",
+    "C": "Reference databases hold citations, abstracts, holdings, and directory contacts rather than TIFF images, while Source databases hold full-text, numeric, and multimedia content."
   },
   "c2_a46": {
-    "A": "Bibliographic databases index scholarly publications rather than architectural floor plans of library buildings.",
-    "C": "Office phone numbers belong in directory or referral databases rather than bibliographic article-indexing databases.",
-    "D": "Raw TIFF photographs without metadata belong to image databases rather than keyword- and abstract-enriched bibliographic records."
+    "B": "Bibliographic databases index published literature such as journal articles and conference papers rather than building floor plans.",
+    "C": "Office phone numbers belong in referral or directory databases rather than keyword- and abstract-rich bibliographic databases.",
+    "D": "Raw TIFF photographs without metadata belong to image databases rather than bibliographic databases describing analytics."
   },
   "c2_a47": {
     "A": "Bibliographic databases advanced digitally into full-text libraries and disciplinary search systems rather than reverting to card drawers or fax machines.",
-    "C": "Academic bibliographic databases evolved into scholarly full-text platforms and cross-database engines, not pop-up ad networks.",
-    "D": "Bibliographic evolution moved toward integrated online discovery rather than physical shipping warehouses."
+    "C": "Scholarly bibliographic databases evolved into full-text platforms and converged disciplinary systems, not commercial pop-up ad networks.",
+    "D": "Bibliographic evolution moved toward integrated cross-database search systems rather than physical shipping warehouses."
   },
   "c2_a48": {
-    "A": "The Canada Business Directory List is a referral/directory database, whereas Entrez searches NCBI health science databases.",
-    "C": "USPTO trademarks are covered by TRADEMARKSCAN, not NCBI's Entrez health-science cross-database search system.",
-    "D": "United Nations disability statistics are housed in DISTAT rather than Entrez."
+    "A": "The Canada Business Directory List is a directory/address database, whereas Entrez searches discrete health science databases at NCBI.",
+    "B": "US trademarks are covered by TRADEMARKSCAN rather than NCBI's Entrez cross-database health science system.",
+    "D": "United Nations disability statistics are compiled in DISTAT rather than Entrez."
   },
   "c2_a49": {
-    "A": "AMED (Allied & Alternative Medicine Database) covers complementary and allied health literature rather than human environmental impacts.",
-    "B": "LISTA (Library, Information Science & Technology Abstracts) covers librarianship and information science rather than environmental research.",
-    "D": "BIOSIS Previews covers broad life sciences and biomedical research rather than specifically focusing on human impacts to the environment."
+    "A": "AMED (Allied & Alternative Medicine Database) covers complementary and allied medicine rather than human impacts to the environment.",
+    "B": "LISTA (Library Science & Technology Abstract) covers library and information science rather than environmental research.",
+    "C": "BIOSIS Previews contains journal citations from Biological Abstracts rather than specifically focusing on human impacts to the environment."
   },
   "c2_a50": {
-    "A": "AMED covers allied and alternative medicine rather than astronomy, and LISTA covers library and information science rather than law.",
-    "C": "Neither AMED nor LISTA focuses on agricultural machinery or linguistic studies; they cover allied medicine and library/information science.",
-    "D": "AMED and LISTA index allied healthcare and library science literature, not art history or logistics."
+    "B": "AMED covers allied and alternative medicine rather than astronomy, and LISTA covers library science and technology rather than law.",
+    "C": "Neither AMED nor LISTA focuses on agricultural machinery or linguistic studies; they cover allied medicine and library science.",
+    "D": "AMED and LISTA index allied medicine and library science literature rather than art history or logistics."
   },
   "c2_a51": {
-    "A": "ScienceDirect is a full-text source database providing complete journal articles and e-books rather than a global holdings catalogue.",
+    "A": "ScienceDirect is a full-text source database providing complete journal articles and book chapters rather than a global holdings catalogue.",
     "C": "ChemSpider is a chemical structure/image database rather than a library catalogue of books, music, and videos.",
     "D": "FAOSTAT is a numeric agricultural statistics database rather than an inventory of worldwide library holdings."
   },
   "c2_a52": {
-    "A": "Gale Directory Library provides broad reference directories of organizations and publishers rather than profiling 120,000 UK medical practitioners.",
-    "B": "Canada Business Directory List compiles Canadian business listings rather than UK health-sector physicians.",
-    "D": "Singapore Business Database lists commercial enterprises in Singapore rather than medical practitioners in the United Kingdom."
+    "A": "Gale Directory Library provides broad references to companies, publishers, and associations rather than profiling 120,000 UK medical practitioners.",
+    "B": "Canada Business Directory List compiles Canadian business listings rather than UK health-sector medical practitioners.",
+    "D": "Singapore Business Database lists business enterprises in Singapore rather than medical practitioners in the UK health sector."
   },
   "c2_a53": {
-    "A": "Numeric Databases store quantitative statistical or scientific datasets rather than contact profiles and organizational directories.",
-    "C": "Multimedia / Image Databases host photographs, audio, and video assets rather than business or professional address listings.",
-    "D": "Full-Text Journal Databases provide complete scholarly articles rather than directory pointers to people and companies."
+    "A": "Numeric Databases store quantitative statistical or scientific datasets rather than organizational and business contact listings.",
+    "B": "Multimedia / Image Databases host chemical structures, trademarks, TIFF images, audio, and video rather than directory listings.",
+    "C": "Full-Text Journal Databases provide complete scholarly articles rather than directory references to companies and specialists."
   },
   "c2_a54": {
-    "A": "Harvard Business Review and ProQuest represent periodical/article full-text sources rather than dedicated e-book platforms.",
-    "C": "Academic American Encyclopaedia and Britannica Online are online reference encyclopedias rather than the e-book platforms listed on Slide 20.",
-    "D": "Stat-USA, UNSD, and COMTRADE are statistical numeric databases rather than full-text e-book collections."
+    "B": "Harvard Business Review and ProQuest are listed on Slide 20 under Journal file examples rather than E-Book platforms.",
+    "C": "Academic American Encyclopaedia and Britannica Online are listed on Slide 20 under General information sources rather than E-Book platforms.",
+    "D": "Stat-USA, UNSD, and COMTRADE are statistical numeric databases on Slide 21 rather than full-text e-book platforms."
   },
   "c2_a55": {
-    "A": "Active US trademark images are provided by TRADEMARKSCAN rather than Lexis-Nexis.",
+    "A": "Active registered US trademark images are provided by TRADEMARKSCAN rather than Lexis-Nexis.",
     "C": "DNA forensic profiles are stored in CODIS (a scientific numeric database), not Lexis-Nexis.",
-    "D": "Over 26 million chemical structures are hosted in ChemSpider, whereas Lexis-Nexis supplies full-text news, magazine, and legal content."
+    "D": "Over 26 million chemical structures are hosted in ChemSpider, whereas Slide 20 notes Lexis-Nexis provides full-text articles from newspapers, magazines, and other publications."
   },
   "c2_a56": {
-    "A": "COMTRADE provides United Nations commercial trade statistics rather than International Labour Office labor data.",
-    "B": "DISTAT compiles United Nations disability statistics rather than ILO labor statistics.",
-    "D": "FAOSTAT covers Food and Agriculture Organization statistics rather than International Labour Office statistics."
+    "A": "COMTRADE provides United Nations commercial trade statistics rather than International Labour Office labor statistics.",
+    "B": "DISTAT is the United Nations Disability Statistics Database rather than the ILO labor statistics database.",
+    "D": "FAOSTAT is the Food and Agriculture Statistical Database rather than the ILO Department of Statistics database."
   },
   "c2_a57": {
-    "B": "Stat-USA, DISTAT, and COMTRADE focus on US trade, UN disability stats, and UN commercial trade rather than census maps or agriculture.",
-    "C": "Chemical structures, DNA indexes, and fingerprint scans belong to ChemFinder/ChemSpider, CODIS, and IAFIS rather than these three economic/social datasets.",
-    "D": "UK doctors, Singapore businesses, and Canadian companies are directory database entries, not UN/US statistical numeric databases."
+    "A": "Stat-USA, DISTAT, and COMTRADE cover US imports/exports, UN disability stats, and UN commercial trade rather than census maps or labor strikes.",
+    "B": "Chemical structures, DNA indexes, and fingerprint scans belong to ChemFinder/ChemSpider, CODIS, and IAFIS rather than these three statistical databases.",
+    "C": "UK doctors, Singapore businesses, and Canadian companies are directory/address database entries rather than statistical numeric databases."
   },
   "c2_a58": {
-    "A": "World Bank Open Data, DOSM, and IMF eLibrary are socio-economic and demographic numeric databases rather than scientific forensic/chemical systems.",
-    "C": "Scopus, Web of Science, and ERIC are bibliographic databases containing citations and abstracts rather than scientific numeric databases.",
-    "D": "Britannica Online, JSTOR, and ScienceDirect are full-text encyclopedia and journal source databases rather than Slide 22's scientific numeric examples."
+    "B": "World Bank Open Data, Stat-USA, and UNSD are statistical numeric databases on economic and trade indicators rather than Slide 22's scientific data examples.",
+    "C": "PubMed, GreenFILE, and AMED are bibliographic reference databases rather than scientific numeric databases.",
+    "D": "Britannica Online, Harvard Business Review, and ScienceDirect are full-text source databases rather than Slide 22's scientific numeric examples."
   },
   "c2_a59": {
-    "A": "MEDLINE stores medical citations, abstracts, and quantitative clinical figures rather than TIFF images of hospital buildings.",
-    "C": "Company phone numbers belong to referral/directory databases rather than MEDLINE's biomedical literature and clinical data.",
-    "D": "MEDLINE indexes biomedical literature with text and numeric findings rather than serving exclusively audio podcasts."
+    "A": "MEDLINE stores medical abstracts, keywords, and clinical figures rather than TIFF images of hospital buildings.",
+    "C": "Company phone numbers belong to referral/directory databases rather than MEDLINE's biomedical literature and numeric trial data.",
+    "D": "MEDLINE indexes biomedical literature with text and quantitative findings rather than serving exclusively audio podcasts."
   },
   "c2_a60": {
-    "A": "TRADEMARKSCAN covers active registered US trademarks and service marks rather than millions of chemical structures.",
-    "B": "USC-SIPI Image Database holds digitized research images in TIFF format rather than chemical structures.",
-    "D": "EBSCOHost Image Collection provides general editorial and historical photographs rather than 26 million chemical structures."
+    "A": "TRADEMARKSCAN covers active registered US trademarks and service marks rather than over 26 million chemical structures.",
+    "B": "USC-SIPI Image Database holds digitized images in TIFF format rather than chemical structures.",
+    "D": "EBSCOHost Image Collection is an image collection rather than a database of over 26 million chemical structures."
   },
   "c2_a61": {
-    "B": "These three collections host trademarks, TIFF test images, and museum 2D/3D/AV media, not corporate financial spreadsheets.",
-    "C": "DNA profiles, ILO labor stats, and UK medical biographies belong to CODIS, LABORSTA, and Medical Directory rather than these image collections.",
-    "D": "All three are visual/multimedia source databases specifically rich in images or audio-visual records."
+    "A": "These three collections host trademarks, TIFF images, and museum 2D/3D/audio/video resources, not corporate financial spreadsheets.",
+    "B": "DNA profiles, ILO labor stats, and UK medical biographies belong to CODIS, LABORSTA, and Medical Directory rather than these image/multimedia databases.",
+    "C": "All three are image and multimedia source databases specifically centered on visual or audio-visual media."
   },
   "c2_a62": {
-    "A": "Format evaluates delivery platforms, mobile app support, and API capabilities rather than search syntax and controlled vocabularies.",
-    "C": "Cost examines subscription pricing, FTE models, and concurrent user licensing rather than Boolean search architecture.",
-    "D": "Authority assesses the publisher or aggregator's reputation and scholarly rigor rather than indexing and search operators."
+    "B": "Link rot, proliferation of junk, plagiarism, anonymity, paywalls, and bias are Internet limitations from Section 2.3 rather than Slide 25's evaluation criteria.",
+    "C": "Globalized reach, speedy delivery, and paper bulk are features of electronic collections, while email and chat are communication tools.",
+    "D": "Physical binding, shelving, photocopying, postage, faxing, and microfilm are traditional analog library operations rather than online database criteria."
   },
   "c2_a63": {
-    "A": "Special Features evaluates value-added tools like SDI alerts, citation exports, and translation rather than content overlap.",
-    "C": "Needs of Users assesses how well a database supports local curriculum and research priorities rather than duplication rates.",
-    "D": "Format examines web, mobile, and API delivery modes rather than the exclusivity of indexed titles."
+    "A": "Format and Arrangement examine delivery mode and how records are organized rather than patron requirements or content duplication.",
+    "C": "Cost and Special features assess pricing and added functionalities rather than user needs alignment and non-duplication.",
+    "D": "Authority and Accuracy evaluate producer credibility and data reliability rather than whether content duplicates existing holdings."
   },
   "c2_a64": {
-    "A": "TIFF images belong to image databases and DOIs are persistent identifiers, neither of which accurately pairs Special Features with Cost & Licensing.",
-    "C": "Shelf labels and binding glue are physical print processing supplies rather than digital database features or licensing terms.",
-    "D": "Pop-up ads and link rot are negative web limitations rather than value-added database features or licensing models."
+    "A": "Arrangement and Uniqueness are Slide 25 database evaluation criteria, whereas Section 2.4 uses Navigability and Content/Relevancy (which checks uniqueness as a sub-question).",
+    "B": "Cost is on Slide 25 (and a sub-factor under Access/Workability in 2.4), while Navigability is only in Section 2.4.",
+    "D": "Special features appears only on Slide 25, while Objectivity appears only in Section 2.4."
   },
   "c2_a65": {
-    "A": "Libraries embrace digital tools as curated gatekeepers to broaden access rather than eliminating e-resources to cut costs.",
-    "C": "Libraries champion equitable digital access for patrons and communities rather than locking the internet to staff only.",
-    "D": "Selling patron search histories violates library confidentiality ethics and patron privacy rather than reflecting their gatekeeper role."
+    "A": "Libraries embrace electronic resources to enrich research and education rather than eliminating digital tools to save money.",
+    "B": "Libraries advocate for equitable access so all users benefit from the digital revolution rather than restricting the internet to staff.",
+    "C": "Selling patron search histories contradicts libraries' commitment to quality control, integrity, and equitable public service."
   }
 }

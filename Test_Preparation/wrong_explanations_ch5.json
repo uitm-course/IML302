@@ -10,9 +10,9 @@
     "D": "Library discovery systems allow keyword and subject searching without requiring users to memorize call numbers beforehand."
   },
   "c5_a3": {
-    "A": "Cataloguing rules (like RDA) and shelf-labelling standards organize collection items rather than defining a reference search plan.",
-    "C": "Database licences govern vendor access rights and ILL receipts track borrowed items, neither of which defines how a search is conducted.",
-    "D": "User surveys gather feedback and circulation statistics count checkouts, serving evaluation rather than defining a search strategy."
+    "A": "Both the process and comprehensive plan perspectives apply to modern reference work across both printed reference books and digital tools, not one medium each.",
+    "B": "Clarifying the user's question remains the foundational first step of searching, whereas shelf-reading is a collection maintenance task rather than a search strategy.",
+    "D": "Reading every volume in the reference collection is impossible and defeats the speed and efficiency emphasised by a planned search strategy."
   },
   "c5_a4": {
     "A": "A good search strategy is intentional rather than random, and adaptable rather than rigid when initial results fall short.",
@@ -55,9 +55,9 @@
     "D": "Library ethics uphold intellectual freedom and unbiased access rather than censoring or hiding controversial materials from students."
   },
   "c5_a12": {
-    "A": "William A. Katz is known for classifying reference questions (directional, ready reference, specific-search, research), not the 1936 six-step search model.",
-    "B": "George Boole (1815–1864) formulated Boolean algebra (`AND`, `OR`, `NOT`), not the 1936 six-step reference search model.",
-    "D": "Samuel Swett Green pioneered reference service philosophy in 1876, decades before Carter Alexander's 1936 six-step model."
+    "B": "Modern reference librarians routinely combine manual sources with electronic databases, discovery systems, and AI tools rather than relying solely on card catalogues.",
+    "C": "Clarifying the question through a reference interview remains Step 1 even when searching modern discovery systems or AI tools.",
+    "D": "While quick facts may use an encyclopaedia, complex specific-search and research queries require multiple steps, sources, and evaluation cycles."
   },
   "c5_a13": {
     "A": "Alexander's model explicitly includes Step 6 evaluation that loops back to earlier steps rather than terminating linearly at Step 5.",
@@ -90,7 +90,7 @@
     "D": "User deadlines govern source choice in both manual and computer-assisted searches, such as deciding whether ILL delivery is feasible."
   },
   "c5_a19": {
-    "A": "Printed encyclopaedias such as the *Encyclopedia of Library and Information Sciences* do cover library science, though they lag behind cutting-edge topics.",
+    "A": "Standard subject encyclopaedias and dictionaries do cover established library science topics, though they take time to incorporate newly emerging concepts.",
     "C": "Scopus indexes peer-reviewed academic journals, conference papers, and books across disciplines rather than directional library questions.",
     "D": "LCSH (Library of Congress Subject Headings) is a general multidisciplinary list covering all fields, whereas MeSH is the medical vocabulary."
   },
@@ -107,11 +107,11 @@
   "c5_a22": {
     "A": "Technical clinical trial datasets in PubMed assume specialist biomedical knowledge and would overwhelm a layperson needing basic understanding.",
     "C": "A doctoral thesis in pharmacology is highly specialized research literature unsuitable as a first source for a general member of the public.",
-    "D": "A 1975 printed chemical abstracts index is both outdated for current health guidance and far too technical for a layperson."
+    "D": "A specialised printed medical abstracts volume written for clinical researchers is far too technical for a lay member of the public seeking basic understanding."
   },
   "c5_a23": {
     "A": "Evaluating peer review, citation counts, and open-access status concerns source quality assessment rather than physically or digitally locating items.",
-    "C": "Precision, recall, and Boolean operators measure search query performance rather than checking where a source is held.",
+    "C": "Publication year filters, Boolean operators, and truncation symbols are search techniques used during Step 5 rather than Step 4 location checks.",
     "D": "Broader, Narrower, and Related Terms belong to thesaurus syndetic structures used in general-to-specific searching, not Step 4 location checks."
   },
   "c5_a24": {
@@ -167,7 +167,7 @@
   "c5_a34": {
     "A": "Generative AI tools can readily suggest keywords and summarize text, though their factual accuracy and citations still require checking.",
     "C": "AI-assisted tools operate on digital language models and web/electronic data rather than searching physical card catalogues.",
-    "D": "AI tools neither calculate nor guarantee 100% precision and recall, and frequently fabricate citations or omit key authoritative works."
+    "D": "Generative AI chatbots do not automatically verify citations against Scopus or Web of Science and can produce inaccurate or fabricated references."
   },
   "c5_a35": {
     "A": "Physical presence requirement is a limitation of print manual sources, whereas computer-assisted tools support remote access.",
@@ -175,69 +175,69 @@
     "D": "Single-user physical bottlenecks occur with unique print copies on a shelf, not with digital databases."
   },
   "c5_a36": {
-    "B": "Reference interviews actively encourage patrons to speak and explain their questions in natural language before translation.",
-    "C": "Search engines and bibliographic databases process words, symbols, and controlled terms rather than requiring Roman numerals.",
-    "D": "Stop words are non-topical functional words that are discarded during concept breakdown, not repeated."
+    "A": "Open-access UiTM theses and dissertations reside in the UiTM Institutional Repository (IR), whereas full-text databases provide commercial journal articles and e-books.",
+    "B": "Full-text databases support filters such as publication year and document type, whereas bibliographic and citation databases supply citations and metadata rather than full e-book chapters.",
+    "C": "Physical shelf call numbers are checked via an OPAC or shelf browsing, and citation databases like Scopus index scholarly journals rather than newspaper advertisements."
   },
   "c5_a37": {
-    "A": "*Social*, *media*, and *addiction* are core topical terms representing Concept 1 that must be retained in the search query.",
-    "C": "*Academic*, *performance*, and *GPA* are substantive outcome terms representing Concept 2 rather than meaningless stop words.",
-    "D": "*University*, *students*, and *undergraduates* define the target population (Concept 3) and are essential search terms."
+    "A": "Fixed publication currency is a limitation of printed manual sources rather than an advantage of computer-assisted searching.",
+    "B": "Physical shelf browsing around a call number is an advantage of manual searching inside a physical library building, not remote online searching.",
+    "D": "Computer-assisted searching depends on internet connectivity, infrastructure, and costly database licences rather than working offline without them."
   },
   "c5_a38": {
-    "A": "Carter Alexander proposed the six-step reference search model in 1936 rather than inventing Boolean algebra.",
-    "C": "William A. Katz authored *Introduction to Reference Work* and classified reference questions, rather than developing Boolean logic.",
-    "D": "Samuel Swett Green pioneered modern reference librarianship in 1876 rather than formulating Boolean mathematical logic."
+    "B": "This mixes up the Boolean operators: `AND` narrows rather than broadens, `OR` broadens rather than excludes, and `NOT` excludes unwanted terms.",
+    "C": "Boolean operators (`AND`, `OR`, `NOT`) are computer-assisted search techniques for combining or excluding terms, not physical shelf classification codes.",
+    "D": "Truncation (`librar*`), wildcards (`wom?n`), and phrase quotation marks (`\"\"`) are separate search techniques distinct from Boolean `AND`, `OR`, and `NOT`."
   },
   "c5_a39": {
-    "A": "`OR` performs set union rather than intersection, broadening the search and increasing Recall instead of Precision.",
-    "C": "`NOT` performs set exclusion to eliminate unwanted terms rather than requiring both terms to be present.",
-    "D": "`*` is a truncation operator for matching multiple word endings on a root stem, not a Boolean intersection operator."
+    "A": "`e-books NOT electronic books` excludes any records mentioning *electronic books*, which would discard relevant studies using that phrase.",
+    "C": "`e-books AND electronic books` narrows the search by requiring both phrases to appear in the same record, missing articles that use only one term.",
+    "D": "Putting `NOT` inside quotation marks treats it as part of a literal phrase rather than a Boolean operator and would fail to broaden the search."
   },
   "c5_a40": {
-    "A": "`AND` performs set intersection, narrowing the search to documents with all terms and increasing Precision rather than Recall.",
-    "B": "`NOT` excludes specified terms from the result set rather than forming a union that broadens coverage.",
-    "D": "`TI()` is a field-limiting command restricting matches to the title field rather than a Boolean union operator."
+    "A": "Restricting a search to the author field uses field searching rather than quotation marks around a multi-word phrase.",
+    "B": "Substituting a single character inside a word to capture spelling variants is done with a wildcard such as `wom?n`, not phrase quotation marks.",
+    "C": "Expanding a root word stem to match multiple suffix endings is performed by truncation such as `librar*`, not phrase searching."
   },
   "c5_a41": {
-    "A": "Using `NOT` remains a computer-assisted Boolean operation and does not switch a database into manual mode.",
-    "C": "`NOT` narrows results by excluding records containing the negated term rather than broadening results infinitely.",
-    "D": "`NOT` is an exclusion operator that serves a completely different function from grouping parentheses `()`."
+    "A": "Searching every word in the full text widens retrieval across less relevant hits, whereas field searching focuses on specific metadata fields to increase precision.",
+    "B": "Field searching works alongside controlled vocabulary—including limiting specifically to the subject field—rather than disabling subject headings.",
+    "D": "Field searching is a digital technique used in online databases and OPACs, not a conversion into a manual card catalogue search."
   },
   "c5_a42": {
     "A": "Without truncation, searching *library* retrieves only that word, whereas `librar*` expands to all suffixes sharing the stem.",
     "C": "Truncation matches word-stem variations in database records regardless of whether physical copies sit in the reference area.",
-    "D": "Internal single-character substitutions like *labrar* require a wildcard (`?` or `#`), not right-hand truncation (`*`)."
+    "D": "Matching single-character internal variations like *woman* and *women* requires a wildcard (`wom?n`), not right-hand truncation (`*`)."
   },
   "c5_a43": {
-    "A": "Phrase searching (`\"\"`) requires multiple words to appear adjacent in exact order rather than substituting single characters inside a word.",
-    "C": "Nesting parentheses (`()`) control Boolean evaluation order rather than acting as character-level spelling substitutes.",
-    "D": "Field tag `AU` limits searches to the author metadata field rather than matching internal spelling variants."
+    "A": "Phrase searching uses quotation marks (`\"digital reference services\"`) to keep words together in exact order rather than substituting characters inside a word.",
+    "C": "Filters and limits restrict search results by criteria such as publication year, language, document type, subject area, or country.",
+    "D": "Controlled vocabulary uses a database's own subject headings or thesaurus terms rather than character-substitution symbols."
   },
   "c5_a44": {
-    "A": "Parentheses enforce Boolean operator precedence inside database and discovery queries rather than turning Boolean logic off.",
-    "C": "Restricting searches to author names requires field tags like `AU()`, whereas parentheses group logical clauses.",
-    "D": "Parentheses group `curriculum OR syllabus` as required alternatives rather than excluding them like the `NOT` operator."
+    "B": "Controlled vocabulary standardises subject indexing in a database rather than generating formatted reference citations.",
+    "C": "Subject headings and thesaurus terms do not bypass publisher licences or make subscription articles open access.",
+    "D": "Clarifying the user's question in Step 1 remains essential before selecting databases and controlled vocabulary terms."
   },
   "c5_a45": {
-    "A": "`TI(\"academic libraries\")` restricts the search to the Title field rather than Subject Descriptors.",
-    "B": "`AU(\"academic libraries\")` restricts the search to the Author field rather than Subject Descriptors.",
-    "D": "`\"academic libraries\"*` combines phrase quotes with truncation syntax rather than applying a Subject Descriptor field tag."
+    "A": "Updating daily and searching millions of records in seconds are speed and currency advantages of computer-assisted search, not manual search.",
+    "B": "Remote 24/7 access for off-campus learners is an advantage of computer-assisted search, whereas manual search requires physical presence.",
+    "C": "Forward citation links via \"Cited by\" are a feature of digital citation tools like Google Scholar, Scopus, and Web of Science, not manual print sources."
   },
   "c5_a46": {
-    "A": "This inverts the Precision ratio by putting total retrieved documents in the numerator, which can produce values above 100%.",
-    "C": "Dividing relevant documents retrieved by total relevant documents existing in the database defines **Recall**, not Precision.",
-    "D": "Comparing total relevant items in the database against the entire database measures collection proportion, not search Precision."
+    "A": "Librarians combine complementary strengths sequentially—for example, background reading in print followed by recent journal searches online—rather than duplicating and discarding results.",
+    "B": "Manual searching is valuable for background reading, older Malaysian government reports, state gazettes, and established topics, not merely library opening hours.",
+    "D": "Even with discovery systems, printed reference sources remain vital for structured context, local undigitised records, and reliability during system downtime."
   },
   "c5_a47": {
-    "A": "This swaps the two metrics: Precision is $40/50 = 80\\%$, whereas Recall is $40/200 = 20\\%$.",
-    "C": "This miscalculates using raw counts ($40$ and $50$) instead of computing the ratios $40/50 = 80\\%$ and $40/200 = 20\\%$.",
-    "D": "Recall divides $40$ relevant retrieved by $200$ total relevant in the database ($20\\%$), not by $160$ ($25\\%$)."
+    "B": "Clarifying who will use the information guides appropriate authority, depth, and source selection rather than imposing user fees.",
+    "C": "Institutional repositories such as UiTM IR provide open access to theses, dissertations, and staff publications rather than restricting reading solely to lecturers.",
+    "D": "Directional questions require only seconds of location guidance regardless of who the user is asking for."
   },
   "c5_a48": {
-    "A": "Expanding terms with `OR` and `*` broadens retrieval, which raises Recall and lowers Precision—the exact opposite effect.",
-    "C": "Precision and Recall stand in an inverse trade-off, so broadening a query generally lowers Precision while increasing Recall.",
-    "D": "Adding `OR` synonyms and truncation directly alters retrieval breadth, shifting both Recall upward and Precision downward."
+    "A": "Most modern OPACs and indexing databases make subject headings clickable, making the specific-to-general approach easy to apply.",
+    "B": "Starting from a broad thesaurus term describes the general-to-specific approach; specific-to-general begins with a known relevant item.",
+    "D": "Specific-to-general searching works across modern databases, Google Scholar, Scopus, and Web of Science—not just pre-1936 print materials."
   },
   "c5_a49": {
     "A": "The general-to-specific approach starts broadly in a thesaurus or subject heading list before narrowing down, rather than starting from a known book.",
@@ -250,9 +250,9 @@
     "D": "Stop-word elimination removes common function words like *the* or *of* during concept breakdown rather than tracing citations."
   },
   "c5_a51": {
-    "A": "A broken hyperlink is a web connectivity error, whereas a syndetic structure is the deliberate cross-reference map inside a thesaurus.",
-    "C": "Stop-word lists contain functional words excluded from queries, not the hierarchical and associative term links of a vocabulary.",
-    "D": "A floor plan shows physical shelf arrangements in a building rather than conceptual relationships among controlled terms."
+    "A": "A syndetic structure is an intellectual map of controlled vocabulary terms inside a thesaurus or subject heading list, not a web link-repair tool.",
+    "C": "A syndetic structure connects Broader, Narrower, Related, and USE/UF terms rather than deleting records from printed reference books.",
+    "D": "Physical floor plans guide directional library navigation, whereas a syndetic structure maps conceptual relationships among subject terms."
   },
   "c5_a52": {
     "A": "Broader Term (BT) links an authorised term up to a wider parent concept rather than redirecting from a non-preferred synonym.",

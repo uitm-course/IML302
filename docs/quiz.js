@@ -18,6 +18,50 @@
     return Core.mcqKey(state.ch.chapter, qNum);
   }
 
+  function saveQuizPosition() {
+    if (!state.ch || state.drill) return;
+    state.progress.positions[`ch_${state.ch.chapter}`] = {
+      index: state.index,
+      finished: state.finished,
+      listMode: state.listMode,
+      order: state.order,
+      optionSalt: state.optionSalt,
+      topic: document.getElementById("topicFilter").value,
+      status: document.getElementById("statusFilter").value,
+      search: document.getElementById("searchInput").value,
+    };
+    Core.saveProgress(state.progress);
+  }
+
+  function restoreQuizPosition() {
+    const saved = state.progress.positions && state.progress.positions[`ch_${state.ch.chapter}`];
+    if (!saved || typeof saved !== "object") return;
+    if (Array.isArray(saved.order) && saved.order.length === state.ch.sectionA.length) {
+      state.order = saved.order;
+    }
+    if (typeof saved.optionSalt === "number") state.optionSalt = saved.optionSalt;
+    if (typeof saved.listMode === "boolean") {
+      state.listMode = saved.listMode;
+      document.getElementById("listModeChk").checked = saved.listMode;
+    }
+    if (saved.topic && state.ch.topics.includes(saved.topic)) {
+      document.getElementById("topicFilter").value = saved.topic;
+    }
+    if (saved.status) {
+      const sel = document.getElementById("statusFilter");
+      if (Array.from(sel.options).some((o) => o.value === saved.status)) {
+        sel.value = saved.status;
+      }
+    }
+    if (typeof saved.search === "string") {
+      document.getElementById("searchInput").value = saved.search;
+    }
+    if (typeof saved.index === "number" && saved.index >= 0) {
+      state.index = saved.index;
+    }
+    state.finished = !!saved.finished;
+  }
+
   function getOrderedMcqs() {
     let list = state.ch.sectionA.slice();
     if (state.order && state.order.length === list.length) {
@@ -184,6 +228,7 @@
       nav.classList.add("hidden");
       completeEl.classList.add("hidden");
       host.innerHTML = `<div class="empty-state">No questions match your current filter. Try resetting filters or restarting the quiz.</div>`;
+      saveQuizPosition();
       return;
     }
 
@@ -192,6 +237,7 @@
       host.innerHTML = "";
       completeEl.classList.remove("hidden");
       renderQuizComplete(list);
+      saveQuizPosition();
       return;
     }
     completeEl.classList.add("hidden");
@@ -215,7 +261,10 @@
       nav.classList.add("hidden");
     }
 
+    saveQuizPosition();
+
     const salt = state.drill ? state.drill.optionSalt : state.optionSalt;
+    const activeSpeakId = Core.tts.getActiveId();
 
     host.innerHTML = visible
       .map((q) => {
@@ -228,6 +277,10 @@
         const mapping = Core.getOptionMapping(k, salt);
         const userDisp = userCanon ? mapping.canonToDisplay[userCanon] : null;
         const correctDisp = mapping.canonToDisplay[q.answer];
+        const speakQId = `mcq_${k}`;
+        const speakEId = `expl_${k}`;
+        const isSpeakingQ = activeSpeakId === speakQId;
+        const isSpeakingE = activeSpeakId === speakEId;
 
         const optionsHtml = mapping.letters
           .map((dispLetter) => {
@@ -255,7 +308,12 @@
           if (isCorrect) {
             feedbackHtml = `
               <div class="feedback-banner correct" aria-live="polite">
-                <div class="feedback-verdict"><span class="mif-checkmark"></span> Correct! (${correctDisp})</div>
+                <div class="feedback-verdict">
+                  <span><span class="mif-checkmark"></span> Correct! (${correctDisp})</span>
+                  <button class="flag-btn speak-btn speak-expl-btn ${isSpeakingE ? "speaking" : ""}" data-speak-id="${speakEId}" data-q="${q.number}" type="button" style="float:right;">
+                    <span class="${isSpeakingE ? "mif-stop" : "mif-volume-medium"}"></span> ${isSpeakingE ? "Stop" : "Listen"}
+                  </button>
+                </div>
                 <div class="feedback-expl"><strong>Explanation:</strong> ${explText}</div>
               </div>`;
           } else {
@@ -265,7 +323,12 @@
                 : "";
             feedbackHtml = `
               <div class="feedback-banner wrong" aria-live="polite">
-                <div class="feedback-verdict"><span class="mif-cross"></span> Not Correct — You selected ${userDisp}.</div>
+                <div class="feedback-verdict">
+                  <span><span class="mif-cross"></span> Not Correct — You selected ${userDisp}.</span>
+                  <button class="flag-btn speak-btn speak-expl-btn ${isSpeakingE ? "speaking" : ""}" data-speak-id="${speakEId}" data-q="${q.number}" type="button" style="float:right;">
+                    <span class="${isSpeakingE ? "mif-stop" : "mif-volume-medium"}"></span> ${isSpeakingE ? "Stop" : "Listen"}
+                  </button>
+                </div>
                 ${wrongReason}
                 <div class="feedback-correct-line">Correct Answer: <strong>${correctDisp})</strong> ${Core.formatInlineMarkdown(q.options[q.answer])}</div>
                 <div class="feedback-expl"><strong>Why ${correctDisp} is correct:</strong> ${explText} <a href="notes.html#ch-${state.ch.chapter}"><span class="mif-open-book"></span> Review Ch ${state.ch.chapter} notes</a></div>
@@ -275,7 +338,7 @@
 
         const footerHtml = !state.listMode
           ? `<div class="quiz-card-footer">
-              <span class="quiz-hint">Shortcuts: A–D / 1–4 answer · F flag · R retry · Enter / → next</span>
+              <span class="quiz-hint">Shortcuts: A–D / 1–4 answer · V read · F flag · R retry · Enter / → next</span>
               <button class="btn btn-sm btn-primary card-next-btn" type="button">
                 ${state.index === list.length - 1 ? `Finish &amp; See Results <span class="mif-chevron-right"></span>` : `Next Question <span class="mif-chevron-right"></span>`}
               </button>
@@ -291,6 +354,9 @@
                 <span class="q-topic">1 Mark</span>
               </div>
               <div class="q-actions">
+                <button class="flag-btn speak-btn speak-q-btn ${isSpeakingQ ? "speaking" : ""}" data-speak-id="${speakQId}" data-q="${q.number}" type="button" title="Read question aloud (V)">
+                  <span class="${isSpeakingQ ? "mif-stop" : "mif-volume-high"}"></span> ${isSpeakingQ ? "Stop" : "Read"}
+                </button>
                 ${userCanon ? `<button class="flag-btn clear-mcq-btn" data-k="${k}" type="button"><span class="mif-loop2"></span> Retry</button>` : ""}
                 <button class="flag-btn toggle-flag-btn ${flagged ? "flagged" : ""}" data-k="${k}" aria-pressed="${flagged ? "true" : "false"}" type="button">
                   <span class="${flagged ? "mif-star-full" : "mif-star-empty"}"></span> ${flagged ? "Flagged" : "Flag"}
@@ -313,6 +379,55 @@
       : `<span class="mif-play"></span> Start`;
   }
 
+  function speakQuestion(q) {
+    if (!q) return;
+    const k = mcqKey(q.number);
+    const salt = state.drill ? state.drill.optionSalt : state.optionSalt;
+    const mapping = Core.getOptionMapping(k, salt);
+    const text = Core.buildMcqSpeechText(q, mapping, `Question ${q.number}`);
+    Core.tts.toggle(`mcq_${k}`, text, state.progress.tts);
+  }
+
+  function speakExplanation(q) {
+    if (!q) return;
+    const k = mcqKey(q.number);
+    const userCanon = getAnswerFor(k);
+    const salt = state.drill ? state.drill.optionSalt : state.optionSalt;
+    const mapping = Core.getOptionMapping(k, salt);
+    const correctDisp = mapping.canonToDisplay[q.answer];
+    const parts = [];
+    if (userCanon === q.answer) {
+      parts.push(`Correct! Option ${correctDisp}.`);
+    } else if (userCanon) {
+      const userDisp = mapping.canonToDisplay[userCanon];
+      parts.push(`Not correct. You selected ${userDisp}.`);
+      if (q.wrongExplanations && q.wrongExplanations[userCanon]) {
+        parts.push(q.wrongExplanations[userCanon]);
+      }
+      parts.push(`The correct answer is ${correctDisp}: ${q.options[q.answer]}.`);
+    }
+    if (q.explanation) parts.push(q.explanation);
+    Core.tts.toggle(`expl_${k}`, parts.join(" "), state.progress.tts);
+  }
+
+  function syncSpeakButtons(activeId) {
+    document.querySelectorAll(".speak-btn").forEach((btn) => {
+      const isMe = activeId && btn.dataset.speakId === activeId;
+      btn.classList.toggle("speaking", !!isMe);
+      const isExpl = btn.classList.contains("speak-expl-btn");
+      btn.innerHTML = isMe
+        ? `<span class="mif-stop"></span> Stop`
+        : `<span class="${isExpl ? "mif-volume-medium" : "mif-volume-high"}"></span> ${isExpl ? "Listen" : "Read"}`;
+    });
+  }
+
+  function maybeAutoRead() {
+    Core.tts.stop();
+    if (!state.progress.tts.autoRead || state.listMode || state.finished) return;
+    const q = getActiveMcqs()[state.index];
+    if (q) speakQuestion(q);
+  }
+
   function advanceQuiz() {
     const list = getActiveMcqs();
     if (state.index >= list.length - 1) {
@@ -321,6 +436,7 @@
       state.index += 1;
     }
     renderQuestions();
+    maybeAutoRead();
   }
 
   function startDrill(label, numbers) {
@@ -349,12 +465,47 @@
     state.ch = chData;
     Core.applyTheme(state.progress, state.progress.theme || "light");
     Core.registerServiceWorker();
+    Core.tts.subscribe(syncSpeakButtons);
+
+    const autoChk = document.getElementById("autoReadChk");
+    const rateSel = document.getElementById("ttsRateSelect");
+    const voiceSel = document.getElementById("ttsVoiceSelect");
+    if (autoChk) {
+      autoChk.checked = !!state.progress.tts.autoRead;
+      autoChk.disabled = !Core.tts.isSupported();
+      autoChk.addEventListener("change", (e) => {
+        state.progress.tts.autoRead = e.target.checked;
+        Core.saveProgress(state.progress);
+        if (e.target.checked) maybeAutoRead();
+        else Core.tts.stop();
+      });
+    }
+    if (rateSel) {
+      rateSel.value = String(state.progress.tts.rate || 1);
+      rateSel.disabled = !Core.tts.isSupported();
+      rateSel.addEventListener("change", (e) => {
+        state.progress.tts.rate = Number(e.target.value) || 1.0;
+        Core.saveProgress(state.progress);
+      });
+    }
+    if (voiceSel) {
+      const loadVoices = () => Core.tts.populateSelect(voiceSel, state.progress.tts.voiceURI);
+      loadVoices();
+      if (Core.tts.isSupported() && window.speechSynthesis.onvoiceschanged !== undefined) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+      }
+      voiceSel.addEventListener("change", (e) => {
+        state.progress.tts.voiceURI = e.target.value;
+        Core.saveProgress(state.progress);
+      });
+    }
 
     const topicSel = document.getElementById("topicFilter");
     topicSel.innerHTML =
       `<option value="all">All Topics (${chData.topics.length})</option>` +
       chData.topics.map((t) => `<option value="${Core.escapeHtml(t)}">${Core.escapeHtml(t)}</option>`).join("");
 
+    restoreQuizPosition();
     rebuildSnapshot();
     renderQuestions();
 
@@ -420,6 +571,7 @@
         delete state.progress.mcqAnswers[mcqKey(q.number)];
       }
       state.drill = null;
+      state.order = null;
       state.index = 0;
       state.finished = false;
       Core.saveProgress(state.progress);
@@ -432,6 +584,7 @@
         state.index -= 1;
         state.finished = false;
         renderQuestions();
+        maybeAutoRead();
       }
     });
 
@@ -445,6 +598,18 @@
     }
 
     document.getElementById("mcqList").addEventListener("click", (e) => {
+      const speakQBtn = e.target.closest(".speak-q-btn");
+      if (speakQBtn) {
+        const q = state.ch.sectionA.find((item) => item.number === Number(speakQBtn.dataset.q));
+        speakQuestion(q);
+        return;
+      }
+      const speakExplBtn = e.target.closest(".speak-expl-btn");
+      if (speakExplBtn) {
+        const q = state.ch.sectionA.find((item) => item.number === Number(speakExplBtn.dataset.q));
+        speakExplanation(q);
+        return;
+      }
       if (e.target.closest(".card-next-btn")) {
         advanceQuiz();
         return;
@@ -526,6 +691,9 @@
         } else if (e.key === "ArrowLeft" && state.index > 0) {
           state.index -= 1;
           renderQuestions();
+          maybeAutoRead();
+        } else if (e.key.toLowerCase() === "v") {
+          speakQuestion(q);
         } else if (e.key.toLowerCase() === "f") {
           state.progress.mcqFlags[k] = !state.progress.mcqFlags[k];
           Core.saveProgress(state.progress);

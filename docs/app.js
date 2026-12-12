@@ -771,6 +771,7 @@
       focusNav.classList.add("hidden");
       completeEl.classList.add("hidden");
       host.innerHTML = `<div class="empty-state">No MCQs match your current filter. Try resetting filters or switching chapters.</div>`;
+      saveStudyBankPosition();
       return;
     }
 
@@ -779,6 +780,7 @@
       host.innerHTML = "";
       completeEl.classList.remove("hidden");
       renderQuizCompleteCard(paper, list);
+      saveStudyBankPosition();
       return;
     }
     completeEl.classList.add("hidden");
@@ -802,7 +804,10 @@
       focusNav.classList.add("hidden");
     }
 
+    saveStudyBankPosition();
+
     const salt = state.drillSession ? state.drillSession.optionSalt : state.optionSalt;
+    const activeSpeakId = Core.tts.getActiveId();
 
     host.innerHTML = visibleList
       .map((q) => {
@@ -816,6 +821,10 @@
         const mapping = Core.getOptionMapping(k, salt);
         const userDisp = userCanon ? mapping.canonToDisplay[userCanon] : null;
         const correctDisp = mapping.canonToDisplay[q.answer];
+        const speakQId = `mcq_${k}`;
+        const speakEId = `expl_${k}`;
+        const isSpeakingQ = activeSpeakId === speakQId;
+        const isSpeakingE = activeSpeakId === speakEId;
         const displayTitle = multiChapter
           ? `Q${q._displayNum} (Ch ${chNum} · #${q.number})`
           : `Question ${q.number}`;
@@ -845,7 +854,12 @@
           if (isCorrect) {
             feedbackHtml = `
               <div class="feedback-banner correct" aria-live="polite">
-                <div class="feedback-verdict"><span class="mif-checkmark"></span> Correct! (${correctDisp})</div>
+                <div class="feedback-verdict">
+                  <span><span class="mif-checkmark"></span> Correct! (${correctDisp})</span>
+                  <button class="flag-btn speak-btn speak-expl-btn ${isSpeakingE ? "speaking" : ""}" data-speak-id="${speakEId}" data-ch="${chNum}" data-q="${q.number}" type="button" style="float:right;">
+                    <span class="${isSpeakingE ? "mif-stop" : "mif-volume-medium"}"></span> ${isSpeakingE ? "Stop" : "Listen"}
+                  </button>
+                </div>
                 <div class="feedback-expl"><strong>Explanation:</strong> ${explText}</div>
               </div>`;
           } else {
@@ -855,7 +869,12 @@
                 : "";
             feedbackHtml = `
               <div class="feedback-banner wrong" aria-live="polite">
-                <div class="feedback-verdict"><span class="mif-cross"></span> Not Correct — You selected ${userDisp}.</div>
+                <div class="feedback-verdict">
+                  <span><span class="mif-cross"></span> Not Correct — You selected ${userDisp}.</span>
+                  <button class="flag-btn speak-btn speak-expl-btn ${isSpeakingE ? "speaking" : ""}" data-speak-id="${speakEId}" data-ch="${chNum}" data-q="${q.number}" type="button" style="float:right;">
+                    <span class="${isSpeakingE ? "mif-stop" : "mif-volume-medium"}"></span> ${isSpeakingE ? "Stop" : "Listen"}
+                  </button>
+                </div>
                 ${wrongReason}
                 <div class="feedback-correct-line">Correct Answer: <strong>${correctDisp})</strong> ${Core.formatInlineMarkdown(q.options[q.answer])}</div>
                 <div class="feedback-expl"><strong>Why ${correctDisp} is correct:</strong> ${explText} <a href="notes.html#ch-${chNum}"><span class="mif-open-book"></span> Review Ch ${chNum} notes</a></div>
@@ -865,7 +884,7 @@
 
         const quizFooterHtml = state.focusMode
           ? `<div class="quiz-card-footer">
-              <span class="quiz-hint">Shortcuts: A–D / 1–4 answer · F flag · R retry · Enter / → next</span>
+              <span class="quiz-hint">Shortcuts: A–D / 1–4 answer · V read · F flag · R retry · Enter / → next</span>
               <button class="btn btn-sm btn-primary card-next-btn" type="button">
                 ${state.focusIndexA === list.length - 1 ? `Finish &amp; See Results <span class="mif-chevron-right"></span>` : `Next Question <span class="mif-chevron-right"></span>`}
               </button>
@@ -881,6 +900,9 @@
                 <span class="q-topic">1 Mark</span>
               </div>
               <div class="q-actions">
+                <button class="flag-btn speak-btn speak-q-btn ${isSpeakingQ ? "speaking" : ""}" data-speak-id="${speakQId}" data-ch="${chNum}" data-q="${q.number}" type="button" title="Read question aloud (V)">
+                  <span class="${isSpeakingQ ? "mif-stop" : "mif-volume-high"}"></span> ${isSpeakingQ ? "Stop" : "Read"}
+                </button>
                 ${userCanon ? `<button class="flag-btn clear-mcq-btn" data-k="${k}" type="button"><span class="mif-loop2"></span> Retry</button>` : ""}
                 <button class="flag-btn toggle-flag-a ${flagged ? "flagged" : ""}" data-k="${k}" aria-pressed="${flagged ? "true" : "false"}" type="button">
                   <span class="${flagged ? "mif-star-full" : "mif-star-empty"}"></span> ${flagged ? "Flagged" : "Flag"}
@@ -911,6 +933,7 @@
     const query = document.getElementById("searchB").value.trim().toLowerCase();
     const store = getSecBStore();
     const multiChapter = isSessionMode();
+    const activeSpeakId = Core.tts.getActiveId();
 
     const list = paper.sectionB.filter((q) => {
       const k = getSecBKey(q, paper);
@@ -949,6 +972,10 @@
         const wordCount = note.trim() ? note.trim().split(/\s+/).length : 0;
         const targetMin = q.marks * 15;
         const targetMax = q.marks * 25;
+        const speakQId = `secb_${k}`;
+        const speakAId = `secb_ans_${k}`;
+        const isSpeakingQ = activeSpeakId === speakQId;
+        const isSpeakingA = activeSpeakId === speakAId;
 
         const displayHeader = multiChapter
           ? `Question ${q._displayNum} (Ch ${chNum} · #${q.number}): ${q.title}`
@@ -992,6 +1019,9 @@
                 ${typeof score === "number" ? `<span class="pill pill-accent">Self-Score: ${score}/${q.marks}</span>` : ""}
               </div>
               <div class="q-actions">
+                <button class="flag-btn speak-btn speak-secb-q ${isSpeakingQ ? "speaking" : ""}" data-speak-id="${speakQId}" data-ch="${chNum}" data-q="${q.number}" type="button" title="Read question aloud">
+                  <span class="${isSpeakingQ ? "mif-stop" : "mif-volume-high"}"></span> ${isSpeakingQ ? "Stop" : "Read"}
+                </button>
                 <button class="flag-btn toggle-flag-b ${flagged ? "flagged" : ""}" data-k="${k}" aria-pressed="${flagged ? "true" : "false"}" type="button">
                   <span class="${flagged ? "mif-star-full" : "mif-star-empty"}"></span> ${flagged ? "Flagged" : "Flag"}
                 </button>
@@ -1041,7 +1071,12 @@
                       </div>
                       <div class="rubric-grid">${rubricHtml}</div>
                     </div>
-                    <div class="model-answer-title">Model Answer &amp; Marking Guide</div>
+                    <div class="rubric-sync-row">
+                      <div class="model-answer-title" style="margin-bottom:0">Model Answer &amp; Marking Guide</div>
+                      <button class="flag-btn speak-btn speak-expl-btn speak-secb-ans ${isSpeakingA ? "speaking" : ""}" data-speak-id="${speakAId}" data-ch="${chNum}" data-q="${q.number}" type="button">
+                        <span class="${isSpeakingA ? "mif-stop" : "mif-volume-medium"}"></span> ${isSpeakingA ? "Stop" : "Listen"}
+                      </button>
+                    </div>
                     ${Core.formatBlockMarkdown(q.modelAnswer)}
                   </div>`
                 : ""
@@ -1105,7 +1140,60 @@
     renderSidebar();
   }
 
+  function speakMcq(q, paper) {
+    if (!q || !paper) return;
+    const chNum = q._ch || paper.chapter;
+    const k = Core.mcqKey(chNum, q.number);
+    const salt = state.drillSession ? state.drillSession.optionSalt : state.optionSalt;
+    const mapping = Core.getOptionMapping(k, salt);
+    const label = isSessionMode() ? `Question ${q._displayNum}` : `Question ${q.number}`;
+    Core.tts.toggle(`mcq_${k}`, Core.buildMcqSpeechText(q, mapping, label), state.progress.tts);
+  }
+
+  function speakMcqExplanation(q, paper) {
+    if (!q || !paper) return;
+    const chNum = q._ch || paper.chapter;
+    const k = Core.mcqKey(chNum, q.number);
+    const userCanon = getMcqAnswer(k);
+    const salt = state.drillSession ? state.drillSession.optionSalt : state.optionSalt;
+    const mapping = Core.getOptionMapping(k, salt);
+    const correctDisp = mapping.canonToDisplay[q.answer];
+    const parts = [];
+    if (userCanon === q.answer) {
+      parts.push(`Correct! Option ${correctDisp}.`);
+    } else if (userCanon) {
+      const userDisp = mapping.canonToDisplay[userCanon];
+      parts.push(`Not correct. You selected ${userDisp}.`);
+      if (q.wrongExplanations && q.wrongExplanations[userCanon]) {
+        parts.push(q.wrongExplanations[userCanon]);
+      }
+      parts.push(`The correct answer is ${correctDisp}: ${q.options[q.answer]}.`);
+    }
+    if (q.explanation) parts.push(q.explanation);
+    Core.tts.toggle(`expl_${k}`, parts.join(" "), state.progress.tts);
+  }
+
+  function syncSpeakButtons(activeId) {
+    document.querySelectorAll(".speak-btn").forEach((btn) => {
+      const isMe = activeId && btn.dataset.speakId === activeId;
+      btn.classList.toggle("speaking", !!isMe);
+      const isExpl = btn.classList.contains("speak-expl-btn");
+      btn.innerHTML = isMe
+        ? `<span class="mif-stop"></span> Stop`
+        : `<span class="${isExpl ? "mif-volume-medium" : "mif-volume-high"}"></span> ${isExpl ? "Listen" : "Read"}`;
+    });
+  }
+
+  function maybeAutoReadA() {
+    Core.tts.stop();
+    if (!state.progress.tts.autoRead || state.activeTab !== "secA" || !state.focusMode || state.quizFinished) return;
+    const paper = getActivePaper();
+    const q = getActiveMcqsA()[state.focusIndexA];
+    if (q && paper) speakMcq(q, paper);
+  }
+
   function setActiveTab(tabName) {
+    Core.tts.stop();
     state.activeTab = tabName;
     document.querySelectorAll(".tab-btn").forEach((btn) => {
       const active = btn.dataset.tab === tabName;
@@ -1143,6 +1231,99 @@
     setActiveTab("secA");
   }
 
+  function saveStudyBankPosition() {
+    if (!state.data || state.drillSession || state.mode === "mixer" || state.mode === "sim") return;
+    const prev = (state.progress.positions && state.progress.positions.studyBank) || {};
+    const chapterIndexes = { ...(prev.chapterIndexes || {}) };
+    if (state.mode === "chapter") {
+      chapterIndexes[state.activeChapter] = state.focusIndexA;
+    }
+    state.progress.positions.studyBank = {
+      mode: state.mode,
+      activeChapter: state.activeChapter,
+      activeTab: state.activeTab,
+      focusIndexA: state.focusIndexA,
+      allIndexA: state.mode === "all" ? state.focusIndexA : (prev.allIndexA || 0),
+      chapterIndexes,
+      focusMode: state.focusMode,
+      instantMode: state.instantMode,
+      quizFinished: state.quizFinished,
+      topicFilterA: document.getElementById("topicFilterA").value,
+      statusFilterA: document.getElementById("statusFilterA").value,
+      searchA: document.getElementById("searchA").value,
+      statusFilterB: document.getElementById("statusFilterB").value,
+      searchB: document.getElementById("searchB").value,
+      shuffledOrders: state.shuffledOrders,
+      optionSalt: state.optionSalt,
+    };
+    Core.saveProgress(state.progress);
+  }
+
+  function restoreStudyBankPosition() {
+    const saved = state.progress.positions && state.progress.positions.studyBank;
+    if (!saved || typeof saved !== "object") return;
+    if (saved.mode === "chapter" || saved.mode === "all") {
+      setModeUi(saved.mode);
+    }
+    if (typeof saved.activeChapter === "number" && saved.activeChapter >= 1 && saved.activeChapter <= 7) {
+      state.activeChapter = saved.activeChapter;
+    }
+    if (typeof saved.focusMode === "boolean") {
+      state.focusMode = saved.focusMode;
+      document.getElementById("focusModeChk").checked = saved.focusMode;
+    }
+    if (typeof saved.instantMode === "boolean") {
+      state.instantMode = saved.instantMode;
+      document.getElementById("instantModeChk").checked = saved.instantMode;
+    }
+    if (saved.shuffledOrders && typeof saved.shuffledOrders === "object") {
+      state.shuffledOrders = saved.shuffledOrders;
+    }
+    if (typeof saved.optionSalt === "number") state.optionSalt = saved.optionSalt;
+
+    // Populate topic options for active paper before restoring topicFilterA
+    renderHeaderAndScoreboard();
+
+    if (saved.topicFilterA) {
+      const sel = document.getElementById("topicFilterA");
+      if (Array.from(sel.options).some((o) => o.value === saved.topicFilterA)) {
+        sel.value = saved.topicFilterA;
+      }
+    }
+    if (saved.statusFilterA) {
+      const sel = document.getElementById("statusFilterA");
+      if (Array.from(sel.options).some((o) => o.value === saved.statusFilterA)) {
+        sel.value = saved.statusFilterA;
+      }
+    }
+    if (typeof saved.searchA === "string") document.getElementById("searchA").value = saved.searchA;
+    if (saved.statusFilterB) {
+      const sel = document.getElementById("statusFilterB");
+      if (Array.from(sel.options).some((o) => o.value === saved.statusFilterB)) {
+        sel.value = saved.statusFilterB;
+      }
+    }
+    if (typeof saved.searchB === "string") document.getElementById("searchB").value = saved.searchB;
+
+    if (state.mode === "all") {
+      state.focusIndexA = Number(saved.allIndexA || saved.focusIndexA || 0);
+    } else if (saved.chapterIndexes && typeof saved.chapterIndexes[state.activeChapter] === "number") {
+      state.focusIndexA = saved.chapterIndexes[state.activeChapter];
+    } else if (typeof saved.focusIndexA === "number") {
+      state.focusIndexA = saved.focusIndexA;
+    }
+    state.quizFinished = !!saved.quizFinished;
+
+    if (saved.activeTab && ["secA", "secB", "summary"].includes(saved.activeTab)) {
+      state.activeTab = saved.activeTab;
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        const active = btn.dataset.tab === saved.activeTab;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-selected", String(active));
+      });
+    }
+  }
+
   function applyQueryParams() {
     const params = new URLSearchParams(location.search);
     const modeParam = params.get("mode");
@@ -1151,13 +1332,19 @@
     if (chParam >= 1 && chParam <= 7) {
       state.activeChapter = chParam;
       setModeUi("chapter");
-    } else if (modeParam === "sim") {
+      return true;
+    }
+    if (modeParam === "sim") {
       setModeUi("sim");
       buildSimPaper(false);
-    } else if (modeParam === "mixer") {
+      return true;
+    }
+    if (modeParam === "mixer") {
       setModeUi("mixer");
       buildMixerPaper(true);
-    } else if (modeParam === "srs") {
+      return true;
+    }
+    if (modeParam === "srs") {
       setModeUi("mixer");
       state.mixerConfig.chapters = [1, 2, 3, 4, 5, 6, 7];
       state.mixerConfig.mcqCount = 999;
@@ -1167,9 +1354,10 @@
       document.getElementById("mixerMcqCount").value = "999";
       document.getElementById("mixerSecBCount").value = "0";
       buildMixerPaper(true, "Spaced Repetition — Due Review");
-    } else if (modeParam === "weak-topics") {
+      return true;
+    }
+    if (modeParam === "weak-topics") {
       setModeUi("mixer");
-      // Find 3 weakest topics globally
       const topicStats = new Map();
       for (const ch of state.data.chapters) {
         for (const q of ch.sectionA) {
@@ -1193,7 +1381,9 @@
       state.mixerConfig.secBCount = 0;
       state.mixerConfig.pool = "all";
       buildMixerPaper(true, `Weakest Topics Drill (${weakest.length} topics)`, new Set(weakest));
+      return true;
     }
+    return false;
   }
 
   function bindEvents() {
@@ -1293,6 +1483,7 @@
         secBManual: {},
         examHistory: [],
         flashcards: {},
+        positions: {},
         theme: state.progress.theme,
       };
       state.sessionAnswers = { all: {}, mixer: {}, sim: {} };
@@ -1394,6 +1585,7 @@
         state.focusIndexA += 1;
       }
       renderSectionA();
+      maybeAutoReadA();
     };
 
     document.getElementById("prevMcqBtn").addEventListener("click", () => {
@@ -1401,6 +1593,7 @@
         state.focusIndexA -= 1;
         state.quizFinished = false;
         renderSectionA();
+        maybeAutoReadA();
       }
     });
 
@@ -1463,6 +1656,24 @@
     });
 
     document.getElementById("mcqList").addEventListener("click", (e) => {
+      const speakQBtn = e.target.closest(".speak-q-btn");
+      if (speakQBtn) {
+        const paper = getActivePaper();
+        const chNum = Number(speakQBtn.dataset.ch);
+        const qNum = Number(speakQBtn.dataset.q);
+        const q = paper.sectionA.find((item) => (item._ch || paper.chapter) === chNum && item.number === qNum);
+        speakMcq(q, paper);
+        return;
+      }
+      const speakExplBtn = e.target.closest(".speak-expl-btn");
+      if (speakExplBtn) {
+        const paper = getActivePaper();
+        const chNum = Number(speakExplBtn.dataset.ch);
+        const qNum = Number(speakExplBtn.dataset.q);
+        const q = paper.sectionA.find((item) => (item._ch || paper.chapter) === chNum && item.number === qNum);
+        speakMcqExplanation(q, paper);
+        return;
+      }
       if (e.target.closest(".card-next-btn")) {
         advanceQuiz();
         return;
@@ -1575,6 +1786,30 @@
 
     const secBList = document.getElementById("secBList");
     secBList.addEventListener("click", (e) => {
+      const sqBtn = e.target.closest(".speak-secb-q");
+      if (sqBtn) {
+        const paper = getActivePaper();
+        const chNum = Number(sqBtn.dataset.ch);
+        const qNum = Number(sqBtn.dataset.q);
+        const q = paper.sectionB.find((item) => (item._ch || paper.chapter) === chNum && item.number === qNum);
+        if (q) {
+          const k = Core.secBKey(chNum, q.number);
+          Core.tts.toggle(`secb_${k}`, Core.buildSecBSpeechText(q, `Question ${q.number}: ${q.title}`), state.progress.tts);
+        }
+        return;
+      }
+      const saBtn = e.target.closest(".speak-secb-ans");
+      if (saBtn) {
+        const paper = getActivePaper();
+        const chNum = Number(saBtn.dataset.ch);
+        const qNum = Number(saBtn.dataset.q);
+        const q = paper.sectionB.find((item) => (item._ch || paper.chapter) === chNum && item.number === qNum);
+        if (q) {
+          const k = Core.secBKey(chNum, q.number);
+          Core.tts.toggle(`secb_ans_${k}`, `Model answer for ${q.title}. ${q.modelAnswer}`, state.progress.tts);
+        }
+        return;
+      }
       const ansBtn = e.target.closest(".toggle-ans-b");
       if (ansBtn) {
         const k = ansBtn.dataset.k;
@@ -1706,6 +1941,9 @@
         } else if (e.key === "ArrowLeft" && state.focusIndexA > 0) {
           state.focusIndexA -= 1;
           renderSectionA();
+          maybeAutoReadA();
+        } else if (e.key.toLowerCase() === "v") {
+          speakMcq(q, paper);
         } else if (e.key.toLowerCase() === "f") {
           state.progress.mcqFlags[k] = !state.progress.mcqFlags[k];
           Core.saveProgress(state.progress);
@@ -1722,12 +1960,49 @@
     state.data = data;
     Core.applyTheme(state.progress, state.progress.theme || "light");
     Core.registerServiceWorker();
+    Core.tts.subscribe(syncSpeakButtons);
+
+    const autoChk = document.getElementById("autoReadChk");
+    const rateSel = document.getElementById("ttsRateSelect");
+    const voiceSel = document.getElementById("ttsVoiceSelect");
+    if (autoChk) {
+      autoChk.checked = !!state.progress.tts.autoRead;
+      autoChk.disabled = !Core.tts.isSupported();
+      autoChk.addEventListener("change", (e) => {
+        state.progress.tts.autoRead = e.target.checked;
+        Core.saveProgress(state.progress);
+        if (e.target.checked) maybeAutoReadA();
+        else Core.tts.stop();
+      });
+    }
+    if (rateSel) {
+      rateSel.value = String(state.progress.tts.rate || 1);
+      rateSel.disabled = !Core.tts.isSupported();
+      rateSel.addEventListener("change", (e) => {
+        state.progress.tts.rate = Number(e.target.value) || 1.0;
+        Core.saveProgress(state.progress);
+      });
+    }
+    if (voiceSel) {
+      const loadVoices = () => Core.tts.populateSelect(voiceSel, state.progress.tts.voiceURI);
+      loadVoices();
+      if (Core.tts.isSupported() && window.speechSynthesis.onvoiceschanged !== undefined) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+      }
+      voiceSel.addEventListener("change", (e) => {
+        state.progress.tts.voiceURI = e.target.value;
+        Core.saveProgress(state.progress);
+      });
+    }
     buildAllMcqsPaper();
     buildChapterCheckboxes("mixerChapters", "mixer-ch-chk", state.mixerConfig.chapters);
     buildChapterCheckboxes("simChapters", "sim-ch-chk", state.simConfig.chapters);
     buildMixerPaper(false);
     buildSimPaper(false);
-    applyQueryParams();
+    const hasQueryOverride = applyQueryParams();
+    if (!hasQueryOverride) {
+      restoreStudyBankPosition();
+    }
     renderSimPanel();
     renderHeaderAndScoreboard();
     rebuildSnapshotA();

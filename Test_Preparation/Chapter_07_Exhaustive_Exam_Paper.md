@@ -1,8 +1,8 @@
 # Exhaustive Chapter 7 Exam Paper (No Section C) — IML302
 
 > **Course:** Digital Reference and Information Analytics (IML302)  
-> **Scope:** Chapter 7 Only — *Seven Layers of Reference and Social Media Analytics* (Exhaustive Coverage: Zero Points Left Untouched)  
-> **Sources Covered:** `IML302_Chapter_07_Seven_Layers_of_Social_Media_Analytics_Module.pdf`, `Khan_2015_Seven_Layers_of_Social_Media_Analytics.md`, `07_Seven_Layers_of_Social_Media_Analytics.md`, and all Chapter 7 Infographics (`IML302_Chapter_07_0_Learning_Focused_Infographic.pdf`, `IML302_Chapter_07_1_Text_Analytics_Infographic.pdf`, `IML302_Chapter_07_3_Actions_Analytics_Infographic.pdf`, `IML302_Chapter_07_4_Hyperlink_Analytics_Infographic.pdf`, `IML302_Chapter_07_5_Mobile_Analytics_Infographic.pdf`, `IML302_Chapter_07_6_Location_Analytics_Infographic.pdf`, `IML302_Chapter_07_7_Search_Engine_Analytics_Infographic.pdf`, `IML302_Chapter_07_8_Examples_Infographic.pdf`)  
+> **Scope:** Chapter 7 Only — *Seven Layers of Reference and Social Media Analytics*  
+> **Sources Covered:** `IML302_Chapter_07_Seven_Layers_of_Social_Media_Analytics_Module.pdf`  
 > **Structure:**  
 > * **Section A:** 60 Multiple Choice Questions (60 Marks — 1 Mark Each)  
 > * **Section B:** 14 Structured Questions (140 Marks — 10 Marks Each)  
@@ -15,740 +15,686 @@
 *(1 Mark Each — Answer ALL 60 Questions)*
 
 ### Overview & Conceptual Foundations of Social Media Analytics
-**1.** How is **social media analytics** defined in the Chapter 7 Module?  
-A) A purely manual process of counting library physical book loans  
-B) A rapidly emerging field that merges both art and science to extract meaningful business insights from vast, semi-structured, and unstructured user-generated social media data  
-C) A hardware system used exclusively to print MARC catalog cards  
-D) A legal framework governing copyright on academic journals  
+**1.** What is the primary purpose of **social media analytics** for organizations?  
+A) To replace digital platforms with manual print circulation registers  
+B) To merge art and science in extracting business insights from social media data  
+C) To restrict user access to online databases through static web directories  
+D) To archive physical library reference books into relational accounting tables  
 
-**2.** Which **THREE (3)** characteristics of social media data distinguish it from traditional business analytics and make specialized tools and a structured framework imperative?  
-A) Static volume, delayed batch processing, and single-format spreadsheets  
-B) High volume, real-time nature, and diversity  
-C) Low volume, offline storage, and strict relational schemas  
-D) Paid subscriptions, print formatting, and manual indexing  
+**2.** Which **THREE (3)** characteristics of social media data separate it from traditional business analytics and necessitate specialized tools and a structured framework?  
+A) Fixed annual batches, low storage needs, and uniform tabular formatting  
+B) Offline collection, single-platform origin, and strict relational schemas  
+C) High volume, real-time nature, and diversity across platforms  
+D) Manual indexing, print publication cycles, and paid directory listings  
 
-**3.** Who authored the foundational **Seven Layers of Social Media Analytics** framework (2015) prescribed in IML302, and how can the seven layers be analyzed?  
-A) Samuel Swett Green (1876); they must always be run simultaneously in a fixed batch  
-B) Gohar F. Khan (2015); each layer represents a unique type of data that can be analyzed independently or in conjunction to paint a holistic picture  
-C) James Wyer (1930); only Layer 1 and Layer 7 can be combined  
-D) Thomas Childers (1976); each layer applies strictly to corporate retail banks  
+**3.** How are the **Seven Layers of Social Media Analytics** designed to be applied when examining social media dynamics?  
+A) Analyzed independently or together for a holistic picture  
+B) Only the Text and Search Engine layers can be examined together while other layers remain isolated  
+C) All seven layers must be processed in a single rigid sequence before any insight is usable  
+D) Each layer duplicates the exact same dataset so organizations only need to select one layer  
 
-**4.** According to the Khan (2015) Technical Manual, what strategic shift does the Seven Layers framework enable for academic and public libraries?  
-A) Transitioning from deep institutional insights back to simple follower counts  
-B) Transitioning from **vanity metrics** (such as followers and likes) into deep institutional insights  
-C) Replacing all virtual reference desks with physical bulletin boards  
-D) Eliminating social media channels to focus exclusively on print directories  
+**4.** Which option lists **ALL SEVEN** layers included in the Chapter 7 framework?  
+A) Sentiment, Hashtags, Clicks, Backlinks, Smartphones, GPS, Directories  
+B) Text, Cataloging, Circulation, Hyperlinks, Acquisitions, Location, Metasearch  
+C) Comments, Followers, Retweets, URLs, Tablets, Postcodes, Crawlers  
+D) Text, Networks, Actions, Hyperlinks, Mobile, Location, Search Engines  
 
-**5.** Which sequence represents the core operational pipeline illustrated in the Chapter 7 Learning-Focused Infographic?  
-A) Physical Books → Cataloging → Shelf Placement → Patron Loans  
-B) Social Media Data → Analysis → Insights → Better Library Services  
-C) Vanity Metrics → Paid Advertising → Revenue → Acquisitions  
-D) User Queries → Print Indexes → Manual Filings → Archiving  
+**5.** Insights drawn from social media analytics directly influence which set of organizational areas?  
+A) Print binding schedules, shelf labeling, and physical floor planning  
+B) Customer sentiment, brand loyalty, traffic generation, and predictive business strategies  
+C) Postal mail sorting, telephone switchboards, and archival microfilming  
+D) Library card lamination, overdue fines, and physical book repairs  
 
-**6.** Which of the following is **NOT** one of the four overarching pillars explaining *"Why These 7 Layers Matter in Libraries"* in the Examples Infographic?  
-A) Better reference services  
-B) Smarter collection decisions  
-C) Stronger outreach and more personalized user support  
-D) Eliminating all off-campus database authentication  
+**6.** According to the Chapter 7 overview, how do **Text**, **Network**, and **Actions** analytics specifically enhance library reference services?  
+A) Track topic queries, map patron influencers, and gauge post engagement  
+B) Measure smartphone screen sizes, count physical shelf capacities, and index external web directories  
+C) Track server IP addresses, build HTML page structures, and calculate postal delivery distances  
+D) Record overdue print fines, evaluate search engine crawlers, and monitor GPS satellite precision  
 
-**7.** Which of the following lists **ALL SEVEN** layers of Khan's Social Media Analytics framework?  
-A) Text, Circulation, Cataloging, Acquisitions, Mobile, Location, Search Engine  
-B) Text, Networks, Actions, Hyperlinks, Mobile, Location, Search Engines  
-C) Sentiment, Hashtags, Followers, Emails, Tablets, GPS, Directories  
-D) NLP, Graph Theory, Clicks, Backlinks, Wi-Fi, Postal Codes, Metadata  
+**7.** What overarching benefit do libraries gain by integrating the seven layers of social media analytics into reference services?  
+A) Eliminating digital platforms in favor of face-to-face inquiries only  
+B) Converting all social media interactions into paid subscription transactions  
+C) Offering personalized, timely, data-driven support to evolving patron needs  
+D) Limiting outreach exclusively to users who hold physical library cards  
 
 ### Layer 1: Text Analytics
-**8.** Text Analytics, also known as **text mining**, primarily transforms what type of social media content into meaningful intelligence?  
-A) Structured SQL financial ledgers  
-B) Unstructured textual content such as tweets, blog posts, comments, reviews, chat messages, and forum discussions  
-C) Latitude and longitude GPS coordinates  
-D) Network edge weights and server IP addresses  
+**8.** How does **Text Analytics** (also known as text mining) create business intelligence for organizations?  
+A) By recording physical book checkouts in a structured circulation ledger  
+B) By tracking smartphone operating systems and screen resolutions  
+C) By mapping latitude and longitude coordinates of social media followers  
+D) By turning unstructured textual content into meaningful intelligence  
 
-**9.** How does **Dynamic Text** differ from **Static Text** in social media text classification?  
-A) Dynamic text is printed in books; static text is spoken over the phone.  
-B) Dynamic text is real-time, short, fluid, and continuously updated (e.g., tweets, comments, product reviews), whereas static text is more structured, longer-form content that remains unchanged after posting (e.g., blog articles, lengthy forum discussions).  
-C) Dynamic text is always negative; static text is always positive.  
-D) Dynamic text requires GIS software; static text requires Google Trends.  
+**9.** Which distinction accurately separates **Dynamic Text** from **Static Text** in social media?  
+A) Dynamic text is always positive in emotion, whereas static text is always negative  
+B) Dynamic text is fluid and continuously updated, whereas static text stays unchanged after posting  
+C) Dynamic text appears only in library print encyclopedias, whereas static text appears only on mobile apps  
+D) Dynamic text requires GIS mapping software, whereas static text requires web crawlers  
 
-**10.** A student posts on X (Twitter): *"The library Wi-Fi is so slow today."* Which Text Analytics technique classifies this post as expressing **negative** emotion pointing to a possible service issue?  
-A) Hyperlink Co-link Analysis  
-B) Sentiment Analysis  
-C) Betweenness Centrality  
-D) Metasearch Aggregation  
-
-**11.** A library observes repeated social media posts mentioning *"AI assignment"*, *"data science resources"*, and *"machine learning"*, and decides to expand its subject guides and workshops on those topics. Which Text Analytics technique is being applied?  
-A) Trend Mining  
-B) IP-Based Geolocation  
-C) Mobile App Retention Tracking  
-D) In-Link Auditing  
-
-**12.** A patron messages a library channel asking, *"Do you have e-books on research methods?"* or *"Can I access JSTOR from home?"* Determining that the user is actively trying to seek a resource or remote access demonstrates which Text Analytics concept?  
-A) Dynamic Text Formatting  
+**10.** An organization tracks social media posts to determine whether public reactions toward a service are **positive, negative, or neutral** so it can gauge satisfaction and anticipate challenges. Which Text Analytics concept is being applied?  
+A) Sentiment Analysis  
 B) Intent Mining  
-C) Directory Submission  
-D) Fan Network Mapping  
+C) Dynamic Text Archiving  
+D) Hyperlink Tracing  
 
-**13.** Which **Natural Language Processing (NLP)** preprocessing steps and topic modeling tools/algorithms are identified in the Chapter 7 Study Notes?  
-A) GPS tagging, IP geocoding, and Esri mapping  
-B) Tokenization, stemming, lemmatization, stop-word removal, and topic modeling via LDA algorithms or Voyant Tools  
-C) Click-through rate, DAU/MAU, and screen resolution logging  
-D) Backlink scraping and Yahoo Directory submission  
+**11.** A library analyzes Twitter comments about its services to identify both **complaints and praises** so staff can resolve service issues promptly. Which Text Analytics application does this represent?  
+A) Trend Mining for physical branch expansion  
+B) Intent Mining for search engine crawlers  
+C) Sentiment Analysis for feedback  
+D) Network mapping for co-link evaluation  
 
-**14.** What is the correct order of the **5-Step Text Analytics Process** presented in the Text Analytics Infographic?  
-A) Take Action → Collect Text Data → Clean Text → Generate Insights → Analyze Patterns  
-B) Collect Text Data → Clean & Organize Text → Analyze Patterns → Generate Insights → Take Action  
-C) Analyze Patterns → Clean Text → Collect Text Data → Take Action → Generate Insights  
-D) Clean & Organize Text → Generate Insights → Collect Text Data → Analyze Patterns → Take Action  
+**12.** A library notices a surge of social media users asking questions about **artificial intelligence (AI)** and **data science**, and responds by prioritizing resource acquisition in those fields. Which Text Analytics technique guides this decision?  
+A) Static Text Formatting  
+B) Follow-Following Mapping  
+C) Click-Through Auditing  
+D) Trend Mining for resource allocation  
 
-**15.** Which of the following is a practical library application of Text Analytics highlighted in the Examples Infographic?  
-A) Measuring smartphone screen resolution on mobile OPACs  
-B) Mining repeated questions such as *"How do I access JSTOR?"* or *"Where can I borrow laptops?"* to improve FAQs, response scripts, and reference support  
-C) Calculating inbound links from external blogs to boost Google SERP ranking  
-D) Mapping follower postal codes to justify a new mobile library bus route  
+**13.** What deeper analytical goal distinguishes **Intent Mining** from general topic or sentiment tracking?  
+A) Measuring how long a user remains logged into a mobile application  
+B) Determining a user's underlying intent, such as likelihood to purchase  
+C) Counting how many external websites point back to an organization's homepage  
+D) Identifying the city or region associated with a public IP address  
 
-**16.** Which **TWO (2)** software tools are specifically highlighted in the Chapter 7 Module and Infographics for performing Text Analytics (with one enabling text analysis inside Excel and the other handling large-scale sentiment and intent analysis)?  
-A) NodeXL and Pajek  
-B) Semantria and Lexalytics  
-C) Mixpanel and Countly  
-D) SEMrush and Moz  
+**14.** When multiple patrons inquire on social media about a **specific book or resource**, how should a library apply **Intent Mining** to address user needs?  
+A) Adjust the collection or promote existing materials  
+B) Disable comments on all social media posts to reduce incoming questions  
+C) Replace the online catalog with a manually edited web directory  
+D) Shift all reference inquiries to postal mail correspondence  
+
+**15.** Which Text Analytics tool is specifically described in Chapter 7 as enabling text analysis directly within **Microsoft Excel** with easy-to-understand visualizations?  
+A) NodeXL  
+B) Mixpanel  
+C) Semantria  
+D) Pajek  
+
+**16.** Which Text Analytics tool is highlighted in Chapter 7 for performing **sentiment and intent analysis on large-scale social media data**?  
+A) Countly  
+B) TweetReach  
+C) Webometric Analyst  
+D) Lexalytics  
 
 ### Layer 2: Network Analytics
-**17.** In **Social Network Analysis (SNA)**, what do **Nodes (Vertices)** and **Links (Edges/Ties)** represent?  
-A) Nodes represent SQL tables; links represent database primary keys.  
-B) Nodes represent individual entities (people, patrons, librarians, organizations, student clubs), and links/edges represent relationships or interactions between them (follows, friendships, mentions, retweets).  
-C) Nodes represent mobile apps; links represent GPS satellites.  
-D) Nodes represent web crawlers; links represent SEO keywords.  
+**17.** What is the primary analytical objective of **Network Analytics** on platforms such as Facebook, Twitter, and LinkedIn?  
+A) Measuring webpage loading speed and clean HTML code structure  
+B) Mapping connections to spot influencers and communication patterns  
+C) Recording in-app revenue and mobile screen swipe paths  
+D) Categorizing websites into human-edited topic directories  
 
-**18.** Which pair accurately distinguishes **Directed** from **Undirected** relationships on social media?  
-A) Directed relationships are mutual like Facebook friendships; undirected relationships are one-way like Twitter follows.  
-B) Directed relationships are one-way (e.g., following someone on Twitter without reciprocation); undirected relationships are mutual (e.g., Facebook friendships).  
-C) Both Twitter follows and Facebook friendships are strictly undirected.  
-D) Both Twitter follows and Facebook friendships are strictly directed.  
+**18.** In social network analysis, how do **Nodes** and **Links/Edges** function together?  
+A) Nodes represent entities while links represent relationships between them  
+B) Nodes represent geographic coordinates, while links/edges represent postal ZIP codes  
+C) Nodes represent mobile operating systems, while links/edges represent screen resolutions  
+D) Nodes represent keyword searches, while links/edges represent paid advertisements  
 
-**19.** Which centrality metric measures the **number of direct connections** a node has within a network, often indicating popularity?  
-A) Betweenness Centrality  
-B) Closeness Centrality  
-C) Degree Centrality  
-D) Network Density  
+**19.** Which comparison correctly contrasts **Directed** and **Undirected** relationships on social media?  
+A) Both Facebook friendships and Twitter follows are strictly mutual undirected ties  
+B) Directed relationships require mutual confirmation, whereas undirected relationships are one-way  
+C) Directed ties are one-way (Twitter follows); undirected ties are mutual (Facebook friendships)  
+D) Directed relationships measure keyword frequency, whereas undirected relationships measure IP geolocation  
 
-**20.** A student club leader connects postgraduate students, undergraduates, and local community groups who otherwise do not interact directly, thereby controlling the flow of library announcements across clusters. Which centrality metric is high for this student leader?  
-A) Degree Centrality  
-B) Betweenness Centrality  
-C) Inbound Link Authority  
-D) Keyword Density  
+**20.** Why are nodes with high **Degree Centrality** often considered influential within a social media network?  
+A) They generate the fastest webpage loading speed across mobile browsers  
+B) They exclusively post static long-form blog articles without comments  
+C) They sit on the geographic boundary of multiple postal districts  
+D) They possess a high number of direct connections to other nodes in the network  
 
-**21.** Which centrality metric measures **how close a node is to all other nodes** in the network, indicating the **speed of information diffusion**?  
-A) Betweenness Centrality  
-B) Closeness Centrality  
-C) Co-link Centrality  
-D) Retention Centrality  
+**21.** What critical role does a node with high **Betweenness Centrality** play in a social network?  
+A) It measures how many times a user clicks an embedded URL  
+B) It bridges other nodes and controls information flow  
+C) It tracks the exact latitude and longitude of mobile check-ins  
+D) It calculates how many times a website appears on page one of Google  
 
-**22.** Which matching of **Social Media Network Type** to platform example is **TRUE** according to the Chapter 7 Module?  
-A) Friendship Networks → Twitter; Follow-Following Networks → Facebook  
-B) Friendship Networks → Facebook; Follow-Following Networks → Twitter; Fan Networks → YouTube; Professional Networks → LinkedIn  
-C) Fan Networks → LinkedIn; Professional Networks → YouTube  
-D) Follow-Following Networks → LinkedIn; Friendship Networks → YouTube  
+**22.** Which pairing accurately matches all **FOUR (4)** Social Media Network Types to their Chapter 7 platform examples?  
+A) Friendship = Facebook; Follow-Following = Twitter; Fan = YouTube; Professional = LinkedIn  
+B) Friendship = Twitter; Follow-Following = Facebook; Fan = LinkedIn; Professional = YouTube  
+C) Friendship = LinkedIn; Follow-Following = YouTube; Fan = Facebook; Professional = Twitter  
+D) Friendship = YouTube; Follow-Following = LinkedIn; Fan = Twitter; Professional = Facebook  
 
-**23.** How can libraries apply Network Analytics to amplify outreach for online webinars and educational events?  
-A) By deleting accounts with high follower counts  
-B) By analyzing Twitter or LinkedIn followers to identify influential patrons, student leaders, lecturers, and partners who can act as library ambassadors  
-C) By switching off external hyperlinks on LibGuides  
-D) By restricting the mobile app to iOS devices only  
+**23.** A library hosting **online webinars and educational events** analyzes its Twitter and LinkedIn followers to locate active, high-following patrons who can amplify outreach. Which Network Analytics application is illustrated here?  
+A) Auditing external backlink competitiveness  
+B) Measuring smartphone screen compatibility  
+C) Identifying influential patrons to act as library ambassadors  
+D) Tracking seasonal keyword spikes in Google Trends  
 
-**24.** Which Network Analytics tool is a **free add-in for Microsoft Excel** capable of analyzing Facebook co-likes/co-comments, Twitter followers/tweets, and YouTube user/comment networks?  
-A) UCINET  
-B) NodeXL  
-C) Pajek  
-D) Semantria  
+**24.** Beyond identifying influential patrons, which **TWO (2)** additional library applications are supported by Network Analytics in Chapter 7?  
+A) Analyzing in-app purchases and optimizing HTML page speed  
+B) Tracking postal codes and categorizing human-edited directories  
+C) Monitoring flu-symptom keywords and classifying static blog posts  
+D) Mapping collaborative partnerships and tracking information spread  
 
-**25.** Which statement accurately matches specialized Network Analytics tools to their key functions?  
-A) UCINET includes NetDraw for visualization; Pajek handles large non-commercial Windows networks with thousands of nodes; Flocker analyzes real-time Twitter retweet/mention networks; Reach maps Twitter hashtag networks; Mentionmapp visualizes Twitter mention networks.  
-B) UCINET is an SEO keyword tool; Pajek is a mobile push-notification platform; Flocker is an Excel sentiment plugin.  
-C) Reach and Mentionmapp are GIS mapping tools developed by Esri.  
-D) NetMiner and Gephi are exclusively used for measuring website page-loading speed.  
+**25.** Which statement accurately matches specialized **Network Analytics tools** to their capabilities in Chapter 7?  
+A) Semantria and Lexalytics visualize retweet cascades and hashtag clusters  
+B) NodeXL is an Excel add-in; Pajek handles large networks; Reach maps hashtags  
+C) Tweepsmap, Esri, and Google Fusion Tables analyze Facebook co-likes and LinkedIn professional edges  
+D) VOSON, Webometric Analyst, and Open Site Explorer map YouTube subscriber fan networks  
 
 ### Layer 3: Actions Analytics
-**26.** What is the primary focus of **Actions Analytics**?  
-A) Measuring how fast a library webpage loads on a smartphone  
-B) Understanding the explicit actions users perform on social media—such as likes, dislikes, shares, retweets, comments, mentions, tags, and clicks  
-C) Mapping postal codes of registered library members  
-D) Crawling HTML metadata for Google indexing  
+**26.** Which explicit user behaviors are the central focus of **Actions Analytics**?  
+A) Likes, dislikes, shares, retweets, comments, mentions, tags, and clicks on social media platforms  
+B) Server IP logs, latitude/longitude coordinates, and postal ZIP codes  
+C) Automated web crawler indexing, clean HTML tags, and page load speed  
+D) Screen resolution metrics, mobile operating systems, and in-app purchase totals  
 
-**27.** Which pairing correctly matches a **social media action** with what it signifies in Actions Analytics?  
-A) Shares/Retweets = amplifies reach and shows content virality; Mentions/Tagging = reveals user connection and helps identify influencers; Comments = richer engagement expressing opinions/questions  
-B) Likes/Dislikes = measures server uptime; Clicks = measures GPS coordinates  
-C) Comments = always indicates negative sentiment; Shares = hides content from followers  
-D) Mentions/Tagging = measures mobile app crash rates; Retweets = replaces Search Engine Optimization  
+**27.** In Actions Analytics, what distinguishes **Shares and Retweets** from **Likes and Dislikes**?  
+A) Shares and retweets measure mobile app retention, whereas likes and dislikes measure SEO ranking  
+B) Likes and dislikes are long-form detailed opinions, whereas shares and retweets indicate negative sentiment only  
+C) Likes indicate basic preference; shares amplify reach and spread  
+D) Shares and retweets apply only to LinkedIn, whereas likes and dislikes apply only to YouTube  
 
-**28.** According to Illustrative Example D in the Actions Analytics Infographic, what should a librarian conclude if a post about a new digital archive receives **many link clicks but very few likes**?  
-A) The digital archive failed completely because likes are the only metric that matters.  
-B) Users are still genuinely interested in the resource even if they do not visibly react; clicks still matter.  
-C) The post should be deleted immediately.  
-D) Followers do not have internet access.  
+**28.** How do **Mentions/Tagging**, **Comments**, and **Clicks** each contribute distinct insights within Actions Analytics?  
+A) Mentions/tagging track GPS coordinates; comments measure mobile OS share; clicks count physical book loans  
+B) All three measure only passive page views without distinguishing user intent  
+C) Clicks identify influential Twitter handles; comments track external backlinks; mentions measure page speed  
+D) Mentions reveal influencers; comments give opinions; clicks show link interest  
 
-**29.** Which **FOUR (4)** dimensions do social media actions reveal according to the Module and Actions Analytics Infographic?  
-A) Tokenization, Stemming, Lemmatization, Stop-words  
-B) Engagement, Popularity, Influence, and Interest & Intent  
-C) In-links, Out-links, Co-links, and SERPs  
-D) Postal address, Latitude, Longitude, and IP address  
+**29.** According to Chapter 7, analyzing social media actions allows organizations to measure which set of outcomes?  
+A) Server uptime, HTML validity, and postal code accuracy  
+B) Engagement, popularity, influence, and predicting future behaviors based on past actions  
+C) Node degree, betweenness centrality, and static blog length  
+D) GPS precision, IP city resolution, and metasearch aggregation  
 
-**30.** What is the correct formula for **Engagement Rate** given in the Chapter 7 Study Notes?  
-A) $\text{Engagement Rate} = \frac{\text{Impressions / Followers}}{\text{Likes + Shares + Comments}} \times 100\%$  
-B) $\text{Engagement Rate} = \frac{\text{Interactions (Likes + Shares + Comments)}}{\text{Impressions / Followers}} \times 100\%$  
-C) $\text{Engagement Rate} = \frac{\text{Zero-Result Searches}}{\text{Total OPAC Visits}} \times 100\%$  
-D) $\text{Engagement Rate} = \frac{\text{Inbound Links}}{\text{Outbound Links}} \times 100\%$  
+**30.** A library observes on social media that posts promoting **digital resources** consistently receive more interactions than posts about **physical books**, and decides to shift greater emphasis toward digital services. Which Actions Analytics application is demonstrated?  
+A) Understanding patron preferences  
+B) Building hyperlink co-link partnerships  
+C) Mapping geographic branch deficits  
+D) Conducting search engine directory submissions  
 
-**31.** A library tests posting promotional content for workshops as short videos, infographics, carousel posts, and event posters, and compares which receives the highest engagement. Which Actions Analytics library application is this?  
-A) Understanding patron preferences and refining content strategy  
-B) Geospatial mapping of campus branches  
-C) Auditing MARC21 catalog records  
-D) Measuring crawler indexing speed  
+**31.** A library launches a social media post about a **new digital archive** and tracks shares, likes, and comments to determine whether patrons want more digital projects. Which library application does this represent?  
+A) Improving mobile device OS compatibility  
+B) Analyzing external academic citations  
+C) Analyzing the success of library campaigns  
+D) Monitoring keyword popularity in Google Trends  
 
-**32.** In the Actions Analytics Infographic, a student repeatedly shares a library webinar post and tags friends. What role is this student playing?  
-A) A crawler bot  
-B) An **amplifier** who can be collaborated with to support outreach  
-C) A zero-result searcher  
-D) A static text repository  
+**32.** In the Chapter 7 **virtual reading event** scenario, a library notices one user consistently shares library content and holds a large follower base. What strategic step should the library take?  
+A) Block that user's comments to keep engagement counts neutral  
+B) Remove the virtual event post once likes exceed shares  
+C) Switch from social media promotion to print postal flyers only  
+D) Collaborate on future promotions to leverage their reach  
 
-**33.** Which **THREE (3)** tools are listed in the Chapter 7 Module and Infographics for **Actions Analytics**, along with its three key metrics?  
-A) VOSON, Webometric Analyst, Open Site Explorer; metrics: in-links, out-links, referral traffic  
-B) Hootsuite, Facebook Insights, TweetReach; metrics: engagement rate, click-throughs, shares  
-C) Google Mobile Analytics, Mixpanel, Countly; metrics: session duration, feature usage, retention  
-D) Tweepsmap, Google Fusion Tables, Esri; metrics: heat maps, geo-distribution, high-demand areas  
+**33.** Which **THREE (3)** tools are specifically listed in Chapter 7 for performing **Actions Analytics**?  
+A) VOSON, Webometric Analyst, and Open Site Explorer  
+B) Hootsuite, Facebook Insights, and TweetReach  
+C) Google Mobile Analytics, Mixpanel, and Countly  
+D) Tweepsmap, Google Fusion Tables, and Esri  
 
-### Layer 4/5: Hyperlink Analytics
-**34.** What does **Hyperlink Analytics** examine to reveal online traffic patterns, content influence, and web connectivity?  
-A) Audio recordings from reference interviews  
-B) Hyperlinks (URLs) embedded in tweets, posts, comments, and webpages  
-C) Physical barcode stickers inside library books  
-D) Smartphone battery consumption during app sessions  
+### Layer 4: Hyperlink Analytics
+**34.** What do hyperlinks embedded in tweets, posts, and comments enable **Hyperlink Analytics** to reveal?  
+A) Traffic origin, destination, web presence, and site connectivity  
+B) Emotional polarity inside short user reviews  
+C) Smartphone battery life and screen swipe velocity  
+D) Human-edited website categories in print directories  
 
-**35.** A university blog publishes an article that includes a direct link pointing **to** the library's digital archive. From the library's perspective, what type of hyperlink is this and why is it valuable?  
-A) An Out-Link; it sends library patrons away from the library site.  
-B) An **In-Link** (inbound link / backlink); it drives external visitors to the library and contributes to web visibility and search engine ranking.  
-C) A Co-Link; it deletes duplicate URLs.  
-D) A Broken Linktree; it blocks proxy authentication.  
+**35.** When an educational blog or online academic platform embeds a link directing external visitors **to** a library's website, how is that link classified and why does it matter?  
+A) As an Out-Link; it sends library patrons away to partner institutions  
+B) As a Co-Link; it prevents search engines from indexing the library site  
+C) As an In-Link; it brings external visitors to the site and contributes to visibility and search engine ranking  
+D) As a Metasearch Link; it combines results from Dogpile and Bing  
 
-**36.** A library webpage or social media post includes links pointing **to** JSTOR, Scopus, partner institutions, and online tutorials. What type of hyperlinks are these?  
-A) In-Links  
-B) **Out-Links**  
-C) Co-Links  
-D) Metasearch Links  
+**36.** A library includes links on its website and social media posts pointing outward to **research databases and partner institutions**. What type of hyperlink is this?  
+A) In-Link  
+B) Co-Link  
+C) Referral Tag  
+D) Out-Link  
 
-**37.** What is a **Co-Link** in Hyperlink Analytics?  
-A) A hyperlink that fails to load on mobile browsers  
-B) When **two different websites both receive hyperlinks from the same third-party source** (e.g., a news article linking to both a public library and an academic journal), indicating thematic similarity or shared relevance  
-C) Two hyperlinks pointing back and forth between the exact same webpage  
-D) A paid advertisement link on Google Search  
+**37.** If a news article links to both a **public library** and an **academic journal**, what type of hyperlink relationship connects those two websites and what does it signify?  
+A) An In-Link pair signifying mobile app retention  
+B) A Co-Link, indicating thematic similarity or shared relevance between the two sites  
+C) An Out-Link loop signifying negative user sentiment  
+D) A Directed Edge signifying a one-way Twitter follow  
 
-**38.** Which of the following is an application of Hyperlink Analytics highlighted in the Chapter 7 Study Notes and Module?  
-A) Diagnosing broken redirect links in social media bio linktrees that block students from reaching database proxy portals, and tracking which external sites/news portals drive traffic to catalogs or LibGuides  
-B) Running LDA topic modeling on Facebook comment threads  
-C) Measuring whether patrons use Android or iOS smartphones  
-D) Identifying peak seasonal demand for resume-building workshops  
+**38.** Which set of library reference applications belongs directly to **Hyperlink Analytics** in Chapter 7?  
+A) Tracking external citations, social referral paths, partner networks, and SEO  
+B) Measuring positive/negative tweet emotion, identifying trending AI topics, and mining purchase intent  
+C) Tracking smartphone screen size, session duration, and in-app book hold clicks  
+D) Mapping postal codes, GPS check-ins, and IP-based regional clusters  
 
-**39.** In the **5-Step Hyperlink Analytics Process** (Hyperlink Analytics Infographic), what occurs during Step 2 (*Organize the links*)?  
-A) Removing stop-words and performing stemming  
-B) Separating collected URLs into **in-links, out-links, and co-links**  
-C) Grouping users by postal code and latitude/longitude  
-D) Calculating DAU and MAU retention ratios  
+**39.** A public library promotes a new digital collection online and discovers through Hyperlink Analytics that a **prominent local news site** frequently links to the collection and drives heavy traffic. What action does Chapter 7 recommend?  
+A) Remove all external links to stop referral traffic from the news site  
+B) Discontinue the digital collection because external sites are linking to it  
+C) Reach out to the local news site to pursue further collaboration opportunities  
+D) Replace the digital collection URL with a postal address listing  
 
-**40.** Which **THREE (3)** tools are specifically cited in the Chapter 7 Module and Infographics for **Hyperlink Analytics**?  
-A) Semantria, Lexalytics, Voyant Tools  
-B) VOSON, Webometric Analyst, Open Site Explorer  
-C) Flocker, Reach, Mentionmapp  
-D) Google Trends, SEMrush, Moz  
+**40.** Which **THREE (3)** tools are identified in Chapter 7 for constructing hyperlink networks, conducting web impact analysis, and comparing backlinks?  
+A) Semantria, Lexalytics, and Hootsuite  
+B) Flocker, Reach, and Mentionmapp  
+C) Google Trends, SEMrush, and Moz  
+D) VOSON, Webometric Analyst, and Open Site Explorer  
 
-### Layer 5/4: Mobile Analytics
-**41.** How do the **two main areas** of Mobile Analytics differ?  
-A) Mobile Web Analytics tracks physical book checkouts; Mobile Apps Analytics tracks desktop browser cookies.  
-B) **Mobile Web Analytics** tracks user behavior on mobile-optimized websites (device type, screen resolution, mobile OS, navigation), whereas **Mobile Apps Analytics** focuses on interactions inside mobile apps (app usage, sessions, features used, retention, in-app actions).  
-C) Mobile Web Analytics only works on iOS; Mobile Apps Analytics only works on Windows PCs.  
-D) There is no distinction between mobile websites and mobile apps.  
+### Layer 5: Mobile Analytics
+**41.** How does **Mobile Web Analytics** differ from **Mobile Apps Analytics**?  
+A) Mobile Web Analytics measures physical print circulation, whereas Mobile Apps Analytics tracks desktop email clicks  
+B) Mobile Web tracks mobile-optimized sites; Mobile Apps tracks in-app interactions  
+C) Mobile Web Analytics tracks only iOS tablets, whereas Mobile Apps Analytics tracks only desktop web browsers  
+D) Mobile Web Analytics requires GIS mapping software, whereas Mobile Apps Analytics uses Excel sentiment plugins  
 
-**42.** Which of the following is **NOT** one of the four **Key Aspects of Mobile Analytics** in the Chapter 7 Module?  
-A) User Behavior Tracking (clicks, taps, swipes, time spent on screens, navigation paths)  
-B) User Demographics (age, location, device type)  
-C) Engagement & Retention (frequency of use, session duration, retention rates, DAU/MAU)  
-D) Directory Submission to Human Editors  
+**42.** Which **FOUR (4)** Key Aspects form the core of Mobile Analytics in Chapter 7?  
+A) User Behavior Tracking, User Demographics, Engagement and Retention, and In-App Purchases and Revenue  
+B) Sentiment Analysis, Trend Mining, Intent Mining, and Static Text Archiving  
+C) Nodes, Links, Degree Centrality, and Betweenness Centrality  
+D) In-Links, Out-Links, Co-Links, and Metasearch Aggregation  
 
-**43.** According to the Mobile Analytics Infographic, how is the fourth key aspect—**In-App Purchases & Revenue**—adapted for non-profit library environments?  
-A) Libraries must charge commercial fees for every OPAC search.  
-B) For libraries, it can be adapted to **service usage and feature value**.  
-C) Libraries ignore mobile apps altogether.  
-D) Libraries convert all print books into paid in-app microtransactions.  
+**43.** In Mobile Analytics, why is tracking **User Demographics** (such as whether patrons primarily use smartphones or tablets) valuable for a library?  
+A) It determines which postal codes lack a physical branch building  
+B) It measures how many external academic blogs link to the library's homepage  
+C) It directly guides the design, layout, compatibility, and functionality of the library's mobile app  
+D) It identifies which human editors maintain web directories  
 
-**44.** A library's mobile app analytics show that patrons spend substantial time searching for journal articles, while very few users place book holds. Based on the Chapter 7 Module and Mobile Infographic, what action should the library take?  
-A) Remove journal search from the app completely  
-B) Prioritize improving access/features for academic journals and promote or simplify lesser-used features like book holds  
-C) Disable the mobile app and revert to paper hold slips  
-D) Stop tracking session duration  
+**44.** Which library actions illustrate **Tracking Mobile Engagement**, **Analyzing App Usage**, and **Enhancing Mobile Reference Services** in Chapter 7?  
+A) Submitting website details to Yahoo Directory and auditing external backlinks  
+B) Counting physical gate turnstiles and tracking postal mail inquiries  
+C) Mapping Twitter follower cities and hosting pop-up neighborhood events  
+D) Monitoring popular features, peak sections, and app reference queries  
 
-**45.** If Mobile Analytics reveals that most patrons access the library website from **smartphones rather than tablets**, and frequently submit the same mobile reference question about remote database access from home, what should the library do?  
-A) Optimize layout/compatibility primarily for smartphone screens and create a clearer mobile guide or FAQ for remote database access  
-B) Design the site exclusively for 27-inch desktop monitors  
-C) Require students to visit the physical reference desk for all mobile queries  
-D) Block WhatsApp reference inquiries  
+**45.** A library launches a mobile app for catalog searching, book holds, and reference services. Analytics show patrons spend substantial time **searching for journal articles** while **fewer users place book holds**. What should the library do?  
+A) Delete journal search from the mobile app immediately  
+B) Prioritize improving access to academic journals or actively promote lesser-known features like book holds  
+C) Restrict the mobile app to tablet screens only  
+D) Stop tracking session duration and retention rates  
 
-**46.** What is the correct 5-step sequence in the Mobile Analytics Infographic?  
-A) Collect mobile data → Organize the data (by device, feature, action) → Analyze patterns → Generate insights → Take action  
-B) Take action → Collect mobile data → Analyze patterns → Organize the data → Generate insights  
-C) Analyze patterns → Generate insights → Collect mobile data → Organize the data → Take action  
-D) Organize the data → Collect mobile data → Take action → Analyze patterns → Generate insights  
+**46.** Which **THREE (3)** metrics are grouped under the **Engagement and Retention** aspect of Mobile Analytics in Chapter 7?  
+A) Frequency of app usage, duration of sessions, and retention rates  
+B) Keyword placement, inbound links, and clean HTML structure  
+C) Likes, dislikes, and hashtag mentions  
+D) Latitude, longitude, and postal ZIP codes  
 
-**47.** Which **THREE (3)** tools and **THREE (3)** key metrics belong to **Mobile Analytics** in Chapter 7?  
-A) Hootsuite, Facebook Insights, TweetReach; metrics: shares, likes, retweets  
-B) Google Mobile Analytics, Mixpanel, Countly; metrics: **session duration, feature usage, retention**  
-C) VOSON, Webometric Analyst, Open Site Explorer; metrics: in-links, out-links, co-links  
-D) Tweepsmap, Google Fusion Tables, Esri; metrics: heat maps, geo-distribution, high-demand areas  
+**47.** Which **THREE (3)** tools are listed in Chapter 7 for analyzing mobile app usage, interactions, and real-time mobile behavior?  
+A) NodeXL, UCINET, and Pajek  
+B) Hootsuite, Facebook Insights, and TweetReach  
+C) Google Mobile Analytics, Mixpanel, and Countly  
+D) VOSON, Webometric Analyst, and Open Site Explorer  
 
 ### Layer 6: Location Analytics
-**48.** What is the primary purpose of **Location Analytics (Spatial Analytics)**?  
-A) Analyzing text sentiment polarity in book reviews  
-B) Collecting and analyzing geospatial data to understand where users are located, how they move, and how geographic location shapes behavior and service needs  
-C) Crawling external backlinks for Google ranking  
-D) Tracking retweet cascades on hashtags  
+**48.** How does **Location Analytics** help organizations deliver targeted services and customer segmentation?  
+A) By filtering dynamic tweets from static blog posts  
+B) By evaluating the HTML page speed of desktop web portals  
+C) By counting how many times a post is retweeted across hashtag networks  
+D) By analyzing geospatial data on user context and geography  
 
-**49.** Which matching of **Location Data Source** to its description and example is **TRUE**?  
-A) Postal Address = exact real-time satellite tracking; GPS-Based = general city-level internet address  
-B) Postal Address = city/locality/postcode (e.g., 560001); Latitude & Longitude = exact Earth coordinates (e.g., 12.9716° N, 77.5946° E); GPS-Based = precise real-time mobile tracking; IP-Based = general city/region internet location  
-C) IP-Based = physical street mailing envelope; Latitude & Longitude = Twitter handle  
-D) GPS-Based = manually categorized web directory; Postal Address = smartphone screen resolution  
+**49.** Which matching accurately pairs all **FOUR (4)** Sources of Location Data with their characteristics?  
+A) Postal Address = real-time satellite tracking; GPS-Based = city/region IP lookup  
+B) Postal = postcode; Lat/Long = Earth coordinates; GPS = real-time; IP = city/region  
+C) Latitude & Longitude = Twitter mention graphs; IP-Based = handwritten library mailing labels  
+D) GPS-Based = human-edited web directories; Postal Address = smartphone screen size  
 
-**50.** How does **Business Data-Driven Location Analytics** differ from **Social Media Data-Driven Location Analytics**?  
-A) Business data-driven analyzes customer location data stored in internal business databases (e.g., deciding where to open branches), whereas social media data-driven uses GPS or IP-based data from social platforms to map user posts and regional engagement.  
-B) Business data-driven only tracks Twitter hashtags; social media data-driven only tracks postal mail.  
-C) Both rely exclusively on Google Search Console keyword logs.  
-D) Business data-driven is illegal for public libraries.  
+**50.** What distinguishes **Business Data-Driven Location Analytics** from **Social Media Data-Driven Location Analytics**?  
+A) Business data-driven uses customer DBs; social media uses GPS/IP social data  
+B) Business data-driven relies solely on Twitter follower maps, whereas social media data-driven uses only paper postal surveys  
+C) Both methods analyze exclusively internal library catalog search logs  
+D) Social media data-driven cannot utilize GPS or IP-based coordinates  
 
-**51.** A public library uses Location Analytics and discovers that a large concentration of its active digital library users and social media followers live in a neighborhood that **lacks a physical library branch**. According to the Module and Location Infographic, what decision does this evidence justify?  
-A) Closing all existing library branches  
-B) Justifying the creation of a **new physical branch**, **mobile library stops**, or stronger outreach/pop-up services in that underserved area  
-C) Removing e-books from the catalog  
-D) Blocking IP addresses from that neighborhood  
+**51.** A library discovers through Location Analytics that a community is **highly engaged on social media** but **not visiting the physical library**. Which library application applies here?  
+A) Improving mobile HTML page loading speed  
+B) Replacing all print books with paid in-app features  
+C) Developing targeted, location-specific promotional campaigns to encourage physical foot traffic  
+D) Removing out-links from the library's research database page  
 
-**52.** According to the Location Analytics Infographic, if a library app shows many **evening logins from users in the city centre**, what does this indicate?  
-A) City-centre residents never use digital resources.  
-B) Urban users may rely heavily on **remote access services after work hours**.  
-C) The library's GPS satellite is malfunctioning.  
-D) Users prefer print encyclopedias at midnight.  
+**52.** In the Chapter 7 public library Twitter example, follower location mapping reveals that a large concentration of digital users lives in a **specific neighborhood lacking a physical library branch**. What decision does this finding support?  
+A) Closing nearby library services in adjacent districts  
+B) Stopping social media outreach to that neighborhood  
+C) Replacing GPS tracking with manual web directory submissions  
+D) Justifying a new physical branch or mobile library service  
 
-**53.** Which **THREE (3)** tools are listed in the Chapter 7 Module and Infographics for **Location Analytics**?  
-A) Google Trends, Google Search Console, Moz  
-B) Tweepsmap (maps Twitter/X followers by country/state/city), Google Fusion Tables (geo-tagging tabular data on Google Maps), and Esri (GIS software for advanced spatial analysis)  
-C) Semantria, Lexalytics, Hootsuite  
-D) Mixpanel, Countly, NodeXL  
+**53.** Which **THREE (3)** tools are highlighted in Chapter 7 for mapping Twitter follower geography, geo-tagging tabular data on Google Maps, and performing GIS spatial analysis?  
+A) Google Trends, Google Search Console, and Moz  
+B) Tweepsmap, Google Fusion Tables, and Esri  
+C) Semantria, Lexalytics, and NodeXL  
+D) Mixpanel, Countly, and VOSON  
 
 ### Layer 7: Search Engine Analytics
-**54.** Which **TWO (2)** primary areas are encompassed by **Search Engine Analytics**?  
-A) Sentiment Analysis and Intent Mining  
-B) **Search Engine Optimization (SEO)** (improving website ranking in SERPs to increase visibility and organic traffic) and **Search Trend Analytics** (analyzing how keywords and topics rise, fall, or evolve over time)  
+**54.** Which **TWO (2)** primary areas are encompassed by **Search Engine Analytics** in Chapter 7?  
+A) Search Engine Optimization (SEO) and Search Trend Analytics  
+B) Sentiment Analysis and Intent Mining  
 C) Mobile Web Analytics and Mobile Apps Analytics  
 D) Degree Centrality and Betweenness Centrality  
 
-**55.** Which matching correctly distinguishes the **THREE (3)** types of search engines in the Chapter 7 Module?  
-A) Crawler-Based (e.g., Google, Bing) use bots to automatically scan and index sites; Directories (e.g., Yahoo Directory) are manually compiled lists reviewed/categorized by human editors; Metasearch Engines (e.g., Dogpile) aggregate and combine results from multiple search engines.  
-B) Crawler-Based (e.g., Yahoo Directory) rely on human editors; Directories (e.g., Dogpile) use automated bots; Metasearch Engines (e.g., Google) only index academic PDFs.  
-C) All three types use human editors exclusively.  
-D) Metasearch engines are social networking apps similar to LinkedIn.  
+**55.** Which statement accurately distinguishes the **THREE (3)** types of search engines described in Chapter 7?  
+A) Crawler-Based engines rely solely on human editors; Directories use automated bots; Metasearch engines index only library OPACs  
+B) All three types operate identically by aggregating Yahoo Directory categories  
+C) Crawler-Based uses bots (Google); Directories use editors (Yahoo); Metasearch combines engines (Dogpile)  
+D) Metasearch engines are social networking platforms like LinkedIn, whereas Directories are real-time Twitter tools  
 
-**56.** Which **THREE (3)** ranking factors are highlighted in Chapter 7 under **Search Engine Optimization (SEO)** to increase unpaid **organic traffic**?  
-A) Paid banner ads, follower counts, and GPS coordinates  
-B) **Keyword Usage** (in content, headings, and metadata), **Inbound Links / In-Links** (external authority/relevance), and **Page Structure** (clean HTML, mobile optimization, page loading speed)  
-C) Dynamic text, static text, and word clouds  
-D) Likes, retweets, and in-app purchases  
+**56.** Which **THREE (3)** website factors are emphasized under **Search Engine Optimization (SEO)** to achieve higher SERP rankings and attract **organic traffic**?  
+A) Paid banner ads, high tweet counts, and GPS coordinates  
+B) Dynamic text updates, fan subscriptions, and in-app revenue  
+C) Postal codes, degree centrality, and sentiment polarity  
+D) Keyword Usage, Inbound Links, and Page Structure  
 
-**57.** A public library uses **Google Trends** and notices that searches for *"resume building"* peak every **January and at the start of summer**. How should the library use this **seasonal pattern** insight?  
-A) Cancel all career workshops permanently  
-B) Schedule and promote **resume-building workshops** online during January and early summer to maximize attendance  
-C) Delete career guides from its OPAC  
-D) Restrict Google Trends access to library directors only  
+**57.** Using **Google Trends**, a health organization observes an early rise in **flu-symptom searches** during flu season and prepares its response ahead of widespread outbreaks. Which Search Trend Analytics capability does this illustrate?  
+A) Auditing external co-links  
+B) Predicting emerging trends before they become mainstream  
+C) Measuring mobile screen swipe paths  
+D) Mapping mutual Facebook friendships  
 
-**58.** Reviewing internal site / OPAC search logs reveals frequent queries for *"how to access JSTOR"*, *"cara buat citation"* (colloquial Malay-English phrasing), and several **zero-result searches**. What concrete library actions do the Module and Study Notes recommend?  
-A) Create visible JSTOR access guides/tutorials, add **natural language metadata** to OPAC records to match colloquial user phrasing, and monitor CTR and zero-result searches to close discoverability gaps  
-B) Penalize students who do not use formal controlled vocabulary  
-C) Remove JSTOR from the library subscription list  
-D) Hide the internal search bar on the library homepage  
+**58.** How do libraries apply **SEO** and **Search Trend Analytics** to improve resource discoverability and collection promotion?  
+A) Applying keywords like *"free research databases"* and promoting spikes like *"data science"*  
+B) Removing metadata from digital catalogs so bots cannot index library pages  
+C) Limiting internal search engines to physical branch addresses only  
+D) Disabling Google Trends monitoring during peak academic semesters  
 
-**59.** In the Search Engine Analytics Infographic, what is the 5-step process (*How It Works*)?  
-A) Collect search data → Organize keywords and queries → Analyze patterns and rankings → Generate insights → Take action to improve content and visibility  
-B) Take action → Collect search data → Generate insights → Organize keywords → Analyze patterns  
-C) Analyze rankings → Collect search data → Take action → Organize keywords → Generate insights  
-D) Collect GPS data → Organize URLs → Analyze sentiment → Generate word clouds → Take action  
+**59.** When internal website search logs reveal frequent queries for **"how to access JSTOR"**, and Search Trend Analytics shows searches for **"resume building"** peaking every **January and at the start of summer**, what two actions should the library take?  
+A) Cancel JSTOR access and discontinue all career workshops  
+B) Hide the internal search bar and relocate career guides to print-only archives  
+C) Publish visible JSTOR access guides and schedule seasonal resume workshops  
+D) Replace JSTOR tutorials with a Yahoo Directory submission  
 
-**60.** Which **FOUR (4)** tools and **THREE (3)** key metrics are explicitly associated with **Search Engine Analytics** in the Chapter 7 Module and Examples Infographic?  
-A) NodeXL, UCINET, Pajek, NetMiner; metrics: degree centrality, betweenness, community clusters  
-B) Google Trends, Google Search Console, SEMrush, Moz; metrics: **keyword trends, ranking, search queries**  
-C) Hootsuite, Facebook Insights, TweetReach, Flocker; metrics: likes, shares, retweets  
-D) Google Mobile Analytics, Mixpanel, Countly, Esri; metrics: session duration, retention, heat maps  
+**60.** Which **FOUR (4)** tools are specifically covered in Chapter 7 for tracking search term popularity, Google search performance, keyword rankings, backlinks, and SEO optimization?  
+A) NodeXL, UCINET, Pajek, and NetMiner  
+B) Hootsuite, Facebook Insights, TweetReach, and Flocker  
+C) Google Mobile Analytics, Mixpanel, Countly, and Esri  
+D) Google Trends, Google Search Console, SEMrush, and Moz  
 
 ---
 
 ## SECTION B: STRUCTURED QUESTIONS (140 MARKS)
 *(Answer ALL FOURTEEN questions — 10 Marks Each)*
 
-### Question 1: Overview of Social Media Analytics & Why the Seven Layers Matter (10 Marks)
-(a) Define **social media analytics** and explain **THREE (3)** characteristics of social media data that differentiate it from traditional business analytics, stating why a structured framework is required. *(4 Marks)*  
-(b) Explain what it means for libraries to move beyond **"vanity metrics"** and describe the **FOUR (4)** overarching reasons why the Seven Layers matter in libraries (*Better reference services, Smarter collection decisions, Stronger outreach, More personalized user support*). *(6 Marks)*
+### Question 1: Overview of Social Media Analytics & Library Integration (10 Marks)
+(a) Explain the purpose of **social media analytics** and describe **THREE (3)** characteristics of social media data that differentiate it from traditional business analytics, stating why a structured framework is required. *(4 Marks)*  
+(b) Explain how the Seven Layers framework can be analyzed **independently or in conjunction**, and describe **THREE (3)** ways libraries benefit from integrating Text, Network, and Actions analytics into reference services as outlined in Section 7.1. *(6 Marks)*
 
-### Question 2: The Seven Layers Framework & Holistic Integration (10 Marks)
-(a) List and briefly describe all **SEVEN (7)** layers of Gohar F. Khan's (2015) Social Media Analytics framework. *(7 Marks)*  
-(b) Explain the statement that each layer can be analyzed *"independently or in conjunction to paint a holistic picture,"* illustrating your answer with a practical library scenario that combines at least **THREE (3)** layers. *(3 Marks)*
+### Question 2: Overview of All Seven Layers of Social Media Analytics (10 Marks)
+(a) Describe the analytical focus and business/library role of the first **FOUR (4)** layers in Chapter 7 (**Text**, **Networks**, **Actions**, and **Hyperlinks**). *(6 Marks)*  
+(b) Describe the analytical focus and business/library role of the remaining **THREE (3)** layers (**Mobile**, **Location**, and **Search Engines**), and explain the overall service outcome when libraries integrate social media analytics into reference services. *(4 Marks)*
 
-### Question 3: Layer 1 — Text Analytics: Text Types, Core Techniques & NLP (10 Marks)
-(a) Distinguish between **Dynamic Text** and **Static Text** in social media, providing **ONE (1)** library-related example for each. *(3 Marks)*  
-(b) Explain the **THREE (3)** core concepts/techniques of Text Analytics (**Sentiment Analysis**, **Trend Mining**, and **Intent Mining**), giving **ONE (1)** concrete library reference example for each. *(4.5 Marks)*  
-(c) Briefly explain the role of **Natural Language Processing (NLP)** preprocessing steps and **topic modeling** in Text Analytics. *(2.5 Marks)*
+### Question 3: Layer 1 — Text Analytics: Text Types & Core Techniques (10 Marks)
+(a) Contrast **Dynamic Text** and **Static Text** in social media, providing **TWO (2)** examples of each from Chapter 7. *(4 Marks)*  
+(b) Explain the **THREE (3)** core concepts of Text Analytics (**Sentiment Analysis**, **Trend Mining**, and **Intent Mining**), detailing the organizational insights each technique uncovers. *(6 Marks)*
 
-### Question 4: Layer 1 — Text Analytics: Workflow, Illustrative Library Scenarios & Tools (10 Marks)
-(a) Outline the **FIVE (5)** steps of the Text Analytics process (*Collect Text Data → Clean & Organize Text → Analyze Patterns → Generate Insights → Take Action*). *(2.5 Marks)*  
-(b) Analyze the following **THREE (3)** patron social media posts from the Chapter 7 Infographics by stating the relevant analytical technique, interpretation, and recommended library action for each:
-* (i) *"The library Wi-Fi is so slow today."* *(1.5 Marks)*
-* (ii) *"Anyone knows good references for machine learning?"* *(1.5 Marks)*
-* (iii) *"Can I access JSTOR from home?"* *(1.5 Marks)*  
-(c) Describe **THREE (3)** Text Analytics tools (**Semantria**, **Lexalytics**, **Voyant Tools**) and list the **THREE (3)** key metrics monitored in this layer. *(3 Marks)*
+### Question 4: Layer 1 — Text Analytics: Library Reference Applications & Tools (10 Marks)
+(a) Explain the **THREE (3)** applications of Text Analytics in library reference services (**Sentiment Analysis for Feedback**, **Trend Mining for Resource Allocation**, and **Identifying User Needs via Intent Mining**), incorporating the specific library scenarios from Chapter 7. *(6 Marks)*  
+(b) Compare the **TWO (2)** Text Analytics tools covered in Chapter 7 (**Semantria** and **Lexalytics**) and explain why unstructured textual data is both complex and rewarding for organizations to analyze. *(4 Marks)*
 
 ### Question 5: Layer 2 — Network Analytics: Graph Concepts, Centrality & Network Types (10 Marks)
-(a) Define **Nodes** and **Links/Edges**, and contrast **Directed** versus **Undirected** relationships with one social media platform example each. *(3 Marks)*  
-(b) Define and contrast the **THREE (3)** centrality metrics (**Degree Centrality**, **Betweenness Centrality**, and **Closeness Centrality**), explaining why each matters to a library's social network. *(4 Marks)*  
-(c) Describe **THREE (3)** out of the **FOUR (4)** Social Media Network Types (*Friendship Networks, Follow-Following Networks, Fan Networks, Professional Networks*) with platform examples. *(3 Marks)*
+(a) Explain how **Nodes** and **Links/Edges** structure a social network, and contrast **Directed** versus **Undirected** relationships using platform examples from Chapter 7. *(3 Marks)*  
+(b) Contrast **Degree Centrality** and **Betweenness Centrality**, explaining what each indicates about influence and the flow of information in a social network. *(3 Marks)*  
+(c) Describe all **FOUR (4)** Social Media Network Types (**Friendship Networks, Follow-Following Networks, Fan Networks, Professional Networks**) with their corresponding platform examples. *(4 Marks)*
 
-### Question 6: Layer 2 — Network Analytics: Library Applications & Tools (10 Marks)
-(a) Explain **THREE (3)** applications of Network Analytics in library reference services (*Identifying Influential Patrons, Mapping Collaborative Networks, Enhancing Information Flow*), incorporating the library webinar outreach example. *(4.5 Marks)*  
-(b) Describe any **FIVE (5)** Network Analytics tools covered in Chapter 7 (**NodeXL**, **UCINET/NetDraw**, **Pajek**, **NetMiner**, **Flocker**, **Reach**, **Mentionmapp**, **Gephi**) and state the **THREE (3)** key metrics of Network Analytics. *(5.5 Marks)*
+### Question 6: Layer 2 — Network Analytics: Library Applications & Software Tools (10 Marks)
+(a) Explain the **THREE (3)** applications of Network Analytics in library reference services (**Identifying Influential Patrons, Mapping Collaborative Networks, Enhancing Information Flow**), incorporating the library online webinars and educational events outreach scenario. *(4.5 Marks)*  
+(b) Describe any **FIVE (5)** of the **SEVEN (7)** Network Analytics tools covered in Chapter 7 (**NodeXL, UCINET/NetDraw, Pajek, NetMiner, Flocker, Reach, Mentionmapp**), specifying their platform scope, licensing/availability, or primary analytical function. *(5.5 Marks)*
 
-### Question 7: Layer 3 — Actions Analytics: Key Actions, Engagement Formula & Insights (10 Marks)
-(a) Describe **FIVE (5)** key social media actions (**Likes & Dislikes, Shares & Retweets, Mentions & Tagging, Comments, Clicks**) and explain what each indicates in a library setting. *(5 Marks)*  
-(b) State the **Engagement Rate** formula and calculate the Engagement Rate for a library promotional post that receives **120 likes, 45 shares, and 35 comments** out of **4,000 impressions**. *(2 Marks)*  
-(c) Explain the **FOUR (4)** key dimensions that Actions Analytics reveals (*Engagement, Popularity, Influence, Interest & Intent*). *(3 Marks)*
+### Question 7: Layer 3 — Actions Analytics: Key Actions, Importance & Tools (10 Marks)
+(a) Explain the **FIVE (5)** key social media actions (**Likes and Dislikes, Shares and Retweets, Mentions and Tagging, Comments, Clicks**) and what each reveals about user behavior and engagement. *(5 Marks)*  
+(b) Explain why analyzing social media actions is important—covering the **FOUR (4)** analytical outcomes stated in Chapter 7 (**measuring engagement, popularity, influence, and predicting future behaviors based on past actions**)—and describe how **Hootsuite**, **Facebook Insights**, and **TweetReach** support this layer. *(5 Marks)*
 
-### Question 8: Layer 3 — Actions Analytics: Workflow, Library Scenarios & Tools (10 Marks)
-(a) Outline the **FIVE (5)** steps of the Actions Analytics process and explain **THREE (3)** applications of Actions Analytics in libraries (tracking engagement, understanding patron/format preferences, measuring campaign success). *(5 Marks)*  
-(b) Interpret the following **TWO (2)** library scenarios from the Actions Analytics Infographic and recommend the librarian's next action:
-* (i) One student repeatedly shares the library's webinar post and tags friends. *(1.25 Marks)*
-* (ii) A post promoting a new digital archive receives many link clicks but very few likes. *(1.25 Marks)*  
-(c) Describe the **THREE (3)** Actions Analytics tools (**Hootsuite**, **Facebook Insights**, **TweetReach**) and state the **THREE (3)** key metrics. *(2.5 Marks)*
+### Question 8: Layer 3 — Actions Analytics: Library Applications & Virtual Event Scenario (10 Marks)
+(a) Explain the **FOUR (4)** applications of Actions Analytics in libraries (**Tracking User Engagement with Library Resources, Understanding Patron Preferences, Influencer Identification for Outreach, Analyzing the Success of Library Campaigns**). *(6 Marks)*  
+(b) Analyze the Chapter 7 **virtual reading event** scenario: explain how a library uses likes, shares, and comments to evaluate the event and how it should collaborate with an actively engaged follower who consistently shares content. *(4 Marks)*
 
-### Question 9: Layer 4/5 — Hyperlink Analytics: Link Types, Applications & Tools (10 Marks)
-(a) Define and distinguish among **In-Links**, **Out-Links**, and **Co-Links**, giving **ONE (1)** library example for each. *(4.5 Marks)*  
-(b) Explain **THREE (3)** applications of Hyperlink Analytics in library reference services (*Tracking External Citations, Analyzing User Pathways [including broken bio linktrees], Building Collaborative Networks, Enhancing Search Engine Visibility*), referencing the public library campaign and local news site example. *(3 Marks)*  
-(c) Describe the **THREE (3)** Hyperlink Analytics tools (**VOSON**, **Webometric Analyst**, **Open Site Explorer**) and state the **THREE (3)** key metrics. *(2.5 Marks)*
+### Question 9: Layer 4 — Hyperlink Analytics: Link Types, Library Applications & Tools (10 Marks)
+(a) Contrast **In-Links**, **Out-Links**, and **Co-Links**, giving **ONE (1)** library or educational example for each from Chapter 7. *(4.5 Marks)*  
+(b) Explain any **THREE (3)** applications of Hyperlink Analytics in library reference services (**Tracking External Citations, Analyzing User Pathways, Building Collaborative Networks, Enhancing Search Engine Visibility**), and explain the public library digital collection campaign scenario involving a prominent local news site. *(3.5 Marks)*  
+(c) Briefly describe the **THREE (3)** Hyperlink Analytics tools covered in Chapter 7 (**VOSON, Webometric Analyst, Open Site Explorer**). *(2 Marks)*
 
-### Question 10: Layer 5/4 — Mobile Analytics: Areas, Key Aspects, Applications & Tools (10 Marks)
-(a) Contrast **Mobile Web Analytics** and **Mobile Apps Analytics** with one library example each. *(2.5 Marks)*  
-(b) Explain the **FOUR (4)** Key Aspects of Mobile Analytics (*User Behavior Tracking, User Demographics, Engagement & Retention [including DAU/MAU], and In-App Purchases & Revenue adapted to library service usage*). *(4 Marks)*  
-(c) Explain how a library should respond to **TWO (2)** mobile analytics findings—(i) high journal search time alongside low book-hold usage, and (ii) smartphone dominance over tablets plus repeated remote database access queries—and briefly describe **THREE (3)** Mobile Analytics tools (**Google Mobile Analytics**, **Mixpanel**, **Countly**). *(3.5 Marks)*
+### Question 10: Layer 5 — Mobile Analytics: Areas, Key Aspects & Tools (10 Marks)
+(a) Contrast **Mobile Web Analytics** and **Mobile Apps Analytics** in terms of the data tracked and analytical scope. *(3 Marks)*  
+(b) Explain the **FOUR (4)** Key Aspects of Mobile Analytics (**User Behavior Tracking, User Demographics, Engagement and Retention, In-App Purchases and Revenue**) and how each guides mobile strategy optimization. *(4 Marks)*  
+(c) Describe the **THREE (3)** Mobile Analytics tools (**Google Mobile Analytics, Mixpanel, Countly**) and explain why the growth of smartphones and tablets makes mobile analytics essential. *(3 Marks)*
 
-### Question 11: Layer 6 — Location Analytics: Data Sources, Categories, Applications & Tools (10 Marks)
-(a) Describe the **FOUR (4)** sources of location data (**Postal Address, Latitude & Longitude, GPS-Based, IP-Based**) with examples and notes on precision. *(4 Marks)*  
-(b) Contrast **Business Data-Driven Location Analytics** and **Social Media Data-Driven Location Analytics**. *(2 Marks)*  
-(c) Explain **THREE (3)** library applications of Location Analytics (referencing the underserved-neighborhood branch/mobile library decision and evening city-centre remote logins) and describe **THREE (3)** Location Analytics tools (**Tweepsmap**, **Google Fusion Tables**, **Esri**). *(4 Marks)*
+### Question 11: Layer 5 & Layer 6 — Mobile Library Applications & Location Data Foundations (10 Marks)
+(a) Explain the **FOUR (4)** applications of Mobile Analytics in library reference services (**Tracking Mobile Engagement, Analyzing App Usage, Enhancing Mobile Reference Services, Improving Mobile Accessibility**) and explain how a library should respond when app analytics reveal heavy journal-article searching alongside low book-hold usage. *(5 Marks)*  
+(b) Explain the **FOUR (4)** sources of location data (**Postal Address, Latitude and Longitude, GPS-Based, IP-Based**) and contrast **Business Data-Driven Location Analytics** with **Social Media Data-Driven Location Analytics**. *(5 Marks)*
 
-### Question 12: Layer 7 — Search Engine Analytics: Engine Types, SEO & Search Trends (10 Marks)
-(a) Differentiate among the **THREE (3)** types of search engines (**Crawler-Based Search Engines**, **Directories**, **Metasearch Engines**) with one example each. *(3 Marks)*  
-(b) Explain the **THREE (3)** key SEO ranking factors (**Keyword Usage, Inbound Links, Page Structure**) and why higher SERP rankings matter for **organic traffic**. *(3 Marks)*  
-(c) Explain **FOUR (4)** insights revealed by **Search Trend Analytics** (*Keyword Popularity, Regional Interests, Emerging Trends, Seasonal Patterns*) using concrete examples from Chapter 7. *(4 Marks)*
+### Question 12: Layer 6 — Location Analytics: Library Applications & Spatial Tools (10 Marks)
+(a) Explain the **THREE (3)** library applications of Location Analytics (**Geospatial Mapping of Library Users, Targeted Promotions, Service Improvement**) and describe how a public library uses Twitter follower mapping to justify creating a new physical branch or mobile library service. *(6 Marks)*  
+(b) Describe the **THREE (3)** Location Analytics tools (**Tweepsmap, Google Fusion Tables, Esri**) and explain how GPS-equipped mobile devices enable location-based service decisions. *(4 Marks)*
 
-### Question 13: Layer 7 — Search Engine Analytics: Library Applications, Internal Search & Tools (10 Marks)
-(a) Explain **FOUR (4)** practical applications of Search Engine Analytics in library reference services (*Optimizing Library Websites for SEO, Monitoring Search Trends for User Queries, Tracking Internal User Search Patterns [e.g., "how to access JSTOR", "cara buat citation", zero-result searches, CTR], and Planning Timely Programs [seasonal resume-building workshops]*). *(6 Marks)*  
-(b) Describe the **FOUR (4)** Search Engine Analytics tools (**Google Trends**, **Google Search Console**, **SEMrush**, **Moz**) and list the **THREE (3)** key metrics of Search Engine Analytics. *(4 Marks)*
+### Question 13: Layer 7 — Search Engine Analytics: Engine Types, SEO & Search Trends (10 Marks)
+(a) Differentiate among the **THREE (3)** types of search engines (**Crawler-Based Search Engines, Directories, Metasearch Engines**) with one example each from Chapter 7. *(3 Marks)*  
+(b) Explain the **THREE (3)** ranking factors used in **Search Engine Optimization (SEO)** (**Keyword Usage, Inbound Links, Page Structure**) and why higher SERP ranking increases **organic traffic**. *(3.5 Marks)*  
+(c) Explain the **THREE (3)** insights organizations gain from **Search Trend Analytics** (**Track Keyword Popularity, Identify Regional Interests, Predict Emerging Trends**), illustrating your answer with the Chapter 7 flu season example. *(3.5 Marks)*
 
-### Question 14: Cross-Layer Case Study — Integrated Digital Reference Analytics Plan (10 Marks)
-An academic library (such as Perpustakaan Tun Abdul Razak [PTAR] UiTM) faces three simultaneous challenges: low attendance at research workshops, frequent patron confusion over off-campus database login, and low adoption of its mobile library app.  
-Design an integrated **FIVE-LAYER** analytics action plan by selecting any **FIVE (5)** of Gohar F. Khan's seven layers. For **each** selected layer, clearly state:
-1. What specific data or user behavior will be collected *(0.5 Mark per layer)*  
-2. One named software tool from Chapter 7 used to analyze it *(0.5 Mark per layer)*  
-3. The concrete, evidence-based reference service action the library will take *(1 Mark per layer)*  
-*(2 Marks × 5 Layers = 10 Marks)*
+### Question 14: Layer 7 & Cross-Layer Synthesis — Search Engine Applications & Holistic Library Strategy (10 Marks)
+(a) Explain the **THREE (3)** applications of Search Engine Analytics in library reference services (**Optimizing Library Websites for SEO, Monitoring Search Trends for User Queries, Tracking User Search Patterns**) together with the seasonal **"resume building"** workshop example, and briefly describe **Google Trends, Google Search Console, SEMrush, and Moz**. *(6 Marks)*  
+(b) Drawing on the holistic integration principle in Section 7.1 and Section 7.3, design a coordinated **FOUR-LAYER** library analytics plan (selecting any **FOUR** layers from Chapter 7) to improve both digital and physical library services. For each selected layer, state the data analyzed, one Chapter 7 tool, and the concrete library action taken. *(4 Marks)*
 
 ---
 
 ## COMPLETE MODEL ANSWERS & MARKING SCHEME
 
 ### Section A Answer Key (1 Mark Each — 60 Marks)
-1. **B** (Field merging art and science to extract insights from vast, semi-structured, and unstructured user-generated social media data)
-2. **B** (High volume, real-time nature, and diversity)
-3. **B** (Gohar F. Khan [2015]; each layer can be analyzed independently or in conjunction for a holistic picture)
-4. **B** (Transitioning from vanity metrics into deep institutional insights)
-5. **B** (Social Media Data → Analysis → Insights → Better Library Services)
-6. **D** (Eliminating off-campus database authentication is not one of the 4 pillars)
-7. **B** (Text, Networks, Actions, Hyperlinks, Mobile, Location, Search Engines)
-8. **B** (Unstructured textual content such as tweets, blog posts, comments, reviews, chat messages, and forum discussions)
-9. **B** (Dynamic = real-time, short, fluid, continuously updated; Static = structured, longer-form, unchanged after posting)
-10. **B** (Sentiment Analysis)
-11. **A** (Trend Mining)
-12. **B** (Intent Mining)
-13. **B** (Tokenization, stemming, lemmatization, stop-word removal; LDA / Voyant Tools)
-14. **B** (Collect Text Data → Clean & Organize Text → Analyze Patterns → Generate Insights → Take Action)
-15. **B** (Mining repeated questions such as *"How do I access JSTOR?"* or *"Where can I borrow laptops?"* to improve FAQs, scripts, and reference support)
-16. **B** (Semantria and Lexalytics)
-17. **B** (Nodes = entities/users/organizations; Links/Edges = relationships/interactions)
-18. **B** (Directed = one-way like Twitter follow; Undirected = mutual like Facebook friendship)
-19. **C** (Degree Centrality)
-20. **B** (Betweenness Centrality)
-21. **B** (Closeness Centrality)
-22. **B** (Friendship = Facebook; Follow-Following = Twitter; Fan = YouTube; Professional = LinkedIn)
-23. **B** (Identifying influential patrons/student leaders/lecturers/partners to act as ambassadors)
-24. **B** (NodeXL)
-25. **A** (UCINET/NetDraw, Pajek, Flocker, Reach, Mentionmapp accurately matched)
-26. **B** (Explicit user actions: likes, dislikes, shares, retweets, comments, mentions, tags, clicks)
-27. **A** (Shares/Retweets = reach/virality; Mentions/Tagging = connection/influencers; Comments = detailed opinions/questions)
-28. **B** (Users are interested even without visible reactions; clicks still matter)
-29. **B** (Engagement, Popularity, Influence, and Interest & Intent)
-30. **B** ($\frac{\text{Interactions (Likes + Shares + Comments)}}{\text{Impressions / Followers}} \times 100\%$)
-31. **A** (Understanding patron preferences and refining content strategy)
-32. **B** (An amplifier who can support outreach)
-33. **B** (Hootsuite, Facebook Insights, TweetReach; metrics: engagement rate, click-throughs, shares)
-34. **B** (Hyperlinks/URLs embedded in tweets, posts, comments, and webpages)
-35. **B** (In-Link / inbound link / backlink; drives external traffic and supports visibility/SEO)
-36. **B** (Out-Links)
-37. **B** (Two different websites both linked by the same third-party source, indicating similarity/shared relevance)
-38. **A** (Diagnosing broken bio linktrees and tracking external referral traffic to catalogs/LibGuides)
-39. **B** (Separating URLs into in-links, out-links, and co-links)
-40. **B** (VOSON, Webometric Analyst, Open Site Explorer)
-41. **B** (Mobile Web = mobile-optimized websites [device, screen size, OS]; Mobile Apps = interactions inside apps [usage, sessions, features, retention])
-42. **D** (Directory Submission to Human Editors belongs to Search Engine Analytics)
-43. **B** (Adapted to service usage and feature value in libraries)
-44. **B** (Prioritize improving journal access and promote/simplify book holds)
-45. **A** (Optimize design/compatibility for smartphone screens and create a clearer mobile guide/FAQ for remote database access)
-46. **A** (Collect mobile data → Organize → Analyze patterns → Generate insights → Take action)
-47. **B** (Google Mobile Analytics, Mixpanel, Countly; metrics: session duration, feature usage, retention)
-48. **B** (Collecting/analyzing geospatial data to understand user location, movement, and location-based needs)
-49. **B** (Postal Address, Latitude & Longitude, GPS-Based, IP-Based accurately matched)
-50. **A** (Business data-driven uses internal customer DBs; Social media data-driven uses GPS/IP data from social platforms)
-51. **B** (Justifying a new physical branch, mobile library stops, or targeted outreach in the underserved area)
-52. **B** (Urban users may rely heavily on remote access services after work hours)
-53. **B** (Tweepsmap, Google Fusion Tables, Esri)
-54. **B** (Search Engine Optimization [SEO] and Search Trend Analytics)
-55. **A** (Crawler-Based = Google/Bing; Directories = Yahoo Directory [human editors]; Metasearch = Dogpile)
-56. **B** (Keyword Usage, Inbound Links/In-Links, Page Structure)
-57. **B** (Schedule and promote resume-building workshops online during January and early summer peaks)
-58. **A** (Create visible JSTOR guides/FAQs, add natural-language metadata to OPAC records, monitor CTR and zero-result searches)
-59. **A** (Collect search data → Organize keywords/queries → Analyze patterns/rankings → Generate insights → Take action)
-60. **B** (Google Trends, Google Search Console, SEMrush, Moz; metrics: keyword trends, ranking, search queries)
+1. **B** (Merges art and science to extract meaningful business insights from vast, semi-structured, and unstructured user-generated social media data)
+2. **C** (High volume, real-time nature, and diversity across platforms require specialized tools and a structured framework)
+3. **A** (Each layer represents a unique type of data that can be analyzed independently or in conjunction for a holistic picture)
+4. **D** (Text, Networks, Actions, Hyperlinks, Mobile, Location, Search Engines)
+5. **B** (Customer sentiment, brand loyalty, traffic generation, and predictive business strategies)
+6. **A** (Text tracks conversations/common queries to align resources; Networks maps patron connections/influencers/stakeholders; Actions measures post effectiveness and engagement)
+7. **C** (Becoming more adaptive to evolving patron needs by offering personalized, timely, and data-driven support)
+8. **D** (Extracts, analyzes, and interprets unstructured user-generated text such as tweets, blog posts, comments, reviews, and status updates)
+9. **B** (Dynamic text is real-time, short, fluid, and continuously updated; static text is more structured, long-form content unchanged after posting)
+10. **A** (Sentiment Analysis identifies positive, negative, or neutral emotion behind text to track satisfaction and anticipate challenges)
+11. **C** (Sentiment Analysis for feedback identifies complaints and praises in Twitter comments so issues can be addressed promptly)
+12. **D** (Trend Mining for resource allocation detects frequent questions on topics like AI or data science to prioritize resource acquisition)
+13. **B** (Intent Mining determines the user's underlying intention, such as merely discussing a product versus being likely to make a purchase)
+14. **A** (Multiple inquiries about a specific book or resource prompt the library to adjust its collection or promote existing materials)
+15. **C** (Semantria enables text analysis directly within Excel and provides easy-to-understand visualizations)
+16. **D** (Lexalytics performs sentiment and intent analysis on large-scale social media data)
+17. **B** (Network Analytics maps connections on Facebook, Twitter, and LinkedIn to identify influencers, communication patterns, and network structure)
+18. **A** (Nodes represent people, organizations, or entities; links/edges represent relationships such as friendships, followerships, likes, mentions, or comments)
+19. **C** (Directed relationships are one-way like Twitter follows; undirected relationships are mutual like Facebook friendships)
+20. **D** (Degree Centrality measures how connected a node is; nodes with many connections are often influential)
+21. **B** (Betweenness Centrality measures how often a node acts as a bridge between other nodes, controlling information flow)
+22. **A** (Friendship = Facebook; Follow-Following = Twitter; Fan = YouTube; Professional = LinkedIn)
+23. **C** (Analyzing Twitter or LinkedIn followers helps identify influential patrons who can serve as library ambassadors to amplify outreach)
+24. **D** (Network Analytics also maps collaborative partnerships with institutions/researchers and tracks how quickly and widely new service info spreads)
+25. **B** (Accurately matches NodeXL, UCINET/NetDraw, Pajek, NetMiner, Flocker, Reach, and Mentionmapp)
+26. **A** (Actions Analytics examines explicit user actions: likes, dislikes, shares, retweets, comments, mentions, tags, and clicks)
+27. **C** (Likes/dislikes indicate basic preference and acceptance/rejection; shares/retweets amplify reach and show how content spreads)
+28. **D** (Mentions/tagging reveal connections and influencers; comments express detailed opinions/thoughts; clicks show interest in embedded links/campaigns)
+29. **B** (Analyzing actions measures engagement, popularity, influence, and predicts future behaviors based on past actions)
+30. **A** (Comparing higher interaction on digital resource posts versus physical book posts reveals patron preferences and guides shifts toward digital services)
+31. **C** (Tracking shares, likes, and comments on a new digital archive post measures campaign success and demand for digital projects)
+32. **D** (Collaborating on future promotions with an active high-follower user who consistently shares library content increases visibility)
+33. **B** (Hootsuite, Facebook Insights, and TweetReach)
+34. **A** (Hyperlink Analytics traces traffic origin/destination, measures web presence, and analyzes website interconnectedness)
+35. **C** (An In-Link directs external traffic toward a site, bringing visitors and boosting visibility and search engine ranking)
+36. **D** (Out-Links originate from a website and direct users outward to external databases or partner institutions)
+37. **B** (A Co-Link occurs when two different sites both receive links from the same third-party source, indicating similarity or shared relevance)
+38. **A** (Tracking external citations, analyzing social referral pathways, building collaborative networks via out-links/co-links, and boosting SEO via in-links)
+39. **C** (Reaching out for collaboration opportunities with a local news site that drives heavy traffic to the digital collection)
+40. **D** (VOSON, Webometric Analyst, and Open Site Explorer)
+41. **B** (Mobile Web tracks mobile-optimized websites [device, screen resolution, OS]; Mobile Apps tracks in-app interactions [demographics, behaviors, purchases, engagement])
+42. **A** (User Behavior Tracking, User Demographics, Engagement and Retention, and In-App Purchases and Revenue)
+43. **C** (Knowing whether patrons use smartphones or tablets informs the design, layout, and functionality of the library's app)
+44. **D** (Tracking popular app features, peak times/popular sections to promote underused services, and analyzing mobile reference queries to build targeted guides)
+45. **B** (Prioritizing improved access to academic journals or promoting lesser-known features like book holds)
+46. **A** (Frequency of app usage, duration of sessions, and retention rates)
+47. **C** (Google Mobile Analytics, Mixpanel, and Countly)
+48. **D** (Location Analytics analyzes geospatial social media data to understand geographic context, movement patterns, and regional preferences)
+49. **B** (Accurately matches Postal Address, Latitude & Longitude, GPS-Based, and IP-Based location data sources)
+50. **A** (Business data-driven uses internal customer databases; social media data-driven uses GPS/IP social platform data)
+51. **C** (Targeted promotions encourage physical foot traffic in communities that are active online but not visiting the library)
+52. **D** (High digital user concentration in a neighborhood lacking a branch justifies creating a new branch or mobile library service)
+53. **B** (Tweepsmap, Google Fusion Tables, and Esri)
+54. **A** (Search Engine Optimization [SEO] and Search Trend Analytics)
+55. **C** (Crawler-Based = Google/Bing bots; Directories = Yahoo Directory human editors; Metasearch = Dogpile combined results)
+56. **D** (Keyword Usage, Inbound Links/In-Links, and Page Structure improve SERP rank and attract organic traffic)
+57. **B** (Monitoring early flu-symptom query spikes demonstrates predicting emerging trends before they become mainstream)
+58. **A** (Applying keywords like "free research databases" for SEO and monitoring Google Trends spikes like "data science" to promote collections)
+59. **C** (Creating visible JSTOR access guides/tutorials from internal search logs and scheduling resume-building workshops during January and early summer peaks)
+60. **D** (Google Trends, Google Search Console, SEMrush, and Moz)
 
 ---
 
 ### Section B Model Answers & Marking Guide (10 Marks Each — 140 Marks)
 
 #### Question 1 (10 Marks)
-* **(a) Definition & Data Characteristics (4m):**
-  * **Definition (1m):** Social media analytics merges **art and science** to extract meaningful insights from vast, **semi-structured and unstructured** user-generated social media data.
-  * **Three Characteristics & Framework Need (3m — 0.75m each + 0.75m rationale):** (1) **High volume** of massive daily posts/interactions; (2) **Real-time nature** requiring continuous tracking; (3) **Diversity** of formats (text, links, networks, mobile, spatial, search). Because it differs sharply from traditional structured business analytics, specialized tools and a structured framework (Seven Layers) are required to break complexity into manageable components.
-* **(b) Moving Beyond Vanity Metrics & Why the 7 Layers Matter (6m):**
-  * **Vanity Metrics vs. Insights (2m):** Vanity metrics (raw follower counts, passive likes) do not show real user needs or service impact; Khan's framework transforms data into actionable institutional intelligence for adaptive, personalized, data-driven library support.
-  * **Four Pillars (4m — 1m each):**
-    1. **Better reference services:** Understand real user questions and respond more effectively.
-    2. **Smarter collection decisions:** Use evidence from trends, interests, and demand patterns.
-    3. **Stronger outreach:** Improve campaigns, partnerships, and community engagement.
-    4. **More personalized user support:** Tailor services to users' behaviors, needs, devices, and locations.
+* **(a) Purpose, Data Characteristics & Framework Need (4m):**
+  * **Purpose (1m):** Social media analytics merges **art and science** to extract meaningful business insights from vast, **semi-structured and unstructured** user-generated social media data, helping organizations navigate online conversations, interactions, and behaviors to make informed decisions influencing customer sentiment, brand loyalty, traffic generation, and predictive strategies.
+  * **Three Characteristics & Need for Framework (3m — 0.75m per trait + 0.75m rationale):** (1) **High volume** of massive user-generated data; (2) **Real-time nature** requiring timely capture; (3) **Diversity** across multiple social media platforms and formats. Because these traits differ sharply from traditional business analytics, specialized tools and a structured framework (Seven Layers) are required to break down complexity into manageable components.
+* **(b) Holistic Analysis & Three Section 7.1 Library Benefits (6m):**
+  * **Independent vs. Conjunction Analysis (1.5m):** Each layer represents a unique type of data that can be analyzed **independently** to examine one facet or **in conjunction** with other layers to paint a holistic picture of social media dynamics.
+  * **Three Section 7.1 Library Benefits (4.5m — 1.5m each):**
+    1. **Text Analytics:** Tracks conversations around specific topics of interest, identifies common queries or concerns, and improves digital services by aligning resources with current patron needs.
+    2. **Network Analytics:** Maps connections between patrons, identifies influencers within the library community, and fosters stronger engagement by recognizing key stakeholders.
+    3. **Actions Analytics:** Measures the effectiveness of social media posts, tracks user engagement with content, and tailors communications to be more impactful. *(Integrating these makes reference services adaptive, personalized, timely, and data-driven.)*
 
 #### Question 2 (10 Marks)
-* **(a) All Seven Layers (7m — 1m each for name + accurate brief description):**
-  1. **Text Analytics:** Extracting sentiment, topics, trends, and intent from unstructured user-generated text (posts, comments, reviews, tweets).
-  2. **Network Analytics:** Mapping social ties/connections (nodes and edges) to identify influencers, community clusters, and information flow.
-  3. **Actions Analytics:** Measuring explicit user actions (likes, shares, retweets, comments, mentions, tags, clicks) to gauge engagement, popularity, and campaign success.
-  4. **Hyperlink Analytics:** Examining embedded URLs (in-links, out-links, co-links) to trace web traffic sources, pathways, visibility, and partnerships.
-  5. **Mobile Analytics:** Analyzing user interactions, demographics, feature usage, and retention across mobile websites and mobile apps.
-  6. **Location Analytics:** Analyzing geospatial data (postal address, lat/long, GPS, IP) to map audience distribution and tailor location-based outreach.
-  7. **Search Engine Analytics:** Analyzing SEO factors (SERP ranking, organic traffic) and search trends/queries to improve discoverability and align services with demand.
-* **(b) Holistic Integration Scenario (3m):**
-  * **Explanation (1m):** Each layer captures one dimension independently, but combining layers reveals cause-and-effect across user behavior.
-  * **Combined Library Scenario (2m):** E.g., launching a new data science workshop—**Search Engine Analytics** spots rising keyword demand for *"data science"*; **Actions Analytics** compares shares/clicks between video vs. poster promos; **Network Analytics** identifies student club influencers to amplify the campaign; **Text Analytics** checks post-event comments for feedback sentiment.
+* **(a) First Four Layers (6m — 1.5m each):**
+  1. **Text Analytics:** Extracts insights from textual content (tweets, comments, posts, reviews), focusing on understanding sentiment, identifying trending topics, and extracting key themes.
+  2. **Network Analytics:** Analyzes social media networks to identify influential individuals or organizations and map out connections, explaining online community structure and information flow.
+  3. **Actions Analytics:** Analyzes explicit user actions (likes, shares, comments, mentions) to reveal engagement levels and track content popularity.
+  4. **Hyperlink Analytics:** Analyzes hyperlinks embedded in social media posts to reveal online traffic patterns, show how information spreads across the internet, and identify key inbound/outbound traffic sources.
+* **(b) Remaining Three Layers & Overall Library Outcome (4m):**
+  * **Three Layers (3m — 1m each):**
+    5. **Mobile Analytics:** Analyzes interactions through mobile devices, tracking app usage patterns, customer engagement through apps, and mobile-based social media behaviors.
+    6. **Location Analytics:** Uses geospatial location data to identify where audiences are geographically concentrated, enabling targeted marketing strategies and customer segmentation.
+    7. **Search Engine Analytics:** Analyzes search engine data to track keyword trends, advertisement statistics, and user search behaviors to optimize search strategies and spot emerging trends.
+  * **Overall Library Outcome (1m):** Integrating these layers enables libraries to become more adaptive to evolving patron needs, offering personalized, timely, and data-driven support while staying relevant and maximizing information accessibility and user satisfaction.
 
 #### Question 3 (10 Marks)
-* **(a) Dynamic Text vs. Static Text (3m):**
-  * **Dynamic Text (1.5m):** Real-time, short, fluid, continuously/frequently updated content (tweets, comments, captions, reviews); e.g., a student's tweet: *"This library event is amazing!"*
-  * **Static Text (1.5m):** More structured/stable, longer-form content remaining unchanged after posting (blog articles, lengthy forum discussions); e.g., a library blog post explaining research skills.
-* **(b) Three Core Techniques with Library Examples (4.5m — 1.5m each):**
-  1. **Sentiment Analysis:** Identifies emotional polarity (Positive, Negative, Neutral). *Library example:* Classifying comments on the library app (*"very helpful and easy to use"* = Positive) vs. complaints about slow Wi-Fi or overdue fines (= Negative) to monitor satisfaction.
-  2. **Trend Mining:** Captures recurring themes and emerging topics over time. *Library example:* Noticing repeated mentions of *"AI assignment"*, *"data science resources"*, or *"machine learning"* to prioritize acquiring resources and subject guides.
-  3. **Intent Mining:** Determines what the user is trying to do or intends to act on. *Library example:* Mining queries like *"Do you have e-books on research methods?"* to recognize active resource-seeking intent and adjust promotion or reference support.
-* **(c) NLP Preprocessing & Topic Modeling (2.5m):**
-  * **NLP Preprocessing (1.5m):** Tokenization (splitting text into words/tokens), stemming and lemmatization (reducing words to root/base forms), and stop-word removal (filtering common words like *the*, *is*) clean raw text for analysis.
-  * **Topic Modeling (1m):** Algorithms like **LDA (Latent Dirichlet Allocation)** and word clouds (e.g., via Voyant Tools) uncover prominent recurring themes across large text corpora such as virtual reference transcripts.
+* **(a) Dynamic Text vs. Static Text (4m):**
+  * **Dynamic Text (2m):** Real-time user-generated content that is continuously updated and typically short and fluid in nature (1m). *Two examples (1m):* tweets, comments, or product reviews.
+  * **Static Text (2m):** More structured, long-form content that remains unchanged after being posted (1m). *Two examples (1m):* blog articles and lengthy forum discussions.
+* **(b) Three Core Concepts of Text Analytics (6m — 2m each):**
+  1. **Sentiment Analysis:** Identifies the emotion behind text (positive, negative, or neutral about a topic), helping organizations track customer satisfaction and predict potential challenges.
+  2. **Trend Mining:** Captures recurring themes and conversations, allowing organizations to forecast trends and understand which topics are gaining traction on social platforms.
+  3. **Intent Mining:** A deeper form of analysis focused on determining the user's underlying intent (e.g., whether a user is merely discussing a product or is likely to make a purchase), enabling tailored marketing and service strategies.
 
 #### Question 4 (10 Marks)
-* **(a) Five-Step Text Analytics Process (2.5m — 0.5m each):**
-  1. **Collect Text Data:** Gather tweets, posts, comments, reviews.
-  2. **Clean & Organize Text:** Remove noise, duplicates, and irrelevant words.
-  3. **Analyze Patterns:** Run sentiment, topic/trend, and intent analysis.
-  4. **Generate Insights:** Determine what users feel and need.
-  5. **Take Action:** Improve library services, collections, FAQs, and communication.
-* **(b) Three Illustrative Library Comments (4.5m — 1.5m each: 0.5m technique, 0.5m interpretation, 0.5m action):**
-  * **(i) *"The library Wi-Fi is so slow today."*:** Technique = **Sentiment Analysis**; Interpretation = **Negative sentiment** signaling a potential service/infrastructure issue; Action = Alert IT/facilities and communicate updates promptly to patrons.
-  * **(ii) *"Anyone knows good references for machine learning?"*:** Technique = **Trend Mining**; Interpretation = Recurring **topic trend** and likely **information need**; Action = Create/promote a machine learning subject guide, acquire relevant e-books/journals, or run a workshop.
-  * **(iii) *"Can I access JSTOR from home?"*:** Technique = **Intent Mining**; Interpretation = **Intent to seek help/remote resource access**; Action = Update FAQs/response scripts, create clear off-campus EZproxy/authentication tutorials, and reply with direct login steps.
-* **(c) Tools & Key Metrics (3m):**
-  * **Tools (2.25m — 0.75m each):** **Semantria** (conducts text analysis inside Excel with accessible visualizations); **Lexalytics** (performs large-scale sentiment and intent analysis on social media data); **Voyant Tools** (open-source text mining/word cloud & corpus exploration).
-  * **Three Key Metrics (0.75m — 0.25m each):** Sentiment score, top keywords, recurring themes.
+* **(a) Three Library Reference Applications (6m — 2m each):**
+  1. **Sentiment Analysis for Feedback:** Libraries collect social media feedback to assess user satisfaction and areas needing improvement—for example, analyzing Twitter comments about library services to identify both complaints and praises so issues are addressed promptly.
+  2. **Trend Mining for Resource Allocation:** Monitoring frequently discussed topics guides collection decisions—for example, if many users ask questions related to a specific academic field such as **AI or data science**, the library can prioritize acquiring resources in that area.
+  3. **Identifying User Needs (Intent Mining):** Understanding the types of requests patrons are making—for example, if multiple users inquire about a **specific book or resource**, the library is prompted to adjust its collection or promote existing materials.
+* **(b) Text Analytics Tools & Nature of Unstructured Text (4m):**
+  * **Semantria (1.25m):** Enables text analysis within **Microsoft Excel**, providing easy-to-understand visualizations of textual data.
+  * **Lexalytics (1.25m):** Used for performing **sentiment and intent analysis** on large-scale social media data.
+  * **Complexity vs. Reward (1.5m):** Social media platforms generate vast daily textual data (tweets, blog posts, comments, reviews, status updates) that is unstructured, making analysis complex; however, when done effectively it is highly rewarding because it reveals public sentiment, trending topics, and customer opinions about products, services, and brands.
 
 #### Question 5 (10 Marks)
-* **(a) Nodes, Links & Directed vs. Undirected (3m):**
-  * **Nodes & Links (1m):** **Nodes (Vertices)** are entities (patrons, librarians, organizations, clubs); **Links (Edges/Ties)** are connections or interactions between them (friendships, follows, mentions, retweets).
-  * **Directed vs. Undirected (2m):** **Directed** relationships are one-way without mandatory reciprocation (e.g., following an account on Twitter) [1m]; **Undirected** relationships are mutual/two-way (e.g., Facebook friendships) [1m].
-* **(b) Three Centrality Metrics (4m):**
-  * **Degree Centrality (1.33m):** Counts direct connections a node has (popularity); identifies well-connected library followers who can widely expose announcements.
-  * **Betweenness Centrality (1.33m):** Measures how often a node lies on the shortest path between other nodes (bridge/broker role controlling information flow); identifies student leaders or faculty liaisons connecting separate campus groups (e.g., postgrads and undergrads).
-  * **Closeness Centrality (1.34m):** Measures how close a node is to all other nodes in the network (speed of information diffusion); identifies users who can spread urgent library notices rapidly across the entire network.
-* **(c) Three Social Media Network Types (3m — any 3 × 1m each):**
-  1. **Friendship Networks:** Mutual connections between users (e.g., **Facebook**).
-  2. **Follow-Following Networks:** One-way updates where users follow others without requiring reciprocation (e.g., **Twitter**).
+* **(a) Nodes, Links/Edges & Relationship Directionality (3m):**
+  * **Nodes & Links/Edges (1m):** **Nodes** represent people, organizations, or any entities within a network; **Links/Edges** represent connections or relationships between nodes (friendships, followerships, likes, mentions, comments).
+  * **Directed vs. Undirected (2m):** **Directed** relationships are one-way without requiring reciprocation (e.g., following someone on **Twitter**); **Undirected** relationships are mutual two-way connections (e.g., **Facebook** friendships).
+* **(b) Degree Centrality vs. Betweenness Centrality (3m):**
+  * **Degree Centrality (1.5m):** Measures how connected a node is within the network; nodes with high degree centrality are often influential because they maintain many direct connections.
+  * **Betweenness Centrality (1.5m):** Measures how often a node acts as a bridge between other nodes; nodes with high betweenness centrality control the flow of information across the network.
+* **(c) Four Social Media Network Types (4m — 1m each):**
+  1. **Friendship Networks:** Users form mutual connections (e.g., **Facebook**).
+  2. **Follow-Following Networks:** Users follow others to receive updates without necessarily reciprocating (e.g., **Twitter**).
   3. **Fan Networks:** Users subscribe to content creators (e.g., **YouTube**).
-  4. **Professional Networks:** Connections formed around professional/career ties (e.g., **LinkedIn**).
+  4. **Professional Networks:** Individuals connect based on professional relationships (e.g., **LinkedIn**).
 
 #### Question 6 (10 Marks)
-* **(a) Three Library Applications (4.5m — 1.5m each):**
-  1. **Identifying Influential Patrons:** Detecting users with large followings or high interaction rates (student leaders, lecturers, reading clubs) to serve as library ambassadors—e.g., partnering with active Twitter/LinkedIn influencers to amplify upcoming online webinars and educational events.
-  2. **Mapping Collaborative Networks:** Mapping ties with universities, schools, researchers, faculty pages, and community partners to strengthen resource sharing, literacy campaigns, and joint research support events.
-  3. **Enhancing Information Flow:** Tracking how quickly and widely announcements (e.g., a new service) spread and spotting bridge accounts connecting the library to diverse groups (undergraduates, postgraduates, local communities).
-* **(b) Five Tools & Three Key Metrics (5.5m):**
-  * **Any Five Tools (4.75m — 0.95m each):**
-    * **NodeXL:** Free Microsoft Excel add-in for SNA & visualization across Facebook (co-likes/co-comments), Twitter (followers/tweets), and YouTube.
-    * **UCINET:** Windows SNA software paired with **NetDraw** for visualization (limited-period free version).
-    * **Pajek:** Free non-commercial Windows software built for analyzing/visualizing large networks with thousands of nodes and edges.
-    * **NetMiner:** Trial-available software for large-scale SNA exploration and visualization.
-    * **Flocker:** Real-time Twitter tool analyzing retweet and mention networks.
-    * **Reach:** Online platform mapping Twitter hashtag networks and influential accounts in conversations.
-    * **Mentionmapp:** Visualizes Twitter mention networks showing user connections via mentions.
-    * **Gephi:** Open-source network visualization/graph exploration tool (Study Notes).
-  * **Three Key Metrics (0.75m — 0.25m each):** Degree centrality, betweenness, community clusters *(also accept density/closeness centrality)*.
+* **(a) Three Library Applications & Webinar Example (4.5m — 1.5m each):**
+  1. **Identifying Influential Patrons:** Analyzing social networks to locate patrons with many followers or high interaction rates who can act as library ambassadors to promote events, services, and resources. *(Webinar scenario: analyzing Twitter or LinkedIn followers who regularly engage and have large followings to collaborate and amplify reach for online webinars and educational events.)*
+  2. **Mapping Collaborative Networks:** Analyzing networks with academic institutions, researchers, or other libraries to map out and strengthen partnerships for improved resource sharing and academic outreach.
+  3. **Enhancing Information Flow:** Analyzing how information flows across user groups—for instance, tracking how quickly and widely news of a new library service spreads and identifying key users disseminating it.
+* **(b) Any Five Network Analytics Tools (5.5m — 1.1m each for any 5):**
+  1. **NodeXL:** Free Microsoft Excel add-in for SNA and visualization across Facebook (co-likes, co-comments), Twitter (followers, followings, tweets), and YouTube (user and comment networks).
+  2. **UCINET:** Windows SNA software including **NetDraw** for visualization; offers powerful analytical capabilities and is free for a limited period.
+  3. **Pajek:** Free Windows software for non-commercial use designed to analyze and visualize large networks with thousands of nodes and edges.
+  4. **NetMiner:** Software for large-scale SNA and visualization across social media sources, available free for a trial period.
+  5. **Flocker:** Real-time Twitter analytics tool analyzing retweet and mention networks to reveal how content spreads.
+  6. **Reach:** Online platform mapping Twitter hashtag networks and identifying influential accounts within a conversation or hashtag.
+  7. **Mentionmapp:** Investigates Twitter mention networks, providing visual representations of how users connect through mentions.
 
 #### Question 7 (10 Marks)
 * **(a) Five Key Social Media Actions (5m — 1m each):**
-  1. **Likes & Dislikes (and Reactions):** Basic indicators of user preference, sentiment, and acceptance/rejection (e.g., liking a new book post).
-  2. **Shares & Retweets (Reposts):** Show virality and how content diffuses/amplifies across networks (e.g., retweeting a library research tip).
-  3. **Mentions & Tagging:** Reveal interpersonal connections and outreach (e.g., `@library` or tagging a friend), helping identify influencers.
-  4. **Comments (and Replies):** Richer engagement where users express detailed opinions, feedback, or questions (e.g., asking about database access).
-  5. **Clicks (Click-throughs):** Measure interest in embedded links/campaigns even when users do not leave visible likes (e.g., clicking an online event registration link).
-* **(b) Engagement Rate Formula & Calculation (2m):**
-  * **Formula (1m):** $\text{Engagement Rate} = \frac{\text{Interactions (Likes + Shares + Comments)}}{\text{Impressions / Followers}} \times 100\%$
-  * **Calculation (1m):** $\frac{120 + 45 + 35}{4,000} \times 100\% = \frac{200}{4,000} \times 100\% = \mathbf{5.0\%}$
-* **(c) Four Insights Revealed (3m — 0.75m each):**
-  1. **Engagement:** How actively users respond to library content.
-  2. **Popularity:** Which posts, events, or topics attract the greatest attention.
-  3. **Influence:** Who spreads information and amplifies reach across networks.
-  4. **Interest & Intent:** What users want to explore or learn more about (helping predict future behavior).
+  1. **Likes and Dislikes:** Basic indicators of user preference and sentiment; high counts reveal acceptance or rejection of content.
+  2. **Shares and Retweets:** Amplify content reach and demonstrate how information spreads through a network.
+  3. **Mentions and Tagging:** Represent connections and engagement between users, helping identify key influencers within a network.
+  4. **Comments:** Provide a more detailed form of engagement in which users actively express opinions or thoughts.
+  5. **Clicks:** Tracking clicks on embedded links in social media posts reveals user interest in specific content or campaigns.
+* **(b) Analytical Importance & Three Tools (5m):**
+  * **Four Outcomes (2m — 0.5m each):** Analyzing user actions helps organizations measure **engagement**, **popularity**, and **influence**, and even **predict future behaviors based on past actions** (e.g., determining engaging content formats via likes/shares and locating disseminators via mentions/tags).
+  * **Three Tools (3m — 1m each):**
+    1. **Hootsuite:** Manages multiple social media profiles and tracks user interactions across different networks.
+    2. **Facebook Insights:** Provides detailed analytics on likes, shares, and comments on Facebook pages.
+    3. **TweetReach:** Tracks the reach and impressions of specific tweets to evaluate Twitter campaign impact.
 
 #### Question 8 (10 Marks)
-* **(a) 5-Step Process & Three Library Applications (5m):**
-  * **5-Step Process (2m — 0.4m each):** (1) Collect action data (likes, shares, comments, mentions, clicks); (2) Organize by type; (3) Analyze patterns (compare top-performing posts); (4) Generate insights (what users value & who influences); (5) Take action (refine services & communication).
-  * **Three Library Applications (3m — 1m each):**
-    1. *Tracking User Engagement with Library Resources:* Comparing engagement on e-books, workshops, storytelling, or database training posts to guide curation.
-    2. *Understanding Patron Preferences & Formats:* Comparing digital vs. physical book posts, and comparing short videos, infographics, carousel posts, and event posters to refine content strategy.
-    3. *Analyzing Campaign Success:* Measuring registration link clicks, likes, shares, and comments on virtual reading events or new digital archive launches.
-* **(b) Two Library Scenario Interpretations (2.5m):**
-  * **(i) Student repeatedly shares webinar post & tags friends (1.25m):** Indicates the student acts as an **influencer/amplifier**; the library can collaborate with this student to co-promote future events and expand outreach.
-  * **(ii) Digital archive post gets many link clicks but few likes (1.25m):** Indicates strong **active user interest** in the archive even without visible social reactions; clicks still matter, so the library should keep promoting the archive and track referral conversions.
-* **(c) Tools & Key Metrics (2.5m):**
-  * **Tools (1.75m):** **Hootsuite** (manages multiple social profiles and tracks cross-platform interactions) [0.6m]; **Facebook Insights** (detailed Facebook page analytics on likes, shares, comments, reach) [0.6m]; **TweetReach** (tracks tweet reach and impressions for Twitter campaigns) [0.55m].
-  * **Key Metrics (0.75m — 0.25m each):** Engagement rate, click-throughs, shares.
+* **(a) Four Library Applications of Actions Analytics (6m — 1.5m each):**
+  1. **Tracking User Engagement with Library Resources:** Monitoring likes, shares, and comments on posts about new books, events, or resources; high interaction signals strong interest and guides future collection curation or similar promotions.
+  2. **Understanding Patron Preferences:** Analyzing comments and shares to identify what patrons value—for instance, shifting focus toward digital services if digital resource posts receive more interaction than physical book posts.
+  3. **Influencer Identification for Outreach:** Analyzing mentions and tags to locate influential community users who can help promote library services or events to a wider audience.
+  4. **Analyzing the Success of Library Campaigns:** Tracking shares, likes, and comments on campaign or event posts—for example, high interaction on a new digital archive post signals user interest in additional digital projects.
+* **(b) Virtual Reading Event Scenario (4m):**
+  * **Evaluating Event Success (2m):** When a library promotes a virtual reading event via a social media post, analyzing likes, shares, and comments enables staff to gauge the event's success and identify actively engaged users.
+  * **Leveraging Engaged Influencers (2m):** If analytics reveal one user consistently shares library content and maintains a large follower count, the library should reach out to collaborate with that user on future promotions, leveraging their influence to increase visibility.
 
 #### Question 9 (10 Marks)
-* **(a) Three Types of Hyperlinks (4.5m — 1.5m each: 1m definition + 0.5m library example):**
-  1. **In-Links (Inbound Links / Backlinks):** Hyperlinks from external websites directing traffic *toward* a target website, boosting visibility and SEO ranking. *Example:* A university/education blog linking to the library's digital archive.
-  2. **Out-Links (Outbound Links):** Hyperlinks originating *from* a website or social post that send users to external sites, showing partnerships/resources. *Example:* A library webpage linking to JSTOR, Scopus, or partner institutions.
-  3. **Co-Links:** Occur when *two different websites both receive hyperlinks from the same third-party source*, indicating thematic similarity or collaborative relevance. *Example:* A news article linking to both a public library and an academic journal/research center.
-* **(b) Three Library Applications & News Site Example (3m):**
+* **(a) Three Types of Hyperlinks (4.5m — 1.5m each: 1m distinction + 0.5m example):**
+  1. **In-Links:** Hyperlinks directing traffic *toward* a website from external sources, bringing external visitors and boosting visibility and search engine ranking. *Example:* A library website linked from educational blogs or online academic platforms.
+  2. **Out-Links:** Hyperlinks originating *from* a website and directing traffic to external sites, indicating relationships and associations. *Example:* A library including out-links on its social media or website to guide users to research databases or partner institutions.
+  3. **Co-Links:** Occur when *two different websites both receive hyperlinks from the same third-party source*, indicating similarity or shared relevance. *Example:* A news article linking to both a public library and an academic journal.
+* **(b) Library Applications & Local News Site Scenario (3.5m):**
   * **Any Three Applications (2.25m — 0.75m each):**
-    1. *Tracking External Citations:* Monitoring how often catalogs, digital archives, or reading lists are cited/linked by blogs, academic sites, or news portals.
-    2. *Analyzing User Pathways:* Identifying which social posts send traffic to the catalog, LibGuides, or repositories—and diagnosing **broken redirect links in social media bio linktrees** blocking database proxy portals.
-    3. *Building Collaborative Networks:* Using out-links/co-links to find partner organizations users visit.
-    4. *Enhancing Search Engine Visibility (SEO):* Using high-quality in-links to boost search rankings.
-  * **Local News Site Example (0.75m):** When a prominent local news site repeatedly links to a public library's new digital collection campaign and drives traffic, the library can initiate formal collaboration with that news site.
-* **(c) Tools & Key Metrics (2.5m):**
-  * **Tools (1.75m):** **VOSON** (constructs and visualizes hyperlink networks) [0.6m]; **Webometric Analyst** (web impact analysis of in-links and out-links) [0.6m]; **Open Site Explorer** (researches/compares backlinks and competitive link activity) [0.55m].
-  * **Key Metrics (0.75m — 0.25m each):** In-links, out-links, referral traffic.
+    1. *Tracking External Citations:* Analyzing how often catalogs and digital archives are linked by academic websites, blogs, and educational platforms.
+    2. *Analyzing User Pathways:* Tracking how patrons arrive at the library website from social media—e.g., analyzing hyperlinks in tweets mentioning the library to see which posts/platforms drive the most traffic.
+    3. *Building Collaborative Networks:* Examining out-links and co-links to discover partner institutions, research bodies, or content providers with shared audiences for collaborative projects.
+    4. *Enhancing Search Engine Visibility (SEO):* Analyzing the number and quality of in-links pointing to the library website to improve search rankings.
+  * **Local News Site Scenario (1.25m):** When a public library runs a social media campaign for a new digital collection and hyperlink analytics shows a prominent local news site frequently links to it and drives substantial traffic, the library should reach out to that news site for further collaboration opportunities.
+* **(c) Three Hyperlink Analytics Tools (2m):**
+  * **VOSON (~0.67m):** Enables construction and analysis of hyperlink networks with visualizations of web connectivity.
+  * **Webometric Analyst (~0.67m):** Supports web impact analysis by examining in-links and out-links to measure digital presence.
+  * **Open Site Explorer (~0.66m):** Researches and compares backlinks to evaluate competitive link activity.
 
 #### Question 10 (10 Marks)
-* **(a) Mobile Web vs. Mobile Apps Analytics (2.5m):**
-  * **Mobile Web Analytics (1.25m):** Tracks behavior on mobile-optimized websites (device type, screen resolution, mobile OS, pages visited, navigation); e.g., a student using a phone browser to search the library catalog.
-  * **Mobile Apps Analytics (1.25m):** Analyzes interactions inside native mobile apps (sessions, features used, demographics, retention, in-app actions); e.g., a student opening the library mobile app to place a book hold, renew loans, or book a study room.
+* **(a) Mobile Web Analytics vs. Mobile Apps Analytics (3m):**
+  * **Mobile Web Analytics (1.5m):** Tracks user behaviors on mobile-optimized websites, focusing on mobile-specific technical and browsing data such as device type, screen resolution, and mobile operating systems.
+  * **Mobile Apps Analytics (1.5m):** Analyzes user interactions inside mobile apps, delving into user demographics, in-app behaviors, in-app purchases, and engagement patterns.
 * **(b) Four Key Aspects of Mobile Analytics (4m — 1m each):**
-  1. **User Behavior Tracking:** Monitoring clicks, taps, swipes, time spent on specific screens, and navigation paths.
-  2. **User Demographics:** Analyzing age, location, device type (smartphone vs. tablet), and user group patterns to tailor app design.
-  3. **Engagement & Retention:** Measuring usage frequency, session duration, repeat visits, retention rates, and **DAU/MAU (Daily/Monthly Active Users)**.
-  4. **In-App Purchases & Revenue:** Tracking paid transactions/revenue drivers in commercial apps; in non-profit libraries, adapted to **service usage and feature value**.
-* **(c) Library Scenarios & Tools (3.5m):**
-  * **Scenario Responses (1.5m — 0.75m each):**
-    * *(i) High journal search vs. low book holds:* Prioritize enhancing journal search/access features and simplify or promote lesser-known features like book holds.
-    * *(ii) Smartphone dominance + repeated remote DB queries:* Optimize responsive UI primarily for smartphone screens (rather than tablets) and publish a clearer mobile FAQ/guide for remote database login (and monitor WhatsApp reference latency).
-  * **Three Tools (2m — ~0.67m each):** **Google Mobile Analytics** (app usage, demographics, engagement); **Mixpanel** (user interactions, engagement, retention, conversion rates); **Countly** (real-time mobile behavior and engagement platform). *(Key metrics: session duration, feature usage, retention.)*
+  1. **User Behavior Tracking:** Tracks clicks, swipes, time spent on specific screens, and navigation paths through apps or mobile sites.
+  2. **User Demographics:** Examines age, location, and device type (e.g., smartphones vs. tablets) to tailor content, design, and functionality for specific user groups.
+  3. **Engagement and Retention:** Monitors frequency of app usage, session duration, and retention rates to optimize offerings for higher satisfaction and retention.
+  4. **In-App Purchases and Revenue:** Tracks paid app transactions and revenue generation to identify which features or products perform well and which require improvement.
+* **(c) Three Mobile Analytics Tools & Rationale (3m):**
+  * **Tools (2.25m — 0.75m each):** **Google Mobile Analytics** (comprehensive app usage, demographics, and engagement data); **Mixpanel** (tracks in-app user interactions, engagement, retention, and conversion rates); **Countly** (real-time mobile analytics platform focused on user behavior and engagement patterns).
+  * **Rationale (0.75m):** Widespread use of smartphones and tablets in social media and digital access makes mobile analytics vital for improving user experiences, strengthening loyalty, and driving organizational outcomes.
 
 #### Question 11 (10 Marks)
-* **(a) Four Sources of Location Data (4m — 1m each):**
-  1. **Postal Address:** City names, locality, and postal/ZIP codes (e.g., `560001`); coarse administrative level.
-  2. **Latitude & Longitude:** Exact geographic coordinates on Earth's surface (e.g., `12.9716° N, 77.5946° E`), typically gathered via GPS; high precision.
-  3. **GPS-Based:** Global Positioning System data providing precise real-time tracking from mobile devices (e.g., live phone location for mapping/navigation).
-  4. **IP-Based:** Public IP addresses revealing a general internet connection location, usually down to city or region level (e.g., Bengaluru, Karnataka); moderate/coarse precision.
-* **(b) Business Data-Driven vs. Social Media Data-Driven Location Analytics (2m):**
-  * **Business Data-Driven (1m):** Analyzes customer location records stored in internal business databases to map/mine regional trends and support decisions like opening new branches.
-  * **Social Media Data-Driven (1m):** Uses GPS or IP-based data extracted from social media posts and interactions to map where audiences are active across regions.
-* **(c) Three Library Applications & Three Tools (4m):**
-  * **Three Applications (2m — ~0.67m each):**
-    1. *Geospatial Mapping of Library Users:* Mapping active followers, app users, and off-campus/commuter users by neighborhood/campus/district.
-    2. *Targeted Promotions:* Running location-specific campaigns in areas with high online engagement but low physical visits, or localizing messaging where engagement lags; recognizing that evening city-centre app logins show urban reliance on remote after-hours access.
-    3. *Service Improvement & Access Planning:* Using high digital demand in a neighborhood lacking a physical branch to justify a **new branch, mobile library stops, or pop-up events**.
-  * **Three Tools (2m — ~0.67m each):** **Tweepsmap** (analyzes geographic distribution of Twitter/X followers by country/state/city); **Google Fusion Tables** (geo-tags and visualizes tabular data overlaid on Google Maps); **Esri** (GIS software for advanced spatial mapping and analysis). *(Key metrics: heat maps, geo-distribution, high-demand areas.)*
+* **(a) Library Mobile Applications & App Usage Scenario (5m):**
+  * **Four Applications (4m — 1m each):**
+    1. *Tracking Mobile Engagement:* Monitoring which app features (e.g., digital catalogs, research tools) are most used to optimize design for usability and accessibility.
+    2. *Analyzing App Usage:* Identifying peak access times and popular sections (eBooks, journals, databases) to allocate resources efficiently and promote underutilized services.
+    3. *Enhancing Mobile Reference Services:* Tracking mobile reference queries submitted via apps to spot common questions and build targeted content or guides.
+    4. *Improving Mobile Accessibility:* Identifying dominant user devices and operating systems to tailor compatibility and performance.
+  * **Journal Search vs. Book Holds Scenario (1m):** If analytics shows patrons spend substantial time searching for journal articles but fewer place book holds, the library should prioritize improving access to academic journals or actively promote lesser-known features like book holds.
+* **(b) Four Location Data Sources & Two Categories (5m):**
+  * **Four Sources (3m — 0.75m each):**
+    1. *Postal Address:* City names, locality, and postal/ZIP codes.
+    2. *Latitude and Longitude:* Exact Earth surface coordinates, often collected via GPS.
+    3. *GPS-Based:* Global Positioning Systems providing accurate real-time tracking for mobile mapping and navigation.
+    4. *IP-Based:* Public IP addresses giving a general internet connection location, usually down to city or region level.
+  * **Two Categories (2m — 1m each):** **Business Data-Driven Location Analytics** analyzes customer location data stored in internal business databases to map regional patterns (e.g., where to open new stores or locate loyal customers), whereas **Social Media Data-Driven Location Analytics** uses GPS or IP-based data from social platforms to map user posts and interactions.
 
 #### Question 12 (10 Marks)
-* **(a) Three Types of Search Engines (3m — 1m each):**
-  1. **Crawler-Based Search Engines:** Use automated bots/crawlers to scan, index, and update website databases (e.g., **Google, Bing**).
-  2. **Directories:** Manually compiled lists of websites submitted and reviewed/categorized by **human editors** (e.g., **Yahoo Directory**).
-  3. **Metasearch Engines:** Aggregate results from multiple search engines and display a combined result set (e.g., **Dogpile**).
-* **(b) Three Key SEO Factors & Organic Traffic (3m):**
-  * **Keyword Usage (0.75m):** Frequency and placement of relevant keywords in webpage content, headings, and metadata.
-  * **Inbound Links / In-Links (0.75m):** Number and quality of external sites linking to the page, signaling authority and relevance.
-  * **Page Structure (0.75m):** Technical quality including clean HTML, mobile optimization, and fast page loading speed.
-  * **Organic Traffic Rationale (0.75m):** Higher rankings in SERPs increase visibility and attract unpaid organic visitors to library resources.
-* **(c) Four Search Trend Analytics Insights (4m — 1m each):**
-  1. **Keyword Popularity:** Tracks which search terms are gaining or losing interest (e.g., rising searches for *"data science"* or *"APA 7 citation"*).
-  2. **Regional Interests:** Identifies where search queries originate geographically.
-  3. **Emerging Trends:** Predicts rising topics before they become mainstream (e.g., increasing searches for flu symptoms during flu season alerting health agencies).
-  4. **Seasonal Patterns:** Captures predictable annual peaks (e.g., *"resume building"* peaking in **January and early summer**, or exam past-papers peaking before mid-term/final exams).
+* **(a) Three Library Applications & Underserved Neighborhood Scenario (6m):**
+  * **Three Applications (4m — ~1.33m each):**
+    1. *Geospatial Mapping of Library Users:* Analyzing geographic locations of social media followers or digital users to tailor services and adjust outreach toward the most active neighborhoods.
+    2. *Targeted Promotions:* Launching location-specific campaigns to encourage physical visits when a community shows high social media engagement but low foot traffic.
+    3. *Service Improvement:* Identifying areas with a large audience share to host pop-up events, establish mobile library services, or partner with local organizations.
+  * **Public Library Twitter Scenario (2m):** When a public library maps its Twitter followers and discovers a large portion of its digital users reside in a specific neighborhood lacking a physical library branch, it can use that spatial evidence to justify establishing a **new physical branch** or **mobile library service** in that area.
+* **(b) Three Location Analytics Tools & GPS Enablement (4m):**
+  * **Three Tools (3m — 1m each):**
+    1. **Tweepsmap:** Analyzes the geographic distribution of Twitter followers by country, state, or city.
+    2. **Google Fusion Tables:** Enables geo-tagging and visualization of tabular data overlaid on Google Maps to map physical branches, services, or digital resource access locations.
+    3. **Esri:** Geographic information system (GIS) software enabling advanced mapping and spatial analysis of a library's user base.
+  * **Role of GPS-Equipped Mobile Devices (1m):** The rise of GPS-equipped mobile devices makes collecting and analyzing precise real-time location data easier, helping organizations understand user movement patterns and geographic preferences.
 
 #### Question 13 (10 Marks)
-* **(a) Four Library Applications of Search Engine Analytics (6m — 1.5m each):**
-  1. **Optimizing Library Websites for SEO:** Applying SEO best practices with user-centered keywords like *"free research databases"* or *"digital book collection"* so catalogs, e-book pages, research guides, and opening hours rank visibly on Google.
-  2. **Monitoring Search Trends for User Queries:** Using Google Trends to track spikes in topics like *"data science"*, *"systematic review"*, or *"data science journals"* and proactively promoting relevant books, journals, and subject guides.
-  3. **Tracking Internal User Search Patterns:** Inspecting internal site/OPAC search logs—including query volume, **click-through rate (CTR)**, and **zero-result searches**—to spot frequent unmet needs like *"how to access JSTOR"*, plagiarism tools, or colloquial queries like *"cara buat citation"*, prompting visible tutorials and **natural-language OPAC metadata**.
-  4. **Planning Timely Programs:** Using seasonal peaks (e.g., *"resume building"* in January/early summer) to schedule and promote career or academic workshops at peak demand times.
-* **(b) Four Tools & Three Key Metrics (4m):**
-  * **Four Tools (3.25m — ~0.81m each):**
-    1. **Google Trends:** Tracks search term popularity, seasonal peaks, and regional trends over time.
-    2. **Google Search Console:** Shows website performance in Google searches, including actual queries bringing users to the site.
-    3. **SEMrush:** Tracks keyword rankings, backlinks, and website traffic.
-    4. **Moz:** Comprehensive SEO tool supporting ranking improvement and keyword tracking.
-  * **Three Key Metrics (0.75m — 0.25m each):** Keyword trends, ranking, search queries.
+* **(a) Three Types of Search Engines (3m — 1m each):**
+  1. **Crawler-Based Search Engines:** Use web crawlers or bots to automatically scan, index, and update website databases (e.g., **Google, Bing**).
+  2. **Directories:** Manually compiled lists of websites submitted and then reviewed and categorized by human editors (e.g., **Yahoo Directory**).
+  3. **Metasearch Engines:** Aggregate results from multiple search engines and display a combined result set to users (e.g., **Dogpile**).
+* **(b) Three SEO Ranking Factors & Organic Traffic (3.5m):**
+  * **Three Factors (2.5m — ~0.83m each):** (1) **Keyword Usage** (frequency and placement in webpage content, headings, and metadata); (2) **Inbound Links / In-Links** (number and quality of external websites linking to the page, signaling authority and relevance); (3) **Page Structure** (technical quality including clean HTML, mobile optimization, and page loading speed).
+  * **Organic Traffic Rationale (1m):** Higher rankings in search engine results pages (SERPs) increase website visibility, making a site much more likely to attract unpaid **organic traffic**.
+* **(c) Search Trend Analytics Insights & Flu Example (3.5m):**
+  * **Three Insights (2.5m — ~0.83m each):** (1) **Track Keyword Popularity** (identify terms gaining or losing interest); (2) **Identify Regional Interests** (determine where search queries originate geographically); (3) **Predict Emerging Trends** (spot rising trends before they become mainstream).
+  * **Flu Season Example (1m):** During flu season, an increase in searches for flu symptoms indicates a growing health concern, enabling health organizations to prepare proactively.
 
-#### Question 14 (10 Marks — Integrated Cross-Layer Library Plan)
-*(Award **2 Marks per valid layer** up to 5 layers = 10 Marks: 0.5m specific data/behavior + 0.5m accurate Chapter 7 tool + 1m concrete library action addressing workshops, off-campus login confusion, or mobile app adoption. Accept any 5 of the 7 layers below.)*
-
-* **1. Text Analytics (2m):**
-  * *Data (0.5m):* Mine virtual reference chats, Facebook/Instagram comments, and complaints about off-campus EZproxy login and workshop topics.
-  * *Tool (0.5m):* **Semantria**, **Lexalytics**, or **Voyant Tools**.
-  * *Action (1m):* Use sentiment and intent mining to pinpoint exact off-campus login pain points, rewrite step-by-step FAQs, and design workshop topics matching trending student requests.
-* **2. Network Analytics (2m):**
-  * *Data (0.5m):* Map follower, mention, and retweet networks among faculty pages, student clubs, and active patrons.
-  * *Tool (0.5m):* **NodeXL**, **UCINET/NetDraw**, **Pajek**, **Flocker**, **Reach**, **Mentionmapp**, or **Gephi**.
-  * *Action (1m):* Recruit high-betweenness student club leaders and high-degree faculty accounts as library ambassadors to co-promote workshops and app downloads across isolated student clusters.
-* **3. Actions Analytics (2m):**
-  * *Data (0.5m):* Track likes, shares, comments, and registration link clicks across different workshop promo formats (short video vs. poster vs. carousel).
-  * *Tool (0.5m):* **Hootsuite**, **Facebook Insights**, or **TweetReach**.
-  * *Action (1m):* Drop low-performing poster formats, double down on high-click/high-share short video reels, and collaborate with repeat-sharing amplifiers.
-* **4. Hyperlink Analytics (2m):**
-  * *Data (0.5m):* Audit referral pathways, in-links, and social media bio linktree URLs pointing to the database login portal and app download page.
-  * *Tool (0.5m):* **VOSON**, **Webometric Analyst**, or **Open Site Explorer**.
-  * *Action (1m):* Fix broken redirect links causing off-campus login failures and partner with high-referring faculty/campus blogs to embed direct links to workshops and app stores.
-* **5. Mobile Analytics (2m):**
-  * *Data (0.5m):* Track mobile app DAU/MAU, session duration, screen drop-off points, device OS (Android/iOS), and feature usage.
-  * *Tool (0.5m):* **Google Mobile Analytics**, **Mixpanel**, or **Countly**.
-  * *Action (1m):* Redesign confusing mobile screens where users abandon sessions, optimize for dominant smartphone resolutions, and send targeted push notifications promoting workshop registration.
-* **6. Location Analytics (2m):**
-  * *Data (0.5m):* Map IP/GPS-based geographic distribution of off-campus logins and social followers across residential areas/campuses.
-  * *Tool (0.5m):* **Tweepsmap**, **Google Fusion Tables**, or **Esri**.
-  * *Action (1m):* Offer online/hybrid evening workshops for off-campus commuter clusters and run targeted campus-zone promos where app awareness is low.
-* **7. Search Engine Analytics (2m):**
-  * *Data (0.5m):* Analyze Google Search queries, internal OPAC search logs, zero-result queries (e.g., *"how to access JSTOR"*, *"cara buat citation"*), and seasonal trends.
-  * *Tool (0.5m):* **Google Trends**, **Google Search Console**, **SEMrush**, or **Moz**.
-  * *Action (1m):* Improve SEO metadata on off-campus login guides and app pages, add natural-language tags to OPAC, and schedule workshops during peak search weeks.
+#### Question 14 (10 Marks)
+* **(a) Library Search Engine Applications, Workshop Example & Four Tools (6m):**
+  * **Three Applications + Workshop Example (4m — 1m each):**
+    1. *Optimizing Library Websites for SEO:* Applying SEO best practices with keywords such as *"free research databases"* or *"digital book collection"* so catalogs, research guides, and online databases appear when users search for academic resources.
+    2. *Monitoring Search Trends for User Queries:* Using Google Trends to track topic popularity—e.g., promoting relevant books and journals during a spike in *"data science"* searches.
+    3. *Tracking User Search Patterns:* Analyzing internal website search engine logs—e.g., spotting frequent searches for *"how to access JSTOR"* to create more visible access guides or tutorials.
+    4. *Seasonal Workshop Example:* Noticing via search trend analytics that *"resume building"* searches peak at the **start of summer or January**, and scheduling and promoting resume-building workshops online during those periods to maximize attendance.
+  * **Four Tools (2m — 0.5m each):** **Google Trends** (tracks term popularity and trends over time); **Google Search Console** (insights on Google search performance and incoming queries); **SEMrush** (tracks keyword rankings, backlinks, website traffic); **Moz** (SEO tool for improving rankings and tracking keyword performance).
+* **(b) Coordinated Four-Layer Library Analytics Plan (4m — 1m per valid layer up to 4 layers):**
+  *(Accept any four layers from Chapter 7 provided each states Module-grounded data, a Chapter 7 tool, and a concrete library action addressing digital and physical services.)*
+  * **Sample Layer 1 — Text Analytics (1m):** Analyze Twitter comments and patron inquiries for sentiment and recurring academic topics using **Semantria** or **Lexalytics**; resolve service complaints promptly and acquire resources in high-demand areas like AI or data science.
+  * **Sample Layer 2 — Network Analytics (1m):** Map Twitter/LinkedIn follower connections using **NodeXL**, **UCINET**, **Flocker**, or **Mentionmapp**; partner with high-degree/high-betweenness influential patrons as ambassadors to amplify webinar outreach.
+  * **Sample Layer 3 — Actions Analytics (1m):** Track likes, shares, comments, and link clicks on campaign posts using **Hootsuite**, **Facebook Insights**, or **TweetReach**; prioritize digital-resource promotions and collaborate with frequent sharers.
+  * **Sample Layer 4 — Hyperlink Analytics (1m):** Monitor external citations and social referral pathways using **VOSON**, **Webometric Analyst**, or **Open Site Explorer**; partner with high-referring local news sites or educational blogs to boost digital collection traffic.
+  * *(Also valid: **Mobile Analytics** via Google Mobile Analytics/Mixpanel/Countly to improve journal access and promote book holds; **Location Analytics** via Tweepsmap/Google Fusion Tables/Esri to launch targeted promos, pop-up events, or mobile/new branch services in underserved neighborhoods; **Search Engine Analytics** via Google Trends/Google Search Console/SEMrush/Moz to optimize catalog SEO, build JSTOR access guides, and schedule seasonal resume-building workshops.)*

@@ -5,9 +5,9 @@
     "D": "Referral Services connect patrons to external agencies or specialists rather than acquiring, classifying, and labeling library materials."
   },
   "c1_a2": {
-    "A": "Assigning call numbers and creating MARC records are back-end cataloging tasks performed by Technical Services, not frontline Information Services.",
-    "B": "Purchasing serials and database licenses is an acquisitions function within Technical Services before materials reach patrons.",
-    "D": "Physical binding, barcoding, and archival preservation are Technical Services processing tasks that prepare and maintain the collection."
+    "A": "Assigning call numbers and cataloguing new books are behind-the-scenes Technical Services tasks rather than frontline Information Services.",
+    "B": "Selecting and purchasing books, journals, and databases is a behind-the-scenes Technical Services responsibility before materials reach patrons.",
+    "D": "Entering new materials into the system and labeling them before shelving are Technical Services tasks that prepare the collection for discovery."
   },
   "c1_a3": {
     "A": "Without accurate call numbers and cataloging from Technical Services, patrons cannot reliably locate items through the OPAC.",
@@ -20,24 +20,24 @@
     "D": "All library users, including undergraduates and public patrons, can receive integrated information, instruction, and guidance services."
   },
   "c1_a5": {
-    "A": "IFLA is the international federation of library associations and did not formulate this specific ALA-RUSA definition of information services.",
-    "C": "UNESCO promotes global education, science, and culture policies rather than issuing this specific RUSA operational definition of reference work.",
-    "D": "Persatuan Pustakawan Malaysia (PPM) is Malaysia's national library association and did not author this classic American definition."
+    "A": "Information services go far beyond restricting physical stacks or monitoring security gates; they actively connect users with resources through assistance, directories, signs, advisory, and electronic access.",
+    "C": "Cataloguing monographs, assigning call numbers, and shelving materials are behind-the-scenes Technical Services operations rather than user-facing information services.",
+    "D": "Standard library information services are provided to users free of charge rather than charging commercial brokering fees for every directional or factual student query."
   },
   "c1_a6": {
-    "A": "Information Provision is one of the four Key Functions of Reference Services, supplying accurate answers and data to patrons.",
-    "B": "Search Assistance is one of the four Key Functions of Reference Services, helping users locate information across library tools.",
-    "C": "Resource Recommendation is one of the four Key Functions of Reference Services, guiding users toward relevant sources."
+    "A": "Information Provision is one of the four Key Functions of Reference Services, supplying answers from simple factual queries to complex research.",
+    "B": "Search Assistance is one of the four Key Functions of Reference Services, helping users navigate databases, catalogs, and information resources.",
+    "C": "Resource Recommendation is one of the four Key Functions of Reference Services, suggesting databases, journals, or books aligned with user needs."
   },
   "c1_a7": {
     "A": "User Support focuses on helping patrons navigate library systems and resolve immediate barriers rather than specifically fostering independent lifelong learning.",
     "C": "Resource Facilitation focuses on connecting users to needed materials and external services rather than teaching self-reliant evaluation skills.",
-    "D": "Research Enhancement supports deeper scholarly inquiry and literature retrieval rather than specifically defining the general educational role."
+    "D": "Research Enhancement supports deeper scholarly inquiry and literature retrieval rather than specifically representing the general educational role."
   },
   "c1_a8": {
-    "B": "Samuel Swett Green (1876) advocated personal relations between librarians and readers rather than formulating Rothstein's three-variety taxonomy.",
-    "C": "James Wyer (1930) proposed the Conservative, Moderate, and Liberal philosophies of reference service rather than the Three Varieties.",
-    "D": "Thomas Childers is known for defining Information and Referral (I&R) services rather than categorizing reference into these three varieties."
+    "B": "Acquisitions, cataloguing and classification, and shelf labeling are behind-the-scenes Technical Services processes rather than the three varieties of Reference Services.",
+    "C": "Magnetic tape typesetting, remote modem access, and electronic bulletin boards are historical technologies and orientation tools rather than the three main reference varieties.",
+    "D": "Term paper clinics, commercial document delivery, and security monitoring mix specific service/operational examples rather than representing the three core varieties."
   },
   "c1_a9": {
     "A": "Automated security gates protect physical collections from theft but do not actively transform libraries into hubs of learning and inquiry.",
@@ -52,17 +52,17 @@
   "c1_a11": {
     "A": "Complexity, multi-day synthesis, and external interviews describe extended research or referral work rather than quick ready-reference queries.",
     "C": "Cost-recovery, commercial licensing, and patent searching characterize fee-based information brokering rather than ready reference.",
-    "D": "Confidentiality, clinical therapy, and profiling mix clinical bibliotherapy and SDI concepts that do not define ready-reference questions."
+    "D": "Confidentiality, clinical therapy, and profiling mix clinical bibliotherapy and SDI concepts that do not characterize ready-reference questions."
   },
   "c1_a12": {
-    "A": "A Directory Inquiry looks up contact details or listings of people, organizations, or businesses rather than a scientific definition.",
-    "C": "Bibliographic Verification confirms or corrects publication metadata such as authors, dates, and DOIs rather than explaining concepts.",
-    "D": "Information & Referral links patrons to external agencies or community services rather than answering encyclopedia questions."
+    "A": "Directory Inquiries look up addresses, phone numbers, or other contact details rather than providing a short conceptual explanation from an encyclopedia.",
+    "C": "Bibliographic Verification confirms the accuracy and completeness of publication details such as authors, titles, and page numbers rather than explaining concepts.",
+    "D": "Information & Referral links patrons to external agencies or community services rather than answering short encyclopedia questions."
   },
   "c1_a13": {
-    "A": "Factual Information covers isolated facts like dates, statistics, or capitals rather than organized contact listings from a directory.",
-    "B": "Brief Explanation provides a short conceptual overview from an encyclopedia rather than business addresses and phone numbers.",
-    "D": "A Research Question requires multi-source synthesis and complex searching rather than a quick lookup in a business directory."
+    "A": "Factual Information covers isolated facts like population statistics or historical dates rather than organized contact listings from a business directory.",
+    "B": "Brief Explanations provide a concise overview of a concept or process from an encyclopedia rather than company addresses and phone numbers.",
+    "D": "Research Questions require extensive multi-source investigation and librarian-user dialogue rather than a quick lookup in a business directory."
   },
   "c1_a14": {
     "A": "Speed of delivery and shelf placement relate to circulation logistics and DDS turnaround rather than citation verification.",
@@ -80,9 +80,9 @@
     "D": "DDS typically involves commercial purchase or vendor fees, whereas ILL is usually free or subsidized through library consortia."
   },
   "c1_a17": {
-    "A": "Samuel Swett Green is recognized for his 1876 paper on personal relations with readers, not this definition of I&R services.",
-    "B": "Samuel Rothstein categorized reference services into three varieties rather than formulating this Information and Referral definition.",
-    "D": "James Wyer authored the 1930 philosophies of reference service (Conservative, Moderate, Liberal) rather than defining I&R."
+    "A": "I&R services exist specifically because not all patron needs can be met within the four walls of the library's own collection.",
+    "B": "Teaching undergraduate students how to construct Boolean search strings is an Instructional Service (such as Bibliographic Instruction), not Information and Referral.",
+    "D": "Purchasing unsubscribed journal articles from commercial document suppliers within 48 hours describes Document Delivery Service (DDS), not I&R."
   },
   "c1_a18": {
     "A": "Law firm libraries serve legal practitioners with specialized legal research rather than providing broad community I&R services.",
@@ -200,19 +200,19 @@
     "D": "Purchasing an agency directory builds a ready-reference or I&R collection rather than executing SDI profile matching."
   },
   "c1_a41": {
-    "A": "The World Wide Web was invented in the late 20th century (1989–1990s), over a century after reference service began.",
-    "C": "Facebook and Twitter launched in the 2000s, long after the 19th-century emergence of modern reference work.",
-    "D": "Commercial document delivery companies developed much later in the 20th century rather than triggering 19th-century reference services."
+    "A": "The Internet and World Wide Web belong to the present century era of reference transformation rather than the 19th-century origins of reference service.",
+    "C": "Social media platforms like Facebook and Twitter emerged in the modern electronic reference era, long after the second half of the 19th century.",
+    "D": "Commercial document delivery services supplemented interlibrary loan in modern reference work rather than sparking 19th-century reference services."
   },
   "c1_a42": {
-    "A": "*Journal of Documentation* was founded in 1945 in the UK and could not have published Green's 1876 paper.",
-    "C": "*Information Science Quarterly* is not the historic 1876 publication venue for Samuel Swett Green's seminal paper.",
-    "D": "*Malaysian Journal of Library & Information Science* was established in 1996, well over a century after Green's 1876 paper."
+    "A": "*Journal of Documentation* was not the publication venue for Samuel Green's early paper on personal relations between librarians and readers.",
+    "C": "*Information Science Quarterly* was not the publication venue for Samuel Green's pioneering paper on reference work.",
+    "D": "*Malaysian Journal of Library & Information Science* was not the publication venue for Samuel Green's early paper, which appeared in *American Library Journal* (now *Library Journal*)."
   },
   "c1_a43": {
-    "A": "Finding information and presenting it to users was explicitly included in Green's 1876 guidance to librarians.",
-    "B": "Instructing users in encyclopedias and book indexes was one of Green's core 1876 recommendations.",
-    "C": "Inviting users to ask for help when needed information is not readily found was central to Green's 1876 paper."
+    "A": "Finding information and presenting it to users was explicitly included in Samuel Green's advice to librarians.",
+    "B": "Instructing users in the use of encyclopedias and indexes to books was one of Samuel Green's core recommendations.",
+    "C": "Inviting users to ask for assistance if needed information is not readily found was central to Samuel Green's early advice."
   },
   "c1_a44": {
     "A": "Tiered reference reorganized how help was delivered rather than eliminating reference assistance altogether.",
@@ -225,14 +225,14 @@
     "D": "Electronic utilities replaced physical print card catalogs with networked digital records, not the other way around."
   },
   "c1_a46": {
-    "A": "Social media platforms emerged in the 2000s, decades after electronic reference began in the 1960s.",
-    "C": "Smartphone OPAC apps appeared in the mobile era of the 2000s–2010s rather than originating electronic reference.",
-    "D": "Email reference desks began in the late 1980s (around 1986), not in 1960 when batch computer systems were starting."
+    "A": "Social media platforms like Facebook and Twitter are recent channels for serving remote users rather than the origin of electronic reference resources.",
+    "C": "Smartphone OPAC apps are modern mobile interfaces rather than the early computer-assisted typesetting origins of electronic reference.",
+    "D": "Email reference services began in academic libraries in the late 1980s (dating back to 1986), not in 1960."
   },
   "c1_a47": {
-    "A": "Scopus and ScienceDirect were launched by Elsevier in the late 1990s–2000s, decades after the pioneering 1960s retrieval systems.",
-    "C": "Google Scholar launched in 2004 and WorldCat emerged from OCLC in the 1970s, not as 1960s corporate online systems.",
-    "D": "JSTOR began in 1995 and PubMed launched in 1996–1997, long after Dialog and ORBIT pioneered online searching in the 1960s."
+    "A": "Scopus and ScienceDirect are modern academic databases rather than the pioneering 1960s single-corporation search systems expanded to universities.",
+    "C": "Google Scholar and WorldCat are modern search and bibliographic tools rather than the two 1960s corporate retrieval systems (Dialog and ORBIT).",
+    "D": "JSTOR and PubMed are online academic databases rather than the two pioneering 1960s corporate search systems that founded the information retrieval industry."
   },
   "c1_a48": {
     "A": "Print card catalogs and postal mail are manual, offline tools that preceded interactive electronic searching.",
@@ -240,13 +240,13 @@
     "D": "Audio cassette tours and bulletin boards are library orientation tools rather than technologies enabling interactive online searching."
   },
   "c1_a49": {
-    "A": "Email reference did not begin in the late 1960s (before widespread internet email), and *Reference Hub* was not the dominant 1990s name.",
-    "C": "Mid-1970s librarians used mediated command-line searches like ORBIT rather than public email desks, and *ORBIT Desk* was not the 1990s label.",
-    "D": "Academic email reference predated the early 2000s by over a decade, and Facebook launched in 2004 rather than the early 1990s."
+    "A": "Email reference did not begin in the late 1960s, and *Reference Hub* was not the common name adopted by early 1990s services.",
+    "C": "Email reference began in the late 1980s (1986 ListServe discussions) rather than the mid-1970s, and *ORBIT Desk* was not the common service name.",
+    "D": "Academic email reference began in the late 1980s and became prevalent in the early 1990s under *Ask A Librarian*, well before Facebook reference."
   },
   "c1_a50": {
-    "A": "Conservative (Minimum) philosophy restricts the librarian to pointing toward catalogs or tools so patrons conduct their own searches.",
-    "B": "Moderate (Middling) philosophy balances instruction with partial assistance rather than having the librarian complete and synthesize the entire search.",
-    "D": "Cooperative (Tiered) is not one of James Wyer's (1930) three classic philosophies (Conservative, Moderate, Liberal)."
+    "A": "Electronic channels expanded the variety of available sources rather than removing the librarian's role in guiding and evaluating information.",
+    "B": "Email and social media reference services specifically allow libraries to receive and answer questions from remote users rather than restricting help to walk-ins.",
+    "D": "Online catalogs and interactive disk-track databases replaced older magnetic tape systems; email and social media did not revert libraries to magnetic tape printers."
   }
 }

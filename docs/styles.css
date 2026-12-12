@@ -1678,6 +1678,16 @@ blockquote p {
   color: var(--primary);
 }
 
+.flag-btn.speaking {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.voice-select {
+  max-width: 170px;
+}
+
 @media (max-width: 960px) {
   .hub-insights,
   .notes-layout {

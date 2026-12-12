@@ -25,6 +25,8 @@
       secBManual: {},
       examHistory: [],
       flashcards: {},
+      positions: {},
+      tts: { autoRead: false, rate: 1.0, voiceURI: "" },
       theme: detectPreferredTheme(),
     };
     try {
@@ -46,6 +48,12 @@
             secBManual: parsed.secBManual || {},
             examHistory: Array.isArray(parsed.examHistory) ? parsed.examHistory : [],
             flashcards: parsed.flashcards || {},
+            positions: parsed.positions || {},
+            tts: {
+              autoRead: !!(parsed.tts && parsed.tts.autoRead),
+              rate: (parsed.tts && Number(parsed.tts.rate)) || 1.0,
+              voiceURI: (parsed.tts && parsed.tts.voiceURI) || "",
+            },
             theme: parsed.theme || defaults.theme,
           };
         }
@@ -471,10 +479,13 @@
     const t = e.target;
     if (!t) return false;
     const tag = t.tagName;
-    if (tag === "TEXTAREA" || tag === "INPUT" || tag === "SELECT" || tag === "BUTTON" || tag === "A") {
+    if (tag === "TEXTAREA" || tag === "INPUT" || tag === "SELECT" || t.isContentEditable) {
       return true;
     }
-    return !!t.isContentEditable;
+    if (tag === "BUTTON" || tag === "A") {
+      return e.key === "Enter" || e.key === " " || e.code === "Space";
+    }
+    return false;
   }
 
   function bindTablistKeyboard(tablistEl) {
@@ -506,6 +517,159 @@
     }
   }
 
+  function cleanTextForSpeech(raw) {
+    let s = String(raw || "");
+    s = s.replace(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g, (_, d, i) => d || i || "");
+    s = s.replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, "$1 divided by $2");
+    s = s.replace(/\\text\{([^}]*)\}/g, "$1");
+    s = s.replace(/\\mathbf\{([^}]*)\}/g, "$1");
+    s = s.replace(/\\times/g, " times ");
+    s = s.replace(/\\%/g, " percent");
+    s = s.replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
+    s = s.replace(/[*_`#>]/g, " ");
+    s = s.replace(/≥/g, " at least ");
+    s = s.replace(/≤/g, " at most ");
+    s = s.replace(/→|—|·|\|/g, ", ");
+    s = s.replace(/\s+/g, " ").trim();
+    return s;
+  }
+
+  function buildMcqSpeechText(q, mapping, labelPrefix = `Question ${q.number}`) {
+    const stem = cleanTextForSpeech(q.question);
+    const opts = mapping.letters
+      .map((disp) => {
+        const canon = mapping.displayToCanon[disp];
+        return `Option ${disp}: ${cleanTextForSpeech(q.options[canon])}.`;
+      })
+      .join(" ");
+    return `${labelPrefix}. ${stem} ${opts}`;
+  }
+
+  function buildSecBSpeechText(q, headerLabel) {
+    const body = cleanTextForSpeech(q.body);
+    return `${cleanTextForSpeech(headerLabel)}. Worth ${q.marks} marks. ${body}`;
+  }
+
+  const ttsState = {
+    activeId: null,
+    listeners: new Set(),
+  };
+
+  function notifyTts() {
+    ttsState.listeners.forEach((cb) => {
+      try {
+        cb(ttsState.activeId);
+      } catch (_) {}
+    });
+  }
+
+  const tts = {
+    isSupported() {
+      return typeof window !== "undefined" && "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+    },
+    getActiveId() {
+      return ttsState.activeId;
+    },
+    subscribe(cb) {
+      ttsState.listeners.add(cb);
+      return () => ttsState.listeners.delete(cb);
+    },
+    getVoices() {
+      if (!this.isSupported()) return [];
+      const all = window.speechSynthesis.getVoices() || [];
+      const en = all.filter((v) => /^en\b/i.test(v.lang));
+      const pool = en.length ? en : all;
+      return pool.slice().sort((a, b) => {
+        const score = (v) => {
+          let sc = 0;
+          if (/natural|neural|online/i.test(v.name)) sc += 4;
+          if (/en-(MY|SG|GB|US)/i.test(v.lang)) sc += 2;
+          if (/google|microsoft/i.test(v.name)) sc += 1;
+          return sc;
+        };
+        return score(b) - score(a);
+      });
+    },
+    stop() {
+      if (!this.isSupported()) return;
+      try {
+        window.speechSynthesis.cancel();
+      } catch (_) {}
+      if (ttsState.activeId !== null) {
+        ttsState.activeId = null;
+        notifyTts();
+      }
+    },
+    speak(id, text, prefs = {}) {
+      if (!this.isSupported()) return false;
+      const cleaned = cleanTextForSpeech(text);
+      if (!cleaned) return false;
+      try {
+        window.speechSynthesis.cancel();
+      } catch (_) {}
+      const utt = new window.SpeechSynthesisUtterance(cleaned);
+      const voices = this.getVoices();
+      const chosen =
+        (prefs.voiceURI && voices.find((v) => v.voiceURI === prefs.voiceURI)) ||
+        voices[0] ||
+        null;
+      if (chosen) utt.voice = chosen;
+      utt.lang = (chosen && chosen.lang) || "en-US";
+      utt.rate = Math.min(2, Math.max(0.6, Number(prefs.rate) || 1.0));
+      utt.pitch = 1.0;
+
+      ttsState.activeId = id;
+      notifyTts();
+
+      const clearIfActive = () => {
+        if (ttsState.activeId === id) {
+          ttsState.activeId = null;
+          notifyTts();
+        }
+      };
+      utt.onend = clearIfActive;
+      utt.onerror = clearIfActive;
+      window.speechSynthesis.speak(utt);
+      return true;
+    },
+    toggle(id, text, prefs = {}) {
+      if (ttsState.activeId === id) {
+        this.stop();
+        return false;
+      }
+      return this.speak(id, text, prefs);
+    },
+    populateSelect(selectEl, savedVoiceURI) {
+      if (!selectEl) return;
+      if (!this.isSupported()) {
+        selectEl.innerHTML = `<option value="">Voice unavailable</option>`;
+        selectEl.disabled = true;
+        return;
+      }
+      const voices = this.getVoices();
+      if (!voices.length) {
+        selectEl.innerHTML = `<option value="">Default Browser Voice</option>`;
+        return;
+      }
+      selectEl.innerHTML =
+        `<option value="">Auto English Voice</option>` +
+        voices
+          .slice(0, 24)
+          .map(
+            (v) =>
+              `<option value="${escapeHtml(v.voiceURI)}">${escapeHtml(v.name)} (${escapeHtml(v.lang)})</option>`
+          )
+          .join("");
+      if (savedVoiceURI && voices.some((v) => v.voiceURI === savedVoiceURI)) {
+        selectEl.value = savedVoiceURI;
+      }
+    },
+  };
+
+  if (typeof window !== "undefined") {
+    window.addEventListener("beforeunload", () => tts.stop());
+  }
+
   window.IML302Core = {
     STORAGE_KEY,
     loadProgress,
@@ -529,5 +693,9 @@
     isShortcutBlocked,
     bindTablistKeyboard,
     registerServiceWorker,
+    cleanTextForSpeech,
+    buildMcqSpeechText,
+    buildSecBSpeechText,
+    tts,
   };
 })();

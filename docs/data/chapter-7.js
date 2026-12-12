@@ -12,8 +12,8 @@ window.IML302_CHAPTER = {
     "Layer 1: Text Analytics",
     "Layer 2: Network Analytics",
     "Layer 3: Actions Analytics",
-    "Layer 4/5: Hyperlink Analytics",
-    "Layer 5/4: Mobile Analytics",
+    "Layer 4: Hyperlink Analytics",
+    "Layer 5: Mobile Analytics",
     "Layer 6: Location Analytics",
     "Layer 7: Search Engine Analytics"
   ],
@@ -21,1081 +21,1081 @@ window.IML302_CHAPTER = {
     {
       "number": 1,
       "topic": "Overview & Conceptual Foundations of Social Media Analytics",
-      "question": "How is **social media analytics** defined in the Chapter 7 Module?",
+      "question": "What is the primary purpose of **social media analytics** for organizations?",
       "options": {
-        "A": "A purely manual process of counting library physical book loans",
-        "B": "A rapidly emerging field that merges both art and science to extract meaningful business insights from vast, semi-structured, and unstructured user-generated social media data",
-        "C": "A hardware system used exclusively to print MARC catalog cards",
-        "D": "A legal framework governing copyright on academic journals"
+        "A": "To replace digital platforms with manual print circulation registers",
+        "B": "To merge art and science in extracting business insights from social media data",
+        "C": "To restrict user access to online databases through static web directories",
+        "D": "To archive physical library reference books into relational accounting tables"
       },
       "answer": "B",
-      "explanation": "Field merging art and science to extract insights from vast, semi-structured, and unstructured user-generated social media data",
+      "explanation": "Social media analytics merges art and science to extract meaningful business insights from vast, semi-structured, and unstructured user-generated data to inform customer sentiment, brand loyalty, traffic generation, and predictive strategies.",
       "wrongExplanations": {
-        "A": "Counting physical book loans is traditional library circulation tracking, not automated analysis of unstructured user-generated social media data.",
-        "C": "Printing MARC catalog cards describes legacy bibliographic cataloging hardware rather than an analytics discipline for social media insights.",
-        "D": "Journal copyright governance is an intellectual property legal framework, whereas social media analytics extracts insights from user-generated data."
+        "A": "Manual print circulation registers represent traditional offline library recordkeeping rather than extracting insights from social media platforms.",
+        "C": "Static web directories are manually compiled website lists under Search Engine Analytics, not the overarching purpose of social media analytics.",
+        "D": "Archiving physical reference books into relational accounting tables reflects conventional inventory storage rather than unstructured social data mining."
       }
     },
     {
       "number": 2,
       "topic": "Overview & Conceptual Foundations of Social Media Analytics",
-      "question": "Which **THREE (3)** characteristics of social media data distinguish it from traditional business analytics and make specialized tools and a structured framework imperative?",
+      "question": "Which **THREE (3)** characteristics of social media data separate it from traditional business analytics and necessitate specialized tools and a structured framework?",
       "options": {
-        "A": "Static volume, delayed batch processing, and single-format spreadsheets",
-        "B": "High volume, real-time nature, and diversity",
-        "C": "Low volume, offline storage, and strict relational schemas",
-        "D": "Paid subscriptions, print formatting, and manual indexing"
+        "A": "Fixed annual batches, low storage needs, and uniform tabular formatting",
+        "B": "Offline collection, single-platform origin, and strict relational schemas",
+        "C": "High volume, real-time nature, and diversity across platforms",
+        "D": "Manual indexing, print publication cycles, and paid directory listings"
       },
-      "answer": "B",
-      "explanation": "The Chapter 7 Module highlights high volume, real-time nature, and diversity (semi-structured/unstructured formats) as the three traits separating SMA from traditional business analytics.",
+      "answer": "C",
+      "explanation": "Chapter 7 highlights high volume, real-time nature, and diversity across platforms as the three traits distinguishing social media data from traditional business analytics, requiring specialized tools and a structured framework.",
       "wrongExplanations": {
-        "A": "Static volume, delayed batches, and single-format spreadsheets describe traditional business analytics rather than fast, diverse social media data.",
-        "C": "Social media data is massive, live, and unstructured, contradicting claims of low volume, offline storage, and strict relational schemas.",
-        "D": "Paid subscriptions, print formatting, and manual indexing reflect conventional publishing workflows rather than real-time social data characteristics."
+        "A": "Fixed annual batches, low storage needs, and uniform tabular formatting describe traditional business analytics rather than fast-moving social media data.",
+        "B": "Social media data is live, cross-platform, and semi-structured or unstructured, contradicting claims of offline collection and strict relational schemas.",
+        "D": "Manual indexing, print cycles, and paid directory listings belong to legacy publishing rather than the high-volume, real-time diversity of social data."
       }
     },
     {
       "number": 3,
       "topic": "Overview & Conceptual Foundations of Social Media Analytics",
-      "question": "Who authored the foundational **Seven Layers of Social Media Analytics** framework (2015) prescribed in IML302, and how can the seven layers be analyzed?",
+      "question": "How are the **Seven Layers of Social Media Analytics** designed to be applied when examining social media dynamics?",
       "options": {
-        "A": "Samuel Swett Green (1876); they must always be run simultaneously in a fixed batch",
-        "B": "Gohar F. Khan (2015); each layer represents a unique type of data that can be analyzed independently or in conjunction to paint a holistic picture",
-        "C": "James Wyer (1930); only Layer 1 and Layer 7 can be combined",
-        "D": "Thomas Childers (1976); each layer applies strictly to corporate retail banks"
+        "A": "Analyzed independently or together for a holistic picture",
+        "B": "Only the Text and Search Engine layers can be examined together while other layers remain isolated",
+        "C": "All seven layers must be processed in a single rigid sequence before any insight is usable",
+        "D": "Each layer duplicates the exact same dataset so organizations only need to select one layer"
       },
-      "answer": "B",
-      "explanation": "Gohar F. Khan [2015]; each layer can be analyzed independently or in conjunction for a holistic picture",
+      "answer": "A",
+      "explanation": "Each of the seven layers represents a unique type of data that can be analyzed independently or in conjunction with other layers to paint a holistic picture of social media dynamics.",
       "wrongExplanations": {
-        "A": "Samuel Swett Green pioneered reference service in 1876, and Khan's layers can be analyzed independently or together rather than in one fixed batch.",
-        "C": "James Wyer wrote a 1930 reference textbook, and any combination of Khan's seven layers—not only Layers 1 and 7—can be integrated.",
-        "D": "Thomas Childers studied unobtrusive reference evaluation in the 1970s, and Khan's framework applies broadly to organizations including libraries, not just retail banks."
+        "B": "The framework does not restrict combined analysis to Text and Search Engines; any of the seven layers can be studied together.",
+        "C": "Layers do not require a single rigid sequence before insights become usable; each layer can also be analyzed independently.",
+        "D": "Each layer targets a unique type of social media data rather than duplicating the exact same dataset."
       }
     },
     {
       "number": 4,
       "topic": "Overview & Conceptual Foundations of Social Media Analytics",
-      "question": "According to the Khan (2015) Technical Manual, what strategic shift does the Seven Layers framework enable for academic and public libraries?",
+      "question": "Which option lists **ALL SEVEN** layers included in the Chapter 7 framework?",
       "options": {
-        "A": "Transitioning from deep institutional insights back to simple follower counts",
-        "B": "Transitioning from **vanity metrics** (such as followers and likes) into deep institutional insights",
-        "C": "Replacing all virtual reference desks with physical bulletin boards",
-        "D": "Eliminating social media channels to focus exclusively on print directories"
+        "A": "Sentiment, Hashtags, Clicks, Backlinks, Smartphones, GPS, Directories",
+        "B": "Text, Cataloging, Circulation, Hyperlinks, Acquisitions, Location, Metasearch",
+        "C": "Comments, Followers, Retweets, URLs, Tablets, Postcodes, Crawlers",
+        "D": "Text, Networks, Actions, Hyperlinks, Mobile, Location, Search Engines"
       },
-      "answer": "B",
-      "explanation": "Transitioning from vanity metrics into deep institutional insights",
+      "answer": "D",
+      "explanation": "The Seven Layers framework consists of Text, Networks, Actions, Hyperlinks, Mobile, Location, and Search Engines.",
       "wrongExplanations": {
-        "A": "Moving back to simple follower counts reverses Khan's goal, which is to advance beyond superficial counts toward actionable institutional insights.",
-        "C": "Replacing virtual reference desks with physical bulletin boards eliminates digital engagement instead of leveraging social media analytics for service improvement.",
-        "D": "Abandoning social channels for print directories contradicts the framework's purpose of mining online user interactions for strategic library decisions."
+        "A": "Sentiment, hashtags, clicks, backlinks, smartphones, GPS, and directories mix specific metrics, devices, or channels instead of naming the seven layers.",
+        "B": "Cataloging and acquisitions are internal library technical operations rather than layers in the Seven Layers framework.",
+        "C": "Comments, followers, retweets, URLs, tablets, postcodes, and crawlers list individual data artifacts rather than the seven layer categories."
       }
     },
     {
       "number": 5,
       "topic": "Overview & Conceptual Foundations of Social Media Analytics",
-      "question": "Which sequence represents the core operational pipeline illustrated in the Chapter 7 Learning-Focused Infographic?",
+      "question": "Insights drawn from social media analytics directly influence which set of organizational areas?",
       "options": {
-        "A": "Physical Books → Cataloging → Shelf Placement → Patron Loans",
-        "B": "Social Media Data → Analysis → Insights → Better Library Services",
-        "C": "Vanity Metrics → Paid Advertising → Revenue → Acquisitions",
-        "D": "User Queries → Print Indexes → Manual Filings → Archiving"
+        "A": "Print binding schedules, shelf labeling, and physical floor planning",
+        "B": "Customer sentiment, brand loyalty, traffic generation, and predictive business strategies",
+        "C": "Postal mail sorting, telephone switchboards, and archival microfilming",
+        "D": "Library card lamination, overdue fines, and physical book repairs"
       },
       "answer": "B",
-      "explanation": "Social Media Data → Analysis → Insights → Better Library Services",
+      "explanation": "Insights from social media analytics influence customer sentiment, brand loyalty, traffic generation, and predictive business strategies.",
       "wrongExplanations": {
-        "A": "Book cataloging, shelving, and physical loans describe traditional print circulation workflows rather than the social media analytics pipeline.",
-        "C": "Generating advertising revenue for acquisitions reflects a commercial ad-driven cycle rather than how libraries convert social data into better services.",
-        "D": "Print indexes, manual filings, and archiving represent legacy paper-based record management instead of analyzing social media data for insights."
+        "A": "Print binding schedules, shelf labeling, and physical floor planning are facilities and technical processing tasks outside social media insights.",
+        "C": "Postal mail sorting, telephone switchboards, and archival microfilming reflect legacy administrative operations rather than digital analytics outcomes.",
+        "D": "Library card lamination, overdue fines, and physical book repairs represent routine circulation maintenance rather than predictive business strategies."
       }
     },
     {
       "number": 6,
       "topic": "Overview & Conceptual Foundations of Social Media Analytics",
-      "question": "Which of the following is **NOT** one of the four overarching pillars explaining *\"Why These 7 Layers Matter in Libraries\"* in the Examples Infographic?",
+      "question": "According to the Chapter 7 overview, how do **Text**, **Network**, and **Actions** analytics specifically enhance library reference services?",
       "options": {
-        "A": "Better reference services",
-        "B": "Smarter collection decisions",
-        "C": "Stronger outreach and more personalized user support",
-        "D": "Eliminating all off-campus database authentication"
+        "A": "Track topic queries, map patron influencers, and gauge post engagement",
+        "B": "Measure smartphone screen sizes, count physical shelf capacities, and index external web directories",
+        "C": "Track server IP addresses, build HTML page structures, and calculate postal delivery distances",
+        "D": "Record overdue print fines, evaluate search engine crawlers, and monitor GPS satellite precision"
       },
-      "answer": "D",
-      "explanation": "Eliminating off-campus database authentication is not one of the 4 pillars",
+      "answer": "A",
+      "explanation": "Section 7.1 explains that Text analytics tracks conversations and common queries to align resources, Network analytics maps patron connections and identifies influencers/stakeholders, and Actions analytics measures post effectiveness to tailor communications.",
       "wrongExplanations": {
-        "A": "Improving reference services is one of the four core pillars showing how the seven analytics layers strengthen library support.",
-        "B": "Making smarter collection decisions is explicitly included among the four pillars of library social media analytics.",
-        "C": "Achieving stronger outreach and more personalized user support is one of the four foundational pillars in the Examples Infographic."
+        "B": "Smartphone screen sizes belong to Mobile Web Analytics, shelf capacities are physical metrics, and web directory indexing belongs to Search Engine Analytics.",
+        "C": "Server IP addresses belong to Location Analytics, HTML page structure belongs to SEO, and postal distances belong to Location Analytics.",
+        "D": "Overdue print fines are circulation records, search crawlers belong to Search Engine Analytics, and GPS precision belongs to Location Analytics."
       }
     },
     {
       "number": 7,
       "topic": "Overview & Conceptual Foundations of Social Media Analytics",
-      "question": "Which of the following lists **ALL SEVEN** layers of Khan's Social Media Analytics framework?",
+      "question": "What overarching benefit do libraries gain by integrating the seven layers of social media analytics into reference services?",
       "options": {
-        "A": "Text, Circulation, Cataloging, Acquisitions, Mobile, Location, Search Engine",
-        "B": "Text, Networks, Actions, Hyperlinks, Mobile, Location, Search Engines",
-        "C": "Sentiment, Hashtags, Followers, Emails, Tablets, GPS, Directories",
-        "D": "NLP, Graph Theory, Clicks, Backlinks, Wi-Fi, Postal Codes, Metadata"
+        "A": "Eliminating digital platforms in favor of face-to-face inquiries only",
+        "B": "Converting all social media interactions into paid subscription transactions",
+        "C": "Offering personalized, timely, data-driven support to evolving patron needs",
+        "D": "Limiting outreach exclusively to users who hold physical library cards"
       },
-      "answer": "B",
-      "explanation": "Text, Networks, Actions, Hyperlinks, Mobile, Location, Search Engines",
+      "answer": "C",
+      "explanation": "Integrating social media analytics helps libraries become more adaptive to evolving patron needs by offering personalized, timely, and data-driven support.",
       "wrongExplanations": {
-        "A": "Circulation, cataloging, and acquisitions are internal library technical operations rather than layers in Khan's Seven Layers framework.",
-        "C": "Sentiment, hashtags, followers, emails, tablets, GPS, and directories mix specific metrics, tools, or channels instead of naming Khan's seven layers.",
-        "D": "NLP, graph theory, clicks, backlinks, Wi-Fi, postal codes, and metadata list underlying techniques or data artifacts rather than the seven layer names."
+        "A": "Eliminating digital platforms contradicts the goal of leveraging social media channels to engage communities effectively.",
+        "B": "Libraries use social media analytics to improve patron support and resource alignment rather than monetizing interactions.",
+        "D": "Restricting outreach to physical cardholders ignores broader digital community engagement across social media channels."
       }
     },
     {
       "number": 8,
       "topic": "Layer 1: Text Analytics",
-      "question": "Text Analytics, also known as **text mining**, primarily transforms what type of social media content into meaningful intelligence?",
+      "question": "How does **Text Analytics** (also known as text mining) create business intelligence for organizations?",
       "options": {
-        "A": "Structured SQL financial ledgers",
-        "B": "Unstructured textual content such as tweets, blog posts, comments, reviews, chat messages, and forum discussions",
-        "C": "Latitude and longitude GPS coordinates",
-        "D": "Network edge weights and server IP addresses"
+        "A": "By recording physical book checkouts in a structured circulation ledger",
+        "B": "By tracking smartphone operating systems and screen resolutions",
+        "C": "By mapping latitude and longitude coordinates of social media followers",
+        "D": "By turning unstructured textual content into meaningful intelligence"
       },
-      "answer": "B",
-      "explanation": "Unstructured textual content such as tweets, blog posts, comments, reviews, chat messages, and forum discussions",
+      "answer": "D",
+      "explanation": "Text Analytics (text mining) extracts, analyzes, and interprets unstructured user-generated text—including tweets, blog posts, comments, reviews, and status updates—to turn it into business intelligence.",
       "wrongExplanations": {
-        "A": "Structured SQL financial ledgers belong to traditional transactional databases, whereas text mining targets unstructured user-generated language.",
-        "C": "Latitude and longitude GPS coordinates are geospatial data analyzed in Location Analytics rather than unstructured textual content.",
-        "D": "Network edge weights and server IP addresses belong to Network Analytics and Location/IT logging rather than Text Analytics."
+        "A": "Recording physical book checkouts in a circulation ledger relies on structured inventory data rather than unstructured social text.",
+        "B": "Tracking smartphone operating systems and screen resolutions belongs to Mobile Web Analytics rather than Text Analytics.",
+        "C": "Mapping latitude and longitude coordinates is a Location Analytics activity rather than extracting insights from textual posts."
       }
     },
     {
       "number": 9,
       "topic": "Layer 1: Text Analytics",
-      "question": "How does **Dynamic Text** differ from **Static Text** in social media text classification?",
+      "question": "Which distinction accurately separates **Dynamic Text** from **Static Text** in social media?",
       "options": {
-        "A": "Dynamic text is printed in books; static text is spoken over the phone.",
-        "B": "Dynamic text is real-time, short, fluid, and continuously updated (e.g., tweets, comments, product reviews), whereas static text is more structured, longer-form content that remains unchanged after posting (e.g., blog articles, lengthy forum discussions).",
-        "C": "Dynamic text is always negative; static text is always positive.",
-        "D": "Dynamic text requires GIS software; static text requires Google Trends."
+        "A": "Dynamic text is always positive in emotion, whereas static text is always negative",
+        "B": "Dynamic text is fluid and continuously updated, whereas static text stays unchanged after posting",
+        "C": "Dynamic text appears only in library print encyclopedias, whereas static text appears only on mobile apps",
+        "D": "Dynamic text requires GIS mapping software, whereas static text requires web crawlers"
       },
       "answer": "B",
-      "explanation": "Dynamic = real-time, short, fluid, continuously updated; Static = structured, longer-form, unchanged after posting",
+      "explanation": "Dynamic text is real-time, short, fluid, and continuously updated (such as tweets, comments, and reviews), whereas static text is more structured, long-form content remaining unchanged after posting (such as blog articles and lengthy forum discussions).",
       "wrongExplanations": {
-        "A": "Both dynamic and static texts in social media analytics refer to digital online postings, not printed books or telephone conversations.",
-        "C": "Dynamic and static classifications describe update frequency and structure, not whether the emotional sentiment is negative or positive.",
-        "D": "GIS software belongs to Location Analytics and Google Trends to Search Engine Analytics, neither of which defines dynamic versus static text."
+        "A": "Dynamic and static text categories reflect update frequency and structure rather than positive or negative emotional polarity.",
+        "C": "Both dynamic and static text in Chapter 7 refer to online social media content such as tweets, comments, blogs, and forums—not print encyclopedias.",
+        "D": "GIS mapping belongs to Location Analytics and web crawlers belong to Search Engine Analytics, not text classification."
       }
     },
     {
       "number": 10,
       "topic": "Layer 1: Text Analytics",
-      "question": "A student posts on X (Twitter): *\"The library Wi-Fi is so slow today.\"* Which Text Analytics technique classifies this post as expressing **negative** emotion pointing to a possible service issue?",
+      "question": "An organization tracks social media posts to determine whether public reactions toward a service are **positive, negative, or neutral** so it can gauge satisfaction and anticipate challenges. Which Text Analytics concept is being applied?",
       "options": {
-        "A": "Hyperlink Co-link Analysis",
-        "B": "Sentiment Analysis",
-        "C": "Betweenness Centrality",
-        "D": "Metasearch Aggregation"
+        "A": "Sentiment Analysis",
+        "B": "Intent Mining",
+        "C": "Dynamic Text Archiving",
+        "D": "Hyperlink Tracing"
       },
-      "answer": "B",
-      "explanation": "Sentiment Analysis classifies the emotional polarity (positive, negative, neutral) of unstructured text—flagging complaints like slow Wi-Fi immediately.",
+      "answer": "A",
+      "explanation": "Sentiment Analysis identifies whether emotions behind text are positive, negative, or neutral, helping organizations track satisfaction and anticipate potential challenges.",
       "wrongExplanations": {
-        "A": "Hyperlink Co-link Analysis examines websites linked together by a third source rather than emotional polarity inside a tweet.",
-        "C": "Betweenness Centrality is a Social Network Analysis metric measuring bridge nodes across clusters, not text emotion.",
-        "D": "Metasearch Aggregation combines search results from multiple search engines rather than classifying positive or negative sentiment."
+        "B": "Intent Mining determines what action a user plans to take rather than classifying positive, negative, or neutral emotion.",
+        "C": "Dynamic Text Archiving is not the technique for evaluating positive, negative, or neutral user reactions in text.",
+        "D": "Hyperlink Tracing examines embedded URLs and web traffic paths rather than emotional reactions inside textual posts."
       }
     },
     {
       "number": 11,
       "topic": "Layer 1: Text Analytics",
-      "question": "A library observes repeated social media posts mentioning *\"AI assignment\"*, *\"data science resources\"*, and *\"machine learning\"*, and decides to expand its subject guides and workshops on those topics. Which Text Analytics technique is being applied?",
+      "question": "A library analyzes Twitter comments about its services to identify both **complaints and praises** so staff can resolve service issues promptly. Which Text Analytics application does this represent?",
       "options": {
-        "A": "Trend Mining",
-        "B": "IP-Based Geolocation",
-        "C": "Mobile App Retention Tracking",
-        "D": "In-Link Auditing"
+        "A": "Trend Mining for physical branch expansion",
+        "B": "Intent Mining for search engine crawlers",
+        "C": "Sentiment Analysis for feedback",
+        "D": "Network mapping for co-link evaluation"
       },
-      "answer": "A",
-      "explanation": "Trend Mining detects rising keywords and recurring subject themes across posts (like 'AI assignment' or 'machine learning') to guide workshops and acquisitions.",
+      "answer": "C",
+      "explanation": "Sentiment Analysis for feedback lets libraries review Twitter comments to uncover both complaints and praises so service issues can be addressed promptly.",
       "wrongExplanations": {
-        "B": "IP-Based Geolocation maps a user's city or region from an IP address rather than identifying rising keywords in posts.",
-        "C": "Mobile App Retention Tracking measures repeated app usage over time (Layer 4) rather than emerging textual subject themes.",
-        "D": "In-Link Auditing evaluates external hyperlinks pointing to a site (Layer 5) rather than recurring topic keywords in social posts."
+        "A": "Physical branch expansion using follower locations is a Location Analytics application rather than analyzing Twitter comments for complaints.",
+        "B": "Intent Mining focuses on user requests rather than crawler behavior, and search crawlers belong to Search Engine Analytics.",
+        "D": "Network mapping and co-link evaluation belong to Network Analytics and Hyperlink Analytics rather than classifying complaints and praises."
       }
     },
     {
       "number": 12,
       "topic": "Layer 1: Text Analytics",
-      "question": "A patron messages a library channel asking, *\"Do you have e-books on research methods?\"* or *\"Can I access JSTOR from home?\"* Determining that the user is actively trying to seek a resource or remote access demonstrates which Text Analytics concept?",
+      "question": "A library notices a surge of social media users asking questions about **artificial intelligence (AI)** and **data science**, and responds by prioritizing resource acquisition in those fields. Which Text Analytics technique guides this decision?",
       "options": {
-        "A": "Dynamic Text Formatting",
-        "B": "Intent Mining",
-        "C": "Directory Submission",
-        "D": "Fan Network Mapping"
+        "A": "Static Text Formatting",
+        "B": "Follow-Following Mapping",
+        "C": "Click-Through Auditing",
+        "D": "Trend Mining for resource allocation"
       },
-      "answer": "B",
-      "explanation": "Intent Mining identifies the underlying user goal or action requested in text—such as seeking remote JSTOR access or e-books.",
+      "answer": "D",
+      "explanation": "Trend Mining for resource allocation monitors recurring patron questions around fields like AI or data science so libraries can prioritize acquiring relevant resources.",
       "wrongExplanations": {
-        "A": "Dynamic Text Formatting describes short, fluid real-time text attributes rather than inferring the user's underlying goal or request.",
-        "C": "Directory Submission refers to submitting websites to human-edited web directories under Search Engine Analytics, not detecting user intent.",
-        "D": "Fan Network Mapping belongs to Social Network Analysis (Layer 3) on platforms like YouTube rather than interpreting textual user requests."
+        "A": "Static Text Formatting describes unchanging long-form blog posts rather than tracking surging questions on AI and data science.",
+        "B": "Follow-Following Mapping belongs to Network Analytics on platforms like Twitter rather than identifying trending subject requests.",
+        "C": "Click-Through Auditing tracks embedded link clicks under Actions Analytics rather than prioritizing collection acquisitions from recurring topics."
       }
     },
     {
       "number": 13,
       "topic": "Layer 1: Text Analytics",
-      "question": "Which **Natural Language Processing (NLP)** preprocessing steps and topic modeling tools/algorithms are identified in the Chapter 7 Study Notes?",
+      "question": "What deeper analytical goal distinguishes **Intent Mining** from general topic or sentiment tracking?",
       "options": {
-        "A": "GPS tagging, IP geocoding, and Esri mapping",
-        "B": "Tokenization, stemming, lemmatization, stop-word removal, and topic modeling via LDA algorithms or Voyant Tools",
-        "C": "Click-through rate, DAU/MAU, and screen resolution logging",
-        "D": "Backlink scraping and Yahoo Directory submission"
+        "A": "Measuring how long a user remains logged into a mobile application",
+        "B": "Determining a user's underlying intent, such as likelihood to purchase",
+        "C": "Counting how many external websites point back to an organization's homepage",
+        "D": "Identifying the city or region associated with a public IP address"
       },
       "answer": "B",
-      "explanation": "Tokenization, stemming, lemmatization, stop-word removal; LDA / Voyant Tools",
+      "explanation": "Intent Mining is a deeper text analysis technique that determines what the user intends to do—such as merely discussing a product versus being likely to purchase it.",
       "wrongExplanations": {
-        "A": "GPS tagging, IP geocoding, and Esri mapping are geospatial techniques and tools belonging to Location Analytics (Layer 7).",
-        "C": "Click-through rate, DAU/MAU, and screen resolution logging measure user actions and mobile usage (Layers 2 and 4) rather than NLP preprocessing.",
-        "D": "Backlink scraping and Yahoo Directory submission belong to Hyperlink Analytics (Layer 5) and Search Engine Analytics (Layer 6), not NLP."
+        "A": "Measuring mobile app login duration belongs to the Engagement and Retention aspect of Mobile Analytics rather than Intent Mining.",
+        "C": "Counting external websites linking to a homepage is an In-Link measure in Hyperlink Analytics rather than Text Analytics.",
+        "D": "Identifying a city or region from a public IP address is an IP-Based Location Analytics method rather than Intent Mining."
       }
     },
     {
       "number": 14,
       "topic": "Layer 1: Text Analytics",
-      "question": "What is the correct order of the **5-Step Text Analytics Process** presented in the Text Analytics Infographic?",
+      "question": "When multiple patrons inquire on social media about a **specific book or resource**, how should a library apply **Intent Mining** to address user needs?",
       "options": {
-        "A": "Take Action → Collect Text Data → Clean Text → Generate Insights → Analyze Patterns",
-        "B": "Collect Text Data → Clean & Organize Text → Analyze Patterns → Generate Insights → Take Action",
-        "C": "Analyze Patterns → Clean Text → Collect Text Data → Take Action → Generate Insights",
-        "D": "Clean & Organize Text → Generate Insights → Collect Text Data → Analyze Patterns → Take Action"
+        "A": "Adjust the collection or promote existing materials",
+        "B": "Disable comments on all social media posts to reduce incoming questions",
+        "C": "Replace the online catalog with a manually edited web directory",
+        "D": "Shift all reference inquiries to postal mail correspondence"
       },
-      "answer": "B",
-      "explanation": "Collect Text Data → Clean & Organize Text → Analyze Patterns → Generate Insights → Take Action",
+      "answer": "A",
+      "explanation": "When multiple patrons inquire about a specific book or resource, Intent Mining prompts the library to adjust its collection or promote existing materials.",
       "wrongExplanations": {
-        "A": "Taking action cannot occur first because patterns and insights must be derived from collected and cleaned text data beforehand.",
-        "C": "Analyzing patterns before cleaning and collecting text reverses the workflow, and taking action must follow insight generation.",
-        "D": "Text cannot be cleaned or turned into insights before raw text data is first collected and analyzed for patterns."
+        "B": "Disabling comments blocks user feedback instead of using patron requests to improve collections and resource promotion.",
+        "C": "Replacing the online catalog with a manually edited directory reduces searchability and ignores patron resource needs.",
+        "D": "Shifting reference inquiries to postal mail slows support and fails to act on real-time social media inquiries."
       }
     },
     {
       "number": 15,
       "topic": "Layer 1: Text Analytics",
-      "question": "Which of the following is a practical library application of Text Analytics highlighted in the Examples Infographic?",
+      "question": "Which Text Analytics tool is specifically described in Chapter 7 as enabling text analysis directly within **Microsoft Excel** with easy-to-understand visualizations?",
       "options": {
-        "A": "Measuring smartphone screen resolution on mobile OPACs",
-        "B": "Mining repeated questions such as *\"How do I access JSTOR?\"* or *\"Where can I borrow laptops?\"* to improve FAQs, response scripts, and reference support",
-        "C": "Calculating inbound links from external blogs to boost Google SERP ranking",
-        "D": "Mapping follower postal codes to justify a new mobile library bus route"
+        "A": "NodeXL",
+        "B": "Mixpanel",
+        "C": "Semantria",
+        "D": "Pajek"
       },
-      "answer": "B",
-      "explanation": "Mining repeated questions such as *\"How do I access JSTOR?\"* or *\"Where can I borrow laptops?\"* to improve FAQs, scripts, and reference support",
+      "answer": "C",
+      "explanation": "Semantria enables text analysis inside Microsoft Excel and provides accessible visualizations of textual data.",
       "wrongExplanations": {
-        "A": "Measuring smartphone screen resolution is a Mobile Web Analytics metric (Layer 4) rather than a Text Analytics application.",
-        "C": "Calculating inbound links for SERP ranking combines Hyperlink Analytics (Layer 5) and SEO (Layer 6) rather than mining text questions.",
-        "D": "Mapping follower postal codes to plan mobile bus routes is a Location Analytics (Layer 7) application rather than Text Analytics."
+        "A": "NodeXL is a Microsoft Excel add-in built for Social Network Analysis and graph visualization rather than text mining.",
+        "B": "Mixpanel is a Mobile Analytics tool for tracking in-app user interactions, retention, and conversion rates.",
+        "D": "Pajek is a standalone Windows tool for analyzing and visualizing large social networks with thousands of nodes and edges."
       }
     },
     {
       "number": 16,
       "topic": "Layer 1: Text Analytics",
-      "question": "Which **TWO (2)** software tools are specifically highlighted in the Chapter 7 Module and Infographics for performing Text Analytics (with one enabling text analysis inside Excel and the other handling large-scale sentiment and intent analysis)?",
+      "question": "Which Text Analytics tool is highlighted in Chapter 7 for performing **sentiment and intent analysis on large-scale social media data**?",
       "options": {
-        "A": "NodeXL and Pajek",
-        "B": "Semantria and Lexalytics",
-        "C": "Mixpanel and Countly",
-        "D": "SEMrush and Moz"
+        "A": "Countly",
+        "B": "TweetReach",
+        "C": "Webometric Analyst",
+        "D": "Lexalytics"
       },
-      "answer": "B",
-      "explanation": "Semantria (Excel-integrated text/sentiment tool) and Lexalytics (large-scale sentiment and intent analysis) are the two core Text Analytics tools highlighted in Chapter 7.",
+      "answer": "D",
+      "explanation": "Lexalytics is highlighted in Chapter 7 for conducting sentiment and intent analysis on large-scale social media data.",
       "wrongExplanations": {
-        "A": "NodeXL and Pajek are Social Network Analysis (Layer 3) tools for mapping graph nodes and edges, not text mining tools.",
-        "C": "Mixpanel and Countly are Mobile Analytics (Layer 4) platforms for tracking app sessions and retention, not Text Analytics tools.",
-        "D": "SEMrush and Moz are Search Engine Analytics (Layer 6) tools used for SEO auditing and keyword rankings."
+        "A": "Countly is a real-time Mobile Analytics platform focused on app user behavior and engagement patterns.",
+        "B": "TweetReach is an Actions Analytics tool that tracks the reach and impressions of specific tweets.",
+        "C": "Webometric Analyst is a Hyperlink Analytics tool used for web impact analysis of in-links and out-links."
       }
     },
     {
       "number": 17,
       "topic": "Layer 2: Network Analytics",
-      "question": "In **Social Network Analysis (SNA)**, what do **Nodes (Vertices)** and **Links (Edges/Ties)** represent?",
+      "question": "What is the primary analytical objective of **Network Analytics** on platforms such as Facebook, Twitter, and LinkedIn?",
       "options": {
-        "A": "Nodes represent SQL tables; links represent database primary keys.",
-        "B": "Nodes represent individual entities (people, patrons, librarians, organizations, student clubs), and links/edges represent relationships or interactions between them (follows, friendships, mentions, retweets).",
-        "C": "Nodes represent mobile apps; links represent GPS satellites.",
-        "D": "Nodes represent web crawlers; links represent SEO keywords."
+        "A": "Measuring webpage loading speed and clean HTML code structure",
+        "B": "Mapping connections to spot influencers and communication patterns",
+        "C": "Recording in-app revenue and mobile screen swipe paths",
+        "D": "Categorizing websites into human-edited topic directories"
       },
       "answer": "B",
-      "explanation": "Nodes = entities/users/organizations; Links/Edges = relationships/interactions",
+      "explanation": "Network Analytics maps connections on platforms like Facebook, Twitter, and LinkedIn to identify influential users, communication patterns, and overall network structure.",
       "wrongExplanations": {
-        "A": "SQL tables and primary keys belong to relational database architecture rather than graph-based Social Network Analysis entities and interactions.",
-        "C": "Mobile apps and GPS satellites pertain to Mobile and Location Analytics technologies rather than SNA vertices and edges.",
-        "D": "Web crawlers and SEO keywords belong to Search Engine Analytics (Layer 6) rather than representing social network actors and ties."
+        "A": "Measuring webpage loading speed and clean HTML code structure belongs to Search Engine Optimization under Search Engine Analytics.",
+        "C": "Recording in-app revenue and swipe paths belongs to Mobile Analytics rather than mapping social relationships.",
+        "D": "Categorizing websites into human-edited topic directories describes directory search engines under Search Engine Analytics."
       }
     },
     {
       "number": 18,
       "topic": "Layer 2: Network Analytics",
-      "question": "Which pair accurately distinguishes **Directed** from **Undirected** relationships on social media?",
+      "question": "In social network analysis, how do **Nodes** and **Links/Edges** function together?",
       "options": {
-        "A": "Directed relationships are mutual like Facebook friendships; undirected relationships are one-way like Twitter follows.",
-        "B": "Directed relationships are one-way (e.g., following someone on Twitter without reciprocation); undirected relationships are mutual (e.g., Facebook friendships).",
-        "C": "Both Twitter follows and Facebook friendships are strictly undirected.",
-        "D": "Both Twitter follows and Facebook friendships are strictly directed."
+        "A": "Nodes represent entities while links represent relationships between them",
+        "B": "Nodes represent geographic coordinates, while links/edges represent postal ZIP codes",
+        "C": "Nodes represent mobile operating systems, while links/edges represent screen resolutions",
+        "D": "Nodes represent keyword searches, while links/edges represent paid advertisements"
       },
-      "answer": "B",
-      "explanation": "Directed = one-way like Twitter follow; Undirected = mutual like Facebook friendship",
+      "answer": "A",
+      "explanation": "In social network analysis, nodes represent entities such as people or organizations, while links/edges represent relationships like friendships, followerships, likes, mentions, or comments.",
       "wrongExplanations": {
-        "A": "This swaps the definitions: Facebook friendships require mutual confirmation (undirected), whereas Twitter follows can be one-way (directed).",
-        "C": "Twitter follows do not require mutual reciprocation, so they are directed edges rather than undirected ties.",
-        "D": "Facebook friendships are always mutual two-way connections, making them undirected rather than directed relationships."
+        "B": "Geographic coordinates and postal ZIP codes are location data sources in Location Analytics rather than social graph nodes and edges.",
+        "C": "Mobile operating systems and screen resolutions are Mobile Web Analytics parameters rather than network entities and ties.",
+        "D": "Keyword searches and paid advertisements belong to Search Engine Analytics rather than Social Network Analysis."
       }
     },
     {
       "number": 19,
       "topic": "Layer 2: Network Analytics",
-      "question": "Which centrality metric measures the **number of direct connections** a node has within a network, often indicating popularity?",
+      "question": "Which comparison correctly contrasts **Directed** and **Undirected** relationships on social media?",
       "options": {
-        "A": "Betweenness Centrality",
-        "B": "Closeness Centrality",
-        "C": "Degree Centrality",
-        "D": "Network Density"
+        "A": "Both Facebook friendships and Twitter follows are strictly mutual undirected ties",
+        "B": "Directed relationships require mutual confirmation, whereas undirected relationships are one-way",
+        "C": "Directed ties are one-way (Twitter follows); undirected ties are mutual (Facebook friendships)",
+        "D": "Directed relationships measure keyword frequency, whereas undirected relationships measure IP geolocation"
       },
       "answer": "C",
-      "explanation": "Degree Centrality simply counts how many direct edges/connections a node has, indicating immediate popularity or reach.",
+      "explanation": "Directed relationships are one-way (such as following an account on Twitter without reciprocation), whereas undirected relationships are mutual (such as Facebook friendships).",
       "wrongExplanations": {
-        "A": "Betweenness Centrality measures how often a node sits on shortest paths bridging other nodes, not its count of direct links.",
-        "B": "Closeness Centrality measures a node's average shortest distance to all other nodes (diffusion speed), not its raw direct link count.",
-        "D": "Network Density describes the overall proportion of possible ties present in the whole graph rather than an individual node's direct connections."
+        "A": "Twitter follows do not require mutual reciprocation, making them directed rather than undirected relationships.",
+        "B": "This swaps the two concepts: directed ties are one-way without reciprocation, whereas undirected ties are mutual.",
+        "D": "Directed and undirected ties describe social relationship symmetry rather than keyword frequency or IP geolocation."
       }
     },
     {
       "number": 20,
       "topic": "Layer 2: Network Analytics",
-      "question": "A student club leader connects postgraduate students, undergraduates, and local community groups who otherwise do not interact directly, thereby controlling the flow of library announcements across clusters. Which centrality metric is high for this student leader?",
+      "question": "Why are nodes with high **Degree Centrality** often considered influential within a social media network?",
       "options": {
-        "A": "Degree Centrality",
-        "B": "Betweenness Centrality",
-        "C": "Inbound Link Authority",
-        "D": "Keyword Density"
+        "A": "They generate the fastest webpage loading speed across mobile browsers",
+        "B": "They exclusively post static long-form blog articles without comments",
+        "C": "They sit on the geographic boundary of multiple postal districts",
+        "D": "They possess a high number of direct connections to other nodes in the network"
       },
-      "answer": "B",
-      "explanation": "Betweenness Centrality measures how often a node lies on the shortest path connecting separate clusters—making that student club leader an indispensable bridge.",
+      "answer": "D",
+      "explanation": "Degree Centrality measures how connected a node is within the network; nodes with many direct connections are often influential.",
       "wrongExplanations": {
-        "A": "Degree Centrality only counts direct connections and does not capture a node's strategic role bridging otherwise disconnected clusters.",
-        "C": "Inbound Link Authority is a Hyperlink/SEO concept measuring external webpage backlinks rather than an SNA bridge metric.",
-        "D": "Keyword Density is an on-page SEO text measure rather than a social network centrality metric."
+        "A": "Webpage loading speed is a technical SEO page-structure factor rather than a measure of social network connectedness.",
+        "B": "Posting static long-form blog articles without comments is a Text Analytics characteristic, not Degree Centrality.",
+        "C": "Sitting on postal district boundaries relates to Location Analytics geography rather than network edge counts."
       }
     },
     {
       "number": 21,
       "topic": "Layer 2: Network Analytics",
-      "question": "Which centrality metric measures **how close a node is to all other nodes** in the network, indicating the **speed of information diffusion**?",
+      "question": "What critical role does a node with high **Betweenness Centrality** play in a social network?",
       "options": {
-        "A": "Betweenness Centrality",
-        "B": "Closeness Centrality",
-        "C": "Co-link Centrality",
-        "D": "Retention Centrality"
+        "A": "It measures how many times a user clicks an embedded URL",
+        "B": "It bridges other nodes and controls information flow",
+        "C": "It tracks the exact latitude and longitude of mobile check-ins",
+        "D": "It calculates how many times a website appears on page one of Google"
       },
       "answer": "B",
-      "explanation": "Closeness Centrality measures the average shortest distance from a node to all other nodes, showing how quickly that node can spread information across the network.",
+      "explanation": "Betweenness Centrality measures how often a node acts as a bridge between other nodes, giving high-betweenness nodes control over network information flow.",
       "wrongExplanations": {
-        "A": "Betweenness Centrality identifies brokers lying between clusters rather than measuring how close a node is to every other node.",
-        "C": "Co-link Centrality is not a standard SNA metric; co-links belong to Hyperlink Analytics (Layer 5) when third parties link two sites.",
-        "D": "Retention Centrality is not an SNA metric; user retention belongs to Mobile Analytics (Layer 4)."
+        "A": "Tracking clicks on embedded URLs is an Actions Analytics function rather than a measure of network bridging.",
+        "C": "Tracking latitude and longitude of mobile check-ins belongs to Location Analytics rather than Betweenness Centrality.",
+        "D": "Calculating Google search rankings belongs to Search Engine Optimization rather than Social Network Analysis."
       }
     },
     {
       "number": 22,
       "topic": "Layer 2: Network Analytics",
-      "question": "Which matching of **Social Media Network Type** to platform example is **TRUE** according to the Chapter 7 Module?",
+      "question": "Which pairing accurately matches all **FOUR (4)** Social Media Network Types to their Chapter 7 platform examples?",
       "options": {
-        "A": "Friendship Networks → Twitter; Follow-Following Networks → Facebook",
-        "B": "Friendship Networks → Facebook; Follow-Following Networks → Twitter; Fan Networks → YouTube; Professional Networks → LinkedIn",
-        "C": "Fan Networks → LinkedIn; Professional Networks → YouTube",
-        "D": "Follow-Following Networks → LinkedIn; Friendship Networks → YouTube"
+        "A": "Friendship = Facebook; Follow-Following = Twitter; Fan = YouTube; Professional = LinkedIn",
+        "B": "Friendship = Twitter; Follow-Following = Facebook; Fan = LinkedIn; Professional = YouTube",
+        "C": "Friendship = LinkedIn; Follow-Following = YouTube; Fan = Facebook; Professional = Twitter",
+        "D": "Friendship = YouTube; Follow-Following = LinkedIn; Fan = Twitter; Professional = Facebook"
       },
-      "answer": "B",
-      "explanation": "Friendship = Facebook; Follow-Following = Twitter; Fan = YouTube; Professional = LinkedIn",
+      "answer": "A",
+      "explanation": "Chapter 7 pairs Friendship Networks with Facebook, Follow-Following Networks with Twitter, Fan Networks with YouTube, and Professional Networks with LinkedIn.",
       "wrongExplanations": {
-        "A": "This reverses the platforms: Facebook is a mutual Friendship Network, while Twitter is a one-way Follow-Following Network.",
-        "C": "LinkedIn is a Professional Network and YouTube is a Fan Network, so this pairing swaps the two platform categories.",
-        "D": "LinkedIn is a Professional Network (not primarily follow-following) and YouTube is a Fan Network (not a mutual Friendship Network)."
+        "B": "This mixes up the platform categories: Facebook is a Friendship Network, Twitter is Follow-Following, YouTube is Fan, and LinkedIn is Professional.",
+        "C": "LinkedIn is a Professional Network and YouTube is a Fan Network, so this option mismatches all four platforms.",
+        "D": "YouTube is a Fan Network and Facebook is a mutual Friendship Network rather than the roles assigned here."
       }
     },
     {
       "number": 23,
       "topic": "Layer 2: Network Analytics",
-      "question": "How can libraries apply Network Analytics to amplify outreach for online webinars and educational events?",
+      "question": "A library hosting **online webinars and educational events** analyzes its Twitter and LinkedIn followers to locate active, high-following patrons who can amplify outreach. Which Network Analytics application is illustrated here?",
       "options": {
-        "A": "By deleting accounts with high follower counts",
-        "B": "By analyzing Twitter or LinkedIn followers to identify influential patrons, student leaders, lecturers, and partners who can act as library ambassadors",
-        "C": "By switching off external hyperlinks on LibGuides",
-        "D": "By restricting the mobile app to iOS devices only"
+        "A": "Auditing external backlink competitiveness",
+        "B": "Measuring smartphone screen compatibility",
+        "C": "Identifying influential patrons to act as library ambassadors",
+        "D": "Tracking seasonal keyword spikes in Google Trends"
       },
-      "answer": "B",
-      "explanation": "Identifying influential patrons/student leaders/lecturers/partners to act as ambassadors",
+      "answer": "C",
+      "explanation": "Analyzing Twitter or LinkedIn followers helps libraries identify active, high-following patrons who can serve as ambassadors to amplify webinar and event outreach.",
       "wrongExplanations": {
-        "A": "Deleting high-follower accounts would eliminate influential reach rather than leveraging key nodes to promote library webinars.",
-        "C": "Disabling external hyperlinks on LibGuides restricts resource discovery and does not use SNA to identify outreach ambassadors.",
-        "D": "Restricting a mobile app to iOS excludes Android patrons and has nothing to do with network-based webinar promotion."
+        "A": "Auditing external backlink competitiveness belongs to Hyperlink Analytics rather than finding influential webinar promoters.",
+        "B": "Measuring smartphone screen compatibility is a Mobile Analytics task unrelated to mapping follower influence.",
+        "D": "Tracking seasonal keyword spikes in Google Trends belongs to Search Engine Analytics rather than Network Analytics."
       }
     },
     {
       "number": 24,
       "topic": "Layer 2: Network Analytics",
-      "question": "Which Network Analytics tool is a **free add-in for Microsoft Excel** capable of analyzing Facebook co-likes/co-comments, Twitter followers/tweets, and YouTube user/comment networks?",
+      "question": "Beyond identifying influential patrons, which **TWO (2)** additional library applications are supported by Network Analytics in Chapter 7?",
       "options": {
-        "A": "UCINET",
-        "B": "NodeXL",
-        "C": "Pajek",
-        "D": "Semantria"
+        "A": "Analyzing in-app purchases and optimizing HTML page speed",
+        "B": "Tracking postal codes and categorizing human-edited directories",
+        "C": "Monitoring flu-symptom keywords and classifying static blog posts",
+        "D": "Mapping collaborative partnerships and tracking information spread"
       },
-      "answer": "B",
-      "explanation": "NodeXL is a free Microsoft Excel add-in specifically built to import and visualize social network graphs from Facebook, Twitter/X, and YouTube.",
+      "answer": "D",
+      "explanation": "Beyond identifying influential patrons, Network Analytics enables libraries to map collaborative partnerships with institutions/researchers and track how quickly and widely new service announcements spread.",
       "wrongExplanations": {
-        "A": "UCINET is standalone Windows SNA software bundled with NetDraw rather than a free Microsoft Excel add-in.",
-        "C": "Pajek is a standalone Windows program built for very large networks with thousands of nodes, not an Excel add-in.",
-        "D": "Semantria is an Excel-integrated Text Analytics tool for sentiment and text mining rather than a Social Network Analysis graph tool."
+        "A": "In-app purchases belong to Mobile Analytics and HTML page speed belongs to Search Engine Optimization.",
+        "B": "Postal codes belong to Location Analytics and human-edited directories belong to Search Engine Analytics.",
+        "C": "Monitoring flu-symptom keywords belongs to Search Trend Analytics and static blog classification belongs to Text Analytics."
       }
     },
     {
       "number": 25,
       "topic": "Layer 2: Network Analytics",
-      "question": "Which statement accurately matches specialized Network Analytics tools to their key functions?",
+      "question": "Which statement accurately matches specialized **Network Analytics tools** to their capabilities in Chapter 7?",
       "options": {
-        "A": "UCINET includes NetDraw for visualization; Pajek handles large non-commercial Windows networks with thousands of nodes; Flocker analyzes real-time Twitter retweet/mention networks; Reach maps Twitter hashtag networks; Mentionmapp visualizes Twitter mention networks.",
-        "B": "UCINET is an SEO keyword tool; Pajek is a mobile push-notification platform; Flocker is an Excel sentiment plugin.",
-        "C": "Reach and Mentionmapp are GIS mapping tools developed by Esri.",
-        "D": "NetMiner and Gephi are exclusively used for measuring website page-loading speed."
+        "A": "Semantria and Lexalytics visualize retweet cascades and hashtag clusters",
+        "B": "NodeXL is an Excel add-in; Pajek handles large networks; Reach maps hashtags",
+        "C": "Tweepsmap, Esri, and Google Fusion Tables analyze Facebook co-likes and LinkedIn professional edges",
+        "D": "VOSON, Webometric Analyst, and Open Site Explorer map YouTube subscriber fan networks"
       },
-      "answer": "A",
-      "explanation": "UCINET/NetDraw, Pajek, Flocker, Reach, Mentionmapp accurately matched",
+      "answer": "B",
+      "explanation": "Chapter 7 describes NodeXL (Excel add-in), UCINET/NetDraw (Windows), Pajek (large non-commercial networks), NetMiner (trial large-scale SNA), Flocker (Twitter retweets/mentions), Reach (Twitter hashtags), and Mentionmapp (Twitter mention graphs).",
       "wrongExplanations": {
-        "B": "UCINET, Pajek, and Flocker are all Social Network Analysis tools rather than SEO, mobile push-notification, or sentiment plugins.",
-        "C": "Reach and Mentionmapp visualize Twitter hashtag and mention networks under SNA (Layer 3), whereas Esri makes GIS spatial software.",
-        "D": "NetMiner and Gephi are SNA visualization and graph-analysis tools rather than website page-speed diagnostics."
+        "A": "Semantria and Lexalytics are Text Analytics tools for sentiment and intent mining, not Twitter retweet graph tools.",
+        "C": "Tweepsmap, Esri, and Google Fusion Tables are Location Analytics tools for geospatial mapping rather than social network graphs.",
+        "D": "VOSON, Webometric Analyst, and Open Site Explorer are Hyperlink Analytics tools for analyzing web links and backlinks."
       }
     },
     {
       "number": 26,
       "topic": "Layer 3: Actions Analytics",
-      "question": "What is the primary focus of **Actions Analytics**?",
+      "question": "Which explicit user behaviors are the central focus of **Actions Analytics**?",
       "options": {
-        "A": "Measuring how fast a library webpage loads on a smartphone",
-        "B": "Understanding the explicit actions users perform on social media—such as likes, dislikes, shares, retweets, comments, mentions, tags, and clicks",
-        "C": "Mapping postal codes of registered library members",
-        "D": "Crawling HTML metadata for Google indexing"
+        "A": "Likes, dislikes, shares, retweets, comments, mentions, tags, and clicks on social media platforms",
+        "B": "Server IP logs, latitude/longitude coordinates, and postal ZIP codes",
+        "C": "Automated web crawler indexing, clean HTML tags, and page load speed",
+        "D": "Screen resolution metrics, mobile operating systems, and in-app purchase totals"
       },
-      "answer": "B",
-      "explanation": "Explicit user actions: likes, dislikes, shares, retweets, comments, mentions, tags, clicks",
+      "answer": "A",
+      "explanation": "Actions Analytics examines explicit user actions performed on social media—likes, dislikes, shares, retweets, comments, mentions, tags, and clicks.",
       "wrongExplanations": {
-        "A": "Measuring webpage load speed on smartphones belongs to Mobile Web Analytics and technical SEO rather than Actions Analytics.",
-        "C": "Mapping patron postal codes is a Location Analytics (Layer 7) activity rather than tracking social media user interactions.",
-        "D": "Crawling HTML metadata for indexing describes search engine crawler behavior under Search Engine Analytics (Layer 6)."
+        "B": "Server IP logs, latitude/longitude, and postal ZIP codes are sources of location data under Location Analytics.",
+        "C": "Automated crawler indexing, clean HTML, and page load speed belong to Search Engine Analytics and SEO.",
+        "D": "Screen resolution, mobile OS, and in-app purchase totals belong to Mobile Analytics rather than Actions Analytics."
       }
     },
     {
       "number": 27,
       "topic": "Layer 3: Actions Analytics",
-      "question": "Which pairing correctly matches a **social media action** with what it signifies in Actions Analytics?",
+      "question": "In Actions Analytics, what distinguishes **Shares and Retweets** from **Likes and Dislikes**?",
       "options": {
-        "A": "Shares/Retweets = amplifies reach and shows content virality; Mentions/Tagging = reveals user connection and helps identify influencers; Comments = richer engagement expressing opinions/questions",
-        "B": "Likes/Dislikes = measures server uptime; Clicks = measures GPS coordinates",
-        "C": "Comments = always indicates negative sentiment; Shares = hides content from followers",
-        "D": "Mentions/Tagging = measures mobile app crash rates; Retweets = replaces Search Engine Optimization"
+        "A": "Shares and retweets measure mobile app retention, whereas likes and dislikes measure SEO ranking",
+        "B": "Likes and dislikes are long-form detailed opinions, whereas shares and retweets indicate negative sentiment only",
+        "C": "Likes indicate basic preference; shares amplify reach and spread",
+        "D": "Shares and retweets apply only to LinkedIn, whereas likes and dislikes apply only to YouTube"
       },
-      "answer": "A",
-      "explanation": "Shares/Retweets = reach/virality; Mentions/Tagging = connection/influencers; Comments = detailed opinions/questions",
+      "answer": "C",
+      "explanation": "Likes and dislikes indicate basic preference and acceptance/rejection, whereas shares and retweets amplify reach and show how content spreads across a network.",
       "wrongExplanations": {
-        "B": "Likes/Dislikes measure user approval or sentiment rather than server uptime, and clicks measure link interest rather than GPS coordinates.",
-        "C": "Comments can be positive, neutral, or inquisitive rather than always negative, and shares amplify reach instead of hiding content.",
-        "D": "Mentions/Tagging reveal social connections rather than app crash rates, and retweets amplify posts rather than replacing SEO."
+        "A": "Mobile app retention belongs to Mobile Analytics and SEO ranking belongs to Search Engine Analytics.",
+        "B": "Comments—not likes and dislikes—provide detailed opinions, and shares amplify reach rather than signaling negative sentiment.",
+        "D": "Both shares/retweets and likes/dislikes occur across major social platforms rather than being restricted to LinkedIn or YouTube."
       }
     },
     {
       "number": 28,
       "topic": "Layer 3: Actions Analytics",
-      "question": "According to Illustrative Example D in the Actions Analytics Infographic, what should a librarian conclude if a post about a new digital archive receives **many link clicks but very few likes**?",
+      "question": "How do **Mentions/Tagging**, **Comments**, and **Clicks** each contribute distinct insights within Actions Analytics?",
       "options": {
-        "A": "The digital archive failed completely because likes are the only metric that matters.",
-        "B": "Users are still genuinely interested in the resource even if they do not visibly react; clicks still matter.",
-        "C": "The post should be deleted immediately.",
-        "D": "Followers do not have internet access."
+        "A": "Mentions/tagging track GPS coordinates; comments measure mobile OS share; clicks count physical book loans",
+        "B": "All three measure only passive page views without distinguishing user intent",
+        "C": "Clicks identify influential Twitter handles; comments track external backlinks; mentions measure page speed",
+        "D": "Mentions reveal influencers; comments give opinions; clicks show link interest"
       },
-      "answer": "B",
-      "explanation": "Users are interested even without visible reactions; clicks still matter",
+      "answer": "D",
+      "explanation": "Mentions and tagging reveal user connections and influencers, comments express detailed opinions or thoughts, and clicks show interest in embedded links or campaigns.",
       "wrongExplanations": {
-        "A": "Likes are passive reactions and not the sole measure of success; high link clicks demonstrate active patron interest in the archive.",
-        "C": "Deleting a post that drives strong link clicks would remove an effective traffic channel just because users did not click Like.",
-        "D": "Generating many link clicks requires active internet access, directly refuting the claim that followers lack connectivity."
+        "A": "GPS coordinates belong to Location Analytics, mobile OS belongs to Mobile Analytics, and physical book loans belong to traditional circulation.",
+        "B": "Mentions, comments, and clicks each convey distinct signals regarding influencers, opinions, and content interest rather than passive views.",
+        "C": "Clicks measure link interest rather than Twitter handles, comments express opinions rather than backlinks, and mentions reveal connections rather than page speed."
       }
     },
     {
       "number": 29,
       "topic": "Layer 3: Actions Analytics",
-      "question": "Which **FOUR (4)** dimensions do social media actions reveal according to the Module and Actions Analytics Infographic?",
+      "question": "According to Chapter 7, analyzing social media actions allows organizations to measure which set of outcomes?",
       "options": {
-        "A": "Tokenization, Stemming, Lemmatization, Stop-words",
-        "B": "Engagement, Popularity, Influence, and Interest & Intent",
-        "C": "In-links, Out-links, Co-links, and SERPs",
-        "D": "Postal address, Latitude, Longitude, and IP address"
+        "A": "Server uptime, HTML validity, and postal code accuracy",
+        "B": "Engagement, popularity, influence, and predicting future behaviors based on past actions",
+        "C": "Node degree, betweenness centrality, and static blog length",
+        "D": "GPS precision, IP city resolution, and metasearch aggregation"
       },
       "answer": "B",
-      "explanation": "The Module and Actions Analytics Infographic state that user actions reveal four core dimensions: Engagement, Popularity, Influence, and Interest & Intent.",
+      "explanation": "Analyzing social media actions helps organizations measure engagement, popularity, and influence, and predict future behaviors based on past actions.",
       "wrongExplanations": {
-        "A": "Tokenization, stemming, lemmatization, and stop-word removal are NLP preprocessing steps in Text Analytics (Layer 1), not Actions dimensions.",
-        "C": "In-links, out-links, co-links, and SERPs belong to Hyperlink Analytics (Layer 5) and Search Engine Analytics (Layer 6).",
-        "D": "Postal address, latitude, longitude, and IP address are geospatial data sources used in Location Analytics (Layer 7)."
+        "A": "Server uptime, HTML validity, and postal code accuracy are IT, SEO, and location attributes rather than Actions Analytics outcomes.",
+        "C": "Node degree and betweenness belong to Network Analytics, and static blog length belongs to Text Analytics.",
+        "D": "GPS precision and IP city resolution belong to Location Analytics, and metasearch aggregation belongs to Search Engine Analytics."
       }
     },
     {
       "number": 30,
       "topic": "Layer 3: Actions Analytics",
-      "question": "What is the correct formula for **Engagement Rate** given in the Chapter 7 Study Notes?",
+      "question": "A library observes on social media that posts promoting **digital resources** consistently receive more interactions than posts about **physical books**, and decides to shift greater emphasis toward digital services. Which Actions Analytics application is demonstrated?",
       "options": {
-        "A": "$\\text{Engagement Rate} = \\frac{\\text{Impressions / Followers}}{\\text{Likes + Shares + Comments}} \\times 100\\%$",
-        "B": "$\\text{Engagement Rate} = \\frac{\\text{Interactions (Likes + Shares + Comments)}}{\\text{Impressions / Followers}} \\times 100\\%$",
-        "C": "$\\text{Engagement Rate} = \\frac{\\text{Zero-Result Searches}}{\\text{Total OPAC Visits}} \\times 100\\%$",
-        "D": "$\\text{Engagement Rate} = \\frac{\\text{Inbound Links}}{\\text{Outbound Links}} \\times 100\\%$"
+        "A": "Understanding patron preferences",
+        "B": "Building hyperlink co-link partnerships",
+        "C": "Mapping geographic branch deficits",
+        "D": "Conducting search engine directory submissions"
       },
-      "answer": "B",
-      "explanation": "$\\frac{\\text{Interactions (Likes + Shares + Comments)}}{\\text{Impressions / Followers}} \\times 100\\%$",
+      "answer": "A",
+      "explanation": "Comparing higher interaction on digital resource posts against physical book posts helps libraries understand patron preferences and shift focus toward digital services.",
       "wrongExplanations": {
-        "A": "This formula inverts the numerator and denominator, dividing impressions or followers by interactions instead of interactions by impressions or followers.",
-        "C": "Dividing zero-result searches by total OPAC visits calculates a discovery failure rate under Search Engine Analytics, not Engagement Rate.",
-        "D": "Dividing inbound links by outbound links compares web hyperlink ratios (Layer 5) rather than social media engagement."
+        "B": "Hyperlink co-link partnerships belong to Hyperlink Analytics when third parties link two sites together.",
+        "C": "Mapping geographic branch deficits belongs to Location Analytics rather than comparing digital versus physical book post interactions.",
+        "D": "Search engine directory submissions belong to Search Engine Analytics rather than evaluating patron content preferences."
       }
     },
     {
       "number": 31,
       "topic": "Layer 3: Actions Analytics",
-      "question": "A library tests posting promotional content for workshops as short videos, infographics, carousel posts, and event posters, and compares which receives the highest engagement. Which Actions Analytics library application is this?",
+      "question": "A library launches a social media post about a **new digital archive** and tracks shares, likes, and comments to determine whether patrons want more digital projects. Which library application does this represent?",
       "options": {
-        "A": "Understanding patron preferences and refining content strategy",
-        "B": "Geospatial mapping of campus branches",
-        "C": "Auditing MARC21 catalog records",
-        "D": "Measuring crawler indexing speed"
+        "A": "Improving mobile device OS compatibility",
+        "B": "Analyzing external academic citations",
+        "C": "Analyzing the success of library campaigns",
+        "D": "Monitoring keyword popularity in Google Trends"
       },
-      "answer": "A",
-      "explanation": "Comparing engagement across post formats (short videos vs. infographics vs. carousels vs. posters) helps refine content strategy based on patron preferences.",
+      "answer": "C",
+      "explanation": "Tracking shares, likes, and comments on a new digital archive post allows libraries to analyze campaign success and gauge interest in future digital projects.",
       "wrongExplanations": {
-        "B": "Comparing post formats evaluates content engagement (Layer 2) rather than mapping physical campus branch locations (Layer 7).",
-        "C": "Auditing MARC21 catalog records is bibliographic quality control rather than testing social media post format performance.",
-        "D": "Measuring crawler indexing speed relates to Search Engine Optimization (Layer 6) rather than comparing video, infographic, and carousel engagement."
+        "A": "Improving mobile OS compatibility is a Mobile Analytics accessibility goal rather than evaluating campaign post interactions.",
+        "B": "Analyzing external academic citations belongs to Hyperlink Analytics rather than measuring social media post engagement.",
+        "D": "Monitoring keyword popularity in Google Trends belongs to Search Engine Analytics rather than tracking campaign likes and shares."
       }
     },
     {
       "number": 32,
       "topic": "Layer 3: Actions Analytics",
-      "question": "In the Actions Analytics Infographic, a student repeatedly shares a library webinar post and tags friends. What role is this student playing?",
+      "question": "In the Chapter 7 **virtual reading event** scenario, a library notices one user consistently shares library content and holds a large follower base. What strategic step should the library take?",
       "options": {
-        "A": "A crawler bot",
-        "B": "An **amplifier** who can be collaborated with to support outreach",
-        "C": "A zero-result searcher",
-        "D": "A static text repository"
+        "A": "Block that user's comments to keep engagement counts neutral",
+        "B": "Remove the virtual event post once likes exceed shares",
+        "C": "Switch from social media promotion to print postal flyers only",
+        "D": "Collaborate on future promotions to leverage their reach"
       },
-      "answer": "B",
-      "explanation": "Users who consistently share posts and tag peers act as organic Amplifiers whom libraries can partner with to widen outreach.",
+      "answer": "D",
+      "explanation": "In the Chapter 7 virtual reading event example, the library should collaborate on future promotions with an active high-follower user who consistently shares library content.",
       "wrongExplanations": {
-        "A": "A crawler bot is an automated search engine indexing program (Layer 6), whereas this student is an engaged human patron.",
-        "C": "A zero-result searcher is a user whose OPAC or site query returns no matches, not someone actively sharing library posts.",
-        "D": "A static text repository stores unchanging long-form articles (Layer 1) rather than actively amplifying social media outreach."
+        "A": "Blocking an engaged user removes valuable organic advocacy instead of leveraging their reach to promote library events.",
+        "B": "Removing a successful post prematurely eliminates ongoing engagement and outreach visibility.",
+        "C": "Abandoning social media for print flyers forfeits the amplification advantages of influential online sharers."
       }
     },
     {
       "number": 33,
       "topic": "Layer 3: Actions Analytics",
-      "question": "Which **THREE (3)** tools are listed in the Chapter 7 Module and Infographics for **Actions Analytics**, along with its three key metrics?",
+      "question": "Which **THREE (3)** tools are specifically listed in Chapter 7 for performing **Actions Analytics**?",
       "options": {
-        "A": "VOSON, Webometric Analyst, Open Site Explorer; metrics: in-links, out-links, referral traffic",
-        "B": "Hootsuite, Facebook Insights, TweetReach; metrics: engagement rate, click-throughs, shares",
-        "C": "Google Mobile Analytics, Mixpanel, Countly; metrics: session duration, feature usage, retention",
-        "D": "Tweepsmap, Google Fusion Tables, Esri; metrics: heat maps, geo-distribution, high-demand areas"
+        "A": "VOSON, Webometric Analyst, and Open Site Explorer",
+        "B": "Hootsuite, Facebook Insights, and TweetReach",
+        "C": "Google Mobile Analytics, Mixpanel, and Countly",
+        "D": "Tweepsmap, Google Fusion Tables, and Esri"
       },
       "answer": "B",
-      "explanation": "Hootsuite, Facebook Insights, TweetReach; metrics: engagement rate, click-throughs, shares",
+      "explanation": "Hootsuite, Facebook Insights, and TweetReach are the three tools covered in Chapter 7 for managing profiles and analyzing social media user actions.",
       "wrongExplanations": {
-        "A": "VOSON, Webometric Analyst, and Open Site Explorer along with in-links and out-links belong to Hyperlink Analytics (Layer 5).",
-        "C": "Google Mobile Analytics, Mixpanel, and Countly with session duration and retention belong to Mobile Analytics (Layer 4).",
-        "D": "Tweepsmap, Google Fusion Tables, and Esri with heat maps and geo-distribution belong to Location Analytics (Layer 7)."
+        "A": "VOSON, Webometric Analyst, and Open Site Explorer are Hyperlink Analytics tools for analyzing web link structures and backlinks.",
+        "C": "Google Mobile Analytics, Mixpanel, and Countly are Mobile Analytics tools for tracking app behavior and retention.",
+        "D": "Tweepsmap, Google Fusion Tables, and Esri are Location Analytics tools for mapping geographic distributions."
       }
     },
     {
       "number": 34,
-      "topic": "Layer 4/5: Hyperlink Analytics",
-      "question": "What does **Hyperlink Analytics** examine to reveal online traffic patterns, content influence, and web connectivity?",
+      "topic": "Layer 4: Hyperlink Analytics",
+      "question": "What do hyperlinks embedded in tweets, posts, and comments enable **Hyperlink Analytics** to reveal?",
       "options": {
-        "A": "Audio recordings from reference interviews",
-        "B": "Hyperlinks (URLs) embedded in tweets, posts, comments, and webpages",
-        "C": "Physical barcode stickers inside library books",
-        "D": "Smartphone battery consumption during app sessions"
+        "A": "Traffic origin, destination, web presence, and site connectivity",
+        "B": "Emotional polarity inside short user reviews",
+        "C": "Smartphone battery life and screen swipe velocity",
+        "D": "Human-edited website categories in print directories"
       },
-      "answer": "B",
-      "explanation": "Hyperlinks/URLs embedded in tweets, posts, comments, and webpages",
+      "answer": "A",
+      "explanation": "Hyperlink Analytics examines URLs embedded in tweets, posts, comments, and user-generated content to trace traffic origin and destination, measure web presence, and map site interconnectedness.",
       "wrongExplanations": {
-        "A": "Audio recordings from reference interviews are verbal interaction logs rather than web URLs analyzed by Hyperlink Analytics.",
-        "C": "Physical barcode stickers track print circulation inventory inside the library rather than online hyperlink connectivity.",
-        "D": "Smartphone battery consumption is a device hardware metric unrelated to analyzing URLs across webpages and social posts."
+        "B": "Emotional polarity in short user reviews is analyzed by Sentiment Analysis under Text Analytics rather than Hyperlink Analytics.",
+        "C": "Smartphone battery life and swipe velocity are device and Mobile Analytics considerations rather than URL connectivity.",
+        "D": "Human-edited website directories belong to Search Engine Analytics rather than embedded social media hyperlink tracking."
       }
     },
     {
       "number": 35,
-      "topic": "Layer 4/5: Hyperlink Analytics",
-      "question": "A university blog publishes an article that includes a direct link pointing **to** the library's digital archive. From the library's perspective, what type of hyperlink is this and why is it valuable?",
+      "topic": "Layer 4: Hyperlink Analytics",
+      "question": "When an educational blog or online academic platform embeds a link directing external visitors **to** a library's website, how is that link classified and why does it matter?",
       "options": {
-        "A": "An Out-Link; it sends library patrons away from the library site.",
-        "B": "An **In-Link** (inbound link / backlink); it drives external visitors to the library and contributes to web visibility and search engine ranking.",
-        "C": "A Co-Link; it deletes duplicate URLs.",
-        "D": "A Broken Linktree; it blocks proxy authentication."
+        "A": "As an Out-Link; it sends library patrons away to partner institutions",
+        "B": "As a Co-Link; it prevents search engines from indexing the library site",
+        "C": "As an In-Link; it brings external visitors to the site and contributes to visibility and search engine ranking",
+        "D": "As a Metasearch Link; it combines results from Dogpile and Bing"
       },
-      "answer": "B",
-      "explanation": "In-Link / inbound link / backlink; drives external traffic and supports visibility/SEO",
+      "answer": "C",
+      "explanation": "In-Links direct external traffic toward a website (such as educational blogs linking to a library site), bringing visitors and improving visibility and search engine ranking.",
       "wrongExplanations": {
-        "A": "An Out-Link originates on the library's own page to send users elsewhere, whereas a university blog linking to the library creates an In-Link.",
-        "C": "A Co-Link occurs when a third site links to two different sites together and does not delete duplicate URLs.",
-        "D": "A Broken Linktree is a malfunctioning social bio referral page rather than a valid inbound link from a university blog."
+        "A": "An Out-Link originates from the library's own page to send users outward, whereas external blogs linking inward create In-Links.",
+        "B": "A Co-Link occurs when two separate sites receive links from a common third source, and neither blocks search indexing.",
+        "D": "Metasearch engines aggregate results across search engines under Search Engine Analytics rather than measuring inbound links."
       }
     },
     {
       "number": 36,
-      "topic": "Layer 4/5: Hyperlink Analytics",
-      "question": "A library webpage or social media post includes links pointing **to** JSTOR, Scopus, partner institutions, and online tutorials. What type of hyperlinks are these?",
+      "topic": "Layer 4: Hyperlink Analytics",
+      "question": "A library includes links on its website and social media posts pointing outward to **research databases and partner institutions**. What type of hyperlink is this?",
       "options": {
-        "A": "In-Links",
-        "B": "**Out-Links**",
-        "C": "Co-Links",
-        "D": "Metasearch Links"
+        "A": "In-Link",
+        "B": "Co-Link",
+        "C": "Referral Tag",
+        "D": "Out-Link"
       },
-      "answer": "B",
-      "explanation": "Out-Links are hyperlinks originating on the library's page or posts that direct users outward to external resources like JSTOR, Scopus, or tutorials.",
+      "answer": "D",
+      "explanation": "Out-Links originate from a website and send users outward to external sites such as research databases or partner institutions, signaling relationships.",
       "wrongExplanations": {
-        "A": "In-Links point from external sites into the library's portal, whereas these links go outward from the library to external databases.",
-        "C": "Co-Links occur when two separate sites both receive links from a common third-party source, not when the library links outward.",
-        "D": "Metasearch Links is not a hyperlink category; metasearch engines belong to Search Engine Analytics (Layer 6)."
+        "A": "In-Links bring external traffic inward to a website, whereas links pointing outward from the library to databases are Out-Links.",
+        "B": "Co-Links occur when a third-party website links to two different sites together rather than a site linking outward directly.",
+        "C": "Referral Tag is not one of the three hyperlink types defined in Chapter 7 alongside In-Links, Out-Links, and Co-Links."
       }
     },
     {
       "number": 37,
-      "topic": "Layer 4/5: Hyperlink Analytics",
-      "question": "What is a **Co-Link** in Hyperlink Analytics?",
+      "topic": "Layer 4: Hyperlink Analytics",
+      "question": "If a news article links to both a **public library** and an **academic journal**, what type of hyperlink relationship connects those two websites and what does it signify?",
       "options": {
-        "A": "A hyperlink that fails to load on mobile browsers",
-        "B": "When **two different websites both receive hyperlinks from the same third-party source** (e.g., a news article linking to both a public library and an academic journal), indicating thematic similarity or shared relevance",
-        "C": "Two hyperlinks pointing back and forth between the exact same webpage",
-        "D": "A paid advertisement link on Google Search"
+        "A": "An In-Link pair signifying mobile app retention",
+        "B": "A Co-Link, indicating thematic similarity or shared relevance between the two sites",
+        "C": "An Out-Link loop signifying negative user sentiment",
+        "D": "A Directed Edge signifying a one-way Twitter follow"
       },
       "answer": "B",
-      "explanation": "Two different websites both linked by the same third-party source, indicating similarity/shared relevance",
+      "explanation": "Co-Links occur when two different websites both receive hyperlinks from the same third-party source—such as a news article linking to both a public library and an academic journal—indicating similarity or shared relevance.",
       "wrongExplanations": {
-        "A": "A link that fails to load on mobile browsers is simply a broken link or mobile compatibility error, not a Co-Link.",
-        "C": "Two pages linking directly back and forth to each other represent reciprocal in-links and out-links rather than third-party co-linking.",
-        "D": "A paid Google Search ad link is sponsored search marketing rather than an organic structural relationship between two co-cited sites."
+        "A": "In-Links measure external inbound traffic to a site rather than mobile app retention rates.",
+        "C": "Out-Links direct users outward to external sites and do not represent negative sentiment loops.",
+        "D": "Directed edges belong to Social Network Analysis on platforms like Twitter rather than third-party webpage co-linking."
       }
     },
     {
       "number": 38,
-      "topic": "Layer 4/5: Hyperlink Analytics",
-      "question": "Which of the following is an application of Hyperlink Analytics highlighted in the Chapter 7 Study Notes and Module?",
+      "topic": "Layer 4: Hyperlink Analytics",
+      "question": "Which set of library reference applications belongs directly to **Hyperlink Analytics** in Chapter 7?",
       "options": {
-        "A": "Diagnosing broken redirect links in social media bio linktrees that block students from reaching database proxy portals, and tracking which external sites/news portals drive traffic to catalogs or LibGuides",
-        "B": "Running LDA topic modeling on Facebook comment threads",
-        "C": "Measuring whether patrons use Android or iOS smartphones",
-        "D": "Identifying peak seasonal demand for resume-building workshops"
+        "A": "Tracking external citations, social referral paths, partner networks, and SEO",
+        "B": "Measuring positive/negative tweet emotion, identifying trending AI topics, and mining purchase intent",
+        "C": "Tracking smartphone screen size, session duration, and in-app book hold clicks",
+        "D": "Mapping postal codes, GPS check-ins, and IP-based regional clusters"
       },
       "answer": "A",
-      "explanation": "Diagnosing broken bio linktrees and tracking external referral traffic to catalogs/LibGuides",
+      "explanation": "Chapter 7 highlights four library applications of Hyperlink Analytics: tracking external citations, analyzing social user pathways, building collaborative networks via out-links/co-links, and boosting SEO via quality in-links.",
       "wrongExplanations": {
-        "B": "Running LDA topic modeling on comment threads is a Text Analytics (Layer 1) technique rather than a Hyperlink Analytics application.",
-        "C": "Measuring Android versus iOS device share belongs to Mobile Analytics (Layer 4) rather than hyperlink analysis.",
-        "D": "Identifying seasonal demand peaks for resume workshops is a Search Trend Analytics (Layer 6) application using Google Trends."
+        "B": "Sentiment polarity, trending topics, and purchase intent are core concepts of Text Analytics rather than Hyperlink Analytics.",
+        "C": "Smartphone screen size, session duration, and in-app clicks are tracked under Mobile Analytics rather than Hyperlink Analytics.",
+        "D": "Postal codes, GPS check-ins, and IP regional clusters belong to Location Analytics rather than web link analysis."
       }
     },
     {
       "number": 39,
-      "topic": "Layer 4/5: Hyperlink Analytics",
-      "question": "In the **5-Step Hyperlink Analytics Process** (Hyperlink Analytics Infographic), what occurs during Step 2 (*Organize the links*)?",
+      "topic": "Layer 4: Hyperlink Analytics",
+      "question": "A public library promotes a new digital collection online and discovers through Hyperlink Analytics that a **prominent local news site** frequently links to the collection and drives heavy traffic. What action does Chapter 7 recommend?",
       "options": {
-        "A": "Removing stop-words and performing stemming",
-        "B": "Separating collected URLs into **in-links, out-links, and co-links**",
-        "C": "Grouping users by postal code and latitude/longitude",
-        "D": "Calculating DAU and MAU retention ratios"
+        "A": "Remove all external links to stop referral traffic from the news site",
+        "B": "Discontinue the digital collection because external sites are linking to it",
+        "C": "Reach out to the local news site to pursue further collaboration opportunities",
+        "D": "Replace the digital collection URL with a postal address listing"
       },
-      "answer": "B",
-      "explanation": "Step 2 ('Organize the links') in the 5-step Hyperlink Analytics workflow sorts captured URLs into In-Links (incoming), Out-Links (outgoing), and Co-Links (linked together).",
+      "answer": "C",
+      "explanation": "When a prominent local news site frequently links to and drives traffic toward a public library's digital collection, the library should reach out for further collaboration.",
       "wrongExplanations": {
-        "A": "Removing stop-words and stemming are NLP text-cleaning steps in Text Analytics (Layer 1), not organizing hyperlinks.",
-        "C": "Grouping users by postal code and coordinates belongs to Location Analytics (Layer 7) rather than Step 2 of Hyperlink Analytics.",
-        "D": "Calculating DAU and MAU retention ratios is an Engagement & Retention step in Mobile Analytics (Layer 4)."
+        "A": "Removing links from a high-referring news site cuts off valuable external visitors instead of building partnerships.",
+        "B": "Discontinuing a digital collection because it earns external links wastes strong community visibility and traffic.",
+        "D": "Replacing a digital collection URL with a postal address eliminates online access rather than expanding web collaboration."
       }
     },
     {
       "number": 40,
-      "topic": "Layer 4/5: Hyperlink Analytics",
-      "question": "Which **THREE (3)** tools are specifically cited in the Chapter 7 Module and Infographics for **Hyperlink Analytics**?",
+      "topic": "Layer 4: Hyperlink Analytics",
+      "question": "Which **THREE (3)** tools are identified in Chapter 7 for constructing hyperlink networks, conducting web impact analysis, and comparing backlinks?",
       "options": {
-        "A": "Semantria, Lexalytics, Voyant Tools",
-        "B": "VOSON, Webometric Analyst, Open Site Explorer",
-        "C": "Flocker, Reach, Mentionmapp",
-        "D": "Google Trends, SEMrush, Moz"
+        "A": "Semantria, Lexalytics, and Hootsuite",
+        "B": "Flocker, Reach, and Mentionmapp",
+        "C": "Google Trends, SEMrush, and Moz",
+        "D": "VOSON, Webometric Analyst, and Open Site Explorer"
       },
-      "answer": "B",
-      "explanation": "VOSON, Webometric Analyst, and Open Site Explorer are the three Hyperlink Analytics tools cited in the Chapter 7 Module and Infographics.",
+      "answer": "D",
+      "explanation": "VOSON, Webometric Analyst, and Open Site Explorer are the three Hyperlink Analytics tools covered in Chapter 7.",
       "wrongExplanations": {
-        "A": "Semantria, Lexalytics, and Voyant Tools are Text Analytics (Layer 1) tools for sentiment and topic mining, not hyperlink tools.",
-        "C": "Flocker, Reach, and Mentionmapp are Social Network Analysis (Layer 3) tools for mapping Twitter retweet and mention graphs.",
-        "D": "Google Trends, SEMrush, and Moz are Search Engine Analytics (Layer 6) tools for keyword trends and SEO."
+        "A": "Semantria and Lexalytics belong to Text Analytics, while Hootsuite belongs to Actions Analytics.",
+        "B": "Flocker, Reach, and Mentionmapp are Twitter Network Analytics tools for retweet, hashtag, and mention graphs.",
+        "C": "Google Trends, SEMrush, and Moz are Search Engine Analytics tools for keyword trends and SEO performance."
       }
     },
     {
       "number": 41,
-      "topic": "Layer 5/4: Mobile Analytics",
-      "question": "How do the **two main areas** of Mobile Analytics differ?",
+      "topic": "Layer 5: Mobile Analytics",
+      "question": "How does **Mobile Web Analytics** differ from **Mobile Apps Analytics**?",
       "options": {
-        "A": "Mobile Web Analytics tracks physical book checkouts; Mobile Apps Analytics tracks desktop browser cookies.",
-        "B": "**Mobile Web Analytics** tracks user behavior on mobile-optimized websites (device type, screen resolution, mobile OS, navigation), whereas **Mobile Apps Analytics** focuses on interactions inside mobile apps (app usage, sessions, features used, retention, in-app actions).",
-        "C": "Mobile Web Analytics only works on iOS; Mobile Apps Analytics only works on Windows PCs.",
-        "D": "There is no distinction between mobile websites and mobile apps."
+        "A": "Mobile Web Analytics measures physical print circulation, whereas Mobile Apps Analytics tracks desktop email clicks",
+        "B": "Mobile Web tracks mobile-optimized sites; Mobile Apps tracks in-app interactions",
+        "C": "Mobile Web Analytics tracks only iOS tablets, whereas Mobile Apps Analytics tracks only desktop web browsers",
+        "D": "Mobile Web Analytics requires GIS mapping software, whereas Mobile Apps Analytics uses Excel sentiment plugins"
       },
       "answer": "B",
-      "explanation": "Mobile Web = mobile-optimized websites [device, screen size, OS]; Mobile Apps = interactions inside apps [usage, sessions, features, retention]",
+      "explanation": "Mobile Web Analytics tracks user behavior on mobile-optimized websites (device type, screen resolution, mobile OS), whereas Mobile Apps Analytics analyzes interactions inside mobile apps (demographics, behaviors, purchases, engagement).",
       "wrongExplanations": {
-        "A": "Mobile Web Analytics tracks mobile browser interactions, not physical book checkouts, and Mobile Apps Analytics tracks native apps, not desktop cookies.",
-        "C": "Both Mobile Web and Mobile Apps Analytics operate across major mobile platforms including Android and iOS, not exclusive OS silos.",
-        "D": "Chapter 7 explicitly separates mobile browser tracking (Mobile Web) from in-app behavior tracking (Mobile Apps) as two distinct areas."
+        "A": "Both Mobile Web and Mobile Apps Analytics examine digital mobile behavior rather than physical print circulation or desktop emails.",
+        "C": "Both mobile analytics areas track smartphones and tablets across multiple mobile operating systems rather than single-device silos.",
+        "D": "GIS mapping belongs to Location Analytics and Excel sentiment plugins like Semantria belong to Text Analytics."
       }
     },
     {
       "number": 42,
-      "topic": "Layer 5/4: Mobile Analytics",
-      "question": "Which of the following is **NOT** one of the four **Key Aspects of Mobile Analytics** in the Chapter 7 Module?",
+      "topic": "Layer 5: Mobile Analytics",
+      "question": "Which **FOUR (4)** Key Aspects form the core of Mobile Analytics in Chapter 7?",
       "options": {
-        "A": "User Behavior Tracking (clicks, taps, swipes, time spent on screens, navigation paths)",
-        "B": "User Demographics (age, location, device type)",
-        "C": "Engagement & Retention (frequency of use, session duration, retention rates, DAU/MAU)",
-        "D": "Directory Submission to Human Editors"
+        "A": "User Behavior Tracking, User Demographics, Engagement and Retention, and In-App Purchases and Revenue",
+        "B": "Sentiment Analysis, Trend Mining, Intent Mining, and Static Text Archiving",
+        "C": "Nodes, Links, Degree Centrality, and Betweenness Centrality",
+        "D": "In-Links, Out-Links, Co-Links, and Metasearch Aggregation"
       },
-      "answer": "D",
-      "explanation": "Directory Submission to Human Editors belongs to Search Engine Analytics",
+      "answer": "A",
+      "explanation": "Chapter 7 identifies four Key Aspects of Mobile Analytics: User Behavior Tracking, User Demographics, Engagement and Retention, and In-App Purchases and Revenue.",
       "wrongExplanations": {
-        "A": "User Behavior Tracking (taps, swipes, screens, navigation paths) is explicitly listed as one of the four Key Aspects of Mobile Analytics.",
-        "B": "User Demographics (age, location, device type) is one of the four Key Aspects of Mobile Analytics in the Chapter 7 Module.",
-        "C": "Engagement & Retention (session duration, frequency, DAU/MAU) is explicitly included among the four Key Aspects of Mobile Analytics."
+        "B": "Sentiment Analysis, Trend Mining, Intent Mining, and Static Text belong to Text Analytics rather than Mobile Analytics.",
+        "C": "Nodes, Links, Degree Centrality, and Betweenness Centrality are Social Network Analysis graph concepts.",
+        "D": "In-Links, Out-Links, and Co-Links belong to Hyperlink Analytics, and Metasearch belongs to Search Engine Analytics."
       }
     },
     {
       "number": 43,
-      "topic": "Layer 5/4: Mobile Analytics",
-      "question": "According to the Mobile Analytics Infographic, how is the fourth key aspect—**In-App Purchases & Revenue**—adapted for non-profit library environments?",
+      "topic": "Layer 5: Mobile Analytics",
+      "question": "In Mobile Analytics, why is tracking **User Demographics** (such as whether patrons primarily use smartphones or tablets) valuable for a library?",
       "options": {
-        "A": "Libraries must charge commercial fees for every OPAC search.",
-        "B": "For libraries, it can be adapted to **service usage and feature value**.",
-        "C": "Libraries ignore mobile apps altogether.",
-        "D": "Libraries convert all print books into paid in-app microtransactions."
+        "A": "It determines which postal codes lack a physical branch building",
+        "B": "It measures how many external academic blogs link to the library's homepage",
+        "C": "It directly guides the design, layout, compatibility, and functionality of the library's mobile app",
+        "D": "It identifies which human editors maintain web directories"
       },
-      "answer": "B",
-      "explanation": "Since libraries are non-profit institutions, the commercial 'In-App Purchases & Revenue' mobile metric is adapted to track Service Usage and Feature Value (e.g., book holds vs. journal searches).",
+      "answer": "C",
+      "explanation": "Knowing demographic device patterns—such as whether patrons primarily use smartphones or tablets—directly shapes how a library designs and structures its mobile app.",
       "wrongExplanations": {
-        "A": "Libraries operate as non-profit service agencies and do not charge commercial fees per OPAC search.",
-        "C": "Libraries actively track mobile app usage (like UiTM Mobile Library) rather than ignoring mobile analytics.",
-        "D": "Converting print books into paid in-app microtransactions contradicts free academic/public library access principles."
+        "A": "Identifying postal codes lacking physical branches is a Location Analytics decision rather than Mobile Demographics.",
+        "B": "Counting inbound links from academic blogs belongs to Hyperlink Analytics rather than mobile device demographics.",
+        "D": "Human-edited web directories belong to Search Engine Analytics rather than mobile user demographic tracking."
       }
     },
     {
       "number": 44,
-      "topic": "Layer 5/4: Mobile Analytics",
-      "question": "A library's mobile app analytics show that patrons spend substantial time searching for journal articles, while very few users place book holds. Based on the Chapter 7 Module and Mobile Infographic, what action should the library take?",
+      "topic": "Layer 5: Mobile Analytics",
+      "question": "Which library actions illustrate **Tracking Mobile Engagement**, **Analyzing App Usage**, and **Enhancing Mobile Reference Services** in Chapter 7?",
       "options": {
-        "A": "Remove journal search from the app completely",
-        "B": "Prioritize improving access/features for academic journals and promote or simplify lesser-used features like book holds",
-        "C": "Disable the mobile app and revert to paper hold slips",
-        "D": "Stop tracking session duration"
+        "A": "Submitting website details to Yahoo Directory and auditing external backlinks",
+        "B": "Counting physical gate turnstiles and tracking postal mail inquiries",
+        "C": "Mapping Twitter follower cities and hosting pop-up neighborhood events",
+        "D": "Monitoring popular features, peak sections, and app reference queries"
       },
-      "answer": "B",
-      "explanation": "Prioritize improving journal access and promote/simplify book holds",
+      "answer": "D",
+      "explanation": "Mobile Analytics helps libraries monitor popular app features, identify peak times and popular sections to promote underutilized services, and examine app reference queries to create targeted guides.",
       "wrongExplanations": {
-        "A": "Removing journal search would eliminate the very feature patrons value and use most heavily in the app.",
-        "C": "Disabling the app and reverting to paper slips abandons digital convenience instead of fixing underused hold workflows.",
-        "D": "Stopping session duration tracking removes diagnostic visibility instead of improving popular and underperforming app features."
+        "A": "Yahoo Directory submissions and external backlink audits belong to Search Engine and Hyperlink Analytics.",
+        "B": "Physical gate turnstiles and postal inquiries represent traditional physical counts and Location data rather than Mobile Analytics.",
+        "C": "Mapping Twitter follower cities and hosting pop-up neighborhood events are Location Analytics applications."
       }
     },
     {
       "number": 45,
-      "topic": "Layer 5/4: Mobile Analytics",
-      "question": "If Mobile Analytics reveals that most patrons access the library website from **smartphones rather than tablets**, and frequently submit the same mobile reference question about remote database access from home, what should the library do?",
+      "topic": "Layer 5: Mobile Analytics",
+      "question": "A library launches a mobile app for catalog searching, book holds, and reference services. Analytics show patrons spend substantial time **searching for journal articles** while **fewer users place book holds**. What should the library do?",
       "options": {
-        "A": "Optimize layout/compatibility primarily for smartphone screens and create a clearer mobile guide or FAQ for remote database access",
-        "B": "Design the site exclusively for 27-inch desktop monitors",
-        "C": "Require students to visit the physical reference desk for all mobile queries",
-        "D": "Block WhatsApp reference inquiries"
+        "A": "Delete journal search from the mobile app immediately",
+        "B": "Prioritize improving access to academic journals or actively promote lesser-known features like book holds",
+        "C": "Restrict the mobile app to tablet screens only",
+        "D": "Stop tracking session duration and retention rates"
       },
-      "answer": "A",
-      "explanation": "Optimize design/compatibility for smartphone screens and create a clearer mobile guide/FAQ for remote database access",
+      "answer": "B",
+      "explanation": "When app analytics show patrons spend heavy time searching for journal articles but place few book holds, the library should prioritize improving journal access or promoting lesser-known features like book holds.",
       "wrongExplanations": {
-        "B": "Designing exclusively for 27-inch desktops ignores data showing most patrons visit on small smartphone screens.",
-        "C": "Forcing students to visit the physical desk contradicts remote mobile convenience and fails to solve the remote access confusion.",
-        "D": "Blocking WhatsApp reference inquiries cuts off a popular mobile support channel instead of clarifying remote access instructions."
+        "A": "Deleting journal search removes the very feature patrons spend the most time using in the library mobile app.",
+        "C": "Restricting the app to tablets excludes smartphone users instead of improving underused book-hold workflows.",
+        "D": "Stopping session and retention tracking eliminates the diagnostic insight needed to refine app services."
       }
     },
     {
       "number": 46,
-      "topic": "Layer 5/4: Mobile Analytics",
-      "question": "What is the correct 5-step sequence in the Mobile Analytics Infographic?",
+      "topic": "Layer 5: Mobile Analytics",
+      "question": "Which **THREE (3)** metrics are grouped under the **Engagement and Retention** aspect of Mobile Analytics in Chapter 7?",
       "options": {
-        "A": "Collect mobile data → Organize the data (by device, feature, action) → Analyze patterns → Generate insights → Take action",
-        "B": "Take action → Collect mobile data → Analyze patterns → Organize the data → Generate insights",
-        "C": "Analyze patterns → Generate insights → Collect mobile data → Organize the data → Take action",
-        "D": "Organize the data → Collect mobile data → Take action → Analyze patterns → Generate insights"
+        "A": "Frequency of app usage, duration of sessions, and retention rates",
+        "B": "Keyword placement, inbound links, and clean HTML structure",
+        "C": "Likes, dislikes, and hashtag mentions",
+        "D": "Latitude, longitude, and postal ZIP codes"
       },
       "answer": "A",
-      "explanation": "Collect mobile data → Organize → Analyze patterns → Generate insights → Take action",
+      "explanation": "Under Engagement and Retention, Chapter 7 specifies frequency of app usage, duration of sessions, and retention rates.",
       "wrongExplanations": {
-        "B": "Taking action cannot precede data collection, organization, pattern analysis, and insight generation in the workflow.",
-        "C": "Analyzing patterns and generating insights cannot happen before mobile data has been collected and organized.",
-        "D": "Organizing data and taking action before collecting mobile data reverses the sequential logic of the 5-step process."
+        "B": "Keyword placement, inbound links, and clean HTML structure are SEO ranking factors under Search Engine Analytics.",
+        "C": "Likes, dislikes, and hashtag mentions are user actions and social network ties rather than mobile retention metrics.",
+        "D": "Latitude, longitude, and postal ZIP codes are geospatial location data sources rather than mobile engagement measures."
       }
     },
     {
       "number": 47,
-      "topic": "Layer 5/4: Mobile Analytics",
-      "question": "Which **THREE (3)** tools and **THREE (3)** key metrics belong to **Mobile Analytics** in Chapter 7?",
+      "topic": "Layer 5: Mobile Analytics",
+      "question": "Which **THREE (3)** tools are listed in Chapter 7 for analyzing mobile app usage, interactions, and real-time mobile behavior?",
       "options": {
-        "A": "Hootsuite, Facebook Insights, TweetReach; metrics: shares, likes, retweets",
-        "B": "Google Mobile Analytics, Mixpanel, Countly; metrics: **session duration, feature usage, retention**",
-        "C": "VOSON, Webometric Analyst, Open Site Explorer; metrics: in-links, out-links, co-links",
-        "D": "Tweepsmap, Google Fusion Tables, Esri; metrics: heat maps, geo-distribution, high-demand areas"
+        "A": "NodeXL, UCINET, and Pajek",
+        "B": "Hootsuite, Facebook Insights, and TweetReach",
+        "C": "Google Mobile Analytics, Mixpanel, and Countly",
+        "D": "VOSON, Webometric Analyst, and Open Site Explorer"
       },
-      "answer": "B",
-      "explanation": "Google Mobile Analytics, Mixpanel, Countly; metrics: session duration, feature usage, retention",
+      "answer": "C",
+      "explanation": "Google Mobile Analytics, Mixpanel, and Countly are the three tools highlighted in Chapter 7 for mobile app usage, engagement, and behavior analytics.",
       "wrongExplanations": {
-        "A": "Hootsuite, Facebook Insights, and TweetReach with shares, likes, and retweets belong to Actions Analytics (Layer 2).",
-        "C": "VOSON, Webometric Analyst, and Open Site Explorer with in-links, out-links, and co-links belong to Hyperlink Analytics (Layer 5).",
-        "D": "Tweepsmap, Google Fusion Tables, and Esri with heat maps and geo-distribution belong to Location Analytics (Layer 7)."
+        "A": "NodeXL, UCINET, and Pajek are Social Network Analysis tools for mapping graph structures and centrality.",
+        "B": "Hootsuite, Facebook Insights, and TweetReach are Actions Analytics tools for tracking social interactions and tweet reach.",
+        "D": "VOSON, Webometric Analyst, and Open Site Explorer are Hyperlink Analytics tools for analyzing web links and backlinks."
       }
     },
     {
       "number": 48,
       "topic": "Layer 6: Location Analytics",
-      "question": "What is the primary purpose of **Location Analytics (Spatial Analytics)**?",
+      "question": "How does **Location Analytics** help organizations deliver targeted services and customer segmentation?",
       "options": {
-        "A": "Analyzing text sentiment polarity in book reviews",
-        "B": "Collecting and analyzing geospatial data to understand where users are located, how they move, and how geographic location shapes behavior and service needs",
-        "C": "Crawling external backlinks for Google ranking",
-        "D": "Tracking retweet cascades on hashtags"
+        "A": "By filtering dynamic tweets from static blog posts",
+        "B": "By evaluating the HTML page speed of desktop web portals",
+        "C": "By counting how many times a post is retweeted across hashtag networks",
+        "D": "By analyzing geospatial data on user context and geography"
       },
-      "answer": "B",
-      "explanation": "Collecting/analyzing geospatial data to understand user location, movement, and location-based needs",
+      "answer": "D",
+      "explanation": "Location Analytics collects and analyzes geospatial data from social media to understand users' geographic context, movement patterns, and regional preferences.",
       "wrongExplanations": {
-        "A": "Analyzing text sentiment polarity in book reviews is the focus of Text Analytics (Layer 1), not spatial analysis.",
-        "C": "Crawling external backlinks for search ranking belongs to Hyperlink Analytics (Layer 5) and SEO (Layer 6).",
-        "D": "Tracking retweet cascades on hashtags is performed in Network Analytics (Layer 3) and Actions Analytics (Layer 2)."
+        "A": "Filtering dynamic tweets from static blog posts is part of Text Analytics rather than Location Analytics.",
+        "B": "Evaluating desktop HTML page speed belongs to Search Engine Optimization under Search Engine Analytics.",
+        "C": "Counting hashtag retweets belongs to Network and Actions Analytics rather than geospatial mapping."
       }
     },
     {
       "number": 49,
       "topic": "Layer 6: Location Analytics",
-      "question": "Which matching of **Location Data Source** to its description and example is **TRUE**?",
+      "question": "Which matching accurately pairs all **FOUR (4)** Sources of Location Data with their characteristics?",
       "options": {
-        "A": "Postal Address = exact real-time satellite tracking; GPS-Based = general city-level internet address",
-        "B": "Postal Address = city/locality/postcode (e.g., 560001); Latitude & Longitude = exact Earth coordinates (e.g., 12.9716° N, 77.5946° E); GPS-Based = precise real-time mobile tracking; IP-Based = general city/region internet location",
-        "C": "IP-Based = physical street mailing envelope; Latitude & Longitude = Twitter handle",
-        "D": "GPS-Based = manually categorized web directory; Postal Address = smartphone screen resolution"
+        "A": "Postal Address = real-time satellite tracking; GPS-Based = city/region IP lookup",
+        "B": "Postal = postcode; Lat/Long = Earth coordinates; GPS = real-time; IP = city/region",
+        "C": "Latitude & Longitude = Twitter mention graphs; IP-Based = handwritten library mailing labels",
+        "D": "GPS-Based = human-edited web directories; Postal Address = smartphone screen size"
       },
       "answer": "B",
-      "explanation": "Postal Address, Latitude & Longitude, GPS-Based, IP-Based accurately matched",
+      "explanation": "Chapter 7 covers four location data sources: Postal Address (city/locality/postcode), Latitude & Longitude (exact Earth coordinates via GPS), GPS-Based (real-time device tracking), and IP-Based (general city/region internet location).",
       "wrongExplanations": {
-        "A": "This reverses the definitions: Postal Address gives city/postcode level data, whereas GPS-Based provides exact real-time mobile tracking.",
-        "C": "IP-Based estimates general city/region location from internet addresses, and Latitude & Longitude are numeric Earth coordinates, not handles.",
-        "D": "GPS-Based uses satellite positioning rather than web directories, and Postal Address identifies geographic locality rather than screen size."
+        "A": "This swaps the descriptions: Postal Address identifies city and postcode areas, whereas GPS-Based provides accurate real-time tracking.",
+        "C": "Latitude and Longitude are exact Earth coordinates rather than social handles, and IP-Based gives general city/region internet location.",
+        "D": "GPS-Based uses satellite positioning rather than web directories, and Postal Address covers locality data rather than screen size."
       }
     },
     {
       "number": 50,
       "topic": "Layer 6: Location Analytics",
-      "question": "How does **Business Data-Driven Location Analytics** differ from **Social Media Data-Driven Location Analytics**?",
+      "question": "What distinguishes **Business Data-Driven Location Analytics** from **Social Media Data-Driven Location Analytics**?",
       "options": {
-        "A": "Business data-driven analyzes customer location data stored in internal business databases (e.g., deciding where to open branches), whereas social media data-driven uses GPS or IP-based data from social platforms to map user posts and regional engagement.",
-        "B": "Business data-driven only tracks Twitter hashtags; social media data-driven only tracks postal mail.",
-        "C": "Both rely exclusively on Google Search Console keyword logs.",
-        "D": "Business data-driven is illegal for public libraries."
+        "A": "Business data-driven uses customer DBs; social media uses GPS/IP social data",
+        "B": "Business data-driven relies solely on Twitter follower maps, whereas social media data-driven uses only paper postal surveys",
+        "C": "Both methods analyze exclusively internal library catalog search logs",
+        "D": "Social media data-driven cannot utilize GPS or IP-based coordinates"
       },
       "answer": "A",
-      "explanation": "Business data-driven uses internal customer DBs; Social media data-driven uses GPS/IP data from social platforms",
+      "explanation": "Business Data-Driven Location Analytics mines customer location data stored in internal business databases, whereas Social Media Data-Driven Location Analytics maps users, posts, and interactions using GPS or IP data from social platforms.",
       "wrongExplanations": {
-        "B": "Business data-driven location analytics relies on internal customer databases, not Twitter hashtags, while social media location analytics uses GPS/IP data, not postal mail.",
-        "C": "Google Search Console logs belong to Search Engine Analytics (Layer 6), whereas both location approaches analyze geospatial coordinates or addresses.",
-        "D": "Using internal patron/branch address data for library planning is standard and legal when anonymized under privacy guidelines, not illegal."
+        "B": "This reverses the data sources: Business data-driven uses internal customer databases, while social media data-driven uses GPS/IP social data.",
+        "C": "Internal catalog search logs belong to Search Engine Analytics rather than business or social media location datasets.",
+        "D": "Social media data-driven location analytics explicitly relies on GPS or IP-based data from social media platforms."
       }
     },
     {
       "number": 51,
       "topic": "Layer 6: Location Analytics",
-      "question": "A public library uses Location Analytics and discovers that a large concentration of its active digital library users and social media followers live in a neighborhood that **lacks a physical library branch**. According to the Module and Location Infographic, what decision does this evidence justify?",
+      "question": "A library discovers through Location Analytics that a community is **highly engaged on social media** but **not visiting the physical library**. Which library application applies here?",
       "options": {
-        "A": "Closing all existing library branches",
-        "B": "Justifying the creation of a **new physical branch**, **mobile library stops**, or stronger outreach/pop-up services in that underserved area",
-        "C": "Removing e-books from the catalog",
-        "D": "Blocking IP addresses from that neighborhood"
+        "A": "Improving mobile HTML page loading speed",
+        "B": "Replacing all print books with paid in-app features",
+        "C": "Developing targeted, location-specific promotional campaigns to encourage physical foot traffic",
+        "D": "Removing out-links from the library's research database page"
       },
-      "answer": "B",
-      "explanation": "Justifying a new physical branch, mobile library stops, or targeted outreach in the underserved area",
+      "answer": "C",
+      "explanation": "When a community engages strongly on social media without visiting the physical library, Location Analytics supports targeted promotional campaigns to encourage foot traffic.",
       "wrongExplanations": {
-        "A": "Closing all existing branches would reduce overall community access instead of expanding services to the underserved neighborhood.",
-        "C": "Removing e-books from the catalog harms the very digital library users active in that underserved neighborhood.",
-        "D": "Blocking IP addresses from an active user neighborhood would cut off engaged patrons rather than meeting their demonstrated demand."
+        "A": "HTML page loading speed is a technical SEO factor under Search Engine Analytics rather than a location-based outreach strategy.",
+        "B": "Replacing print books with paid in-app features contradicts free library access and ignores geographic foot-traffic promotion.",
+        "D": "Removing out-links disconnects users from partner databases and does not address local physical branch visits."
       }
     },
     {
       "number": 52,
       "topic": "Layer 6: Location Analytics",
-      "question": "According to the Location Analytics Infographic, if a library app shows many **evening logins from users in the city centre**, what does this indicate?",
+      "question": "In the Chapter 7 public library Twitter example, follower location mapping reveals that a large concentration of digital users lives in a **specific neighborhood lacking a physical library branch**. What decision does this finding support?",
       "options": {
-        "A": "City-centre residents never use digital resources.",
-        "B": "Urban users may rely heavily on **remote access services after work hours**.",
-        "C": "The library's GPS satellite is malfunctioning.",
-        "D": "Users prefer print encyclopedias at midnight."
+        "A": "Closing nearby library services in adjacent districts",
+        "B": "Stopping social media outreach to that neighborhood",
+        "C": "Replacing GPS tracking with manual web directory submissions",
+        "D": "Justifying a new physical branch or mobile library service"
       },
-      "answer": "B",
-      "explanation": "Urban users may rely heavily on remote access services after work hours",
+      "answer": "D",
+      "explanation": "Mapping Twitter followers to discover heavy digital library usage in a neighborhood without a physical branch justifies creating a new branch or mobile library service (or pop-up events) there.",
       "wrongExplanations": {
-        "A": "High evening logins prove that city-centre residents actively use digital library resources rather than avoiding them.",
-        "C": "Regular evening login clusters reflect human after-work study habits rather than indicating a GPS satellite malfunction.",
-        "D": "Digital app logins at night demonstrate online remote resource usage rather than a preference for physical print encyclopedias."
+        "A": "High digital demand in an unserved neighborhood calls for service expansion there rather than closing nearby branches.",
+        "B": "Halting outreach ignores an active digital user base instead of serving their local library needs.",
+        "C": "Manual web directory submissions belong to Search Engine Analytics and do not address physical neighborhood access gaps."
       }
     },
     {
       "number": 53,
       "topic": "Layer 6: Location Analytics",
-      "question": "Which **THREE (3)** tools are listed in the Chapter 7 Module and Infographics for **Location Analytics**?",
+      "question": "Which **THREE (3)** tools are highlighted in Chapter 7 for mapping Twitter follower geography, geo-tagging tabular data on Google Maps, and performing GIS spatial analysis?",
       "options": {
-        "A": "Google Trends, Google Search Console, Moz",
-        "B": "Tweepsmap (maps Twitter/X followers by country/state/city), Google Fusion Tables (geo-tagging tabular data on Google Maps), and Esri (GIS software for advanced spatial analysis)",
-        "C": "Semantria, Lexalytics, Hootsuite",
-        "D": "Mixpanel, Countly, NodeXL"
+        "A": "Google Trends, Google Search Console, and Moz",
+        "B": "Tweepsmap, Google Fusion Tables, and Esri",
+        "C": "Semantria, Lexalytics, and NodeXL",
+        "D": "Mixpanel, Countly, and VOSON"
       },
       "answer": "B",
-      "explanation": "Tweepsmap (follower geography), Google Fusion Tables (tabular geo-mapping), and Esri (GIS spatial mapping) are the three Location Analytics tools cited in Chapter 7.",
+      "explanation": "Tweepsmap (follower geography), Google Fusion Tables (geo-tagging tabular data on Google Maps), and Esri (GIS spatial software) are the three Location Analytics tools in Chapter 7.",
       "wrongExplanations": {
-        "A": "Google Trends, Google Search Console, and Moz are Search Engine Analytics (Layer 6) tools for SEO and keyword trends.",
-        "C": "Semantria and Lexalytics belong to Text Analytics (Layer 1), and Hootsuite belongs to Actions Analytics (Layer 2).",
-        "D": "Mixpanel and Countly are Mobile Analytics (Layer 4) platforms, and NodeXL is a Social Network Analysis (Layer 3) add-in."
+        "A": "Google Trends, Google Search Console, and Moz are Search Engine Analytics tools for SEO and search trends.",
+        "C": "Semantria and Lexalytics belong to Text Analytics, while NodeXL belongs to Social Network Analysis.",
+        "D": "Mixpanel and Countly are Mobile Analytics tools, while VOSON is a Hyperlink Analytics tool."
       }
     },
     {
       "number": 54,
       "topic": "Layer 7: Search Engine Analytics",
-      "question": "Which **TWO (2)** primary areas are encompassed by **Search Engine Analytics**?",
+      "question": "Which **TWO (2)** primary areas are encompassed by **Search Engine Analytics** in Chapter 7?",
       "options": {
-        "A": "Sentiment Analysis and Intent Mining",
-        "B": "**Search Engine Optimization (SEO)** (improving website ranking in SERPs to increase visibility and organic traffic) and **Search Trend Analytics** (analyzing how keywords and topics rise, fall, or evolve over time)",
+        "A": "Search Engine Optimization (SEO) and Search Trend Analytics",
+        "B": "Sentiment Analysis and Intent Mining",
         "C": "Mobile Web Analytics and Mobile Apps Analytics",
         "D": "Degree Centrality and Betweenness Centrality"
       },
-      "answer": "B",
-      "explanation": "Search Engine Analytics combines Search Engine Optimization (SEO for SERP visibility/organic traffic) and Search Trend Analytics (tracking keyword interest over time).",
+      "answer": "A",
+      "explanation": "Search Engine Analytics encompasses two primary areas: Search Engine Optimization (SEO) and Search Trend Analytics.",
       "wrongExplanations": {
-        "A": "Sentiment Analysis and Intent Mining are core techniques of Text Analytics (Layer 1), not Search Engine Analytics.",
-        "C": "Mobile Web Analytics and Mobile Apps Analytics are the two main areas of Mobile Analytics (Layer 4).",
-        "D": "Degree Centrality and Betweenness Centrality are graph centrality metrics from Social Network Analysis (Layer 3)."
+        "B": "Sentiment Analysis and Intent Mining are core concepts of Text Analytics rather than Search Engine Analytics.",
+        "C": "Mobile Web Analytics and Mobile Apps Analytics are the two main areas of Mobile Analytics.",
+        "D": "Degree Centrality and Betweenness Centrality are graph centrality measures in Network Analytics."
       }
     },
     {
       "number": 55,
       "topic": "Layer 7: Search Engine Analytics",
-      "question": "Which matching correctly distinguishes the **THREE (3)** types of search engines in the Chapter 7 Module?",
+      "question": "Which statement accurately distinguishes the **THREE (3)** types of search engines described in Chapter 7?",
       "options": {
-        "A": "Crawler-Based (e.g., Google, Bing) use bots to automatically scan and index sites; Directories (e.g., Yahoo Directory) are manually compiled lists reviewed/categorized by human editors; Metasearch Engines (e.g., Dogpile) aggregate and combine results from multiple search engines.",
-        "B": "Crawler-Based (e.g., Yahoo Directory) rely on human editors; Directories (e.g., Dogpile) use automated bots; Metasearch Engines (e.g., Google) only index academic PDFs.",
-        "C": "All three types use human editors exclusively.",
-        "D": "Metasearch engines are social networking apps similar to LinkedIn."
+        "A": "Crawler-Based engines rely solely on human editors; Directories use automated bots; Metasearch engines index only library OPACs",
+        "B": "All three types operate identically by aggregating Yahoo Directory categories",
+        "C": "Crawler-Based uses bots (Google); Directories use editors (Yahoo); Metasearch combines engines (Dogpile)",
+        "D": "Metasearch engines are social networking platforms like LinkedIn, whereas Directories are real-time Twitter tools"
       },
-      "answer": "A",
-      "explanation": "Crawler-Based = Google/Bing; Directories = Yahoo Directory [human editors]; Metasearch = Dogpile",
+      "answer": "C",
+      "explanation": "Chapter 7 distinguishes Crawler-Based engines (Google, Bing using automated bots), Directories (Yahoo Directory reviewed by human editors), and Metasearch engines (Dogpile aggregating multiple engines).",
       "wrongExplanations": {
-        "B": "This mixes up all three types: Google/Bing are Crawler-Based, Yahoo Directory is a human-edited Directory, and Dogpile is a Metasearch Engine.",
-        "C": "Only Directories rely on human editors; Crawler-Based engines use automated bots and Metasearch engines aggregate other engines.",
-        "D": "Metasearch engines aggregate search results from multiple search engines rather than functioning as professional social networks like LinkedIn."
+        "A": "This reverses the first two types: Crawler-Based engines use automated bots, whereas Directories rely on human editors.",
+        "B": "Crawler-Based engines, human-edited Directories, and Metasearch engines gather and present results using distinct mechanisms.",
+        "D": "Metasearch engines aggregate results from multiple search engines like Dogpile, and Directories list categorized websites like Yahoo Directory."
       }
     },
     {
       "number": 56,
       "topic": "Layer 7: Search Engine Analytics",
-      "question": "Which **THREE (3)** ranking factors are highlighted in Chapter 7 under **Search Engine Optimization (SEO)** to increase unpaid **organic traffic**?",
+      "question": "Which **THREE (3)** website factors are emphasized under **Search Engine Optimization (SEO)** to achieve higher SERP rankings and attract **organic traffic**?",
       "options": {
-        "A": "Paid banner ads, follower counts, and GPS coordinates",
-        "B": "**Keyword Usage** (in content, headings, and metadata), **Inbound Links / In-Links** (external authority/relevance), and **Page Structure** (clean HTML, mobile optimization, page loading speed)",
-        "C": "Dynamic text, static text, and word clouds",
-        "D": "Likes, retweets, and in-app purchases"
+        "A": "Paid banner ads, high tweet counts, and GPS coordinates",
+        "B": "Dynamic text updates, fan subscriptions, and in-app revenue",
+        "C": "Postal codes, degree centrality, and sentiment polarity",
+        "D": "Keyword Usage, Inbound Links, and Page Structure"
       },
-      "answer": "B",
-      "explanation": "Chapter 7 highlights three core SEO ranking factors that drive unpaid organic traffic: Keyword Usage, Inbound Links (In-Links), and clean/fast Page Structure.",
+      "answer": "D",
+      "explanation": "SEO relies on Keyword Usage (content, headings, metadata), Inbound Links/In-Links (external authority/relevance), and Page Structure (clean HTML, mobile optimization, loading speed) to rank higher and earn organic traffic.",
       "wrongExplanations": {
-        "A": "Paid banner ads generate paid traffic rather than organic SEO rankings, while follower counts and GPS coordinates belong to other layers.",
-        "C": "Dynamic text, static text, and word clouds are Text Analytics (Layer 1) concepts rather than SEO ranking factors.",
-        "D": "Likes and retweets are Actions Analytics (Layer 2) metrics, and in-app purchases belong to Mobile Analytics (Layer 4)."
+        "A": "Paid ads generate sponsored traffic rather than organic rankings, while tweets and GPS coordinates belong to other layers.",
+        "B": "Dynamic text, fan subscriptions, and in-app revenue belong to Text, Network, and Mobile Analytics rather than SEO.",
+        "C": "Postal codes, degree centrality, and sentiment polarity belong to Location, Network, and Text Analytics rather than SEO."
       }
     },
     {
       "number": 57,
       "topic": "Layer 7: Search Engine Analytics",
-      "question": "A public library uses **Google Trends** and notices that searches for *\"resume building\"* peak every **January and at the start of summer**. How should the library use this **seasonal pattern** insight?",
+      "question": "Using **Google Trends**, a health organization observes an early rise in **flu-symptom searches** during flu season and prepares its response ahead of widespread outbreaks. Which Search Trend Analytics capability does this illustrate?",
       "options": {
-        "A": "Cancel all career workshops permanently",
-        "B": "Schedule and promote **resume-building workshops** online during January and early summer to maximize attendance",
-        "C": "Delete career guides from its OPAC",
-        "D": "Restrict Google Trends access to library directors only"
+        "A": "Auditing external co-links",
+        "B": "Predicting emerging trends before they become mainstream",
+        "C": "Measuring mobile screen swipe paths",
+        "D": "Mapping mutual Facebook friendships"
       },
       "answer": "B",
-      "explanation": "Schedule and promote resume-building workshops online during January and early summer peaks",
+      "explanation": "Monitoring rising flu-symptom searches during flu season exemplifies using Search Trend Analytics to predict emerging trends before they become mainstream.",
       "wrongExplanations": {
-        "A": "Canceling career workshops wastes an evident seasonal surge in patron demand for resume assistance.",
-        "C": "Deleting career guides from the OPAC removes relevant resources right when search interest peaks.",
-        "D": "Restricting Google Trends access to directors prevents outreach and reference librarians from acting on seasonal demand insights."
+        "A": "Auditing external co-links belongs to Hyperlink Analytics rather than monitoring flu-symptom search trends.",
+        "C": "Measuring mobile screen swipe paths belongs to Mobile Analytics User Behavior Tracking rather than Google Trends.",
+        "D": "Mapping mutual Facebook friendships belongs to Network Analytics rather than predicting emerging search trends."
       }
     },
     {
       "number": 58,
       "topic": "Layer 7: Search Engine Analytics",
-      "question": "Reviewing internal site / OPAC search logs reveals frequent queries for *\"how to access JSTOR\"*, *\"cara buat citation\"* (colloquial Malay-English phrasing), and several **zero-result searches**. What concrete library actions do the Module and Study Notes recommend?",
+      "question": "How do libraries apply **SEO** and **Search Trend Analytics** to improve resource discoverability and collection promotion?",
       "options": {
-        "A": "Create visible JSTOR access guides/tutorials, add **natural language metadata** to OPAC records to match colloquial user phrasing, and monitor CTR and zero-result searches to close discoverability gaps",
-        "B": "Penalize students who do not use formal controlled vocabulary",
-        "C": "Remove JSTOR from the library subscription list",
-        "D": "Hide the internal search bar on the library homepage"
+        "A": "Applying keywords like *\"free research databases\"* and promoting spikes like *\"data science\"*",
+        "B": "Removing metadata from digital catalogs so bots cannot index library pages",
+        "C": "Limiting internal search engines to physical branch addresses only",
+        "D": "Disabling Google Trends monitoring during peak academic semesters"
       },
       "answer": "A",
-      "explanation": "Create visible JSTOR guides/FAQs, add natural-language metadata to OPAC records, monitor CTR and zero-result searches",
+      "explanation": "Libraries apply SEO keywords such as 'free research databases' or 'digital book collection' to boost visibility and monitor Google Trends spikes like 'data science' to promote relevant books and journals.",
       "wrongExplanations": {
-        "B": "Penalizing students for natural phrasing fails to support user-centered discovery when adding natural language metadata solves the mismatch.",
-        "C": "Canceling JSTOR because patrons search how to access it removes a sought-after database instead of fixing access guidance.",
-        "D": "Hiding the search bar prevents librarians from diagnosing zero-result queries and removes a vital discovery tool for patrons."
+        "B": "Removing catalog metadata hides library resources from search engines instead of improving SEO visibility.",
+        "C": "Limiting internal search to physical addresses ignores topical academic queries and search trend alignment.",
+        "D": "Disabling Google Trends prevents libraries from spotting rising academic demand such as data science."
       }
     },
     {
       "number": 59,
       "topic": "Layer 7: Search Engine Analytics",
-      "question": "In the Search Engine Analytics Infographic, what is the 5-step process (*How It Works*)?",
+      "question": "When internal website search logs reveal frequent queries for **\"how to access JSTOR\"**, and Search Trend Analytics shows searches for **\"resume building\"** peaking every **January and at the start of summer**, what two actions should the library take?",
       "options": {
-        "A": "Collect search data → Organize keywords and queries → Analyze patterns and rankings → Generate insights → Take action to improve content and visibility",
-        "B": "Take action → Collect search data → Generate insights → Organize keywords → Analyze patterns",
-        "C": "Analyze rankings → Collect search data → Take action → Organize keywords → Generate insights",
-        "D": "Collect GPS data → Organize URLs → Analyze sentiment → Generate word clouds → Take action"
+        "A": "Cancel JSTOR access and discontinue all career workshops",
+        "B": "Hide the internal search bar and relocate career guides to print-only archives",
+        "C": "Publish visible JSTOR access guides and schedule seasonal resume workshops",
+        "D": "Replace JSTOR tutorials with a Yahoo Directory submission"
       },
-      "answer": "A",
-      "explanation": "Collect search data → Organize keywords/queries → Analyze patterns/rankings → Generate insights → Take action",
+      "answer": "C",
+      "explanation": "Internal search logs showing frequent 'how to access JSTOR' queries prompt visible access guides, while seasonal Google Trends peaks for 'resume building' in January and early summer guide workshop scheduling.",
       "wrongExplanations": {
-        "B": "Taking action and generating insights cannot precede collecting search data, organizing queries, and analyzing patterns.",
-        "C": "Analyzing rankings before collecting search data and taking action mid-stream breaks the 5-step sequential workflow.",
-        "D": "GPS data, URLs, sentiment, and word clouds belong to Location, Hyperlink, and Text Analytics rather than Search Engine Analytics."
+        "A": "Canceling JSTOR and workshops ignores clear patron demand revealed by internal search and seasonal trend data.",
+        "B": "Hiding the internal search bar and moving guides to print-only reduces access instead of solving JSTOR search queries.",
+        "D": "Submitting to Yahoo Directory does not resolve patrons' internal search struggles accessing JSTOR or seasonal workshop timing."
       }
     },
     {
       "number": 60,
       "topic": "Layer 7: Search Engine Analytics",
-      "question": "Which **FOUR (4)** tools and **THREE (3)** key metrics are explicitly associated with **Search Engine Analytics** in the Chapter 7 Module and Examples Infographic?",
+      "question": "Which **FOUR (4)** tools are specifically covered in Chapter 7 for tracking search term popularity, Google search performance, keyword rankings, backlinks, and SEO optimization?",
       "options": {
-        "A": "NodeXL, UCINET, Pajek, NetMiner; metrics: degree centrality, betweenness, community clusters",
-        "B": "Google Trends, Google Search Console, SEMrush, Moz; metrics: **keyword trends, ranking, search queries**",
-        "C": "Hootsuite, Facebook Insights, TweetReach, Flocker; metrics: likes, shares, retweets",
-        "D": "Google Mobile Analytics, Mixpanel, Countly, Esri; metrics: session duration, retention, heat maps"
+        "A": "NodeXL, UCINET, Pajek, and NetMiner",
+        "B": "Hootsuite, Facebook Insights, TweetReach, and Flocker",
+        "C": "Google Mobile Analytics, Mixpanel, Countly, and Esri",
+        "D": "Google Trends, Google Search Console, SEMrush, and Moz"
       },
-      "answer": "B",
-      "explanation": "Google Trends, Google Search Console, SEMrush, Moz; metrics: keyword trends, ranking, search queries",
+      "answer": "D",
+      "explanation": "Google Trends, Google Search Console, SEMrush, and Moz are the four Search Engine Analytics tools covered in Chapter 7.",
       "wrongExplanations": {
-        "A": "NodeXL, UCINET, Pajek, and NetMiner along with centrality metrics belong to Social Network Analysis (Layer 3).",
-        "C": "Hootsuite, Facebook Insights, TweetReach, and Flocker with likes, shares, and retweets belong to Actions and Network Analytics (Layers 2–3).",
-        "D": "Google Mobile Analytics, Mixpanel, Countly, and Esri with session duration, retention, and heat maps span Mobile (Layer 4) and Location Analytics (Layer 7)."
+        "A": "NodeXL, UCINET, Pajek, and NetMiner are Social Network Analysis tools for graph mapping and centrality.",
+        "B": "Hootsuite, Facebook Insights, and TweetReach belong to Actions Analytics, while Flocker belongs to Network Analytics.",
+        "C": "Google Mobile Analytics, Mixpanel, and Countly are Mobile Analytics tools, while Esri is a Location Analytics GIS platform."
       }
     }
   ]

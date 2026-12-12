@@ -1,302 +1,302 @@
 {
   "c7_a1": {
-    "A": "Counting physical book loans is traditional library circulation tracking, not automated analysis of unstructured user-generated social media data.",
-    "C": "Printing MARC catalog cards describes legacy bibliographic cataloging hardware rather than an analytics discipline for social media insights.",
-    "D": "Journal copyright governance is an intellectual property legal framework, whereas social media analytics extracts insights from user-generated data."
+    "A": "Manual print circulation registers represent traditional offline library recordkeeping rather than extracting insights from social media platforms.",
+    "C": "Static web directories are manually compiled website lists under Search Engine Analytics, not the overarching purpose of social media analytics.",
+    "D": "Archiving physical reference books into relational accounting tables reflects conventional inventory storage rather than unstructured social data mining."
   },
   "c7_a2": {
-    "A": "Static volume, delayed batches, and single-format spreadsheets describe traditional business analytics rather than fast, diverse social media data.",
-    "C": "Social media data is massive, live, and unstructured, contradicting claims of low volume, offline storage, and strict relational schemas.",
-    "D": "Paid subscriptions, print formatting, and manual indexing reflect conventional publishing workflows rather than real-time social data characteristics."
+    "A": "Fixed annual batches, low storage needs, and uniform tabular formatting describe traditional business analytics rather than fast-moving social media data.",
+    "B": "Social media data is live, cross-platform, and semi-structured or unstructured, contradicting claims of offline collection and strict relational schemas.",
+    "D": "Manual indexing, print cycles, and paid directory listings belong to legacy publishing rather than the high-volume, real-time diversity of social data."
   },
   "c7_a3": {
-    "A": "Samuel Swett Green pioneered reference service in 1876, and Khan's layers can be analyzed independently or together rather than in one fixed batch.",
-    "C": "James Wyer wrote a 1930 reference textbook, and any combination of Khan's seven layers—not only Layers 1 and 7—can be integrated.",
-    "D": "Thomas Childers studied unobtrusive reference evaluation in the 1970s, and Khan's framework applies broadly to organizations including libraries, not just retail banks."
+    "B": "The framework does not restrict combined analysis to Text and Search Engines; any of the seven layers can be studied together.",
+    "C": "Layers do not require a single rigid sequence before insights become usable; each layer can also be analyzed independently.",
+    "D": "Each layer targets a unique type of social media data rather than duplicating the exact same dataset."
   },
   "c7_a4": {
-    "A": "Moving back to simple follower counts reverses Khan's goal, which is to advance beyond superficial counts toward actionable institutional insights.",
-    "C": "Replacing virtual reference desks with physical bulletin boards eliminates digital engagement instead of leveraging social media analytics for service improvement.",
-    "D": "Abandoning social channels for print directories contradicts the framework's purpose of mining online user interactions for strategic library decisions."
+    "A": "Sentiment, hashtags, clicks, backlinks, smartphones, GPS, and directories mix specific metrics, devices, or channels instead of naming the seven layers.",
+    "B": "Cataloging and acquisitions are internal library technical operations rather than layers in the Seven Layers framework.",
+    "C": "Comments, followers, retweets, URLs, tablets, postcodes, and crawlers list individual data artifacts rather than the seven layer categories."
   },
   "c7_a5": {
-    "A": "Book cataloging, shelving, and physical loans describe traditional print circulation workflows rather than the social media analytics pipeline.",
-    "C": "Generating advertising revenue for acquisitions reflects a commercial ad-driven cycle rather than how libraries convert social data into better services.",
-    "D": "Print indexes, manual filings, and archiving represent legacy paper-based record management instead of analyzing social media data for insights."
+    "A": "Print binding schedules, shelf labeling, and physical floor planning are facilities and technical processing tasks outside social media insights.",
+    "C": "Postal mail sorting, telephone switchboards, and archival microfilming reflect legacy administrative operations rather than digital analytics outcomes.",
+    "D": "Library card lamination, overdue fines, and physical book repairs represent routine circulation maintenance rather than predictive business strategies."
   },
   "c7_a6": {
-    "A": "Improving reference services is one of the four core pillars showing how the seven analytics layers strengthen library support.",
-    "B": "Making smarter collection decisions is explicitly included among the four pillars of library social media analytics.",
-    "C": "Achieving stronger outreach and more personalized user support is one of the four foundational pillars in the Examples Infographic."
+    "B": "Smartphone screen sizes belong to Mobile Web Analytics, shelf capacities are physical metrics, and web directory indexing belongs to Search Engine Analytics.",
+    "C": "Server IP addresses belong to Location Analytics, HTML page structure belongs to SEO, and postal distances belong to Location Analytics.",
+    "D": "Overdue print fines are circulation records, search crawlers belong to Search Engine Analytics, and GPS precision belongs to Location Analytics."
   },
   "c7_a7": {
-    "A": "Circulation, cataloging, and acquisitions are internal library technical operations rather than layers in Khan's Seven Layers framework.",
-    "C": "Sentiment, hashtags, followers, emails, tablets, GPS, and directories mix specific metrics, tools, or channels instead of naming Khan's seven layers.",
-    "D": "NLP, graph theory, clicks, backlinks, Wi-Fi, postal codes, and metadata list underlying techniques or data artifacts rather than the seven layer names."
+    "A": "Eliminating digital platforms contradicts the goal of leveraging social media channels to engage communities effectively.",
+    "B": "Libraries use social media analytics to improve patron support and resource alignment rather than monetizing interactions.",
+    "D": "Restricting outreach to physical cardholders ignores broader digital community engagement across social media channels."
   },
   "c7_a8": {
-    "A": "Structured SQL financial ledgers belong to traditional transactional databases, whereas text mining targets unstructured user-generated language.",
-    "C": "Latitude and longitude GPS coordinates are geospatial data analyzed in Location Analytics rather than unstructured textual content.",
-    "D": "Network edge weights and server IP addresses belong to Network Analytics and Location/IT logging rather than Text Analytics."
+    "A": "Recording physical book checkouts in a circulation ledger relies on structured inventory data rather than unstructured social text.",
+    "B": "Tracking smartphone operating systems and screen resolutions belongs to Mobile Web Analytics rather than Text Analytics.",
+    "C": "Mapping latitude and longitude coordinates is a Location Analytics activity rather than extracting insights from textual posts."
   },
   "c7_a9": {
-    "A": "Both dynamic and static texts in social media analytics refer to digital online postings, not printed books or telephone conversations.",
-    "C": "Dynamic and static classifications describe update frequency and structure, not whether the emotional sentiment is negative or positive.",
-    "D": "GIS software belongs to Location Analytics and Google Trends to Search Engine Analytics, neither of which defines dynamic versus static text."
+    "A": "Dynamic and static text categories reflect update frequency and structure rather than positive or negative emotional polarity.",
+    "C": "Both dynamic and static text in Chapter 7 refer to online social media content such as tweets, comments, blogs, and forums—not print encyclopedias.",
+    "D": "GIS mapping belongs to Location Analytics and web crawlers belong to Search Engine Analytics, not text classification."
   },
   "c7_a10": {
-    "A": "Hyperlink Co-link Analysis examines websites linked together by a third source rather than emotional polarity inside a tweet.",
-    "C": "Betweenness Centrality is a Social Network Analysis metric measuring bridge nodes across clusters, not text emotion.",
-    "D": "Metasearch Aggregation combines search results from multiple search engines rather than classifying positive or negative sentiment."
+    "B": "Intent Mining determines what action a user plans to take rather than classifying positive, negative, or neutral emotion.",
+    "C": "Dynamic Text Archiving is not the technique for evaluating positive, negative, or neutral user reactions in text.",
+    "D": "Hyperlink Tracing examines embedded URLs and web traffic paths rather than emotional reactions inside textual posts."
   },
   "c7_a11": {
-    "B": "IP-Based Geolocation maps a user's city or region from an IP address rather than identifying rising keywords in posts.",
-    "C": "Mobile App Retention Tracking measures repeated app usage over time (Layer 4) rather than emerging textual subject themes.",
-    "D": "In-Link Auditing evaluates external hyperlinks pointing to a site (Layer 5) rather than recurring topic keywords in social posts."
+    "A": "Physical branch expansion using follower locations is a Location Analytics application rather than analyzing Twitter comments for complaints.",
+    "B": "Intent Mining focuses on user requests rather than crawler behavior, and search crawlers belong to Search Engine Analytics.",
+    "D": "Network mapping and co-link evaluation belong to Network Analytics and Hyperlink Analytics rather than classifying complaints and praises."
   },
   "c7_a12": {
-    "A": "Dynamic Text Formatting describes short, fluid real-time text attributes rather than inferring the user's underlying goal or request.",
-    "C": "Directory Submission refers to submitting websites to human-edited web directories under Search Engine Analytics, not detecting user intent.",
-    "D": "Fan Network Mapping belongs to Social Network Analysis (Layer 3) on platforms like YouTube rather than interpreting textual user requests."
+    "A": "Static Text Formatting describes unchanging long-form blog posts rather than tracking surging questions on AI and data science.",
+    "B": "Follow-Following Mapping belongs to Network Analytics on platforms like Twitter rather than identifying trending subject requests.",
+    "C": "Click-Through Auditing tracks embedded link clicks under Actions Analytics rather than prioritizing collection acquisitions from recurring topics."
   },
   "c7_a13": {
-    "A": "GPS tagging, IP geocoding, and Esri mapping are geospatial techniques and tools belonging to Location Analytics (Layer 7).",
-    "C": "Click-through rate, DAU/MAU, and screen resolution logging measure user actions and mobile usage (Layers 2 and 4) rather than NLP preprocessing.",
-    "D": "Backlink scraping and Yahoo Directory submission belong to Hyperlink Analytics (Layer 5) and Search Engine Analytics (Layer 6), not NLP."
+    "A": "Measuring mobile app login duration belongs to the Engagement and Retention aspect of Mobile Analytics rather than Intent Mining.",
+    "C": "Counting external websites linking to a homepage is an In-Link measure in Hyperlink Analytics rather than Text Analytics.",
+    "D": "Identifying a city or region from a public IP address is an IP-Based Location Analytics method rather than Intent Mining."
   },
   "c7_a14": {
-    "A": "Taking action cannot occur first because patterns and insights must be derived from collected and cleaned text data beforehand.",
-    "C": "Analyzing patterns before cleaning and collecting text reverses the workflow, and taking action must follow insight generation.",
-    "D": "Text cannot be cleaned or turned into insights before raw text data is first collected and analyzed for patterns."
+    "B": "Disabling comments blocks user feedback instead of using patron requests to improve collections and resource promotion.",
+    "C": "Replacing the online catalog with a manually edited directory reduces searchability and ignores patron resource needs.",
+    "D": "Shifting reference inquiries to postal mail slows support and fails to act on real-time social media inquiries."
   },
   "c7_a15": {
-    "A": "Measuring smartphone screen resolution is a Mobile Web Analytics metric (Layer 4) rather than a Text Analytics application.",
-    "C": "Calculating inbound links for SERP ranking combines Hyperlink Analytics (Layer 5) and SEO (Layer 6) rather than mining text questions.",
-    "D": "Mapping follower postal codes to plan mobile bus routes is a Location Analytics (Layer 7) application rather than Text Analytics."
+    "A": "NodeXL is a Microsoft Excel add-in built for Social Network Analysis and graph visualization rather than text mining.",
+    "B": "Mixpanel is a Mobile Analytics tool for tracking in-app user interactions, retention, and conversion rates.",
+    "D": "Pajek is a standalone Windows tool for analyzing and visualizing large social networks with thousands of nodes and edges."
   },
   "c7_a16": {
-    "A": "NodeXL and Pajek are Social Network Analysis (Layer 3) tools for mapping graph nodes and edges, not text mining tools.",
-    "C": "Mixpanel and Countly are Mobile Analytics (Layer 4) platforms for tracking app sessions and retention, not Text Analytics tools.",
-    "D": "SEMrush and Moz are Search Engine Analytics (Layer 6) tools used for SEO auditing and keyword rankings."
+    "A": "Countly is a real-time Mobile Analytics platform focused on app user behavior and engagement patterns.",
+    "B": "TweetReach is an Actions Analytics tool that tracks the reach and impressions of specific tweets.",
+    "C": "Webometric Analyst is a Hyperlink Analytics tool used for web impact analysis of in-links and out-links."
   },
   "c7_a17": {
-    "A": "SQL tables and primary keys belong to relational database architecture rather than graph-based Social Network Analysis entities and interactions.",
-    "C": "Mobile apps and GPS satellites pertain to Mobile and Location Analytics technologies rather than SNA vertices and edges.",
-    "D": "Web crawlers and SEO keywords belong to Search Engine Analytics (Layer 6) rather than representing social network actors and ties."
+    "A": "Measuring webpage loading speed and clean HTML code structure belongs to Search Engine Optimization under Search Engine Analytics.",
+    "C": "Recording in-app revenue and swipe paths belongs to Mobile Analytics rather than mapping social relationships.",
+    "D": "Categorizing websites into human-edited topic directories describes directory search engines under Search Engine Analytics."
   },
   "c7_a18": {
-    "A": "This swaps the definitions: Facebook friendships require mutual confirmation (undirected), whereas Twitter follows can be one-way (directed).",
-    "C": "Twitter follows do not require mutual reciprocation, so they are directed edges rather than undirected ties.",
-    "D": "Facebook friendships are always mutual two-way connections, making them undirected rather than directed relationships."
+    "B": "Geographic coordinates and postal ZIP codes are location data sources in Location Analytics rather than social graph nodes and edges.",
+    "C": "Mobile operating systems and screen resolutions are Mobile Web Analytics parameters rather than network entities and ties.",
+    "D": "Keyword searches and paid advertisements belong to Search Engine Analytics rather than Social Network Analysis."
   },
   "c7_a19": {
-    "A": "Betweenness Centrality measures how often a node sits on shortest paths bridging other nodes, not its count of direct links.",
-    "B": "Closeness Centrality measures a node's average shortest distance to all other nodes (diffusion speed), not its raw direct link count.",
-    "D": "Network Density describes the overall proportion of possible ties present in the whole graph rather than an individual node's direct connections."
+    "A": "Twitter follows do not require mutual reciprocation, making them directed rather than undirected relationships.",
+    "B": "This swaps the two concepts: directed ties are one-way without reciprocation, whereas undirected ties are mutual.",
+    "D": "Directed and undirected ties describe social relationship symmetry rather than keyword frequency or IP geolocation."
   },
   "c7_a20": {
-    "A": "Degree Centrality only counts direct connections and does not capture a node's strategic role bridging otherwise disconnected clusters.",
-    "C": "Inbound Link Authority is a Hyperlink/SEO concept measuring external webpage backlinks rather than an SNA bridge metric.",
-    "D": "Keyword Density is an on-page SEO text measure rather than a social network centrality metric."
+    "A": "Webpage loading speed is a technical SEO page-structure factor rather than a measure of social network connectedness.",
+    "B": "Posting static long-form blog articles without comments is a Text Analytics characteristic, not Degree Centrality.",
+    "C": "Sitting on postal district boundaries relates to Location Analytics geography rather than network edge counts."
   },
   "c7_a21": {
-    "A": "Betweenness Centrality identifies brokers lying between clusters rather than measuring how close a node is to every other node.",
-    "C": "Co-link Centrality is not a standard SNA metric; co-links belong to Hyperlink Analytics (Layer 5) when third parties link two sites.",
-    "D": "Retention Centrality is not an SNA metric; user retention belongs to Mobile Analytics (Layer 4)."
+    "A": "Tracking clicks on embedded URLs is an Actions Analytics function rather than a measure of network bridging.",
+    "C": "Tracking latitude and longitude of mobile check-ins belongs to Location Analytics rather than Betweenness Centrality.",
+    "D": "Calculating Google search rankings belongs to Search Engine Optimization rather than Social Network Analysis."
   },
   "c7_a22": {
-    "A": "This reverses the platforms: Facebook is a mutual Friendship Network, while Twitter is a one-way Follow-Following Network.",
-    "C": "LinkedIn is a Professional Network and YouTube is a Fan Network, so this pairing swaps the two platform categories.",
-    "D": "LinkedIn is a Professional Network (not primarily follow-following) and YouTube is a Fan Network (not a mutual Friendship Network)."
+    "B": "This mixes up the platform categories: Facebook is a Friendship Network, Twitter is Follow-Following, YouTube is Fan, and LinkedIn is Professional.",
+    "C": "LinkedIn is a Professional Network and YouTube is a Fan Network, so this option mismatches all four platforms.",
+    "D": "YouTube is a Fan Network and Facebook is a mutual Friendship Network rather than the roles assigned here."
   },
   "c7_a23": {
-    "A": "Deleting high-follower accounts would eliminate influential reach rather than leveraging key nodes to promote library webinars.",
-    "C": "Disabling external hyperlinks on LibGuides restricts resource discovery and does not use SNA to identify outreach ambassadors.",
-    "D": "Restricting a mobile app to iOS excludes Android patrons and has nothing to do with network-based webinar promotion."
+    "A": "Auditing external backlink competitiveness belongs to Hyperlink Analytics rather than finding influential webinar promoters.",
+    "B": "Measuring smartphone screen compatibility is a Mobile Analytics task unrelated to mapping follower influence.",
+    "D": "Tracking seasonal keyword spikes in Google Trends belongs to Search Engine Analytics rather than Network Analytics."
   },
   "c7_a24": {
-    "A": "UCINET is standalone Windows SNA software bundled with NetDraw rather than a free Microsoft Excel add-in.",
-    "C": "Pajek is a standalone Windows program built for very large networks with thousands of nodes, not an Excel add-in.",
-    "D": "Semantria is an Excel-integrated Text Analytics tool for sentiment and text mining rather than a Social Network Analysis graph tool."
+    "A": "In-app purchases belong to Mobile Analytics and HTML page speed belongs to Search Engine Optimization.",
+    "B": "Postal codes belong to Location Analytics and human-edited directories belong to Search Engine Analytics.",
+    "C": "Monitoring flu-symptom keywords belongs to Search Trend Analytics and static blog classification belongs to Text Analytics."
   },
   "c7_a25": {
-    "B": "UCINET, Pajek, and Flocker are all Social Network Analysis tools rather than SEO, mobile push-notification, or sentiment plugins.",
-    "C": "Reach and Mentionmapp visualize Twitter hashtag and mention networks under SNA (Layer 3), whereas Esri makes GIS spatial software.",
-    "D": "NetMiner and Gephi are SNA visualization and graph-analysis tools rather than website page-speed diagnostics."
+    "A": "Semantria and Lexalytics are Text Analytics tools for sentiment and intent mining, not Twitter retweet graph tools.",
+    "C": "Tweepsmap, Esri, and Google Fusion Tables are Location Analytics tools for geospatial mapping rather than social network graphs.",
+    "D": "VOSON, Webometric Analyst, and Open Site Explorer are Hyperlink Analytics tools for analyzing web links and backlinks."
   },
   "c7_a26": {
-    "A": "Measuring webpage load speed on smartphones belongs to Mobile Web Analytics and technical SEO rather than Actions Analytics.",
-    "C": "Mapping patron postal codes is a Location Analytics (Layer 7) activity rather than tracking social media user interactions.",
-    "D": "Crawling HTML metadata for indexing describes search engine crawler behavior under Search Engine Analytics (Layer 6)."
+    "B": "Server IP logs, latitude/longitude, and postal ZIP codes are sources of location data under Location Analytics.",
+    "C": "Automated crawler indexing, clean HTML, and page load speed belong to Search Engine Analytics and SEO.",
+    "D": "Screen resolution, mobile OS, and in-app purchase totals belong to Mobile Analytics rather than Actions Analytics."
   },
   "c7_a27": {
-    "B": "Likes/Dislikes measure user approval or sentiment rather than server uptime, and clicks measure link interest rather than GPS coordinates.",
-    "C": "Comments can be positive, neutral, or inquisitive rather than always negative, and shares amplify reach instead of hiding content.",
-    "D": "Mentions/Tagging reveal social connections rather than app crash rates, and retweets amplify posts rather than replacing SEO."
+    "A": "Mobile app retention belongs to Mobile Analytics and SEO ranking belongs to Search Engine Analytics.",
+    "B": "Comments—not likes and dislikes—provide detailed opinions, and shares amplify reach rather than signaling negative sentiment.",
+    "D": "Both shares/retweets and likes/dislikes occur across major social platforms rather than being restricted to LinkedIn or YouTube."
   },
   "c7_a28": {
-    "A": "Likes are passive reactions and not the sole measure of success; high link clicks demonstrate active patron interest in the archive.",
-    "C": "Deleting a post that drives strong link clicks would remove an effective traffic channel just because users did not click Like.",
-    "D": "Generating many link clicks requires active internet access, directly refuting the claim that followers lack connectivity."
+    "A": "GPS coordinates belong to Location Analytics, mobile OS belongs to Mobile Analytics, and physical book loans belong to traditional circulation.",
+    "B": "Mentions, comments, and clicks each convey distinct signals regarding influencers, opinions, and content interest rather than passive views.",
+    "C": "Clicks measure link interest rather than Twitter handles, comments express opinions rather than backlinks, and mentions reveal connections rather than page speed."
   },
   "c7_a29": {
-    "A": "Tokenization, stemming, lemmatization, and stop-word removal are NLP preprocessing steps in Text Analytics (Layer 1), not Actions dimensions.",
-    "C": "In-links, out-links, co-links, and SERPs belong to Hyperlink Analytics (Layer 5) and Search Engine Analytics (Layer 6).",
-    "D": "Postal address, latitude, longitude, and IP address are geospatial data sources used in Location Analytics (Layer 7)."
+    "A": "Server uptime, HTML validity, and postal code accuracy are IT, SEO, and location attributes rather than Actions Analytics outcomes.",
+    "C": "Node degree and betweenness belong to Network Analytics, and static blog length belongs to Text Analytics.",
+    "D": "GPS precision and IP city resolution belong to Location Analytics, and metasearch aggregation belongs to Search Engine Analytics."
   },
   "c7_a30": {
-    "A": "This formula inverts the numerator and denominator, dividing impressions or followers by interactions instead of interactions by impressions or followers.",
-    "C": "Dividing zero-result searches by total OPAC visits calculates a discovery failure rate under Search Engine Analytics, not Engagement Rate.",
-    "D": "Dividing inbound links by outbound links compares web hyperlink ratios (Layer 5) rather than social media engagement."
+    "B": "Hyperlink co-link partnerships belong to Hyperlink Analytics when third parties link two sites together.",
+    "C": "Mapping geographic branch deficits belongs to Location Analytics rather than comparing digital versus physical book post interactions.",
+    "D": "Search engine directory submissions belong to Search Engine Analytics rather than evaluating patron content preferences."
   },
   "c7_a31": {
-    "B": "Comparing post formats evaluates content engagement (Layer 2) rather than mapping physical campus branch locations (Layer 7).",
-    "C": "Auditing MARC21 catalog records is bibliographic quality control rather than testing social media post format performance.",
-    "D": "Measuring crawler indexing speed relates to Search Engine Optimization (Layer 6) rather than comparing video, infographic, and carousel engagement."
+    "A": "Improving mobile OS compatibility is a Mobile Analytics accessibility goal rather than evaluating campaign post interactions.",
+    "B": "Analyzing external academic citations belongs to Hyperlink Analytics rather than measuring social media post engagement.",
+    "D": "Monitoring keyword popularity in Google Trends belongs to Search Engine Analytics rather than tracking campaign likes and shares."
   },
   "c7_a32": {
-    "A": "A crawler bot is an automated search engine indexing program (Layer 6), whereas this student is an engaged human patron.",
-    "C": "A zero-result searcher is a user whose OPAC or site query returns no matches, not someone actively sharing library posts.",
-    "D": "A static text repository stores unchanging long-form articles (Layer 1) rather than actively amplifying social media outreach."
+    "A": "Blocking an engaged user removes valuable organic advocacy instead of leveraging their reach to promote library events.",
+    "B": "Removing a successful post prematurely eliminates ongoing engagement and outreach visibility.",
+    "C": "Abandoning social media for print flyers forfeits the amplification advantages of influential online sharers."
   },
   "c7_a33": {
-    "A": "VOSON, Webometric Analyst, and Open Site Explorer along with in-links and out-links belong to Hyperlink Analytics (Layer 5).",
-    "C": "Google Mobile Analytics, Mixpanel, and Countly with session duration and retention belong to Mobile Analytics (Layer 4).",
-    "D": "Tweepsmap, Google Fusion Tables, and Esri with heat maps and geo-distribution belong to Location Analytics (Layer 7)."
+    "A": "VOSON, Webometric Analyst, and Open Site Explorer are Hyperlink Analytics tools for analyzing web link structures and backlinks.",
+    "C": "Google Mobile Analytics, Mixpanel, and Countly are Mobile Analytics tools for tracking app behavior and retention.",
+    "D": "Tweepsmap, Google Fusion Tables, and Esri are Location Analytics tools for mapping geographic distributions."
   },
   "c7_a34": {
-    "A": "Audio recordings from reference interviews are verbal interaction logs rather than web URLs analyzed by Hyperlink Analytics.",
-    "C": "Physical barcode stickers track print circulation inventory inside the library rather than online hyperlink connectivity.",
-    "D": "Smartphone battery consumption is a device hardware metric unrelated to analyzing URLs across webpages and social posts."
+    "B": "Emotional polarity in short user reviews is analyzed by Sentiment Analysis under Text Analytics rather than Hyperlink Analytics.",
+    "C": "Smartphone battery life and swipe velocity are device and Mobile Analytics considerations rather than URL connectivity.",
+    "D": "Human-edited website directories belong to Search Engine Analytics rather than embedded social media hyperlink tracking."
   },
   "c7_a35": {
-    "A": "An Out-Link originates on the library's own page to send users elsewhere, whereas a university blog linking to the library creates an In-Link.",
-    "C": "A Co-Link occurs when a third site links to two different sites together and does not delete duplicate URLs.",
-    "D": "A Broken Linktree is a malfunctioning social bio referral page rather than a valid inbound link from a university blog."
+    "A": "An Out-Link originates from the library's own page to send users outward, whereas external blogs linking inward create In-Links.",
+    "B": "A Co-Link occurs when two separate sites receive links from a common third source, and neither blocks search indexing.",
+    "D": "Metasearch engines aggregate results across search engines under Search Engine Analytics rather than measuring inbound links."
   },
   "c7_a36": {
-    "A": "In-Links point from external sites into the library's portal, whereas these links go outward from the library to external databases.",
-    "C": "Co-Links occur when two separate sites both receive links from a common third-party source, not when the library links outward.",
-    "D": "Metasearch Links is not a hyperlink category; metasearch engines belong to Search Engine Analytics (Layer 6)."
+    "A": "In-Links bring external traffic inward to a website, whereas links pointing outward from the library to databases are Out-Links.",
+    "B": "Co-Links occur when a third-party website links to two different sites together rather than a site linking outward directly.",
+    "C": "Referral Tag is not one of the three hyperlink types defined in Chapter 7 alongside In-Links, Out-Links, and Co-Links."
   },
   "c7_a37": {
-    "A": "A link that fails to load on mobile browsers is simply a broken link or mobile compatibility error, not a Co-Link.",
-    "C": "Two pages linking directly back and forth to each other represent reciprocal in-links and out-links rather than third-party co-linking.",
-    "D": "A paid Google Search ad link is sponsored search marketing rather than an organic structural relationship between two co-cited sites."
+    "A": "In-Links measure external inbound traffic to a site rather than mobile app retention rates.",
+    "C": "Out-Links direct users outward to external sites and do not represent negative sentiment loops.",
+    "D": "Directed edges belong to Social Network Analysis on platforms like Twitter rather than third-party webpage co-linking."
   },
   "c7_a38": {
-    "B": "Running LDA topic modeling on comment threads is a Text Analytics (Layer 1) technique rather than a Hyperlink Analytics application.",
-    "C": "Measuring Android versus iOS device share belongs to Mobile Analytics (Layer 4) rather than hyperlink analysis.",
-    "D": "Identifying seasonal demand peaks for resume workshops is a Search Trend Analytics (Layer 6) application using Google Trends."
+    "B": "Sentiment polarity, trending topics, and purchase intent are core concepts of Text Analytics rather than Hyperlink Analytics.",
+    "C": "Smartphone screen size, session duration, and in-app clicks are tracked under Mobile Analytics rather than Hyperlink Analytics.",
+    "D": "Postal codes, GPS check-ins, and IP regional clusters belong to Location Analytics rather than web link analysis."
   },
   "c7_a39": {
-    "A": "Removing stop-words and stemming are NLP text-cleaning steps in Text Analytics (Layer 1), not organizing hyperlinks.",
-    "C": "Grouping users by postal code and coordinates belongs to Location Analytics (Layer 7) rather than Step 2 of Hyperlink Analytics.",
-    "D": "Calculating DAU and MAU retention ratios is an Engagement & Retention step in Mobile Analytics (Layer 4)."
+    "A": "Removing links from a high-referring news site cuts off valuable external visitors instead of building partnerships.",
+    "B": "Discontinuing a digital collection because it earns external links wastes strong community visibility and traffic.",
+    "D": "Replacing a digital collection URL with a postal address eliminates online access rather than expanding web collaboration."
   },
   "c7_a40": {
-    "A": "Semantria, Lexalytics, and Voyant Tools are Text Analytics (Layer 1) tools for sentiment and topic mining, not hyperlink tools.",
-    "C": "Flocker, Reach, and Mentionmapp are Social Network Analysis (Layer 3) tools for mapping Twitter retweet and mention graphs.",
-    "D": "Google Trends, SEMrush, and Moz are Search Engine Analytics (Layer 6) tools for keyword trends and SEO."
+    "A": "Semantria and Lexalytics belong to Text Analytics, while Hootsuite belongs to Actions Analytics.",
+    "B": "Flocker, Reach, and Mentionmapp are Twitter Network Analytics tools for retweet, hashtag, and mention graphs.",
+    "C": "Google Trends, SEMrush, and Moz are Search Engine Analytics tools for keyword trends and SEO performance."
   },
   "c7_a41": {
-    "A": "Mobile Web Analytics tracks mobile browser interactions, not physical book checkouts, and Mobile Apps Analytics tracks native apps, not desktop cookies.",
-    "C": "Both Mobile Web and Mobile Apps Analytics operate across major mobile platforms including Android and iOS, not exclusive OS silos.",
-    "D": "Chapter 7 explicitly separates mobile browser tracking (Mobile Web) from in-app behavior tracking (Mobile Apps) as two distinct areas."
+    "A": "Both Mobile Web and Mobile Apps Analytics examine digital mobile behavior rather than physical print circulation or desktop emails.",
+    "C": "Both mobile analytics areas track smartphones and tablets across multiple mobile operating systems rather than single-device silos.",
+    "D": "GIS mapping belongs to Location Analytics and Excel sentiment plugins like Semantria belong to Text Analytics."
   },
   "c7_a42": {
-    "A": "User Behavior Tracking (taps, swipes, screens, navigation paths) is explicitly listed as one of the four Key Aspects of Mobile Analytics.",
-    "B": "User Demographics (age, location, device type) is one of the four Key Aspects of Mobile Analytics in the Chapter 7 Module.",
-    "C": "Engagement & Retention (session duration, frequency, DAU/MAU) is explicitly included among the four Key Aspects of Mobile Analytics."
+    "B": "Sentiment Analysis, Trend Mining, Intent Mining, and Static Text belong to Text Analytics rather than Mobile Analytics.",
+    "C": "Nodes, Links, Degree Centrality, and Betweenness Centrality are Social Network Analysis graph concepts.",
+    "D": "In-Links, Out-Links, and Co-Links belong to Hyperlink Analytics, and Metasearch belongs to Search Engine Analytics."
   },
   "c7_a43": {
-    "A": "Libraries operate as non-profit service agencies and do not charge commercial fees per OPAC search.",
-    "C": "Libraries actively track mobile app usage (like UiTM Mobile Library) rather than ignoring mobile analytics.",
-    "D": "Converting print books into paid in-app microtransactions contradicts free academic/public library access principles."
+    "A": "Identifying postal codes lacking physical branches is a Location Analytics decision rather than Mobile Demographics.",
+    "B": "Counting inbound links from academic blogs belongs to Hyperlink Analytics rather than mobile device demographics.",
+    "D": "Human-edited web directories belong to Search Engine Analytics rather than mobile user demographic tracking."
   },
   "c7_a44": {
-    "A": "Removing journal search would eliminate the very feature patrons value and use most heavily in the app.",
-    "C": "Disabling the app and reverting to paper slips abandons digital convenience instead of fixing underused hold workflows.",
-    "D": "Stopping session duration tracking removes diagnostic visibility instead of improving popular and underperforming app features."
+    "A": "Yahoo Directory submissions and external backlink audits belong to Search Engine and Hyperlink Analytics.",
+    "B": "Physical gate turnstiles and postal inquiries represent traditional physical counts and Location data rather than Mobile Analytics.",
+    "C": "Mapping Twitter follower cities and hosting pop-up neighborhood events are Location Analytics applications."
   },
   "c7_a45": {
-    "B": "Designing exclusively for 27-inch desktops ignores data showing most patrons visit on small smartphone screens.",
-    "C": "Forcing students to visit the physical desk contradicts remote mobile convenience and fails to solve the remote access confusion.",
-    "D": "Blocking WhatsApp reference inquiries cuts off a popular mobile support channel instead of clarifying remote access instructions."
+    "A": "Deleting journal search removes the very feature patrons spend the most time using in the library mobile app.",
+    "C": "Restricting the app to tablets excludes smartphone users instead of improving underused book-hold workflows.",
+    "D": "Stopping session and retention tracking eliminates the diagnostic insight needed to refine app services."
   },
   "c7_a46": {
-    "B": "Taking action cannot precede data collection, organization, pattern analysis, and insight generation in the workflow.",
-    "C": "Analyzing patterns and generating insights cannot happen before mobile data has been collected and organized.",
-    "D": "Organizing data and taking action before collecting mobile data reverses the sequential logic of the 5-step process."
+    "B": "Keyword placement, inbound links, and clean HTML structure are SEO ranking factors under Search Engine Analytics.",
+    "C": "Likes, dislikes, and hashtag mentions are user actions and social network ties rather than mobile retention metrics.",
+    "D": "Latitude, longitude, and postal ZIP codes are geospatial location data sources rather than mobile engagement measures."
   },
   "c7_a47": {
-    "A": "Hootsuite, Facebook Insights, and TweetReach with shares, likes, and retweets belong to Actions Analytics (Layer 2).",
-    "C": "VOSON, Webometric Analyst, and Open Site Explorer with in-links, out-links, and co-links belong to Hyperlink Analytics (Layer 5).",
-    "D": "Tweepsmap, Google Fusion Tables, and Esri with heat maps and geo-distribution belong to Location Analytics (Layer 7)."
+    "A": "NodeXL, UCINET, and Pajek are Social Network Analysis tools for mapping graph structures and centrality.",
+    "B": "Hootsuite, Facebook Insights, and TweetReach are Actions Analytics tools for tracking social interactions and tweet reach.",
+    "D": "VOSON, Webometric Analyst, and Open Site Explorer are Hyperlink Analytics tools for analyzing web links and backlinks."
   },
   "c7_a48": {
-    "A": "Analyzing text sentiment polarity in book reviews is the focus of Text Analytics (Layer 1), not spatial analysis.",
-    "C": "Crawling external backlinks for search ranking belongs to Hyperlink Analytics (Layer 5) and SEO (Layer 6).",
-    "D": "Tracking retweet cascades on hashtags is performed in Network Analytics (Layer 3) and Actions Analytics (Layer 2)."
+    "A": "Filtering dynamic tweets from static blog posts is part of Text Analytics rather than Location Analytics.",
+    "B": "Evaluating desktop HTML page speed belongs to Search Engine Optimization under Search Engine Analytics.",
+    "C": "Counting hashtag retweets belongs to Network and Actions Analytics rather than geospatial mapping."
   },
   "c7_a49": {
-    "A": "This reverses the definitions: Postal Address gives city/postcode level data, whereas GPS-Based provides exact real-time mobile tracking.",
-    "C": "IP-Based estimates general city/region location from internet addresses, and Latitude & Longitude are numeric Earth coordinates, not handles.",
-    "D": "GPS-Based uses satellite positioning rather than web directories, and Postal Address identifies geographic locality rather than screen size."
+    "A": "This swaps the descriptions: Postal Address identifies city and postcode areas, whereas GPS-Based provides accurate real-time tracking.",
+    "C": "Latitude and Longitude are exact Earth coordinates rather than social handles, and IP-Based gives general city/region internet location.",
+    "D": "GPS-Based uses satellite positioning rather than web directories, and Postal Address covers locality data rather than screen size."
   },
   "c7_a50": {
-    "B": "Business data-driven location analytics relies on internal customer databases, not Twitter hashtags, while social media location analytics uses GPS/IP data, not postal mail.",
-    "C": "Google Search Console logs belong to Search Engine Analytics (Layer 6), whereas both location approaches analyze geospatial coordinates or addresses.",
-    "D": "Using internal patron/branch address data for library planning is standard and legal when anonymized under privacy guidelines, not illegal."
+    "B": "This reverses the data sources: Business data-driven uses internal customer databases, while social media data-driven uses GPS/IP social data.",
+    "C": "Internal catalog search logs belong to Search Engine Analytics rather than business or social media location datasets.",
+    "D": "Social media data-driven location analytics explicitly relies on GPS or IP-based data from social media platforms."
   },
   "c7_a51": {
-    "A": "Closing all existing branches would reduce overall community access instead of expanding services to the underserved neighborhood.",
-    "C": "Removing e-books from the catalog harms the very digital library users active in that underserved neighborhood.",
-    "D": "Blocking IP addresses from an active user neighborhood would cut off engaged patrons rather than meeting their demonstrated demand."
+    "A": "HTML page loading speed is a technical SEO factor under Search Engine Analytics rather than a location-based outreach strategy.",
+    "B": "Replacing print books with paid in-app features contradicts free library access and ignores geographic foot-traffic promotion.",
+    "D": "Removing out-links disconnects users from partner databases and does not address local physical branch visits."
   },
   "c7_a52": {
-    "A": "High evening logins prove that city-centre residents actively use digital library resources rather than avoiding them.",
-    "C": "Regular evening login clusters reflect human after-work study habits rather than indicating a GPS satellite malfunction.",
-    "D": "Digital app logins at night demonstrate online remote resource usage rather than a preference for physical print encyclopedias."
+    "A": "High digital demand in an unserved neighborhood calls for service expansion there rather than closing nearby branches.",
+    "B": "Halting outreach ignores an active digital user base instead of serving their local library needs.",
+    "C": "Manual web directory submissions belong to Search Engine Analytics and do not address physical neighborhood access gaps."
   },
   "c7_a53": {
-    "A": "Google Trends, Google Search Console, and Moz are Search Engine Analytics (Layer 6) tools for SEO and keyword trends.",
-    "C": "Semantria and Lexalytics belong to Text Analytics (Layer 1), and Hootsuite belongs to Actions Analytics (Layer 2).",
-    "D": "Mixpanel and Countly are Mobile Analytics (Layer 4) platforms, and NodeXL is a Social Network Analysis (Layer 3) add-in."
+    "A": "Google Trends, Google Search Console, and Moz are Search Engine Analytics tools for SEO and search trends.",
+    "C": "Semantria and Lexalytics belong to Text Analytics, while NodeXL belongs to Social Network Analysis.",
+    "D": "Mixpanel and Countly are Mobile Analytics tools, while VOSON is a Hyperlink Analytics tool."
   },
   "c7_a54": {
-    "A": "Sentiment Analysis and Intent Mining are core techniques of Text Analytics (Layer 1), not Search Engine Analytics.",
-    "C": "Mobile Web Analytics and Mobile Apps Analytics are the two main areas of Mobile Analytics (Layer 4).",
-    "D": "Degree Centrality and Betweenness Centrality are graph centrality metrics from Social Network Analysis (Layer 3)."
+    "B": "Sentiment Analysis and Intent Mining are core concepts of Text Analytics rather than Search Engine Analytics.",
+    "C": "Mobile Web Analytics and Mobile Apps Analytics are the two main areas of Mobile Analytics.",
+    "D": "Degree Centrality and Betweenness Centrality are graph centrality measures in Network Analytics."
   },
   "c7_a55": {
-    "B": "This mixes up all three types: Google/Bing are Crawler-Based, Yahoo Directory is a human-edited Directory, and Dogpile is a Metasearch Engine.",
-    "C": "Only Directories rely on human editors; Crawler-Based engines use automated bots and Metasearch engines aggregate other engines.",
-    "D": "Metasearch engines aggregate search results from multiple search engines rather than functioning as professional social networks like LinkedIn."
+    "A": "This reverses the first two types: Crawler-Based engines use automated bots, whereas Directories rely on human editors.",
+    "B": "Crawler-Based engines, human-edited Directories, and Metasearch engines gather and present results using distinct mechanisms.",
+    "D": "Metasearch engines aggregate results from multiple search engines like Dogpile, and Directories list categorized websites like Yahoo Directory."
   },
   "c7_a56": {
-    "A": "Paid banner ads generate paid traffic rather than organic SEO rankings, while follower counts and GPS coordinates belong to other layers.",
-    "C": "Dynamic text, static text, and word clouds are Text Analytics (Layer 1) concepts rather than SEO ranking factors.",
-    "D": "Likes and retweets are Actions Analytics (Layer 2) metrics, and in-app purchases belong to Mobile Analytics (Layer 4)."
+    "A": "Paid ads generate sponsored traffic rather than organic rankings, while tweets and GPS coordinates belong to other layers.",
+    "B": "Dynamic text, fan subscriptions, and in-app revenue belong to Text, Network, and Mobile Analytics rather than SEO.",
+    "C": "Postal codes, degree centrality, and sentiment polarity belong to Location, Network, and Text Analytics rather than SEO."
   },
   "c7_a57": {
-    "A": "Canceling career workshops wastes an evident seasonal surge in patron demand for resume assistance.",
-    "C": "Deleting career guides from the OPAC removes relevant resources right when search interest peaks.",
-    "D": "Restricting Google Trends access to directors prevents outreach and reference librarians from acting on seasonal demand insights."
+    "A": "Auditing external co-links belongs to Hyperlink Analytics rather than monitoring flu-symptom search trends.",
+    "C": "Measuring mobile screen swipe paths belongs to Mobile Analytics User Behavior Tracking rather than Google Trends.",
+    "D": "Mapping mutual Facebook friendships belongs to Network Analytics rather than predicting emerging search trends."
   },
   "c7_a58": {
-    "B": "Penalizing students for natural phrasing fails to support user-centered discovery when adding natural language metadata solves the mismatch.",
-    "C": "Canceling JSTOR because patrons search how to access it removes a sought-after database instead of fixing access guidance.",
-    "D": "Hiding the search bar prevents librarians from diagnosing zero-result queries and removes a vital discovery tool for patrons."
+    "B": "Removing catalog metadata hides library resources from search engines instead of improving SEO visibility.",
+    "C": "Limiting internal search to physical addresses ignores topical academic queries and search trend alignment.",
+    "D": "Disabling Google Trends prevents libraries from spotting rising academic demand such as data science."
   },
   "c7_a59": {
-    "B": "Taking action and generating insights cannot precede collecting search data, organizing queries, and analyzing patterns.",
-    "C": "Analyzing rankings before collecting search data and taking action mid-stream breaks the 5-step sequential workflow.",
-    "D": "GPS data, URLs, sentiment, and word clouds belong to Location, Hyperlink, and Text Analytics rather than Search Engine Analytics."
+    "A": "Canceling JSTOR and workshops ignores clear patron demand revealed by internal search and seasonal trend data.",
+    "B": "Hiding the internal search bar and moving guides to print-only reduces access instead of solving JSTOR search queries.",
+    "D": "Submitting to Yahoo Directory does not resolve patrons' internal search struggles accessing JSTOR or seasonal workshop timing."
   },
   "c7_a60": {
-    "A": "NodeXL, UCINET, Pajek, and NetMiner along with centrality metrics belong to Social Network Analysis (Layer 3).",
-    "C": "Hootsuite, Facebook Insights, TweetReach, and Flocker with likes, shares, and retweets belong to Actions and Network Analytics (Layers 2–3).",
-    "D": "Google Mobile Analytics, Mixpanel, Countly, and Esri with session duration, retention, and heat maps span Mobile (Layer 4) and Location Analytics (Layer 7)."
+    "A": "NodeXL, UCINET, Pajek, and NetMiner are Social Network Analysis tools for graph mapping and centrality.",
+    "B": "Hootsuite, Facebook Insights, and TweetReach belong to Actions Analytics, while Flocker belongs to Network Analytics.",
+    "C": "Google Mobile Analytics, Mixpanel, and Countly are Mobile Analytics tools, while Esri is a Location Analytics GIS platform."
   }
 }

@@ -2,7 +2,7 @@
 
 > **Course:** Digital Reference and Information Analytics (IML302)  
 > **Scope:** Chapter 1 Only — *Introduction to Reference and Information Services* (Exhaustive Coverage: Zero Points Left Untouched)  
-> **Sources Covered:** `IML302_Chapter_01_Library_Structure_Overview.pdf`, `IML302_Chapter_01_Reference_and_Information_Services_Module.pdf`, `IML302_Chapter_01_Lecture_Slides.pdf`, and `01_Reference_and_Information_Services.md`  
+> **Sources Covered:** `IML302_Chapter_01_Library_Structure_Overview.pdf`, `IML302_Chapter_01_Reference_and_Information_Services_Module.pdf`, and `IML302_Chapter_01_Lecture_Slides.pdf`  
 > **Structure:**  
 > * **Section A:** 50 Multiple Choice Questions (50 Marks — 1 Mark Each)  
 > * **Section B:** 15 Structured Questions (150 Marks — 10 Marks Each)  
@@ -22,10 +22,10 @@ C) Circulation Services
 D) Referral Services  
 
 **2.** Which of the following tasks belongs to **Information Services** rather than **Technical Services**?  
-A) Assigning call numbers and MARC records  
-B) Purchasing serials and database licenses  
-C) Borrowing/returning books, reference help, and user education  
-D) Physical binding, barcoding, and archival preservation  
+A) Assigning call numbers and cataloguing new books  
+B) Selecting and purchasing books, journals, and databases  
+C) Borrowing and returning books, reference help, and user education  
+D) Entering new materials into the system and labeling them before shelving  
 
 **3.** In the **Restaurant Analogy** of library structure, if Technical Services is the "kitchen" and Information Services is the "waiter," what happens if the kitchen fails to organize materials properly?  
 A) Users can still browse the OPAC accurately without call numbers.  
@@ -39,18 +39,18 @@ B) Only one category may be offered per patron visit
 C) They integrate together—for example, guiding what sources to use, teaching how to search, and providing answers  
 D) Only postgraduate students receive all three  
 
-### Definitions, Purposes, Functions & Varieties
-**5.** Which body formulated the definition stating that information services take varieties of form including *"direct personal assistance, directories, signs, exchange of information culled from reference source, reader's advisory service, dissemination of information in anticipation of users need or interest and access to electronic information"*?  
-A) IFLA  
-B) ALA-RUSA (Reference and User Services Association)  
-C) UNESCO  
-D) Persatuan Pustakawan Malaysia (PPM)  
+### Purposes, Functions & Varieties of Reference Services
+**5.** Beyond answering desk queries directly, which combination accurately reflects the diverse forms of **information services** performed in libraries?  
+A) Restricting patron access strictly to physical reference stacks and security gate monitoring  
+B) Direct personal assistance, directories, signs, exchange of information culled from reference sources, reader's advisory service, anticipatory dissemination of information, and access to electronic information  
+C) Cataloguing newly purchased monographs, assigning call numbers, and shelving periodicals  
+D) Charging commercial brokering fees for every directional or factual question asked by students  
 
 **6.** Which of the following is **NOT** one of the four **Key Functions** of Reference Services listed in the Chapter 1 Module?  
 A) Information Provision  
 B) Search Assistance  
 C) Resource Recommendation  
-D) Physical Book Binding  
+D) Assigning Call Numbers and Shelf Labeling  
 
 **7.** Which of the four **Purposes** of Reference Services specifically focuses on *"educating users on how to independently locate and evaluate information, fostering self-reliance and lifelong learning"*?  
 A) User Support  
@@ -58,11 +58,11 @@ B) Educational Role
 C) Resource Facilitation  
 D) Research Enhancement  
 
-**8.** Who categorized Reference Services into the **Three Varieties**: (1) Provision of Information, (2) Instruction in the use of libraries and information sources, and (3) Guidance in the choice of library materials?  
-A) Samuel Rothstein  
-B) Samuel Swett Green  
-C) James Wyer  
-D) Thomas Childers  
+**8.** Which set accurately identifies the **three main varieties** of Reference Services that form the foundation of library user support?  
+A) Provision of Information, Instruction in the use of libraries and information sources, and Guidance in the choice of library materials  
+B) Acquisitions, Cataloguing and Classification, and Shelf Labeling  
+C) Magnetic Tape Typesetting, Remote Modem Access, and Electronic Bulletin Boards  
+D) Term Paper Clinics, Commercial Document Delivery, and Security Monitoring  
 
 **9.** What transforms libraries *"from mere repositories of books into dynamic hubs of learning and inquiry"*?  
 A) Automated security gates  
@@ -77,23 +77,23 @@ B) Answer Ready Reference Questions
 C) Direct Agency Referrals  
 D) Bibliographic Verification  
 
-**11.** Which **THREE (3)** characteristics define **Answer Ready Reference Questions**?  
+**11.** Which **THREE (3)** core characteristics are associated with **Answer Ready Reference Questions**?  
 A) Complexity, multi-day synthesis, and external interviews  
 B) Conciseness, efficiency, and accessibility  
 C) Cost-recovery, commercial licensing, and patent searching  
 D) Confidentiality, clinical therapy, and profiling  
 
 **12.** A high school student asks at the desk, *"What is photosynthesis?"* and the librarian pulls a short entry from a science encyclopedia. Which specific example of Ready Reference is this?  
-A) Directory Inquiry  
-B) Brief Explanation  
+A) Directory Inquiries  
+B) Brief Explanations  
 C) Bibliographic Verification  
 D) Information & Referral  
 
-**13.** A job seeker asks for the contact addresses and phone numbers of local technology firms, and the librarian consults a business directory. Which Ready Reference category is this?  
+**13.** Under **Answer Ready Reference Questions**, which example category covers requests for addresses, phone numbers, or other contact details—such as a job seeker asking for contact information of local technology companies?  
 A) Factual Information  
-B) Brief Explanation  
-C) Directory Inquiry  
-D) Research Question  
+B) Brief Explanations  
+C) Directory Inquiries  
+D) Research Questions  
 
 **14.** **Bibliographic Verification** focuses on upholding scholarly integrity through which **TWO (2)** critical aspects?  
 A) Speed of delivery and shelf placement  
@@ -113,11 +113,11 @@ B) ILL borrows materials from other libraries; DDS supplements ILL by purchasing
 C) ILL is only for digital PDFs; DDS is only for physical monographs.  
 D) DDS is exclusively free; ILL always charges commercial fees.  
 
-**17.** Who stated that the goal of **Information and Referral (I&R)** services is *"facilitating the link between a person with a need and the resource or resources outside the library which can meet the need"*?  
-A) Samuel Swett Green  
-B) Samuel Rothstein  
-C) Thomas Childers  
-D) James Wyer  
+**17.** What is the primary goal of **Information and Referral (I&R)** services in meeting patron needs?  
+A) Confining all patron queries strictly to the library's own printed reference collection  
+B) Teaching undergraduate classes how to construct Boolean search strings in academic databases  
+C) Facilitating the link between a person with a need and external resources outside the library that can meet that need  
+D) Purchasing unsubscribed journal articles from commercial document suppliers within 48 hours  
 
 **18.** In which type of library are **Information and Referral (I&R)** services most commonly a key function?  
 A) Law firm libraries  
@@ -227,7 +227,7 @@ D) Guidance Services are automated with zero human involvement.
 A) Personalized Advice  
 B) Selection Assistance  
 C) Interpretative Assistance  
-D) Automated Shelf Barcoding  
+D) Assigning Call Numbers and Shelf Labeling  
 
 **36.** In **Reader's Advisory Services**, what does a librarian typically begin with before crafting a personalized reading list?  
 A) Sending an ILL request to another university  
@@ -266,13 +266,13 @@ B) The spread of education
 C) The launch of Facebook and Twitter  
 D) Commercial document delivery companies  
 
-**42.** In **1876**, **Samuel Swett Green** published his pioneering paper *"Personal Relations Between Librarians and Readers"* in which journal?  
+**42.** In the early history of reference services, **Samuel Green** published his pioneering paper *"Personal Relations Between Librarians and Readers"*—which included the three basic reference functions of information, guidance, and instruction—in which journal?  
 A) *Journal of Documentation*  
 B) *American Library Journal* (now *Library Journal*)  
 C) *Information Science Quarterly*  
 D) *Malaysian Journal of Library & Information Science*  
 
-**43.** Which of the following was **NOT** among Samuel Swett Green's five pieces of advice in 1876?  
+**43.** Which of the following was **NOT** among Samuel Green's five pieces of advice on librarian-reader relations?  
 A) Librarians should find information and present it to users  
 B) Instruct users in encyclopedias and book indexes  
 C) Invite users to ask for assistance if needed information is not readily found  
@@ -290,9 +290,9 @@ B) They made it easier to locate needed sources in other libraries, aided biblio
 C) They eliminated the need for online databases.  
 D) They replaced all librarians with print card catalogs.  
 
-### Electronic Reference Services & Reference Interaction / Philosophies
+### Electronic Reference Services
 **46.** How did the history of electronic resources for reference services originally begin?  
-A) With social media platforms in 2005  
+A) With social media platforms  
 B) With computer-assisted typesetting and printing, where indexing/abstracting publishers created **magnetic tapes** to drive printers  
 C) With smartphone OPAC apps  
 D) With email reference desks in 1960  
@@ -309,17 +309,17 @@ B) Modems (for remote access) and faster **disk tracks** replacing magnetic tape
 C) Fax machines and microfiche readers  
 D) Audio cassette tours and bulletin boards  
 
-**49.** According to ListServe discussions and journal literature, when did academic libraries begin offering **email reference services**, and what became the most common name for web/email reference services in the early 1990s?  
+**49.** According to ListServe discussions and journal literature, when did academic libraries begin offering **email reference services**, and what became the most common name for these services in the early 1990s?  
 A) Late 1960s; *Reference Hub*  
 B) Late 1980s (dating back to 1986); *Ask A Librarian*  
 C) Mid-1970s; *ORBIT Desk*  
 D) Early 2000s; *Facebook Reference*  
 
-**50.** Under **James Wyer's (1930)** classic philosophies of reference service, which philosophy requires the librarian to conduct the entire search, verify results, synthesize facts, and deliver the complete answer directly (common in corporate/medical special libraries)?  
-A) Conservative (Minimum)  
-B) Moderate (Middling)  
-C) Liberal (Maximum)  
-D) Cooperative (Tiered)  
+**50.** According to Chapter 1 on **Electronic Reference Services**, how have email and social media platforms (such as Facebook and Twitter) affected modern reference work?  
+A) They eliminated the need for reference librarians to evaluate information sources.  
+B) They restricted library services exclusively to physical walk-in patrons.  
+C) They enabled libraries to serve remote users, impacted every facet of the reference librarian's work, and vastly increased the number and types of readily available information sources.  
+D) They replaced online catalogs with magnetic tape printers.  
 
 ---
 
@@ -327,17 +327,17 @@ D) Cooperative (Tiered)
 *(Answer ALL FIFTEEN questions — 10 Marks Each)*
 
 ### Question 1: Library Organizational Architecture & The Restaurant Analogy (10 Marks)
-(a) Define **Technical Services** and **Information Services** and state **THREE (3)** specific operational tasks performed by each division. *(6 Marks)*  
+(a) Distinguish between **Technical Services** and **Information Services** in terms of their core organizational role, and state **THREE (3)** specific operational tasks performed by each division. *(6 Marks)*  
 (b) Using the **Restaurant Analogy**, explain why Technical Services and Information Services are interdependent, and describe what happens to patron experience if either division fails. *(4 Marks)*
 
-### Question 2: Reference Services Definition, Functions, Purposes & Varieties (10 Marks)
-(a) Identify **FOUR (4)** specific forms/components included in the **ALA-RUSA definition** of information services. *(2 Marks)*  
+### Question 2: Purposes, Key Functions & Varieties of Reference Services (10 Marks)
+(a) Identify **FOUR (4)** specific forms or activities included in library **information services** (beyond answering desk queries directly). *(2 Marks)*  
 (b) State and explain the **FOUR (4) Key Functions** of Reference Services (Information Provision, Search Assistance, Resource Recommendation, Instruction & Education). *(4 Marks)*  
-(c) List the **FOUR (4) Purposes** of Reference Services and name **Rothstein's THREE (3) Varieties** of Reference Services, showing how they integrate in a single student assignment scenario. *(4 Marks)*
+(c) List the **FOUR (4) Purposes** of Reference Services and explain how the **THREE (3) Varieties** of Reference Services integrate in a single student assignment scenario. *(4 Marks)*
 
 ### Question 3: Ready Reference Questions & Bibliographic Verification (10 Marks)
-(a) Define **Answer Ready Reference Questions**, state their **THREE (3) core characteristics**, and provide **THREE (3) distinct examples** representing factual information, brief explanations, and directory inquiries. *(6 Marks)*  
-(b) Define **Bibliographic Verification**, explain its **TWO (2) critical focuses**, and describe how a librarian performs investigative work (including tools used) for an incomplete citation. *(4 Marks)*
+(a) Explain the purpose and typical scope of **Answer Ready Reference Questions** at reference desks, state their **THREE (3) core characteristics**, and provide **THREE (3)** distinct examples representing factual information, brief explanations, and directory inquiries. *(6 Marks)*  
+(b) Explain the role of **Bibliographic Verification** in upholding scholarly integrity, detail its **TWO (2) critical focuses**, and describe how a librarian performs investigative work (including tools used) for an incomplete citation. *(4 Marks)*
 
 ### Question 4: Interlibrary Loan (ILL), Document Delivery Service (DDS) & Fee-Based Brokering (10 Marks)
 (a) Differentiate clearly between **Interlibrary Loan (ILL)** and **Document Delivery Service (DDS)**, and explain a scenario where DDS is chosen instead of ILL. *(4 Marks)*  
@@ -347,7 +347,7 @@ D) Cooperative (Tiered)
 * Three (3) extraordinary services provided *(3 Marks)*
 
 ### Question 5: Information & Referral (I&R) Services and Answering Research Questions (10 Marks)
-(a) Quote or paraphrase **Thomas Childers's** goal of **Information & Referral (I&R)** services, list **FOUR (4)** types of external resources used, and contrast the **two (2) basic types** of I&R services (including resource/staffing implications). *(6 Marks)*  
+(a) Explain the primary goal of **Information & Referral (I&R)** services in linking patrons to community aid, list **FOUR (4)** types of external resources used, and contrast the **two (2) basic types** of I&R services (including resource and staffing implications). *(6 Marks)*  
 (b) Explain **FOUR (4)** key dimensions of **Answering Research Questions** (Time & Effort, Complex Needs, Collaborative Understanding, Multiple Sources). *(4 Marks)*
 
 ### Question 6: Database Searches in Reference Services (10 Marks)
@@ -360,15 +360,15 @@ D) Cooperative (Tiered)
 (c) Contrast **One-to-One Instruction** and **Group Instruction** with one example each. *(2 Marks)*
 
 ### Question 8: Library Orientation & Library Instruction (10 Marks)
-(a) Define **Library Orientation** and describe any **FIVE (5)** out of the nine orientation methods covered in Chapter 1 (e.g., guided tours, handouts, guides, multimedia, audio tours, kiosks, microcomputer software, videos, electronic bulletin boards). *(5 Marks)*  
-(b) Define **Library Instruction** (emphasizing institution-specific procedures, collections, and policies), state its **THREE (3) frequent forms**, and list **THREE (3) focus areas** and **THREE (3) delivery methods**. *(5 Marks)*
+(a) Explain the purpose of **Library Orientation** in introducing new and potential users to the library, and describe any **FIVE (5)** out of the nine orientation methods covered in Chapter 1 (e.g., guided tours, handouts, guides, multimedia, audio tours, kiosks, microcomputer software, videos, electronic bulletin boards). *(5 Marks)*  
+(b) Explain the scope and emphasis of **Library Instruction** (institution-specific procedures, collections, and policies), state its **THREE (3) frequent forms**, and list **THREE (3) focus areas** and **THREE (3) delivery methods**. *(5 Marks)*
 
 ### Question 9: Bibliographic Instruction (BI) & Information Literacy Instruction (10 Marks)
 (a) Explain **Bibliographic Instruction (BI)** under the following headings:
 * Its four (4) core coverage areas (*Organizational Systems, Literature Structure, Research Methodologies, Finding Tools*) *(2 Marks)*
 * Difference between **Course-Related** and **Course-Integrated** instruction *(2 Marks)*
 * Three (3) practical hands-on areas & four (4) delivery methods *(2 Marks)*  
-(b) Define **Information Management Education / Information Literacy Instruction** and explain its **FOUR (4) core components** (*Identification, Retrieval, Evaluation, Use*). *(4 Marks)*
+(b) Explain the central goal of **Information Management Education / Information Literacy Instruction** in an information-abundant era and describe its **FOUR (4) core components** (*Identification, Retrieval, Evaluation, Use*). *(4 Marks)*
 
 ### Question 10: Instructional Delivery Methods — Informal vs. Formal (10 Marks)
 (a) Explain **Informal Instruction** (*One-on-One / Point-of-Use Instruction*), highlighting why it is described as *"on demand"* and highly effective. *(3 Marks)*  
@@ -379,23 +379,23 @@ D) Cooperative (Tiered)
 * (iv) Collaborative (Two-Way) Learning and Tutorials (Consultation Service) *(2 Marks)*
 
 ### Question 11: Guidance Services Framework & Reader's Advisory Services (10 Marks)
-(a) Define **Guidance Services**, explain how they differ from Instructional Services, and state **FOUR (4)** characteristics/execution mechanisms of consultative guidance (e.g., *User-Centric, Resource Recommendation, Navigational Aid, Consultative Interactions* or *Personalized Advice, Selection Assistance, Interpretative Assistance, Referral*). *(6 Marks)*  
+(a) Explain the consultative approach of **Guidance Services**, contrast how they differ from Instructional Services, and state **FOUR (4)** characteristics or execution mechanisms of consultative guidance (e.g., *User-Centric Approach, Resource Recommendation, Navigational Aid, Consultative Interactions* or *Personalized Advice, Selection Assistance, Interpretative Assistance, Referral*). *(6 Marks)*  
 (b) Explain **Reader's Advisory Services**, detailing the patron interview process and **THREE (3)** tools used to craft personalized recommendations. *(4 Marks)*
 
 ### Question 12: Bibliotherapy & Term Paper Counselling (10 Marks)
 (a) Differentiate between **Clinical Bibliotherapy** and **Developmental Bibliotherapy**, and explain the **FOUR (4) implementation steps** of bibliotherapy (*Assessment, Selection, Facilitation, Integration*). *(5 Marks)*  
-(b) Define **Term Paper Counselling** (also known as term-paper assistance / research consultation) and describe its **THREE (3) execution forms** (*Term Paper Clinics, Research Consultation Sessions, Resource Workshops*). *(5 Marks)*
+(b) Explain the educational purpose of **Term Paper Counselling** (also known as term-paper assistance / research consultation) in academic libraries and describe its **THREE (3) execution forms** (*Term Paper Clinics, Research Consultation Sessions, Resource Workshops*). *(5 Marks)*
 
-### Question 13: Selective Dissemination of Information (SDI) & The Reference Interaction Process (10 Marks)
-(a) Define **Selective Dissemination of Information (SDI)** and trace its **FOUR (4) operational steps** (*Profiling, Matching, Notification, Delivery*) using an academic researcher example. *(6 Marks)*  
-(b) Outline the **FIVE (5) steps** of the **Reference Interaction Process** (*Clarify, Guide, Teach, Answer/Provide, Follow Up*). *(4 Marks)*
+### Question 13: Selective Dissemination of Information (SDI) & Guidance Delivery Channels (10 Marks)
+(a) Explain the user-oriented objective of **Selective Dissemination of Information (SDI)** and trace its **FOUR (4) operational steps** (*Profiling, Matching, Notification, Delivery*) using an academic researcher example. *(6 Marks)*  
+(b) Explain the **THREE (3) delivery channels** used to implement Guidance Services (*In-Person Consultations, Email and Online Chat Services, Research Appointments*) and state **TWO (2)** librarian competencies required to deliver effective guidance. *(4 Marks)*
 
-### Question 14: Historical Evolution of Information Services & Wyer's Philosophies (10 Marks)
+### Question 14: Historical Evolution of Information Services (10 Marks)
 (a) Trace the historical evolution of reference services across three eras:
-* **Late 19th Century (1876):** Social driver + **Samuel Swett Green's** paper & **five (5)** pieces of advice *(4 Marks)*
+* **Second Half of the 19th Century:** Social driver + **Samuel Green's** paper (*"Personal Relations Between Librarians and Readers"*), three basic reference functions, and **five (5)** pieces of advice *(4 Marks)*
 * **Twentieth Century:** Expansion of specialized services, remote channels (telephone, mail, fax, email), and the **tiered reference system** *(2 Marks)*
-* **Present Century:** Electronic networks, consortia, cataloguing utilities, and cooperative reference *(1 Mark)*  
-(b) Contrast **James Wyer's (1930) THREE (3) Classic Philosophies of Reference Service** (*Conservative, Moderate, Liberal*) by assistance level and typical library setting. *(3 Marks)*
+* **Present Century:** Electronic community networks, consortia, cataloguing utilities, and cooperative reference *(1 Mark)*  
+(b) Explain the structural shift from a traditional reference desk to a **tiered reference system** and describe how **present-century electronic cataloguing utilities and cooperative reference** overcome local collection boundaries. *(3 Marks)*
 
 ### Question 15: Evolution of Electronic Reference Services (10 Marks)
 Trace the complete technological progression of **Electronic Reference Services** from the mid-20th century to the present networked era:
@@ -413,19 +413,19 @@ Trace the complete technological progression of **Electronic Reference Services*
 2. **C** (Borrowing/returning books, reference help, and user education)
 3. **B** (Waiter cannot locate and serve resources effectively to patrons)
 4. **C** (They integrate together—guiding what, teaching how, providing answers)
-5. **B** (ALA-RUSA)
-6. **D** (Physical Book Binding — belongs to Technical Services)
+5. **B** (Direct personal assistance, directories, signs, exchange of information culled from reference sources, reader's advisory, anticipatory dissemination, and access to electronic information)
+6. **D** (Assigning Call Numbers and Shelf Labeling — belongs to Technical Services)
 7. **B** (Educational Role)
-8. **A** (Samuel Rothstein)
+8. **A** (Provision of Information, Instruction in the use of libraries and information sources, and Guidance in the choice of library materials)
 9. **B** (Reference Services)
 10. **B** (Answer Ready Reference Questions)
 11. **B** (Conciseness, efficiency, and accessibility)
-12. **B** (Brief Explanation)
-13. **C** (Directory Inquiry)
+12. **B** (Brief Explanations)
+13. **C** (Directory Inquiries)
 14. **B** (Accuracy in citations and completeness of records)
 15. **B** (Contact conference organizers or reach out to other holding libraries)
 16. **B** (ILL borrows from libraries; DDS purchases from commercial suppliers when unavailable or too slow)
-17. **C** (Thomas Childers)
+17. **C** (Facilitating the link between a person with a need and external resources outside the library that can meet that need)
 18. **B** (Public libraries)
 19. **B** (Direct referral to agencies)
 20. **B** (Needs are broader/complex/less concretely defined, requiring dialogue)
@@ -443,7 +443,7 @@ Trace the complete technological progression of **Electronic Reference Services*
 32. **A** (Informal one-on-one / point-of-use instruction)
 33. **B** (Consultation service)
 34. **B** (Guidance is consultative—advising/recommending rather than teaching skills)
-35. **D** (Automated Shelf Barcoding)
+35. **D** (Assigning Call Numbers and Shelf Labeling)
 36. **B** (Interviewing about favorite books, genres, authors, interests, and reading purpose)
 37. **A** (Clinical = adjunct to psychotherapy/self-understanding; Developmental = personal growth/empathy/self-knowledge)
 38. **B** (Assessment → Selection → Facilitation → Integration)
@@ -458,7 +458,7 @@ Trace the complete technological progression of **Electronic Reference Services*
 47. **B** (Lockheed's Dialog and SDC's ORBIT)
 48. **B** (Modems + faster disk tracks replacing magnetic tapes)
 49. **B** (Late 1980s [1986]; *Ask A Librarian*)
-50. **C** (Liberal / Maximum)
+50. **C** (Served remote users, impacted every facet of reference work, and vastly increased available information sources)
 
 ---
 
@@ -466,31 +466,31 @@ Trace the complete technological progression of **Electronic Reference Services*
 
 #### Question 1 (10 Marks)
 * **(a) Technical Services vs. Information Services (6m):**
-  * **Technical Services:** Works behind the scenes preparing collections so everything is discoverable [1m]. Tasks (any 3 × ~0.67m = 2m): Acquisitions (selecting/purchasing books, journals, databases), Cataloging & Classification (assigning call numbers, MARC metadata, subject headings), Processing & Preservation (labeling, barcoding, binding, RFID, conservation).
-  * **Information Services:** Frontline department interacting directly with users to connect them with resources [1m]. Tasks (any 3 × ~0.67m = 2m): Reference Services (answering queries/assisting assignments), Circulation Services (borrowing/returning/holds), User Education & Outreach (workshops, orientation, literacy).
+  * **Technical Services:** Works behind the scenes preparing and organizing collections so materials can be easily found [1m]. Tasks (3 × ~0.67m = 2m): Selecting and purchasing books, journals, and databases; organizing materials through cataloguing and classification; assigning call numbers, entering records into the system, and labeling materials properly before shelving.
+  * **Information Services:** Frontline part of the library that users interact with directly [1m]. Tasks (3 × ~0.67m = 2m): Borrowing and returning books; Reference Service (answering questions, helping with assignments, and guiding users in finding the right information); learning/teaching how to use library resources.
 * **(b) Restaurant Analogy & Interdependence (4m):**
   * Kitchen = Technical Services; Waiter = Information Services; Customer = Library User [1.5m].
   * If kitchen (Technical Services) fails to catalog/classify/label properly, waiter (Reference Librarian) cannot find materials to serve [1.25m]. If waiter (Information Services) is absent or fails to guide/deliver, kitchen's preparation never benefits the patron [1.25m].
 
 #### Question 2 (10 Marks)
-* **(a) ALA-RUSA Definition Components (2m — any 4 × 0.5m):** Direct personal assistance; directories; signs; exchange of information culled from reference source; reader's advisory service; dissemination of information in anticipation of users' needs/interests; access to electronic information.
+* **(a) Forms of Information Services (2m — any 4 × 0.5m):** Direct personal assistance; directories; signs; exchange of information culled from reference sources; reader's advisory service; dissemination of information in anticipation of users' needs or interests; access to electronic information.
 * **(b) Four Key Functions (4m — 1m each):**
   1. **Information Provision:** Responding to queries from simple factual questions to complex literature reviews.
   2. **Search Assistance:** Helping users navigate databases, catalogs, and information resources.
   3. **Resource Recommendation:** Suggesting aligned databases, journals, or books.
   4. **Instruction and Education:** Teaching research strategies, info literacy, and proper citation.
-* **(c) Four Purposes & Rothstein's Varieties (4m):**
+* **(c) Four Purposes & Three Varieties (4m):**
   * **Purposes (2m — 0.5m each):** User Support, Educational Role, Resource Facilitation, Research Enhancement.
-  * **Rothstein's Three Varieties (1.5m):** (1) Provision of Information, (2) Instruction in using libraries/sources, (3) Guidance in choosing materials.
+  * **Three Varieties (1.5m):** (1) Provision of Information, (2) Instruction in the use of libraries and information sources, (3) Guidance in the choice of library materials.
   * **Integration Example (0.5m):** A student doing an assignment receives Guidance (what sources to use), Instruction (how to search), and Information (actual materials/answers).
 
 #### Question 3 (10 Marks)
 * **(a) Answer Ready Reference Questions (6m):**
-  * **Definition:** Specific queries answered quickly using 1–2 standard reference tools; factual/brief inquiries forming the majority of desk queries [1.5m].
+  * **Purpose & Scope:** Specific queries answered quickly using 1–2 standard reference tools; factual/brief inquiries forming the majority of desk queries [1.5m].
   * **Three Characteristics (1.5m — 0.5m each):** Conciseness, Efficiency, Accessibility.
   * **Three Examples (3m — 1m each):** (1) *Factual Information* (e.g., "What is the population of Tokyo?" via almanac/statistical DB); (2) *Brief Explanations* (e.g., "What is photosynthesis?" via science encyclopedia); (3) *Directory Inquiries* (e.g., local tech company contact details via business directory).
 * **(b) Bibliographic Verification (4m):**
-  * **Definition:** Service ensuring accuracy and completeness of bibliographic citations, upholding academic rigor and scholarly communication [1m].
+  * **Role & Importance:** Service ensuring accuracy and completeness of bibliographic citations, upholding academic rigor and scholarly communication [1m].
   * **Two Critical Aspects (1.5m):** Accuracy in Citations (authors, titles, dates) and Completeness of Records (pages, publisher, edition).
   * **Investigative Process & Tools (1.5m):** Tracking down full citations from partial user info using bibliographies, indexes, WorldCat, Google Scholar, PubMed, IEEE Xplore, or contacting conference organizers/other libraries.
 
@@ -506,7 +506,7 @@ Trace the complete technological progression of **Electronic Reference Services*
 
 #### Question 5 (10 Marks)
 * **(a) Information & Referral (I&R) Services (6m):**
-  * **Childers's Goal (1m):** *"Facilitating the link between a person with a need and the resource or resources outside the library which can meet the need."*
+  * **Primary Goal (1m):** Facilitating the link between a person with a need and the resource or resources outside the library that can meet the need.
   * **Four External Resources (2m — 0.5m each):** Social service agencies, community organizations, government offices, specialized experts (lawyers, doctors, financial advisors).
   * **Two Basic Types & Implications (3m):** (1) *Information about agencies* (straightforward directory role giving agency name, address, phone, basic services) [1m]; (2) *Direct referrals to agencies* (hands-on: contacting agency to verify ability/willingness, facilitating communication, setting appointments, following up; requires maintaining local agency database, staff training, and partner networks) [2m].
 * **(b) Answering Research Questions (4m — 1m each):**
@@ -520,7 +520,7 @@ Trace the complete technological progression of **Electronic Reference Services*
   * **Versatility (1.5m):** Supports both quick transactional fact-finding and complex research projects.
   * **Range of Resources (1.5m):** Encompasses diverse catalogs, utilities, databases, and repositories surpassing geographical limits.
 * **(b) Four Resource Categories with Examples (7m — 1.75m each):**
-  1. **Local & Regional Online Catalogs:** Locate physical items/theses within a library or local consortium (e.g., UiTM OPAC).
+  1. **Local & Regional Online Catalogs:** Locate physical items/theses within a library or local consortium (e.g., a local university library's online catalog).
   2. **National Bibliographic Utilities:** Comprehensive national holdings records across libraries (e.g., WorldCat).
   3. **Distant Library Catalogs:** Expand searches to outside libraries for ILL borrowing of locally unavailable texts.
   4. **Various Electronic Files & Online Databases:** Academic/specialized databases & repositories for peer-reviewed articles, white papers, conference/gov docs (e.g., JSTOR, LexisNexis, PubMed, PsycINFO, Sociological Abstracts, institutional repositories).
@@ -534,10 +534,10 @@ Trace the complete technological progression of **Electronic Reference Services*
 
 #### Question 8 (10 Marks)
 * **(a) Library Orientation (5m):**
-  * **Definition (1.5m):** Foundational user education welcoming and introducing new/potential users to library spaces, services, collections, and organization of materials.
+  * **Purpose (1.5m):** Foundational user education welcoming and introducing new/potential users to library spaces, services, collections, and organization of materials.
   * **Any Five Methods (3.5m — 0.7m each):** Guided tour through reference room; Handouts (maps, flyers, quick ref cards); Guides (printed/online OPAC/DB guides); Multi-Media Programme; Self-guided Audio Tours; Interactive Media Technology (touch-screen kiosks); Microcomputers Software; Video Productions; Electronic Bulletin Board.
 * **(b) Library Instruction (5m):**
-  * **Definition (1.5m):** Instruction emphasizing institution-specific procedures, collections, policies, and tools/mechanics (periodical indexes, reference sources, card/online catalogs, bibliographies).
+  * **Scope & Emphasis (1.5m):** Instruction emphasizing institution-specific procedures, collections, policies, and tools/mechanics (periodical indexes, reference sources, card/online catalogs, bibliographies).
   * **Three Frequent Forms (1.5m — 0.5m each):** Teaching how to use library effectively; suggesting strategies to locate & evaluate info; instructing in specific print/electronic sources.
   * **Three Focus Areas (1m):** Institution-Specific Procedures; Library Materials (rare books, archives, media); Research Tools & Mechanics.
   * **Three Delivery Methods (1m — any 3):** Lectures, Discussions, Workbooks, Media Presentations, Computer Assisted Instruction (CAI), Handouts.
@@ -563,7 +563,7 @@ Trace the complete technological progression of **Electronic Reference Services*
 
 #### Question 11 (10 Marks)
 * **(a) Guidance Services Framework (6m):**
-  * **Definition & Difference (2m):** Consultative, user-focused services advising and recommending materials tailored to an individual's topic/interest rather than teaching search skills.
+  * **Consultative Approach & Difference (2m):** Consultative, user-focused services advising and recommending materials tailored to an individual's topic/interest rather than teaching search skills.
   * **Four Characteristics / Execution Mechanisms (4m — 1m each):** User-Centric Approach (tailored to immediate need) / Personalized Advice; Resource Recommendation / Selection Assistance; Navigational Aid / Interpretative Assistance; Consultative Interactions (two-way active listening) / Referral. *(Also credit delivery channels: In-Person Consultations, Email/Online Chat, Research Appointments.)*
 * **(b) Reader's Advisory Services (4m):**
   * **Purpose & Interview (2m):** Helps patrons choose books suited to interests, needs, and reading levels via an interview exploring favorite books, genres, authors, topics, and purpose (leisure/education/research).
@@ -574,29 +574,25 @@ Trace the complete technological progression of **Electronic Reference Services*
   * **Clinical vs. Developmental (2m):** *Clinical* is an adjunct to formal psychotherapy addressing mental health issues and encouraging self-understanding [1m]; *Developmental* supports personal growth, empathy, moral development, and identity in educational/community settings [1m].
   * **Four Implementation Steps (3m — 0.75m each):** (1) *Assessment* (understanding needs/background), (2) *Selection* (choosing resonant literature/media), (3) *Facitation* (leading safe reflective discussions), (4) *Integration* (relating insights to participants' own lives).
 * **(b) Term Paper Counselling (5m):**
-  * **Definition (2m):** Academic research consultation guiding students through topic development, thesis formulation, navigating library resources, and organizing findings.
+  * **Educational Purpose (2m):** Academic research consultation guiding students through topic development, thesis statement formulation, navigating library resources, and organizing findings.
   * **Three Execution Forms (3m — 1m each):** (1) *Term Paper Clinics* (structured group sessions teaching tools/literacy/organization), (2) *Research Consultation Sessions* (1-on-1 personalized guidance on questions, keywords, databases), (3) *Resource Workshops* (focused on specialized databases, citation tools, or primary sources).
 
 #### Question 13 (10 Marks)
 * **(a) Selective Dissemination of Information (SDI) (6m):**
-  * **Definition (2m):** Proactive, personalized current awareness service that periodically matches a user's interest profile against new publications/catalog entries so users stay updated without manual searching.
+  * **Objective & Value (2m):** Proactive, personalized current awareness service that periodically matches a user's interest profile against new publications/catalog entries so users stay updated without manual searching.
   * **Four Steps (4m — 1m each with example):** (1) *Profiling* (e.g., lecturer registers keywords like "green building materials"), (2) *Matching* (algorithm compares profile against new DB/index entries), (3) *Notification* (monthly email/portal alert with citations/abstracts), (4) *Delivery* (providing citations or full-text via downloads/ILL).
-* **(b) Five-Step Reference Interaction Process (4m — 0.8m each):**
-  1. **Clarify:** Uncover the true information need through reference interview dialogue.
-  2. **Guide:** Recommend appropriate databases or reference tools.
-  3. **Teach:** Demonstrate search filters, Boolean logic, and strategies.
-  4. **Answer / Provide:** Retrieve, deliver, and verify relevant citations/information.
-  5. **Follow Up:** Check patron satisfaction and suggest ongoing support like SDI.
+* **(b) Guidance Delivery Channels & Librarian Competencies (4m):**
+  * **Three Delivery Channels (3m — 1m each):** (1) *In-Person Consultations* (one-on-one sessions to discuss needs in detail); (2) *Email and Online Chat Services* (written correspondence or live digital interactions, especially useful for remote users); (3) *Research Appointments* (scheduled meetings for users with complex research needs, often faculty or graduate students).
+  * **Two Librarian Competencies (1m — any 2 × 0.5m):** Deep understanding of collections; access to updated information about resources; ability to listen and respond with patience and insight; building trust with users.
 
 #### Question 14 (10 Marks)
 * **(a) Historical Evolution (7m):**
-  * **Late 19th Century / 1876 (4m):** Emerged in second half of 19th century due to **spread of education** [1m]. **Samuel Swett Green (1876)** published *"Personal Relations Between Librarians and Readers"* in *American Library Journal* covering information, guidance, and instruction [1m]. Advice (any 4 × 0.5m = 2m): find & present info; instruct in encyclopedias/book indexes; invite users to ask; guide recreational/research reading; be friendly & effective.
+  * **Second Half of the 19th Century (4m):** Emerged in the second half of the 19th century partly due to the **spread of education** [1m]. **Samuel Green** published *"Personal Relations Between Librarians and Readers"* in *American Library Journal* (now *Library Journal*), covering the three basic reference functions (information, guidance, instruction) [1m]. Advice (any 4 × 0.5m = 2m): find & present info; instruct in encyclopedias/book indexes; invite users to ask; guide recreational/research reading; be friendly & effective.
   * **Twentieth Century (2m):** Expanded into Reader's Advisory & Bibliotherapy; telephone reference, branch libraries, mailed/referred queries, classroom instruction, fax/email [1m]; **tiered system** replacing traditional desk with info desk (ready reference) + librarian offices (in-depth reference) [1m].
-  * **Present Century (1m):** Electronic community networks, regional/state consortia, electronic cataloguing utilities (aiding bibliographic verification), Internet & cooperative reference across state/Internet.
-* **(b) James Wyer (1930) Three Philosophies (3m — 1m each):**
-  1. **Conservative (Minimum):** Points users to catalog/shelves; user searches independently (academic libraries stressing self-reliance).
-  2. **Moderate (Middling):** Balanced guidance and instruction; starts search and teaches strategy (most university libraries, e.g., UiTM).
-  3. **Liberal (Maximum):** Librarian conducts entire search, verifies/synthesizes, and delivers final answer (special, corporate, medical libraries).
+  * **Present Century (1m):** Electronic community networks, regional/state/local consortia, electronic cataloguing utilities (aiding bibliographic verification), Internet & cooperative reference across state/Internet.
+* **(b) Tiered Reference System & Present-Century Cooperative Reference (3m):**
+  * **Tiered System Shift (1.5m):** Some libraries eliminated a single traditional reference desk and separated quick ready-reference queries (handled at an information desk) from complex, in-depth reference work (handled in librarians' offices).
+  * **Cooperative Reference & Cataloguing Utilities (1.5m):** Electronic cataloguing utilities make it easier to locate needed sources in other libraries (aiding bibliographic verification), while cooperative reference via the Internet frees librarians from relying solely on their local library's collection by tapping resources across the state or entire Internet.
 
 #### Question 15 (10 Marks)
 * **(a) Magnetic Tapes & Typesetting (2m):** Started with computer-assisted typesetting/printing; indexing and abstracting publishers created **magnetic tapes** interpreted by computers to drive printers, which computers could also read for retrieval.

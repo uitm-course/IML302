@@ -8,16 +8,16 @@ window.IML302_CHAPTER = {
     "mcqCount": 55
   },
   "topics": [
-    "Concept, Definitions, Elements & Importance of Search Strategy",
+    "Concept, Elements & Importance of Search Strategy",
     "Carter Alexander's Model (1936): Six Steps of Searching",
     "Methods in Search Strategy: Manual vs. Computer-Assisted Search",
-    "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
+    "Computer-Assisted Search Techniques & Comparing Search Methods",
     "Bibliographic Searching Strategies & Katz's Reference Question Types"
   ],
   "sectionA": [
     {
       "number": 1,
-      "topic": "Concept, Definitions, Elements & Importance of Search Strategy",
+      "topic": "Concept, Elements & Importance of Search Strategy",
       "question": "What is the fundamental difference between an **unplanned search** and a **planned search** in reference work?",
       "options": {
         "A": "An unplanned search always uses subscribed databases, while a planned search uses only print books.",
@@ -26,7 +26,7 @@ window.IML302_CHAPTER = {
         "D": "There is no practical difference because modern search engines rank all authoritative answers first."
       },
       "answer": "B",
-      "explanation": "Unplanned relies on luck; planned succeeds by design through systematic understanding, source selection, and evaluation",
+      "explanation": "An unplanned search types a few keywords and hopes for luck on the first page, whereas a planned search succeeds by design through systematic clarification, source selection, and evaluation.",
       "wrongExplanations": {
         "A": "Neither search type is locked to a single medium, as planned searches routinely use subscribed databases and unplanned searches often hit the web.",
         "C": "Unplanned searching occurs across all query levels, and planned searching is needed for everyday reference tasks as well as advanced research.",
@@ -35,7 +35,7 @@ window.IML302_CHAPTER = {
     },
     {
       "number": 2,
-      "topic": "Concept, Definitions, Elements & Importance of Search Strategy",
+      "topic": "Concept, Elements & Importance of Search Strategy",
       "question": "Why does information abundance in the digital era (such as hundreds of thousands of Google Scholar hits or millions of discovery records) make searching **harder rather than easier**?",
       "options": {
         "A": "Print encyclopaedias are no longer allowed in academic libraries.",
@@ -44,7 +44,7 @@ window.IML302_CHAPTER = {
         "D": "Users are required to memorize Library of Congress call numbers before logging in."
       },
       "answer": "B",
-      "explanation": "Information overload, misinformation, and AI-generated content make a strategy essential as a filter",
+      "explanation": "Information abundance in Google Scholar and library discovery systems creates information overload, misinformation, and AI-generated content, making a planned search strategy essential as a filter.",
       "wrongExplanations": {
         "A": "Print encyclopaedias remain valued in academic libraries for authoritative background overviews and controlled entry points.",
         "C": "Modern discovery systems rely heavily on keyword queries alongside subject headings and filters rather than prohibiting them.",
@@ -53,25 +53,25 @@ window.IML302_CHAPTER = {
     },
     {
       "number": 3,
-      "topic": "Concept, Definitions, Elements & Importance of Search Strategy",
-      "question": "Which pair of complementary definitions describes a **search strategy** in reference services?",
+      "topic": "Concept, Elements & Importance of Search Strategy",
+      "question": "How do the two complementary perspectives of a **search strategy**—as a **process** and as a **comprehensive plan**—work together in reference practice?",
       "options": {
-        "A": "A cataloguing rule and a shelf-labelling standard",
-        "B": "A **process** for finding answers in the fastest, most efficient way, and a **comprehensive plan** for finding information",
-        "C": "A commercial database licence and an inter-library loan receipt",
-        "D": "A user survey and a circulation statistic"
+        "A": "The process perspective applies only to print encyclopaedias, whereas the comprehensive plan applies only to AI chatbots.",
+        "B": "The process perspective replaces the need to clarify the patron's question, whereas the plan focuses solely on shelf-reading.",
+        "C": "The plan perspective guides thinking before searching (need, form, existence, location, organisation, retrieval), while the process perspective guides fast, efficient execution while searching.",
+        "D": "Both perspectives require librarians to read every volume in the reference collection before answering any query."
       },
-      "answer": "B",
-      "explanation": "A process for fastest/most efficient answers AND a comprehensive plan for finding information",
+      "answer": "C",
+      "explanation": "A search strategy combines planning before searching (need, form, existence, location, organisation, retrieval) with a fast, efficient process while searching.",
       "wrongExplanations": {
-        "A": "Cataloguing rules (like RDA) and shelf-labelling standards organize collection items rather than defining a reference search plan.",
-        "C": "Database licences govern vendor access rights and ILL receipts track borrowed items, neither of which defines how a search is conducted.",
-        "D": "User surveys gather feedback and circulation statistics count checkouts, serving evaluation rather than defining a search strategy."
+        "A": "Both the process and comprehensive plan perspectives apply to modern reference work across both printed reference books and digital tools, not one medium each.",
+        "B": "Clarifying the user's question remains the foundational first step of searching, whereas shelf-reading is a collection maintenance task rather than a search strategy.",
+        "D": "Reading every volume in the reference collection is impossible and defeats the speed and efficiency emphasised by a planned search strategy."
       }
     },
     {
       "number": 4,
-      "topic": "Concept, Definitions, Elements & Importance of Search Strategy",
+      "topic": "Concept, Elements & Importance of Search Strategy",
       "question": "Which **THREE (3)** adjectives describe the essential character of a good search strategy?",
       "options": {
         "A": "Random, rigid, and automated",
@@ -80,7 +80,7 @@ window.IML302_CHAPTER = {
         "D": "Secretive, linear, and unrepeatable"
       },
       "answer": "B",
-      "explanation": "Chapter 5 characterizes an effective search strategy as deliberate (intentional), systematic (step-by-step), and flexible (adaptable when results fall short).",
+      "explanation": "Chapter 5 characterises a good search strategy as deliberate (thought through in advance), systematic (following a logical sequence), and flexible (revisable when initial attempts fail).",
       "wrongExplanations": {
         "A": "A good search strategy is intentional rather than random, and adaptable rather than rigid when initial results fall short.",
         "C": "Effective search strategies aim for speed and efficiency rather than being slow, and do not require costly or exhaustive sweeps for every query.",
@@ -89,7 +89,7 @@ window.IML302_CHAPTER = {
     },
     {
       "number": 5,
-      "topic": "Concept, Definitions, Elements & Importance of Search Strategy",
+      "topic": "Concept, Elements & Importance of Search Strategy",
       "question": "How does a **search strategy** differ from a **search technique** and a **search tool**?",
       "options": {
         "A": "A search strategy is the Boolean `AND` operator; a search technique is Google Scholar; a search tool is the reference interview.",
@@ -98,7 +98,7 @@ window.IML302_CHAPTER = {
         "D": "Search strategy applies only to manual books, whereas search technique applies only to digital catalogues."
       },
       "answer": "B",
-      "explanation": "Strategy = overall plan; Technique = tactics inside a source like Boolean/truncation; Tool = source/system like OPAC/database",
+      "explanation": "A search strategy is the overall plan deciding which tools and techniques to use in what order; a search technique is a tactic inside a source; a search tool is the source or system itself.",
       "wrongExplanations": {
         "A": "This reverses the concepts: `AND` is a search technique, Google Scholar is a search tool, and the reference interview clarifies the need.",
         "C": "A search tool is the system or source being searched, whereas a search technique is an operational tactic applied within that tool.",
@@ -107,7 +107,7 @@ window.IML302_CHAPTER = {
     },
     {
       "number": 6,
-      "topic": "Concept, Definitions, Elements & Importance of Search Strategy",
+      "topic": "Concept, Elements & Importance of Search Strategy",
       "question": "A student asks for *\"books on Malaysia,\"* but the reference interview reveals the student actually needs Malaysian tourism statistics for 2024. Which of the **six elements of a search strategy** does uncovering this real need represent?",
       "options": {
         "A": "Understanding organisation",
@@ -116,7 +116,7 @@ window.IML302_CHAPTER = {
         "D": "Retrieving the information"
       },
       "answer": "C",
-      "explanation": "Clarifying what the patron truly needs—narrowing 'books on Malaysia' to '2024 Malaysian tourism statistics'—is Defining the information need.",
+      "explanation": "Uncovering that a patron asking for books on Malaysia actually wants 2024 Malaysian tourism statistics exemplifies Defining the information need through the reference interview.",
       "wrongExplanations": {
         "A": "Understanding organisation involves knowing how a source arranges its entries (e.g., alphabetically or chronologically), not uncovering the patron's true question.",
         "B": "Determining existence checks whether recorded data actually exists yet, rather than clarifying the patron's underlying topic.",
@@ -125,7 +125,7 @@ window.IML302_CHAPTER = {
     },
     {
       "number": 7,
-      "topic": "Concept, Definitions, Elements & Importance of Search Strategy",
+      "topic": "Concept, Elements & Importance of Search Strategy",
       "question": "Recognising early that very recent events, unpublished data, or confidential records have no published answer addresses which element of a search strategy?",
       "options": {
         "A": "Determining existence",
@@ -134,7 +134,7 @@ window.IML302_CHAPTER = {
         "D": "Retrieving the information"
       },
       "answer": "A",
-      "explanation": "Determining existence avoids wasted effort by recognizing upfront whether data is unpublished, confidential, or too recent to exist in print/databases.",
+      "explanation": "Determining existence saves wasted effort by checking early whether information is unpublished, confidential, or too recent to have a published answer.",
       "wrongExplanations": {
         "B": "Determining the form identifies which document type (e.g., statistical yearbook, journal article, or website) will hold the answer once it exists.",
         "C": "Understanding organisation focuses on how entries are indexed or sorted inside a source rather than whether the data exists at all.",
@@ -143,7 +143,7 @@ window.IML302_CHAPTER = {
     },
     {
       "number": 8,
-      "topic": "Concept, Definitions, Elements & Importance of Search Strategy",
+      "topic": "Concept, Elements & Importance of Search Strategy",
       "question": "Knowing whether a source is arranged alphabetically (dictionaries), by call number (catalogues), chronologically (yearbooks), or by subject headings/descriptors (indexes and databases) corresponds to which element of a search strategy?",
       "options": {
         "A": "Determining existence",
@@ -152,7 +152,7 @@ window.IML302_CHAPTER = {
         "D": "Defining the information need"
       },
       "answer": "B",
-      "explanation": "Understanding organisation means recognizing how tools arrange entries (alphabetically, by call number, chronologically, or by controlled subject descriptors).",
+      "explanation": "Understanding organisation means knowing how each source arranges its entries—alphabetically, by call number, chronologically, or by subject headings and descriptors.",
       "wrongExplanations": {
         "A": "Determining existence evaluates whether information has been published at all, not how entries are arranged inside a reference tool.",
         "C": "Determining location checks where the physical or digital copy resides (e.g., reference shelf or OPAC), not its internal entry order.",
@@ -161,7 +161,7 @@ window.IML302_CHAPTER = {
     },
     {
       "number": 9,
-      "topic": "Concept, Definitions, Elements & Importance of Search Strategy",
+      "topic": "Concept, Elements & Importance of Search Strategy",
       "question": "Which reason for the **importance of a search strategy** ensures that a library's expensive subscription databases and reference collections are actually utilized rather than defaulting to free web searching every time?",
       "options": {
         "A": "User satisfaction",
@@ -170,7 +170,7 @@ window.IML302_CHAPTER = {
         "D": "Physical preservation"
       },
       "answer": "B",
-      "explanation": "Optimal use of library resources ensures subscribed academic databases and curated reference tools are used instead of defaulting solely to unvetted web searches.",
+      "explanation": "Optimal use of library resources ensures expensive subscription databases and curated reference collections are used rather than defaulting solely to free web searching.",
       "wrongExplanations": {
         "A": "User satisfaction measures how well the patron's information need was met rather than specifically maximizing the return on subscribed collections.",
         "C": "Information avoidance is a cognitive bias where users evade unwelcome facts, not a positive goal promoting database usage.",
@@ -179,7 +179,7 @@ window.IML302_CHAPTER = {
     },
     {
       "number": 10,
-      "topic": "Concept, Definitions, Elements & Importance of Search Strategy",
+      "topic": "Concept, Elements & Importance of Search Strategy",
       "question": "Which reason for the **importance of a search strategy** allows a librarian to explain how an answer was found, repeat the search later, and hand the query over to a colleague if necessary?",
       "options": {
         "A": "Professional accountability",
@@ -188,7 +188,7 @@ window.IML302_CHAPTER = {
         "D": "Citation chaining"
       },
       "answer": "A",
-      "explanation": "Professional accountability means a structured strategy can be documented, explained to the patron, repeated, or handed over cleanly to another librarian.",
+      "explanation": "Professional accountability means a documented search strategy allows the librarian to explain how an answer was found, repeat the search later, or hand it over to a colleague.",
       "wrongExplanations": {
         "B": "Serendipitous browsability describes discovering unexpected adjacent items on shelves or lists, not documenting a search for handover.",
         "C": "Remote access enables off-campus login to digital resources rather than ensuring search transparency and repeatability.",
@@ -197,7 +197,7 @@ window.IML302_CHAPTER = {
     },
     {
       "number": 11,
-      "topic": "Concept, Definitions, Elements & Importance of Search Strategy",
+      "topic": "Concept, Elements & Importance of Search Strategy",
       "question": "In the Chapter 5 lecture slides, a well-known cartoon depicts a computer user declaring, *\"I'll decide what I'm better off not knowing!\"* What serious reference principle does this cartoon illustrate?",
       "options": {
         "A": "Patrons should never be asked clarifying questions.",
@@ -206,7 +206,7 @@ window.IML302_CHAPTER = {
         "D": "Librarians should hide controversial materials from undergraduate students."
       },
       "answer": "B",
-      "explanation": "Information avoidance: systematic strategy protects against user blind spots/selective bias while respecting user limits via Step 1 clarification",
+      "explanation": "The lecture slide cartoon illustrates information avoidance: a systematic strategy protects against user blind spots and selective bias while respecting the user's limits established in Step 1.",
       "wrongExplanations": {
         "A": "Clarifying questions during the reference interview are essential to uncover real needs and protect against user blind spots.",
         "C": "Search systems retrieve matches based on query terms and algorithms rather than automatically deleting results users might dislike.",
@@ -216,19 +216,19 @@ window.IML302_CHAPTER = {
     {
       "number": 12,
       "topic": "Carter Alexander's Model (1936): Six Steps of Searching",
-      "question": "Who proposed the classic **six-step model of searching** in **1936** that laid out the steps for conducting a manual search in a reference collection?",
+      "question": "Why does **Carter Alexander's (1936) six-step search model**, originally designed for manual searching in a reference collection, remain foundational in modern libraries?",
       "options": {
-        "A": "William A. Katz",
-        "B": "George Boole",
-        "C": "Carter Alexander",
-        "D": "Samuel Swett Green"
+        "A": "Its logical sequence—from clarifying the question to selecting, prioritising, locating, searching, and evaluating—still underpins modern database and AI-assisted searching.",
+        "B": "It mandates that librarians avoid all electronic databases and rely solely on printed card catalogues.",
+        "C": "It eliminates the need for a reference interview whenever an online discovery system is available.",
+        "D": "It restricts every reference inquiry to a single-step lookup in a general encyclopaedia."
       },
-      "answer": "C",
-      "explanation": "Carter Alexander proposed the classic six-step systematic search model in 1936 for conducting manual reference searches.",
+      "answer": "A",
+      "explanation": "Carter Alexander's (1936) six-step model remains foundational because its logical sequence—clarify, select, prioritise, locate, search, evaluate—still underpins modern database and AI searching.",
       "wrongExplanations": {
-        "A": "William A. Katz is known for classifying reference questions (directional, ready reference, specific-search, research), not the 1936 six-step search model.",
-        "B": "George Boole (1815–1864) formulated Boolean algebra (`AND`, `OR`, `NOT`), not the 1936 six-step reference search model.",
-        "D": "Samuel Swett Green pioneered reference service philosophy in 1876, decades before Carter Alexander's 1936 six-step model."
+        "B": "Modern reference librarians routinely combine manual sources with electronic databases, discovery systems, and AI tools rather than relying solely on card catalogues.",
+        "C": "Clarifying the question through a reference interview remains Step 1 even when searching modern discovery systems or AI tools.",
+        "D": "While quick facts may use an encyclopaedia, complex specific-search and research queries require multiple steps, sources, and evaluation cycles."
       }
     },
     {
@@ -242,7 +242,7 @@ window.IML302_CHAPTER = {
         "D": "It begins with searching the materials before clarifying the question."
       },
       "answer": "B",
-      "explanation": "Cyclic, not linear — Step 6 loops back to Step 1/earlier steps until need is met or referral is made",
+      "explanation": "The most important structural feature of Carter Alexander's model is that it is cyclic rather than linear, looping back from Step 6 evaluation to earlier steps whenever needed.",
       "wrongExplanations": {
         "A": "Alexander's model explicitly includes Step 6 evaluation that loops back to earlier steps rather than terminating linearly at Step 5.",
         "C": "Although originally framed for manual collections, the six-step cyclic logic applies directly to modern databases, discovery systems, and AI tools.",
@@ -260,7 +260,7 @@ window.IML302_CHAPTER = {
         "D": "Clarify the question → Locate sources → Search materials → Prioritise sources → Select materials → Repeat"
       },
       "answer": "B",
-      "explanation": "Clarify → Select → Prioritise → Locate → Search → Evaluate and repeat",
+      "explanation": "Carter Alexander's six steps run in sequence: Clarify the question, Select the materials, Prioritise the sources identified, Locate the sources, Search the selected materials, and Evaluate and repeat if necessary.",
       "wrongExplanations": {
         "A": "Materials cannot be selected before the librarian clarifies what the user actually needs in Step 1, nor located before being prioritised.",
         "C": "Prioritising sources requires first clarifying the question and selecting candidate materials rather than ranking unknown sources upfront.",
@@ -278,7 +278,7 @@ window.IML302_CHAPTER = {
         "D": "Because all disciplines share identical controlled vocabularies."
       },
       "answer": "B",
-      "explanation": "Polysemy/domain disambiguation, e.g., *virus* in medicine vs. CS; *mercury* as element, planet, or Roman god",
+      "explanation": "Identifying the discipline disambiguates words with multiple meanings across fields, such as virus in medicine versus computer science or mercury as an element, planet, or Roman god.",
       "wrongExplanations": {
         "A": "Reference librarians assist patrons across all faculties and subjects rather than enforcing a one-faculty-per-day limit.",
         "C": "Identifying the subject discipline disambiguates terminology and guides source selection rather than determining library fine rates.",
@@ -296,7 +296,7 @@ window.IML302_CHAPTER = {
         "D": "A shelf-reading log"
       },
       "answer": "B",
-      "explanation": "Dictionary or encyclopaedia, e.g., subject dictionary, *Kamus Dewan*, *The Encyclopedia of Malaysia*",
+      "explanation": "When a topic is unfamiliar, checking a dictionary or encyclopaedia—such as a subject dictionary, Kamus Dewan, or The Encyclopedia of Malaysia—provides background knowledge and correct terminology.",
       "wrongExplanations": {
         "A": "A citation index like Web of Science tracks scholarly articles and citations rather than providing quick introductory definitions of unfamiliar terms.",
         "C": "An inter-library loan form requests items from external libraries rather than supplying quick background terminology.",
@@ -314,7 +314,7 @@ window.IML302_CHAPTER = {
         "D": "Subject heading tree structure"
       },
       "answer": "B",
-      "explanation": "Distinguishing between today's figure and historical trends since Merdeka clarifies the time dimension: Current or retrospective.",
+      "explanation": "Distinguishing between current Malaysian population figures and historical population trends since Merdeka clarifies whether the need is current or retrospective.",
       "wrongExplanations": {
         "A": "Format preference asks whether the patron wants print, PDF, or video rather than comparing current figures against historical trends.",
         "C": "Familiarity with the topic assesses how technical or introductory the source should be, not the time span of the data.",
@@ -332,7 +332,7 @@ window.IML302_CHAPTER = {
         "D": "Time needed only affects manual searches, not computer-assisted searches."
       },
       "answer": "A",
-      "explanation": "10 minutes = local shelf/immediate sources; 2 weeks = ILL or document delivery possible",
+      "explanation": "Time needed determines feasible sources: a ten-minute deadline requires locally available sources, whereas a two-week deadline allows inter-library loan or document delivery.",
       "wrongExplanations": {
         "B": "Backward citation chaining is a deep scholarly method for tracing older literature, not a requirement imposed by tight ten-minute deadlines.",
         "C": "Directional signage helps users navigate physical library spaces and has no connection to two-week research timelines.",
@@ -350,9 +350,9 @@ window.IML302_CHAPTER = {
         "D": "Because LCSH is strictly for medical terminology."
       },
       "answer": "B",
-      "explanation": "Emerging topics are too new for standard reference books or subject headings; journal databases update far more frequently",
+      "explanation": "Emerging topics like agentic AI in libraries are too new for standard reference books or authorised subject headings, so frequently updated databases like Scopus, Web of Science, or LISTA are needed.",
       "wrongExplanations": {
-        "A": "Printed encyclopaedias such as the *Encyclopedia of Library and Information Sciences* do cover library science, though they lag behind cutting-edge topics.",
+        "A": "Standard subject encyclopaedias and dictionaries do cover established library science topics, though they take time to incorporate newly emerging concepts.",
         "C": "Scopus indexes peer-reviewed academic journals, conference papers, and books across disciplines rather than directional library questions.",
         "D": "LCSH (Library of Congress Subject Headings) is a general multidisciplinary list covering all fields, whereas MeSH is the medical vocabulary."
       }
@@ -368,7 +368,7 @@ window.IML302_CHAPTER = {
         "D": "Drawing on the librarian's knowledge of the reference collection, its arrangement, strengths, and limitations"
       },
       "answer": "C",
-      "explanation": "*\"Does this completely answer your question?\"* is Step 6 evaluation, not Step 2 material selection",
+      "explanation": "Asking the user whether the results completely answer their question belongs to Step 6 evaluation rather than Step 2 material selection.",
       "wrongExplanations": {
         "A": "Judging whether a topic is established enough for encyclopaedias or textbooks is a core decision in Step 2 material selection.",
         "B": "Checking subject heading lists like LCSH or Sears List helps identify formal descriptors and appropriate tools during Step 2.",
@@ -386,7 +386,7 @@ window.IML302_CHAPTER = {
         "D": "Alphabetical title order and number of authors"
       },
       "answer": "B",
-      "explanation": "Level of detail desired and level of understanding shown by the user",
+      "explanation": "Step 3 prioritises candidate sources according to two guiding factors: the level of detail desired and the level of understanding shown by the user.",
       "wrongExplanations": {
         "A": "Database subscription costs and publisher nationality do not determine which source best fits a patron's comprehension level and required depth.",
         "C": "Physical shelf height and book binding colour are irrelevant to information quality or suitability for the user's need.",
@@ -401,31 +401,31 @@ window.IML302_CHAPTER = {
         "A": "Technical clinical trial datasets in PubMed",
         "B": "A reliable consumer health portal such as **MyHEALTH** (Ministry of Health Malaysia) or an up-to-date general encyclopaedia using plain language",
         "C": "A doctoral thesis in pharmacology",
-        "D": "A printed chemical abstracts index from 1975"
+        "D": "A specialised printed medical abstracts volume written for clinical researchers"
       },
       "answer": "B",
-      "explanation": "Consumer health portal like MyHEALTH or general encyclopaedia using plain language, rather than technical PubMed",
+      "explanation": "For a layperson asking about diabetes, plain-language consumer sources like MyHEALTH or a general encyclopaedia should be prioritised before technical databases like PubMed.",
       "wrongExplanations": {
         "A": "Technical clinical trial datasets in PubMed assume specialist biomedical knowledge and would overwhelm a layperson needing basic understanding.",
         "C": "A doctoral thesis in pharmacology is highly specialized research literature unsuitable as a first source for a general member of the public.",
-        "D": "A 1975 printed chemical abstracts index is both outdated for current health guidance and far too technical for a layperson."
+        "D": "A specialised printed medical abstracts volume written for clinical researchers is far too technical for a lay member of the public seeking basic understanding."
       }
     },
     {
       "number": 23,
       "topic": "Carter Alexander's Model (1936): Six Steps of Searching",
-      "question": "Which **THREE (3)** questions define **Step 4 (Locating the Sources)**?",
+      "question": "Which **THREE (3)** location checks guide the librarian during **Step 4 (Locating the Sources)**?",
       "options": {
         "A": "Are they peer-reviewed? Are they cited? Are they open access?",
         "B": "Are they in the reference area? Are they held by the library (via OPAC/discovery)? Is it necessary to contact another location or refer the user elsewhere (e.g., another UiTM branch, ILL, PNM, Arkib Negara Malaysia, or DOSM)?",
-        "C": "What is the precision score? What is the recall score? Which Boolean operator is best?",
+        "C": "What is the publication year? What is the Boolean operator? Which truncation symbol is used?",
         "D": "Is the term a Broader Term? Is it a Narrower Term? Is it a Related Term?"
       },
       "answer": "B",
-      "explanation": "In reference area? Held by library via OPAC/discovery? Need to contact another location/branch/ILL/external agency like PNM, Arkib Negara, DOSM?",
+      "explanation": "Step 4 checks whether sources are in the reference area, held by the library via OPAC or discovery, or require contacting another branch, ILL, or agencies like PNM, Arkib Negara, or DOSM.",
       "wrongExplanations": {
         "A": "Evaluating peer review, citation counts, and open-access status concerns source quality assessment rather than physically or digitally locating items.",
-        "C": "Precision, recall, and Boolean operators measure search query performance rather than checking where a source is held.",
+        "C": "Publication year filters, Boolean operators, and truncation symbols are search techniques used during Step 5 rather than Step 4 location checks.",
         "D": "Broader, Narrower, and Related Terms belong to thesaurus syndetic structures used in general-to-specific searching, not Step 4 location checks."
       }
     },
@@ -440,7 +440,7 @@ window.IML302_CHAPTER = {
         "D": "Locating sources always precedes clarifying the question."
       },
       "answer": "B",
-      "explanation": "A perfect source unavailable for two weeks may be less useful than a good source on the shelf today",
+      "explanation": "Locating sources directly affects turnaround speed because a perfect source unavailable for two weeks may be less useful than a good source sitting on the shelf today.",
       "wrongExplanations": {
         "A": "Located sources include both physical shelf items in the reference area and electronic resources accessible via OPAC or databases.",
         "C": "Step 4 explicitly includes referring users to external agencies like DOSM, PNM, or Arkib Negara Malaysia when local holdings are insufficient.",
@@ -458,7 +458,7 @@ window.IML302_CHAPTER = {
         "D": "The librarian delegates evaluation to an automated chatbot without checking."
       },
       "answer": "A",
-      "explanation": "Continuously judges suitability for the user's need and knows when to stop searching a source",
+      "explanation": "Step 5 is evaluative rather than mechanical because the librarian continually judges suitability against the user's need and knows when to stop searching a source.",
       "wrongExplanations": {
         "B": "Reading every page cover to cover is inefficient and unselective, contradicting the targeted evaluation required in Step 5.",
         "C": "Merely counting typed keywords ignores whether retrieved passages actually match the user's comprehension level, currency, and depth needs.",
@@ -476,7 +476,7 @@ window.IML302_CHAPTER = {
         "D": "Discarding the user's request without explanation if the first query returns zero hits"
       },
       "answer": "D",
-      "explanation": "Never discard without explanation; the 4 actions are accept, ask for clarification/loop back, ask for more time, or refer",
+      "explanation": "Step 6 evaluation leads to accepting the answer, asking for further clarification, asking for more time, or referring the user—never discarding a query without explanation.",
       "wrongExplanations": {
         "A": "Accepting the answer after confirming satisfaction with the user is one of the four legitimate outcomes of Step 6 evaluation.",
         "B": "Asking for further clarification and looping back to Step 1 is a core cyclic action when initial results fall short.",
@@ -494,7 +494,7 @@ window.IML302_CHAPTER = {
         "D": "Generative AI prompts and browser cookies"
       },
       "answer": "B",
-      "explanation": "Alphabetical arrangement, TOC, index, *\"see\"/\"see also\"* cross-references, shelf classification",
+      "explanation": "Manual searches enter printed reference sources through alphabetical arrangement, tables of contents, indexes, see/see also cross-references, and shelf classification.",
       "wrongExplanations": {
         "A": "Truncation symbols (`*`) and field tags (`TI`) are computer-assisted database syntax rather than print book access points.",
         "C": "Single-box discovery APIs and citation-tracking graphs are digital retrieval features unavailable inside printed reference volumes.",
@@ -512,7 +512,7 @@ window.IML302_CHAPTER = {
         "D": "Full-text keyword indexing"
       },
       "answer": "C",
-      "explanation": "Browsability and serendipitous discovery happen when scanning adjacent print entries or nearby call numbers on a shelf reveals relevant items a keyword search missed.",
+      "explanation": "Browsability and serendipitous discovery occur when seeing side-by-side entries or browsing shelves around a call number reveals useful works a keyword search misses.",
       "wrongExplanations": {
         "A": "Currency is typically a limitation of print manual searches because printed volumes update much more slowly than online databases.",
         "B": "Remote 24/7 access is an advantage of computer-assisted online resources, whereas print volumes require physical library presence.",
@@ -530,7 +530,7 @@ window.IML302_CHAPTER = {
         "D": "Because printed gazettes support Boolean `AND` queries natively."
       },
       "answer": "A",
-      "explanation": "Many historical, local, and grey materials exist only in print and are undigitised",
+      "explanation": "Manual searching remains essential for older Malaysian government reports, state gazettes, and local histories because many such materials exist only in print and have not been digitised.",
       "wrongExplanations": {
         "B": "Printed materials remain static after publication and cannot update automatically without human revisions and new editions.",
         "C": "A single physical volume can only be consulted by one reader at a time, unlike multi-user digital platforms.",
@@ -548,7 +548,7 @@ window.IML302_CHAPTER = {
         "D": "Overwhelming results in the hundreds of thousands"
       },
       "answer": "B",
-      "explanation": "Limited access points — only indexer headings, not full text — and slow currency in fast-moving fields",
+      "explanation": "Key limitations of manual search include limited access points (restricted to indexer headings rather than every word in the text) and slow currency in fast-moving fields.",
       "wrongExplanations": {
         "A": "Dependence on internet connectivity and licensing is a limitation of computer-assisted searches, whereas print sources work offline once owned.",
         "C": "Printed reference sources typically offer strong edited, authoritative context, whereas isolated digital snippets can cause context loss.",
@@ -566,7 +566,7 @@ window.IML302_CHAPTER = {
         "D": "Printed yearbook"
       },
       "answer": "B",
-      "explanation": "A Library Discovery System provides a single search box across the OPAC, subscribed e-journals, e-books, and institutional repositories simultaneously.",
+      "explanation": "A library discovery system searches the library catalogue together with subscribed e-journals and e-books through a single search box.",
       "wrongExplanations": {
         "A": "A printed card catalogue only lists physical holdings drawer by drawer and cannot search e-journals or digital full text.",
         "C": "The Sears List of Subject Headings is a controlled vocabulary tool for small libraries rather than a unified search platform.",
@@ -584,7 +584,7 @@ window.IML302_CHAPTER = {
         "D": "Arkib Negara Portal"
       },
       "answer": "B",
-      "explanation": "MyCite (Malaysian Citation Index) is Malaysia's national citation and bibliographic index cited alongside Scopus and Web of Science.",
+      "explanation": "MyCite (Malaysian Citation Index) is cited alongside Scopus and Web of Science as a bibliographic and citation database for journal literature.",
       "wrongExplanations": {
         "A": "MyHEALTH is a Ministry of Health Malaysia consumer health portal rather than an academic bibliographic and citation database.",
         "C": "Kamus Dewan is an authoritative Malay-language dictionary published by DBP, not a scholarly citation index.",
@@ -602,7 +602,7 @@ window.IML302_CHAPTER = {
         "D": "EBSCOhost"
       },
       "answer": "B",
-      "explanation": "The UiTM Institutional Repository (IR) is an open-access institutional repository preserving UiTM theses, dissertations, and staff research.",
+      "explanation": "The UiTM Institutional Repository (IR) is an example of an institutional repository providing open access to theses, dissertations, and staff publications.",
       "wrongExplanations": {
         "A": "Emerald Insight is a commercial subscription publisher database rather than a university's open-access institutional repository.",
         "C": "MeSH (Medical Subject Headings) is a controlled medical vocabulary used by PubMed rather than a document repository.",
@@ -617,14 +617,14 @@ window.IML302_CHAPTER = {
         "A": "They cannot suggest keywords or summarise literature.",
         "B": "They can produce inaccurate or **fabricated references**, so outputs must always be verified against authoritative sources.",
         "C": "They only search printed card catalogues.",
-        "D": "They guarantee 100% precision and 100% recall automatically."
+        "D": "They verify every reference automatically against Scopus and Web of Science."
       },
       "answer": "B",
-      "explanation": "Can produce inaccurate or fabricated references; must verify against authoritative sources",
+      "explanation": "AI-assisted tools can produce inaccurate or fabricated references, so librarians and users must always verify AI outputs against authoritative sources.",
       "wrongExplanations": {
         "A": "Generative AI tools can readily suggest keywords and summarize text, though their factual accuracy and citations still require checking.",
         "C": "AI-assisted tools operate on digital language models and web/electronic data rather than searching physical card catalogues.",
-        "D": "AI tools neither calculate nor guarantee 100% precision and recall, and frequently fabricate citations or omit key authoritative works."
+        "D": "Generative AI chatbots do not automatically verify citations against Scopus or Web of Science and can produce inaccurate or fabricated references."
       }
     },
     {
@@ -638,7 +638,7 @@ window.IML302_CHAPTER = {
         "D": "Single-user physical bottleneck"
       },
       "answer": "B",
-      "explanation": "Loss of context happens in computer-assisted searches when users pull isolated keyword snippets without grasping the broader disciplinary framework.",
+      "explanation": "Loss of context occurs in computer-assisted searching when retrieving isolated records or snippets causes users to miss the broader overview of a topic.",
       "wrongExplanations": {
         "A": "Physical presence requirement is a limitation of print manual sources, whereas computer-assisted tools support remote access.",
         "C": "Fixed publication currency limits printed books, whereas online databases and web platforms are continuously updated.",
@@ -647,236 +647,236 @@ window.IML302_CHAPTER = {
     },
     {
       "number": 36,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "In the Information Retrieval (IR) process, why must a patron's natural language question be translated during **query formulation**?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "How do **full-text databases** (such as ScienceDirect, Emerald Insight, and EBSCOhost) differ from **bibliographic and citation databases** (such as Scopus, Web of Science, and MyCite) in computer-assisted searching?",
       "options": {
-        "A": "Because databases operate on formal indexing languages, controlled vocabularies, and Boolean mathematical logic rather than conversational prose.",
-        "B": "Because patrons are prohibited from speaking at the reference desk.",
-        "C": "Because search engines only accept Roman numerals.",
-        "D": "Because stop words must be repeated three times in every query."
+        "A": "Full-text databases contain only open-access UiTM theses, whereas citation databases contain only printed gazettes.",
+        "B": "Full-text databases cannot filter results by publication year, whereas citation databases display full e-book chapters automatically.",
+        "C": "Full-text databases only search physical shelf call numbers, whereas citation databases only index newspaper advertisements.",
+        "D": "Full-text databases provide the complete text of articles and e-books, whereas bibliographic and citation databases focus on journal literature searching, citation tracking, and metadata filtering."
       },
-      "answer": "A",
-      "explanation": "Databases operate on formal indexing languages, controlled vocabularies, and Boolean logic, not natural language prose",
+      "answer": "D",
+      "explanation": "Full-text databases like ScienceDirect, Emerald Insight, and EBSCOhost provide complete articles and e-books, whereas Scopus, Web of Science, and MyCite track citations and metadata.",
       "wrongExplanations": {
-        "B": "Reference interviews actively encourage patrons to speak and explain their questions in natural language before translation.",
-        "C": "Search engines and bibliographic databases process words, symbols, and controlled terms rather than requiring Roman numerals.",
-        "D": "Stop words are non-topical functional words that are discarded during concept breakdown, not repeated."
+        "A": "Open-access UiTM theses and dissertations reside in the UiTM Institutional Repository (IR), whereas full-text databases provide commercial journal articles and e-books.",
+        "B": "Full-text databases support filters such as publication year and document type, whereas bibliographic and citation databases supply citations and metadata rather than full e-book chapters.",
+        "C": "Physical shelf call numbers are checked via an OPAC or shelf browsing, and citation databases like Scopus index scholarly journals rather than newspaper advertisements."
       }
     },
     {
       "number": 37,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "Which words are **stop words** that should be discarded during **Step 1 (Concept Breakdown)** of search strategy formulation?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "Which advantage of **computer-assisted search** is especially essential for **distance and off-campus learners**?",
       "options": {
-        "A": "*social, media, addiction*",
-        "B": "*the, in, of, on, what, how*",
-        "C": "*academic, performance, GPA*",
-        "D": "*university, students, undergraduates*"
+        "A": "Fixed publication currency that never changes after printing",
+        "B": "Physical shelf browsing around a call number",
+        "C": "Remote access from anywhere at any time (24/7)",
+        "D": "Zero dependence on internet connectivity or licences"
       },
-      "answer": "B",
-      "explanation": "Common functional words like 'the, in, of, on, what, how' carry no topical search value and are discarded as stop words during Concept Breakdown.",
+      "answer": "C",
+      "explanation": "Remote 24/7 access from anywhere at any time is a major advantage of computer-assisted searching, especially vital for distance and off-campus learners.",
       "wrongExplanations": {
-        "A": "*Social*, *media*, and *addiction* are core topical terms representing Concept 1 that must be retained in the search query.",
-        "C": "*Academic*, *performance*, and *GPA* are substantive outcome terms representing Concept 2 rather than meaningless stop words.",
-        "D": "*University*, *students*, and *undergraduates* define the target population (Concept 3) and are essential search terms."
+        "A": "Fixed publication currency is a limitation of printed manual sources rather than an advantage of computer-assisted searching.",
+        "B": "Physical shelf browsing around a call number is an advantage of manual searching inside a physical library building, not remote online searching.",
+        "D": "Computer-assisted searching depends on internet connectivity, infrastructure, and costly database licences rather than working offline without them."
       }
     },
     {
       "number": 38,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "Who developed the mathematical **Boolean logic** (`AND`, `OR`, `NOT`) that underpins modern database searching?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "Which statement accurately describes the function of the three **Boolean operators** (`AND`, `OR`, `NOT`) in computer-assisted searching?",
       "options": {
-        "A": "Carter Alexander (1880–1941)",
-        "B": "George Boole (1815–1864)",
-        "C": "William A. Katz (1924–2004)",
-        "D": "Samuel Swett Green (1837–1918)"
+        "A": "`AND` narrows a search (`e-books AND academic libraries`), `OR` broadens it (`e-books OR electronic books`), and `NOT` excludes terms (`virus NOT computer`).",
+        "B": "`AND` broadens a search by adding synonyms, `OR` excludes unwanted concepts, and `NOT` restricts results to peer-reviewed titles.",
+        "C": "`AND`, `OR`, and `NOT` are physical shelf classification codes used to arrange printed yearbooks chronologically.",
+        "D": "`AND` replaces truncation symbols, `OR` checks single-character spellings, and `NOT` forces exact adjacent phrase order."
       },
-      "answer": "B",
-      "explanation": "English mathematician George Boole (1815–1864) developed Boolean algebra, whose AND, OR, and NOT operators govern modern database search logic.",
+      "answer": "A",
+      "explanation": "In computer-assisted searching, AND narrows results (e-books AND academic libraries), OR broadens results (e-books OR electronic books), and NOT excludes terms (virus NOT computer).",
       "wrongExplanations": {
-        "A": "Carter Alexander proposed the six-step reference search model in 1936 rather than inventing Boolean algebra.",
-        "C": "William A. Katz authored *Introduction to Reference Work* and classified reference questions, rather than developing Boolean logic.",
-        "D": "Samuel Swett Green pioneered modern reference librarianship in 1876 rather than formulating Boolean mathematical logic."
+        "B": "This mixes up the Boolean operators: `AND` narrows rather than broadens, `OR` broadens rather than excludes, and `NOT` excludes unwanted terms.",
+        "C": "Boolean operators (`AND`, `OR`, `NOT`) are computer-assisted search techniques for combining or excluding terms, not physical shelf classification codes.",
+        "D": "Truncation (`librar*`), wildcards (`wom?n`), and phrase quotation marks (`\"\"`) are separate search techniques distinct from Boolean `AND`, `OR`, and `NOT`."
       }
     },
     {
       "number": 39,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "Which Boolean operator performs **intersection**—retrieving documents containing **both** keywords, **narrowing** the search, and increasing **Precision**?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "A student wants articles covering either *e-books* or *electronic books* so relevant studies using different terminology are not missed. Which computer-assisted search query should the student run?",
       "options": {
-        "A": "`OR`",
-        "B": "`AND`",
-        "C": "`NOT`",
-        "D": "`*`"
+        "A": "`e-books NOT electronic books`",
+        "B": "`e-books OR electronic books`",
+        "C": "`e-books AND electronic books`",
+        "D": "`\"e-books NOT electronic books\"`"
       },
       "answer": "B",
-      "explanation": "Boolean AND performs set intersection, requiring all joined terms to appear, which narrows the result set and increases Precision.",
+      "explanation": "Using OR (e-books OR electronic books) broadens the query to retrieve records containing either expression so relevant studies are not missed.",
       "wrongExplanations": {
-        "A": "`OR` performs set union rather than intersection, broadening the search and increasing Recall instead of Precision.",
-        "C": "`NOT` performs set exclusion to eliminate unwanted terms rather than requiring both terms to be present.",
-        "D": "`*` is a truncation operator for matching multiple word endings on a root stem, not a Boolean intersection operator."
+        "A": "`e-books NOT electronic books` excludes any records mentioning *electronic books*, which would discard relevant studies using that phrase.",
+        "C": "`e-books AND electronic books` narrows the search by requiring both phrases to appear in the same record, missing articles that use only one term.",
+        "D": "Putting `NOT` inside quotation marks treats it as part of a literal phrase rather than a Boolean operator and would fail to broaden the search."
       }
     },
     {
       "number": 40,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "Which Boolean operator performs **union**—retrieving documents containing **either** term or **both**, **broadening** the search, and increasing **Recall**?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "Why does **phrase searching** using quotation marks (such as `\"digital reference services\"`) improve search accuracy in a database?",
       "options": {
-        "A": "`AND`",
-        "B": "`NOT`",
-        "C": "`OR`",
-        "D": "`TI()`"
+        "A": "It searches only the author's surname in an institutional repository.",
+        "B": "It substitutes a single character inside a word to catch spelling variants.",
+        "C": "It expands a root word stem to match all possible suffix endings.",
+        "D": "It keeps the enclosed words together in exact order rather than matching them scattered separately across a record."
       },
-      "answer": "C",
-      "explanation": "Boolean OR performs set union, retrieving records containing any of the linked synonyms, which broadens the search and increases Recall.",
+      "answer": "D",
+      "explanation": "Phrase searching encloses terms in quotation marks—such as \"digital reference services\"—to keep the words together in exact order.",
       "wrongExplanations": {
-        "A": "`AND` performs set intersection, narrowing the search to documents with all terms and increasing Precision rather than Recall.",
-        "B": "`NOT` excludes specified terms from the result set rather than forming a union that broadens coverage.",
-        "D": "`TI()` is a field-limiting command restricting matches to the title field rather than a Boolean union operator."
+        "A": "Restricting a search to the author field uses field searching rather than quotation marks around a multi-word phrase.",
+        "B": "Substituting a single character inside a word to capture spelling variants is done with a wildcard such as `wom?n`, not phrase quotation marks.",
+        "C": "Expanding a root word stem to match multiple suffix endings is performed by truncation such as `librar*`, not phrase searching."
       }
     },
     {
       "number": 41,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "Why must the Boolean **`NOT` / `AND NOT`** operator (such as `jaguar NOT car`) be used with caution?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "In computer-assisted searching, how does **field searching** (limiting a search to the title, author, abstract, or subject field) improve search results?",
       "options": {
-        "A": "It automatically switches the database to manual search mode.",
-        "B": "It risks inadvertently eliminating relevant documents (for example, an article comparing a jungle jaguar's speed to a Jaguar car).",
-        "C": "It broadens search results infinitely.",
-        "D": "It replaces parentheses in nested queries."
+        "A": "It forces the database to search every word in the full text of unrelated books.",
+        "B": "It disables all controlled vocabulary headings in the library catalogue.",
+        "C": "It increases precision by restricting matches to specific, high-relevance parts of each record.",
+        "D": "It converts a digital database query into a manual card catalogue lookup."
       },
-      "answer": "B",
-      "explanation": "Risk of inadvertently removing relevant documents that happen to mention the excluded term",
+      "answer": "C",
+      "explanation": "Field searching restricts a query to specific fields such as title, author, abstract, or subject, which increases precision.",
       "wrongExplanations": {
-        "A": "Using `NOT` remains a computer-assisted Boolean operation and does not switch a database into manual mode.",
-        "C": "`NOT` narrows results by excluding records containing the negated term rather than broadening results infinitely.",
-        "D": "`NOT` is an exclusion operator that serves a completely different function from grouping parentheses `()`."
+        "A": "Searching every word in the full text widens retrieval across less relevant hits, whereas field searching focuses on specific metadata fields to increase precision.",
+        "B": "Field searching works alongside controlled vocabulary—including limiting specifically to the subject field—rather than disabling subject headings.",
+        "D": "Field searching is a digital technique used in online databases and OPACs, not a conversion into a manual card catalogue search."
       }
     },
     {
       "number": 42,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
       "question": "What will the **truncation** query `librar*` retrieve in a supporting database?",
       "options": {
         "A": "Only the exact singular word *library*",
-        "B": "Words sharing the root stem *librar* with multiple endings, such as *library, libraries, librarian, librarians,* and *librarianship*",
+        "B": "Words sharing the root stem *librar* with multiple endings, such as *library, libraries, librarian,* and *librarianship*",
         "C": "Only books located in the reference area",
-        "D": "Single-character variations such as *labrar*"
+        "D": "Single-character variations such as *woman* and *women*"
       },
       "answer": "B",
-      "explanation": "Root stem words: *library, libraries, librarian, librarians, librarianship*",
+      "explanation": "Truncation with an asterisk (librar*) retrieves words sharing the root stem librar, including library, libraries, librarian, and librarianship.",
       "wrongExplanations": {
         "A": "Without truncation, searching *library* retrieves only that word, whereas `librar*` expands to all suffixes sharing the stem.",
         "C": "Truncation matches word-stem variations in database records regardless of whether physical copies sit in the reference area.",
-        "D": "Internal single-character substitutions like *labrar* require a wildcard (`?` or `#`), not right-hand truncation (`*`)."
+        "D": "Matching single-character internal variations like *woman* and *women* requires a wildcard (`wom?n`), not right-hand truncation (`*`)."
       }
     },
     {
       "number": 43,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "Which search operator replaces a **single character** within or at the end of a word to capture spelling variants such as `wom?n` (*woman/women*) or `colo?r` (*color/colour*)?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "Which search technique uses a symbol inside a word—such as `wom?n`—to retrieve spelling variants like *woman* and *women*?",
       "options": {
-        "A": "Phrase searching (`\"\"`)",
-        "B": "Wildcard (`?` or `#`)",
-        "C": "Nesting parentheses (`()`)",
-        "D": "Field tag (`AU`)"
+        "A": "Phrase searching",
+        "B": "Wildcard",
+        "C": "Filters and limits",
+        "D": "Controlled vocabulary"
       },
       "answer": "B",
-      "explanation": "A Wildcard (? or #) substitutes for a single character inside or at the end of a word to catch spelling variations like wom?n or colo?r.",
+      "explanation": "A wildcard symbol such as ? in wom?n substitutes for a single character to retrieve spelling variants like woman and women.",
       "wrongExplanations": {
-        "A": "Phrase searching (`\"\"`) requires multiple words to appear adjacent in exact order rather than substituting single characters inside a word.",
-        "C": "Nesting parentheses (`()`) control Boolean evaluation order rather than acting as character-level spelling substitutes.",
-        "D": "Field tag `AU` limits searches to the author metadata field rather than matching internal spelling variants."
+        "A": "Phrase searching uses quotation marks (`\"digital reference services\"`) to keep words together in exact order rather than substituting characters inside a word.",
+        "C": "Filters and limits restrict search results by criteria such as publication year, language, document type, subject area, or country.",
+        "D": "Controlled vocabulary uses a database's own subject headings or thesaurus terms rather than character-substitution symbols."
       }
     },
     {
       "number": 44,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "Why are **nesting parentheses `()`** essential in the query `(\"information literacy\" OR \"digital literacy\") AND (curriculum OR syllabus)`?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "Why is using a database's **controlled vocabulary** (its own subject headings or thesaurus terms) valuable in computer-assisted searching?",
       "options": {
-        "A": "To turn off Boolean logic in Google Scholar",
-        "B": "To group `OR` synonym sets so they are evaluated before the `AND` operator combines the concepts",
-        "C": "To restrict the search strictly to author names",
-        "D": "To exclude both *curriculum* and *syllabus*"
+        "A": "It retrieves records consistently regardless of the different words individual authors use.",
+        "B": "It automatically generates APA citations without verifying the source.",
+        "C": "It guarantees that every result will be available in open-access full text without a licence.",
+        "D": "It removes the need to clarify the user's question in Step 1."
       },
-      "answer": "B",
-      "explanation": "Parentheses () enforce order of operations so OR synonym groups are resolved before AND combines the distinct concepts.",
+      "answer": "A",
+      "explanation": "Controlled vocabulary uses a database's own subject headings or thesaurus terms to retrieve records consistently regardless of the words different authors use.",
       "wrongExplanations": {
-        "A": "Parentheses enforce Boolean operator precedence inside database and discovery queries rather than turning Boolean logic off.",
-        "C": "Restricting searches to author names requires field tags like `AU()`, whereas parentheses group logical clauses.",
-        "D": "Parentheses group `curriculum OR syllabus` as required alternatives rather than excluding them like the `NOT` operator."
+        "B": "Controlled vocabulary standardises subject indexing in a database rather than generating formatted reference citations.",
+        "C": "Subject headings and thesaurus terms do not bypass publisher licences or make subscription articles open access.",
+        "D": "Clarifying the user's question in Step 1 remains essential before selecting databases and controlled vocabulary terms."
       }
     },
     {
       "number": 45,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "Which **field limiting** command restricts a search specifically to the **Subject Descriptor** field?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "When comparing **manual search** and **computer-assisted search**, why is **browsability and context** rated as **stronger** in manual search?",
       "options": {
-        "A": "`TI(\"academic libraries\")`",
-        "B": "`AU(\"academic libraries\")`",
-        "C": "`SU(\"academic libraries\")`",
-        "D": "`\"academic libraries\"*`"
+        "A": "Manual indexes update daily and search millions of records in seconds.",
+        "B": "Manual sources allow remote 24/7 access for off-campus learners.",
+        "C": "Manual catalogues automatically link forward citations using *\"Cited by\"* counts.",
+        "D": "Printed reference works and library shelves group related entries and items side by side, whereas digital searches often display separate records."
       },
-      "answer": "C",
-      "explanation": "SU stands for Subject Descriptor field limiting (whereas TI is Title, AU is Author, and AB is Abstract).",
+      "answer": "D",
+      "explanation": "Manual search excels in browsability and context because printed works and shelves group related entries side by side, whereas digital searches present separate records.",
       "wrongExplanations": {
-        "A": "`TI(\"academic libraries\")` restricts the search to the Title field rather than Subject Descriptors.",
-        "B": "`AU(\"academic libraries\")` restricts the search to the Author field rather than Subject Descriptors.",
-        "D": "`\"academic libraries\"*` combines phrase quotes with truncation syntax rather than applying a Subject Descriptor field tag."
+        "A": "Updating daily and searching millions of records in seconds are speed and currency advantages of computer-assisted search, not manual search.",
+        "B": "Remote 24/7 access for off-campus learners is an advantage of computer-assisted search, whereas manual search requires physical presence.",
+        "C": "Forward citation links via \"Cited by\" are a feature of digital citation tools like Google Scholar, Scopus, and Web of Science, not manual print sources."
       }
     },
     {
       "number": 46,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "What is the exact formula for **Precision** in Information Retrieval?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "How do skilled reference librarians **combine manual and computer-assisted search methods** as complementary tools?",
       "options": {
-        "A": "$\\frac{\\text{Total Number of Documents Retrieved}}{\\text{Number of Relevant Documents Retrieved}} \\times 100\\%$",
-        "B": "$\\frac{\\text{Number of Relevant Documents Retrieved}}{\\text{Total Number of Documents Retrieved}} \\times 100\\%$",
-        "C": "$\\frac{\\text{Number of Relevant Documents Retrieved}}{\\text{Total Number of Relevant Documents Existing in the Database}} \\times 100\\%$",
-        "D": "$\\frac{\\text{Total Relevant Documents in Database}}{\\text{Total Documents in Database}} \\times 100\\%$"
+        "A": "They always run identical queries twice in print and online, then discard the print results.",
+        "B": "They restrict manual searching exclusively to directional queries about library opening hours.",
+        "C": "They may start with a printed encyclopaedia to grasp terminology before searching databases for recent articles, or identify a key book in a database and consult it in print.",
+        "D": "They prohibit students from consulting print books once a discovery system is installed."
       },
-      "answer": "B",
-      "explanation": "$\\frac{\\text{Number of Relevant Documents Retrieved}}{\\text{Total Number of Documents Retrieved}} \\times 100\\%$",
+      "answer": "C",
+      "explanation": "Manual and computer-assisted searches complement each other—for example, reading a printed encyclopaedia for terminology before searching databases, or finding a book online to read in print.",
       "wrongExplanations": {
-        "A": "This inverts the Precision ratio by putting total retrieved documents in the numerator, which can produce values above 100%.",
-        "C": "Dividing relevant documents retrieved by total relevant documents existing in the database defines **Recall**, not Precision.",
-        "D": "Comparing total relevant items in the database against the entire database measures collection proportion, not search Precision."
+        "A": "Librarians combine complementary strengths sequentially—for example, background reading in print followed by recent journal searches online—rather than duplicating and discarding results.",
+        "B": "Manual searching is valuable for background reading, older Malaysian government reports, state gazettes, and established topics, not merely library opening hours.",
+        "D": "Even with discovery systems, printed reference sources remain vital for structured context, local undigitised records, and reliability during system downtime."
       }
     },
     {
       "number": 47,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "A database contains **200** relevant articles on digital reference. A librarian's search retrieves **50** articles in total, of which **40** are relevant. What are the **Precision** and **Recall** of this search?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "During **Step 1 (Clarifying the Question)**, why does the librarian ask about the **use of the information** and **who will use it** (e.g., whether the user is asking on behalf of a lecturer, manager, or family member)?",
       "options": {
-        "A": "Precision = 20%, Recall = 80%",
-        "B": "Precision = 80%, Recall = 20%",
-        "C": "Precision = 40%, Recall = 50%",
-        "D": "Precision = 80%, Recall = 25%"
+        "A": "Because the intended use (class presentation, policy paper, court case, or curiosity) and the end user's needs determine the required standards of authority and depth.",
+        "B": "Because librarians are required to charge different database fees depending on the patron's occupation.",
+        "C": "Because institutional repositories only allow lecturers to read theses and dissertations.",
+        "D": "Because directional questions require three weeks of research whenever asked on behalf of a manager."
       },
-      "answer": "B",
-      "explanation": "Precision = $40/50 \\times 100\\% = 80\\%$; Recall = $40/200 \\times 100\\% = 20\\%$",
+      "answer": "A",
+      "explanation": "Clarifying intended use (presentation, policy paper, court case) and the end user (e.g., lecturer, manager, family member) determines the required authority and depth.",
       "wrongExplanations": {
-        "A": "This swaps the two metrics: Precision is $40/50 = 80\\%$, whereas Recall is $40/200 = 20\\%$.",
-        "C": "This miscalculates using raw counts ($40$ and $50$) instead of computing the ratios $40/50 = 80\\%$ and $40/200 = 20\\%$.",
-        "D": "Recall divides $40$ relevant retrieved by $200$ total relevant in the database ($20\\%$), not by $160$ ($25\\%$)."
+        "B": "Clarifying who will use the information guides appropriate authority, depth, and source selection rather than imposing user fees.",
+        "C": "Institutional repositories such as UiTM IR provide open access to theses, dissertations, and staff publications rather than restricting reading solely to lecturers.",
+        "D": "Directional questions require only seconds of location guidance regardless of who the user is asking for."
       }
     },
     {
       "number": 48,
-      "topic": "Electronic Search Formulation, Boolean Logic, Advanced Operators & IR Metrics",
-      "question": "How do adding synonyms with **`OR`** and applying **truncation (`*`)** affect the inverse trade-off between Recall and Precision?",
+      "topic": "Computer-Assisted Search Techniques & Comparing Search Methods",
+      "question": "What is the main **limitation** of the **specific-to-general** bibliographic search approach?",
       "options": {
-        "A": "Decreases Recall and increases Precision",
-        "B": "**Increases Recall** and typically **decreases Precision** (more documents retrieved, higher noise)",
-        "C": "Increases both Precision and Recall to 100%",
-        "D": "Has no effect on either Precision or Recall"
+        "A": "It cannot be used in modern OPACs that feature clickable subject headings.",
+        "B": "It forces the searcher to begin with a broad thesaurus term even when they already hold a key book.",
+        "C": "Its results depend heavily on the quality of the starting item and its indexing, so poor indexing or narrow coverage can cause important material to be missed.",
+        "D": "It only retrieves articles published before Carter Alexander proposed his 1936 model."
       },
-      "answer": "B",
-      "explanation": "Increases Recall, decreases Precision — yields more documents with higher noise",
+      "answer": "C",
+      "explanation": "The specific-to-general approach depends heavily on the quality of the starting item and its indexing; poor indexing or narrow focus can cause important material to be missed.",
       "wrongExplanations": {
-        "A": "Expanding terms with `OR` and `*` broadens retrieval, which raises Recall and lowers Precision—the exact opposite effect.",
-        "C": "Precision and Recall stand in an inverse trade-off, so broadening a query generally lowers Precision while increasing Recall.",
-        "D": "Adding `OR` synonyms and truncation directly alters retrieval breadth, shifting both Recall upward and Precision downward."
+        "A": "Most modern OPACs and indexing databases make subject headings clickable, making the specific-to-general approach easy to apply.",
+        "B": "Starting from a broad thesaurus term describes the general-to-specific approach; specific-to-general begins with a known relevant item.",
+        "D": "Specific-to-general searching works across modern databases, Google Scholar, Scopus, and Web of Science—not just pre-1936 print materials."
       }
     },
     {
@@ -890,7 +890,7 @@ window.IML302_CHAPTER = {
         "D": "Ready reference cross-checking"
       },
       "answer": "B",
-      "explanation": "Starting from one known item (Katz's book) and tracing its OPAC subject headings to find broader/related books is the Specific-to-General approach.",
+      "explanation": "Starting from a known item like William A. Katz's book and tracing its OPAC subject heading to locate similar books by other authors illustrates the specific-to-general approach.",
       "wrongExplanations": {
         "A": "The general-to-specific approach starts broadly in a thesaurus or subject heading list before narrowing down, rather than starting from a known book.",
         "C": "Directional guidance points patrons to physical locations or facilities rather than tracing subject headings from an OPAC record.",
@@ -908,7 +908,7 @@ window.IML302_CHAPTER = {
         "D": "Stop-word elimination"
       },
       "answer": "B",
-      "explanation": "Forward citation chaining uses 'Cited by' links in Scopus, Web of Science, or Google Scholar to move forward in time to newer citing papers.",
+      "explanation": "Forward citation chaining uses Cited by links in Google Scholar, Scopus, or Web of Science to find newer works citing a known key article.",
       "wrongExplanations": {
         "A": "Backward citation chaining inspects a paper's reference list to find **older** sources it cited, moving backward in time.",
         "C": "Alphabetical thesaurus browsing navigates controlled vocabulary terms (BT/NT/RT) rather than tracking later citing articles.",
@@ -918,19 +918,19 @@ window.IML302_CHAPTER = {
     {
       "number": 51,
       "topic": "Bibliographic Searching Strategies & Katz's Reference Question Types",
-      "question": "In the **general-to-specific approach**, what is a **syndetic structure**?",
+      "question": "How does the **syndetic structure** of a controlled vocabulary support a searcher using the **general-to-specific approach**?",
       "options": {
-        "A": "A broken hyperlink in a library discovery system",
-        "B": "The network of relationships between terms in a thesaurus or subject heading list (BT, NT, RT, USE/UF) providing a logical map of a subject's concepts and vocabulary",
-        "C": "A list of stop words excluded from Boolean queries",
-        "D": "A floor plan showing library call number ranges"
+        "A": "It repairs broken hyperlinks inside a library discovery system.",
+        "B": "It maps relationships between terms (BT, NT, RT, USE/UF) so the searcher can navigate from a broad topic to the exact level of specificity needed.",
+        "C": "It deletes outdated records from printed yearbooks and directories.",
+        "D": "It lists physical floor plans showing call number ranges in the library building."
       },
       "answer": "B",
-      "explanation": "Network of relationships between terms in a thesaurus/subject heading list mapping concepts and vocabulary",
+      "explanation": "A syndetic structure maps term relationships (BT, NT, RT, USE/UF) in a thesaurus or subject heading list so searchers can navigate from broad topics to the exact specificity needed.",
       "wrongExplanations": {
-        "A": "A broken hyperlink is a web connectivity error, whereas a syndetic structure is the deliberate cross-reference map inside a thesaurus.",
-        "C": "Stop-word lists contain functional words excluded from queries, not the hierarchical and associative term links of a vocabulary.",
-        "D": "A floor plan shows physical shelf arrangements in a building rather than conceptual relationships among controlled terms."
+        "A": "A syndetic structure is an intellectual map of controlled vocabulary terms inside a thesaurus or subject heading list, not a web link-repair tool.",
+        "C": "A syndetic structure connects Broader, Narrower, Related, and USE/UF terms rather than deleting records from printed reference books.",
+        "D": "Physical floor plans guide directional library navigation, whereas a syndetic structure maps conceptual relationships among subject terms."
       }
     },
     {
@@ -944,7 +944,7 @@ window.IML302_CHAPTER = {
         "D": "USE / Used For (UF)"
       },
       "answer": "D",
-      "explanation": "USE / Used For (UF) is the syndetic cross-reference linking non-preferred synonyms to the authorized controlled vocabulary heading.",
+      "explanation": "USE / Used For (UF) is the syndetic relationship that directs searchers from a non-preferred term to the authorised heading (e.g., Electronic books USE E-books).",
       "wrongExplanations": {
         "A": "Broader Term (BT) links an authorised term up to a wider parent concept rather than redirecting from a non-preferred synonym.",
         "B": "Narrower Term (NT) links an authorised term down to a more specific subtopic rather than replacing a non-preferred term.",
@@ -962,7 +962,7 @@ window.IML302_CHAPTER = {
         "D": "Malaysian Citation Index (MyCite)"
       },
       "answer": "B",
-      "explanation": "Medical Subject Headings (MeSH), maintained by the U.S. National Library of Medicine, uses both alphabetical lists and hierarchical tree structures to index PubMed/MEDLINE.",
+      "explanation": "Medical Subject Headings (MeSH), produced by the U.S. National Library of Medicine, combines an alphabetical listing and a hierarchical tree structure to index PubMed/MEDLINE.",
       "wrongExplanations": {
         "A": "Sears List of Subject Headings (SLSH) is designed for small public and school libraries, not medical indexing in PubMed.",
         "C": "Library of Congress Subject Headings (LCSH) is a general-purpose library vocabulary rather than NLM's specialized biomedical tree system.",
@@ -980,7 +980,7 @@ window.IML302_CHAPTER = {
         "D": "Research question"
       },
       "answer": "B",
-      "explanation": "In William A. Katz's classification, Directional questions ask about building locations or procedures—though librarians must stay alert for hidden research needs behind them.",
+      "explanation": "Directional questions concern library locations or services rather than content, though a directional inquiry may sometimes mask a deeper information need.",
       "wrongExplanations": {
         "A": "Ready reference questions seek quick factual answers from handbooks or directories rather than building locations or room-booking procedures.",
         "C": "Specific-search questions request a focused set of books or articles on an assignment topic rather than library facility directions.",
@@ -998,7 +998,7 @@ window.IML302_CHAPTER = {
         "D": "General-to-specific thesaurus question"
       },
       "answer": "C",
-      "explanation": "Specific-Search (specific needs) questions are the most frequent academic library inquiries, seeking a focused set of sources for an assignment using most of the 6 search steps.",
+      "explanation": "Specific-search (specific needs) questions are the most common in academic libraries, seeking a manageable selection of materials on a focused topic using most of the six steps.",
       "wrongExplanations": {
         "A": "Directional questions ask about building locations or policies and are answered immediately without needing the six-step search process.",
         "B": "Ready reference questions require a single quick fact from a factual tool rather than a curated selection of books and reports.",
