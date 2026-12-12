@@ -150,20 +150,21 @@ html, body {
 
 .mode-switch {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 6px;
-  padding: 12px 14px 4px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5px;
+  padding: 12px 12px 4px;
 }
 
 .mode-btn {
-  padding: 8px 10px;
+  padding: 8px 6px;
   border-radius: 9px;
   border: 1px solid var(--border);
   background: var(--surface-alt);
   color: var(--text-muted);
   font-weight: 600;
-  font-size: 0.84rem;
+  font-size: 0.77rem;
   cursor: pointer;
+  white-space: nowrap;
 }
 
 .mode-btn.active {
@@ -571,13 +572,90 @@ html, body {
 
 .focus-nav {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
+  flex-direction: column;
+  gap: 8px;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
   padding: 10px 14px;
   margin-bottom: 14px;
+}
+
+.focus-nav-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.quiz-progress-track {
+  height: 6px;
+}
+
+.quiz-card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.quiz-hint {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.feedback-banner {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.feedback-verdict {
+  font-weight: 800;
+  margin-bottom: 4px;
+}
+
+.feedback-correct-line {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.feedback-expl {
+  line-height: 1.5;
+}
+
+.quiz-complete {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 22px;
+  box-shadow: var(--shadow);
+  text-align: center;
+}
+
+.quiz-complete h3 {
+  margin: 0 0 6px;
+  font-size: 1.25rem;
+}
+
+.quiz-score-big {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin: 8px 0;
+}
+
+.quiz-complete-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 16px;
 }
 
 .focus-counter {

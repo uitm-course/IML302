@@ -3,12 +3,13 @@
 
   const state = {
     data: null,
-    mode: "chapter", // "chapter" | "mixer"
+    mode: "chapter", // "chapter" | "all" | "mixer"
     activeChapter: 1,
     activeTab: "secA", // "secA" | "secB" | "summary"
     instantMode: true,
-    focusMode: false,
+    focusMode: true,
     focusIndexA: 0,
+    quizFinished: false,
     shuffledOrders: {}, // { chKey: [id...] }
     mixerConfig: {
       chapters: [1, 2, 3, 4, 5, 6, 7],
@@ -17,6 +18,7 @@
       pool: "all",
     },
     mixerPaper: null, // { sectionA: [...], sectionB: [...] }
+    allMcqsPaper: null, // { sectionA: [...], sectionB: [...] }
     revealedB: {}, // { key: boolean }
     examSubmittedA: {}, // { scopeKey: boolean }
     timer: { seconds: 0, running: false, intervalId: null },
@@ -159,11 +161,16 @@
     if (state.mode === "mixer") {
       return state.mixerPaper;
     }
+    if (state.mode === "all") {
+      return state.allMcqsPaper;
+    }
     return state.data.chapters.find((c) => c.chapter === state.activeChapter);
   }
 
   function getScopeKey() {
-    return state.mode === "mixer" ? "mixer" : `ch_${state.activeChapter}`;
+    if (state.mode === "mixer") return "mixer";
+    if (state.mode === "all") return "all_mcqs";
+    return `ch_${state.activeChapter}`;
   }
 
   function applyTheme(theme) {
@@ -172,9 +179,44 @@
     saveProgress();
   }
 
+  function buildAllMcqsPaper() {
+    const allA = [];
+    const allB = [];
+    const topics = [];
+    for (const ch of state.data.chapters) {
+      for (const q of ch.sectionA) {
+        allA.push({ ...q, _ch: ch.chapter, _displayNum: allA.length + 1 });
+        const t = `Ch ${ch.chapter}: ${q.topic}`;
+        if (!topics.includes(t)) topics.push(t);
+      }
+      for (const q of ch.sectionB) {
+        allB.push({ ...q, _ch: ch.chapter, _displayNum: allB.length + 1 });
+      }
+    }
+    const secBMarks = allB.reduce((sum, q) => sum + q.marks, 0);
+    state.allMcqsPaper = {
+      chapter: 0,
+      title: "All Chapters Mega Quiz (Chapters 1–7)",
+      shortTitle: "All 385 MCQs",
+      clo: "CLO1, CLO2 & CLO3",
+      sourceFile: "All Chapters 1–7 Exhaustive Exam Papers",
+      stats: {
+        mcqCount: allA.length,
+        secBCount: allB.length,
+        secAMarks: allA.length,
+        secBMarks,
+        totalMarks: allA.length + secBMarks,
+      },
+      topics,
+      sectionA: allA,
+      sectionB: allB,
+    };
+  }
+
   function initData(data) {
     state.data = data;
     applyTheme(state.progress.theme || "light");
+    buildAllMcqsPaper();
     buildMixerChapters();
     buildMixerPaper(false);
     renderSidebar();
@@ -358,13 +400,22 @@
   function renderHeaderAndScoreboard() {
     const paper = getActivePaper();
     const isMixer = state.mode === "mixer";
+    const isAll = state.mode === "all";
 
     document.getElementById("mixerPanel").classList.toggle("hidden", !isMixer);
-    document.getElementById("heroChapterPill").textContent = isMixer ? "Mock Mixer" : `Chapter ${paper.chapter}`;
+    document.getElementById("heroChapterPill").textContent = isMixer
+      ? "Mock Mixer"
+      : isAll
+      ? "All Chapters (1–7)"
+      : `Chapter ${paper.chapter}`;
     document.getElementById("heroCloPill").textContent = paper.clo;
     document.getElementById("heroMarksPill").textContent = `${paper.stats.totalMarks} Marks`;
     document.getElementById("heroTitle").textContent = paper.title;
-    document.getElementById("mobileSubtitle").textContent = isMixer ? "Custom Mock" : `Chapter ${paper.chapter}`;
+    document.getElementById("mobileSubtitle").textContent = isMixer
+      ? "Custom Mock"
+      : isAll
+      ? "All 385 MCQs"
+      : `Chapter ${paper.chapter}`;
     document.getElementById("tabCountA").textContent = paper.stats.mcqCount;
     document.getElementById("tabCountB").textContent = paper.stats.secBCount;
     document.getElementById("sourceFileName").textContent = paper.sourceFile;
@@ -445,14 +496,14 @@
     const topicVal = document.getElementById("topicFilterA").value;
     const statusVal = document.getElementById("statusFilterA").value;
     const query = document.getElementById("searchA").value.trim().toLowerCase();
-    const isMixer = state.mode === "mixer";
+    const multiChapter = state.mode === "mixer" || state.mode === "all";
 
     return getOrderedMcqs(paper).filter((q) => {
       const chNum = q._ch || paper.chapter;
       const k = mcqKey(chNum, q.number);
       const ans = state.progress.mcqAnswers[k];
       const flagged = !!state.progress.mcqFlags[k];
-      const topicLabel = isMixer ? `Ch ${chNum}: ${q.topic}` : q.topic;
+      const topicLabel = multiChapter ? `Ch ${chNum}: ${q.topic}` : q.topic;
 
       if (topicVal !== "all" && topicLabel !== topicVal) return false;
       if (statusVal === "unanswered" && ans) return false;
@@ -468,19 +519,62 @@
     });
   }
 
+  function renderQuizCompleteCard(paper, list) {
+    const completeEl = document.getElementById("quizCompleteCard");
+    let answered = 0;
+    let correct = 0;
+    let wrong = 0;
+    for (const q of list) {
+      const chNum = q._ch || paper.chapter;
+      const ans = state.progress.mcqAnswers[mcqKey(chNum, q.number)];
+      if (ans) {
+        answered += 1;
+        if (ans === q.answer) correct += 1;
+        else wrong += 1;
+      }
+    }
+    const pct = list.length ? Math.round((correct / list.length) * 100) : 0;
+    const nextCh = state.mode === "chapter" && state.activeChapter < 7 ? state.activeChapter + 1 : null;
+
+    completeEl.innerHTML = `
+      <h3>Quiz Complete!</h3>
+      <p class="muted">${escapeHtml(paper.title)} · ${answered} of ${list.length} answered</p>
+      <div class="quiz-score-big">${correct} / ${list.length} (${pct}%)</div>
+      <p class="muted">${correct} correct · ${wrong} not correct</p>
+      <div class="quiz-complete-actions">
+        ${wrong > 0 ? `<button id="retryWrongQuizBtn" class="btn btn-primary" type="button">Practice ${wrong} Wrong Question${wrong > 1 ? "s" : ""} Only</button>` : ""}
+        <button id="restartQuizBtn" class="btn btn-secondary" type="button">Restart Quiz</button>
+        ${nextCh ? `<button id="nextChapterQuizBtn" class="btn btn-secondary" data-next="${nextCh}" type="button">Go to Chapter ${nextCh} →</button>` : ""}
+        <button id="reviewAllQuizBtn" class="btn btn-ghost" type="button">Back to Questions</button>
+      </div>
+    `;
+  }
+
   function renderSectionA() {
     const paper = getActivePaper();
     const host = document.getElementById("mcqList");
     const focusNav = document.getElementById("focusNavA");
+    const completeEl = document.getElementById("quizCompleteCard");
     const list = getFilteredMcqs(paper);
     const scopeKey = getScopeKey();
     const revealGrades = state.instantMode || !!state.examSubmittedA[scopeKey];
+    const multiChapter = state.mode === "mixer" || state.mode === "all";
 
     if (!list.length) {
       focusNav.classList.add("hidden");
+      completeEl.classList.add("hidden");
       host.innerHTML = `<div class="empty-state">No MCQs match your current filter. Try resetting filters or switching chapters.</div>`;
       return;
     }
+
+    if (state.focusMode && state.quizFinished) {
+      focusNav.classList.add("hidden");
+      host.innerHTML = "";
+      completeEl.classList.remove("hidden");
+      renderQuizCompleteCard(paper, list);
+      return;
+    }
+    completeEl.classList.add("hidden");
 
     let visibleList = list;
     if (state.focusMode) {
@@ -488,9 +582,13 @@
       if (state.focusIndexA < 0) state.focusIndexA = 0;
       visibleList = [list[state.focusIndexA]];
       focusNav.classList.remove("hidden");
-      document.getElementById("focusCounterA").textContent = `Question ${state.focusIndexA + 1} of ${list.length}`;
+
+      const answeredInList = list.filter((q) => !!state.progress.mcqAnswers[mcqKey(q._ch || paper.chapter, q.number)]).length;
+      const pct = Math.round(((state.focusIndexA + 1) / list.length) * 100);
+      document.getElementById("focusCounterA").textContent = `Question ${state.focusIndexA + 1} of ${list.length} (${answeredInList} answered)`;
+      document.getElementById("quizProgressBar").style.width = `${pct}%`;
       document.getElementById("prevMcqBtn").disabled = state.focusIndexA === 0;
-      document.getElementById("nextMcqBtn").disabled = state.focusIndexA === list.length - 1;
+      document.getElementById("nextMcqBtn").textContent = state.focusIndexA === list.length - 1 ? "Finish Quiz →" : "Next Question →";
     } else {
       focusNav.classList.add("hidden");
     }
@@ -504,7 +602,7 @@
         const isGraded = revealGrades && !!userAns;
         const isCorrect = isGraded && userAns === q.answer;
         const isWrong = isGraded && userAns !== q.answer;
-        const displayTitle = state.mode === "mixer"
+        const displayTitle = multiChapter
           ? `Q${q._displayNum} (Ch ${chNum} · #${q.number})`
           : `Question ${q.number}`;
 
@@ -527,11 +625,31 @@
 
         let feedbackHtml = "";
         if (isGraded) {
-          const expl = q.explanation ? ` — ${formatInlineMarkdown(q.explanation)}` : "";
-          feedbackHtml = isCorrect
-            ? `<div class="feedback-banner correct"><strong>Correct (${q.answer})</strong>${expl}</div>`
-            : `<div class="feedback-banner wrong"><strong>Incorrect.</strong> Your choice: <strong>${userAns}</strong> · Correct answer: <strong>${q.answer}</strong>${expl}</div>`;
+          const explText = q.explanation ? formatInlineMarkdown(q.explanation) : formatInlineMarkdown(q.options[q.answer]);
+          if (isCorrect) {
+            feedbackHtml = `
+              <div class="feedback-banner correct">
+                <div class="feedback-verdict">✓ Correct! (${q.answer})</div>
+                <div class="feedback-expl"><strong>Explanation:</strong> ${explText}</div>
+              </div>`;
+          } else {
+            feedbackHtml = `
+              <div class="feedback-banner wrong">
+                <div class="feedback-verdict">✗ Not Correct — You selected ${userAns}.</div>
+                <div class="feedback-correct-line">Correct Answer: <strong>${q.answer})</strong> ${formatInlineMarkdown(q.options[q.answer])}</div>
+                <div class="feedback-expl"><strong>Explanation:</strong> ${explText}</div>
+              </div>`;
+          }
         }
+
+        const quizFooterHtml = state.focusMode
+          ? `<div class="quiz-card-footer">
+              <span class="quiz-hint">Shortcuts: A–D or 1–4 to answer · Enter / → for next</span>
+              <button class="btn btn-sm btn-primary card-next-btn" type="button">
+                ${state.focusIndexA === list.length - 1 ? "Finish &amp; See Results →" : "Next Question →"}
+              </button>
+            </div>`
+          : "";
 
         return `
           <article class="q-card ${isCorrect ? "is-correct" : ""} ${isWrong ? "is-wrong" : ""}">
@@ -542,7 +660,7 @@
                 <span class="q-topic">1 Mark</span>
               </div>
               <div class="q-actions">
-                ${userAns ? `<button class="flag-btn clear-mcq-btn" data-k="${k}" type="button">Clear</button>` : ""}
+                ${userAns ? `<button class="flag-btn clear-mcq-btn" data-k="${k}" type="button">Retry</button>` : ""}
                 <button class="flag-btn toggle-flag-a ${flagged ? "flagged" : ""}" data-k="${k}" type="button">
                   ${flagged ? "★ Flagged" : "☆ Flag"}
                 </button>
@@ -551,6 +669,7 @@
             <div class="q-stem">${formatBlockMarkdown(q.question)}</div>
             <div class="options-grid">${optionsHtml}</div>
             ${feedbackHtml}
+            ${quizFooterHtml}
           </article>`;
       })
       .join("");
@@ -650,12 +769,12 @@
   function renderSummary() {
     const paper = getActivePaper();
     const host = document.getElementById("topicBreakdownList");
-    const isMixer = state.mode === "mixer";
+    const multiChapter = state.mode === "mixer" || state.mode === "all";
 
     const groups = new Map();
     for (const q of paper.sectionA) {
       const chNum = q._ch || paper.chapter;
-      const label = isMixer ? `Ch ${chNum}: ${q.topic}` : q.topic;
+      const label = multiChapter ? `Ch ${chNum}: ${q.topic}` : q.topic;
       if (!groups.has(label)) groups.set(label, { total: 0, answered: 0, correct: 0 });
       const g = groups.get(label);
       g.total += 1;
@@ -733,6 +852,7 @@
       state.mode = "chapter";
       state.activeChapter = Number(btn.dataset.ch);
       state.focusIndexA = 0;
+      state.quizFinished = false;
       document.querySelectorAll(".mode-btn").forEach((b) => b.classList.toggle("active", b.dataset.mode === "chapter"));
       toggleSidebar(false);
       renderAll();
@@ -742,6 +862,8 @@
     document.querySelectorAll(".mode-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         state.mode = btn.dataset.mode;
+        state.focusIndexA = 0;
+        state.quizFinished = false;
         document.querySelectorAll(".mode-btn").forEach((b) => {
           const active = b === btn;
           b.classList.toggle("active", active);
@@ -814,20 +936,25 @@
       state.mixerConfig.secBCount = Number(document.getElementById("mixerSecBCount").value);
       state.mixerConfig.pool = document.getElementById("mixerSourceFilter").value;
       buildMixerPaper(true);
+      state.focusIndexA = 0;
+      state.quizFinished = false;
       renderAll();
     });
 
     // Section A toolbar
     document.getElementById("topicFilterA").addEventListener("change", () => {
       state.focusIndexA = 0;
+      state.quizFinished = false;
       renderSectionA();
     });
     document.getElementById("statusFilterA").addEventListener("change", () => {
       state.focusIndexA = 0;
+      state.quizFinished = false;
       renderSectionA();
     });
     document.getElementById("searchA").addEventListener("input", () => {
       state.focusIndexA = 0;
+      state.quizFinished = false;
       renderSectionA();
     });
 
@@ -839,20 +966,29 @@
     document.getElementById("focusModeChk").addEventListener("change", (e) => {
       state.focusMode = e.target.checked;
       state.focusIndexA = 0;
+      state.quizFinished = false;
       renderSectionA();
     });
+
+    const advanceQuiz = () => {
+      const list = getFilteredMcqs(getActivePaper());
+      if (state.focusIndexA >= list.length - 1) {
+        state.quizFinished = true;
+      } else {
+        state.focusIndexA += 1;
+      }
+      renderSectionA();
+    };
 
     document.getElementById("prevMcqBtn").addEventListener("click", () => {
       if (state.focusIndexA > 0) {
         state.focusIndexA -= 1;
+        state.quizFinished = false;
         renderSectionA();
       }
     });
 
-    document.getElementById("nextMcqBtn").addEventListener("click", () => {
-      state.focusIndexA += 1;
-      renderSectionA();
-    });
+    document.getElementById("nextMcqBtn").addEventListener("click", advanceQuiz);
 
     document.getElementById("shuffleABtn").addEventListener("click", () => {
       const paper = getActivePaper();
@@ -860,6 +996,7 @@
       const ids = paper.sectionA.map((q) => `${q._ch || paper.chapter}:${q.number}`);
       state.shuffledOrders[scopeKey] = shuffleArray(ids);
       state.focusIndexA = 0;
+      state.quizFinished = false;
       renderSectionA();
     });
 
@@ -874,12 +1011,19 @@
         delete state.progress.mcqAnswers[mcqKey(q._ch || paper.chapter, q.number)];
       }
       state.examSubmittedA[getScopeKey()] = false;
+      state.focusIndexA = 0;
+      state.quizFinished = false;
       saveProgress();
       renderAll();
     });
 
     // Section A card delegation
     document.getElementById("mcqList").addEventListener("click", (e) => {
+      const nextBtn = e.target.closest(".card-next-btn");
+      if (nextBtn) {
+        advanceQuiz();
+        return;
+      }
       const optBtn = e.target.closest(".opt-btn");
       if (optBtn) {
         state.progress.mcqAnswers[optBtn.dataset.k] = optBtn.dataset.opt;
@@ -900,6 +1044,37 @@
         state.progress.mcqFlags[k] = !state.progress.mcqFlags[k];
         saveProgress();
         renderAll();
+      }
+    });
+
+    // Quiz Complete Card delegation
+    document.getElementById("quizCompleteCard").addEventListener("click", (e) => {
+      if (e.target.closest("#retryWrongQuizBtn")) {
+        document.getElementById("statusFilterA").value = "wrong";
+        state.focusIndexA = 0;
+        state.quizFinished = false;
+        renderSectionA();
+      } else if (e.target.closest("#restartQuizBtn")) {
+        const paper = getActivePaper();
+        for (const q of paper.sectionA) {
+          delete state.progress.mcqAnswers[mcqKey(q._ch || paper.chapter, q.number)];
+        }
+        document.getElementById("statusFilterA").value = "all";
+        state.focusIndexA = 0;
+        state.quizFinished = false;
+        saveProgress();
+        renderAll();
+      } else if (e.target.closest("#nextChapterQuizBtn")) {
+        const nextCh = Number(e.target.closest("#nextChapterQuizBtn").dataset.next);
+        state.mode = "chapter";
+        state.activeChapter = nextCh;
+        state.focusIndexA = 0;
+        state.quizFinished = false;
+        document.getElementById("statusFilterA").value = "all";
+        renderAll();
+      } else if (e.target.closest("#reviewAllQuizBtn")) {
+        state.quizFinished = false;
+        renderSectionA();
       }
     });
 
@@ -970,10 +1145,14 @@
     // Summary quick drills
     document.getElementById("drillWrongBtn").addEventListener("click", () => {
       document.getElementById("statusFilterA").value = "wrong";
+      state.focusIndexA = 0;
+      state.quizFinished = false;
       setActiveTab("secA");
     });
     document.getElementById("drillFlaggedBtn").addEventListener("click", () => {
       document.getElementById("statusFilterA").value = "flagged";
+      state.focusIndexA = 0;
+      state.quizFinished = false;
       setActiveTab("secA");
     });
     document.getElementById("jumpUngradedBBtn").addEventListener("click", () => {
@@ -981,14 +1160,30 @@
       setActiveTab("secB");
     });
 
-    // Keyboard shortcuts in Focus Mode
+    // Keyboard shortcuts in Quiz Mode
     document.addEventListener("keydown", (e) => {
       if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT" || e.target.tagName === "SELECT") {
         return;
       }
-      if (state.activeTab === "secA" && state.focusMode) {
-        if (e.key === "ArrowRight") {
-          state.focusIndexA += 1;
+      if (state.activeTab === "secA" && state.focusMode && !state.quizFinished) {
+        const keyMap = { "1": "A", "2": "B", "3": "C", "4": "D", "a": "A", "b": "B", "c": "C", "d": "D" };
+        const letter = keyMap[e.key.toLowerCase()];
+        if (letter) {
+          const list = getFilteredMcqs(getActivePaper());
+          const q = list[state.focusIndexA];
+          if (q) {
+            const chNum = q._ch || getActivePaper().chapter;
+            state.progress.mcqAnswers[mcqKey(chNum, q.number)] = letter;
+            saveProgress();
+            renderAll();
+          }
+        } else if (e.key === "ArrowRight" || e.key === "Enter") {
+          const list = getFilteredMcqs(getActivePaper());
+          if (state.focusIndexA >= list.length - 1) {
+            state.quizFinished = true;
+          } else {
+            state.focusIndexA += 1;
+          }
           renderSectionA();
         } else if (e.key === "ArrowLeft") {
           state.focusIndexA = Math.max(0, state.focusIndexA - 1);

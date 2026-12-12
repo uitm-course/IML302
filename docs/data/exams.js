@@ -48,7 +48,7 @@ window.IML302_EXAMS = {
             "D": "Referral Services"
           },
           "answer": "B",
-          "explanation": "Technical Services"
+          "explanation": "Technical Services works behind the scenes on acquiring, cataloging, classifying, and labeling materials so they are discoverable, whereas Information Services handles frontline patron assistance."
         },
         {
           "number": 2,
@@ -61,7 +61,7 @@ window.IML302_EXAMS = {
             "D": "Physical binding, barcoding, and archival preservation"
           },
           "answer": "C",
-          "explanation": "Borrowing/returning books, reference help, and user education"
+          "explanation": "Borrowing/returning books (Circulation), reference help, and user education are frontline Information Services tasks; cataloging, acquisitions, and physical binding belong to Technical Services."
         },
         {
           "number": 3,
@@ -74,7 +74,7 @@ window.IML302_EXAMS = {
             "D": "Patrons become independent researchers immediately."
           },
           "answer": "B",
-          "explanation": "Waiter cannot locate and serve resources effectively to patrons"
+          "explanation": "In the Restaurant Analogy, Technical Services is the kitchen preparing resources and Information Services is the waiter serving them; if the kitchen fails to organize materials, the waiter cannot find or serve them to patrons."
         },
         {
           "number": 4,
@@ -100,7 +100,7 @@ window.IML302_EXAMS = {
             "D": "Persatuan Pustakawan Malaysia (PPM)"
           },
           "answer": "B",
-          "explanation": "ALA-RUSA"
+          "explanation": "The American Library Association's Reference and User Services Association (ALA-RUSA) formulated this comprehensive definition covering personal assistance, directories, signs, reader's advisory, anticipation of user needs, and electronic access."
         },
         {
           "number": 6,
@@ -113,7 +113,7 @@ window.IML302_EXAMS = {
             "D": "Physical Book Binding"
           },
           "answer": "D",
-          "explanation": "Physical Book Binding — belongs to Technical Services"
+          "explanation": "Physical Book Binding belongs to Technical Services (back-end processing/preservation), whereas the four Key Functions of Reference Services are Information Provision, Search Assistance, Resource Recommendation, and Instruction & Education."
         },
         {
           "number": 7,
@@ -126,7 +126,7 @@ window.IML302_EXAMS = {
             "D": "Research Enhancement"
           },
           "answer": "B",
-          "explanation": "Educational Role"
+          "explanation": "Educational Role specifically aims to teach patrons how to independently locate and evaluate information, fostering lifelong learning and self-reliance."
         },
         {
           "number": 8,
@@ -139,7 +139,7 @@ window.IML302_EXAMS = {
             "D": "Thomas Childers"
           },
           "answer": "A",
-          "explanation": "Samuel Rothstein"
+          "explanation": "Samuel Rothstein categorized Reference Services into three core varieties: Provision of Information, Instruction in the use of libraries/sources, and Guidance in the choice of library materials."
         },
         {
           "number": 9,
@@ -152,7 +152,7 @@ window.IML302_EXAMS = {
             "D": "Eliminating print journals"
           },
           "answer": "B",
-          "explanation": "Reference Services"
+          "explanation": "Reference Services transform libraries from passive book repositories into active, dynamic hubs of learning and inquiry by connecting users with resources and skills."
         },
         {
           "number": 10,
@@ -165,7 +165,7 @@ window.IML302_EXAMS = {
             "D": "Bibliographic Verification"
           },
           "answer": "B",
-          "explanation": "Answer Ready Reference Questions"
+          "explanation": "Answer Ready Reference Questions—quick factual queries answered with 1–2 reference tools—make up the majority of inquiries at public and academic reference desks."
         },
         {
           "number": 11,
@@ -178,7 +178,7 @@ window.IML302_EXAMS = {
             "D": "Confidentiality, clinical therapy, and profiling"
           },
           "answer": "B",
-          "explanation": "Conciseness, efficiency, and accessibility"
+          "explanation": "Ready Reference questions are characterized by Conciseness (brief direct answers), Efficiency (resolved quickly without prolonged research), and Accessibility (answered with standard tools like dictionaries, almanacs, and directories)."
         },
         {
           "number": 12,
@@ -191,7 +191,7 @@ window.IML302_EXAMS = {
             "D": "Information & Referral"
           },
           "answer": "B",
-          "explanation": "Brief Explanation"
+          "explanation": "Pulling a short conceptual entry like 'What is photosynthesis?' from an encyclopedia is a Brief Explanation, one of the three Ready Reference examples alongside Factual Information and Directory Inquiries."
         },
         {
           "number": 13,
@@ -204,7 +204,7 @@ window.IML302_EXAMS = {
             "D": "Research Question"
           },
           "answer": "C",
-          "explanation": "Directory Inquiry"
+          "explanation": "Looking up names, addresses, and phone numbers of local firms in a business directory is a Directory Inquiry under Ready Reference."
         },
         {
           "number": 14,
@@ -217,7 +217,7 @@ window.IML302_EXAMS = {
             "D": "Keyword expansion and Boolean nesting"
           },
           "answer": "B",
-          "explanation": "Accuracy in citations and completeness of records"
+          "explanation": "Bibliographic Verification upholds scholarly integrity by checking two critical aspects: Accuracy in Citations (authors, titles, dates) and Completeness of Records (page numbers, publisher, edition)."
         },
         {
           "number": 15,
@@ -256,7 +256,7 @@ window.IML302_EXAMS = {
             "D": "James Wyer"
           },
           "answer": "C",
-          "explanation": "Thomas Childers"
+          "explanation": "Thomas Childers defined the goal of Information and Referral (I&R) services as linking a person with a need to external resources outside the library that can meet that need."
         },
         {
           "number": 18,
@@ -269,7 +269,7 @@ window.IML302_EXAMS = {
             "D": "Corporate patent offices"
           },
           "answer": "B",
-          "explanation": "Public libraries"
+          "explanation": "Information and Referral (I&R) services are a hallmark function of public libraries, connecting citizens with community organizations, social agencies, and government offices."
         },
         {
           "number": 19,
@@ -282,7 +282,7 @@ window.IML302_EXAMS = {
             "D": "Fee-based brokering"
           },
           "answer": "B",
-          "explanation": "Direct referral to agencies"
+          "explanation": "Because the librarian actively contacts the housing agency to verify assistance and schedules an appointment rather than just giving a phone number, this is a Direct Referral to agencies."
         },
         {
           "number": 20,
@@ -308,7 +308,7 @@ window.IML302_EXAMS = {
             "D": "Electronic Bulletin Board"
           },
           "answer": "B",
-          "explanation": "National Bibliographic Utility"
+          "explanation": "A National Bibliographic Utility (such as WorldCat) aggregates comprehensive book and material holdings records across libraries nationwide, unlike a single local OPAC."
         },
         {
           "number": 22,
@@ -347,7 +347,7 @@ window.IML302_EXAMS = {
             "D": "To guarantee librarians perform all searches on behalf of students permanently"
           },
           "answer": "D",
-          "explanation": "Goal is independence/self-reliance, not permanent dependency"
+          "explanation": "User Education Programs aim to empower users to become self-sufficient lifelong learners—never to keep students permanently dependent on librarians to run every search."
         },
         {
           "number": 25,
@@ -386,7 +386,7 @@ window.IML302_EXAMS = {
             "D": "Term Paper Counselling"
           },
           "answer": "B",
-          "explanation": "Library Instruction"
+          "explanation": "Library Instruction emphasizes institution-specific procedures, collections, policies, and local tools/mechanics such as periodical indexes and online catalogs (whereas Orientation introduces spaces and BI goes beyond local boundaries)."
         },
         {
           "number": 28,
@@ -425,7 +425,7 @@ window.IML302_EXAMS = {
             "D": "Tiered Consultation"
           },
           "answer": "B",
-          "explanation": "The Fifty-Minute Stand"
+          "explanation": "A single-session, one-shot lecture squeezed into one class period is commonly known as 'The Fifty-Minute Stand' in academic libraries."
         },
         {
           "number": 31,
@@ -438,7 +438,7 @@ window.IML302_EXAMS = {
             "D": "Assessment, Selection, Facilitation, Integration"
           },
           "answer": "B",
-          "explanation": "Identification, Retrieval, Evaluation, Use"
+          "explanation": "Information Literacy Instruction is built around four core competencies: Identification (articulating need), Retrieval (searching), Evaluation (assessing credibility/relevance), and Use (synthesizing and citing ethically)."
         },
         {
           "number": 32,
@@ -451,7 +451,7 @@ window.IML302_EXAMS = {
             "D": "Self-guided workbook simulations"
           },
           "answer": "A",
-          "explanation": "Informal one-on-one / point-of-use instruction"
+          "explanation": "Informal one-on-one or point-of-use instruction happens spontaneously 'on demand' at the reference desk or stacks, making it highly personalized and immediately actionable."
         },
         {
           "number": 33,
@@ -464,7 +464,7 @@ window.IML302_EXAMS = {
             "D": "Multi-media orientation"
           },
           "answer": "B",
-          "explanation": "Consultation service"
+          "explanation": "In academic libraries, formal Tutorials focused on in-depth scholarly projects are also known as a Consultation Service."
         },
         {
           "number": 34,
@@ -490,7 +490,7 @@ window.IML302_EXAMS = {
             "D": "Automated Shelf Barcoding"
           },
           "answer": "D",
-          "explanation": "Automated Shelf Barcoding"
+          "explanation": "Automated Shelf Barcoding is a Technical Services processing task; Guidance Services operate through Personalized Advice, Selection Assistance, Interpretative Assistance, and Referral."
         },
         {
           "number": 36,
@@ -529,7 +529,7 @@ window.IML302_EXAMS = {
             "D": "Facilitation → Assessment → Selection → Integration"
           },
           "answer": "B",
-          "explanation": "Assessment → Selection → Facilitation → Integration"
+          "explanation": "Bibliotherapy implementation follows four sequential steps: Assessment (understanding needs) → Selection (choosing resonant texts/media) → Facilitation (guided discussion) → Integration (applying insights to life)."
         },
         {
           "number": 39,
@@ -568,7 +568,7 @@ window.IML302_EXAMS = {
             "D": "Commercial document delivery companies"
           },
           "answer": "B",
-          "explanation": "The spread of education"
+          "explanation": "Modern reference service emerged in the second half of the 19th century largely in response to the spread of education, which brought diverse new readers needing guidance."
         },
         {
           "number": 42,
@@ -581,7 +581,7 @@ window.IML302_EXAMS = {
             "D": "*Malaysian Journal of Library & Information Science*"
           },
           "answer": "B",
-          "explanation": "*American Library Journal*, now *Library Journal*"
+          "explanation": "Samuel Swett Green's landmark 1876 paper 'Personal Relations Between Librarians and Readers' appeared in the American Library Journal (now known as Library Journal)."
         },
         {
           "number": 43,
@@ -594,7 +594,7 @@ window.IML302_EXAMS = {
             "D": "Replace all physical librarians with automated chatbots"
           },
           "answer": "D",
-          "explanation": "Replace librarians with automated chatbots"
+          "explanation": "Green (1876) advised librarians to be friendly, invite questions, find/present information, instruct in encyclopedias/indexes, and guide reading—never to replace librarians with chatbots."
         },
         {
           "number": 44,
@@ -633,7 +633,7 @@ window.IML302_EXAMS = {
             "D": "With email reference desks in 1960"
           },
           "answer": "B",
-          "explanation": "Computer-assisted typesetting/printing creating magnetic tapes"
+          "explanation": "Electronic reference originated with computer-assisted typesetting and printing, where indexing/abstracting publishers created magnetic tapes that computers could later search for citations."
         },
         {
           "number": 47,
@@ -646,7 +646,7 @@ window.IML302_EXAMS = {
             "D": "JSTOR and PubMed"
           },
           "answer": "B",
-          "explanation": "Lockheed's Dialog and SDC's ORBIT"
+          "explanation": "Lockheed's Dialog and System Development Corporation's (SDC) ORBIT began as single-corporation systems in the 1960s and expanded to universities and government agencies, founding the IR industry."
         },
         {
           "number": 48,
@@ -659,7 +659,7 @@ window.IML302_EXAMS = {
             "D": "Audio cassette tours and bulletin boards"
           },
           "answer": "B",
-          "explanation": "Modems + faster disk tracks replacing magnetic tapes"
+          "explanation": "Modems removed the need for hardwired terminals by allowing remote access, while faster disk tracks replaced sequential magnetic tapes to enable truly interactive online searching."
         },
         {
           "number": 49,
@@ -672,7 +672,7 @@ window.IML302_EXAMS = {
             "D": "Early 2000s; *Facebook Reference*"
           },
           "answer": "B",
-          "explanation": "Late 1980s [1986]; *Ask A Librarian*"
+          "explanation": "Academic libraries began email reference in the late 1980s (with ListServe/literature dating to 1986), and by the early 1990s most web/email services adopted the name 'Ask A Librarian'."
         },
         {
           "number": 50,
@@ -685,7 +685,7 @@ window.IML302_EXAMS = {
             "D": "Cooperative (Tiered)"
           },
           "answer": "C",
-          "explanation": "Liberal / Maximum"
+          "explanation": "Under James Wyer's (1930) framework, Liberal (Maximum) reference involves the librarian executing the full search and delivering synthesized answers—typical in corporate, legal, or medical special libraries."
         }
       ],
       "sectionB": [
@@ -868,7 +868,7 @@ window.IML302_EXAMS = {
             "D": "Students avoid electronic databases completely."
           },
           "answer": "B",
-          "explanation": "Students use Google Scholar instead of only physical journals"
+          "explanation": "The Chapter 2 Mind Map uses students relying on Google Scholar instead of physical print journals as a concrete example of how IT reshaped patron information-seeking behavior."
         },
         {
           "number": 5,
@@ -920,7 +920,7 @@ window.IML302_EXAMS = {
             "D": "Online Users Tracking"
           },
           "answer": "B",
-          "explanation": "Globalized Reach"
+          "explanation": "Globalized Reach means digital collections break geographical barriers so authorized users can access scholarly materials from anywhere at any time."
         },
         {
           "number": 9,
@@ -933,7 +933,7 @@ window.IML302_EXAMS = {
             "D": "Enhance R&D Effectively"
           },
           "answer": "B",
-          "explanation": "Simultaneous Access"
+          "explanation": "Simultaneous Access allows multiple patrons to read the same digital file concurrently without waiting for one physical copy to be returned (subject to vendor licensing)."
         },
         {
           "number": 10,
@@ -946,7 +946,7 @@ window.IML302_EXAMS = {
             "D": "Online Users Tracking"
           },
           "answer": "A",
-          "explanation": "Easy to Copy, Store, and Disseminate"
+          "explanation": "Easy to Copy, Store, and Disseminate highlights how digital files can be duplicated, archived, emailed, or shared on an LMS like uFuture rapidly without physical wear."
         },
         {
           "number": 11,
@@ -959,7 +959,7 @@ window.IML302_EXAMS = {
             "D": "Generate Satisfaction Among Users"
           },
           "answer": "B",
-          "explanation": "Easy to Revise, Manipulate, and Merge"
+          "explanation": "Easy to Revise, Manipulate, and Merge reflects how electronic data can be updated with new figures, combined into custom reports, and exported to citation managers."
         },
         {
           "number": 12,
@@ -972,7 +972,7 @@ window.IML302_EXAMS = {
             "D": "Online Users Tracking"
           },
           "answer": "A",
-          "explanation": "Less Bulky than Paper"
+          "explanation": "Less Bulky than Paper reduces physical shelf-space demands, letting libraries convert former stack areas into collaborative study hubs and computer labs."
         },
         {
           "number": 13,
@@ -985,7 +985,7 @@ window.IML302_EXAMS = {
             "D": "Simultaneous Access"
           },
           "answer": "B",
-          "explanation": "Speedy Delivery"
+          "explanation": "Speedy Delivery eliminates physical shipping delays by transmitting digital articles over the Internet within seconds."
         },
         {
           "number": 14,
@@ -998,7 +998,7 @@ window.IML302_EXAMS = {
             "D": "Online Users Tracking"
           },
           "answer": "B",
-          "explanation": "Add Value to Services"
+          "explanation": "Add Value to Services captures interactive digital extras not possible in print—full-text search, hyperlinks, multimedia, citation export, translation, and social sharing."
         },
         {
           "number": 15,
@@ -1011,7 +1011,7 @@ window.IML302_EXAMS = {
             "D": "Less Bulky than Paper"
           },
           "answer": "A",
-          "explanation": "Save User's Time"
+          "explanation": "Save User's Time comes from Boolean operators, keyword searches, and metadata facets that locate exact items in seconds instead of manual volume browsing."
         },
         {
           "number": 16,
@@ -1024,7 +1024,7 @@ window.IML302_EXAMS = {
             "D": "Buying and Selling on the WWW"
           },
           "answer": "A",
-          "explanation": "Generate Satisfaction Among Users"
+          "explanation": "Generate Satisfaction Among Users arises when 24/7 convenience, fast retrieval, and rich tools fulfill patron needs immediately at the point of need."
         },
         {
           "number": 17,
@@ -1037,7 +1037,7 @@ window.IML302_EXAMS = {
             "D": "Speedy Delivery"
           },
           "answer": "B",
-          "explanation": "Buying and Selling on the WWW"
+          "explanation": "Buying and Selling on the WWW covers online vendor acquisition, automated license renewals, Patron-Driven Acquisition (PDA), and digital divestment."
         },
         {
           "number": 18,
@@ -1050,7 +1050,7 @@ window.IML302_EXAMS = {
             "D": "Buying and Selling on the WWW"
           },
           "answer": "B",
-          "explanation": "Promote Interaction with Remote Users"
+          "explanation": "Promote Interaction with Remote Users refers to webinars, live chat help desks, and virtual consultations connecting librarians with off-campus patrons."
         },
         {
           "number": 19,
@@ -1063,7 +1063,7 @@ window.IML302_EXAMS = {
             "D": "Globalized Reach"
           },
           "answer": "A",
-          "explanation": "Online Users Tracking"
+          "explanation": "Online Users Tracking uses analytics such as COUNTER reports (downloads, sessions, turnaways) to measure cost-per-use and justify subscription renewals."
         },
         {
           "number": 20,
@@ -1076,7 +1076,7 @@ window.IML302_EXAMS = {
             "D": "Easy to Copy, Store, and Disseminate"
           },
           "answer": "B",
-          "explanation": "Enhance R&D Effectively and Efficiently"
+          "explanation": "Enhance R&D Effectively and Efficiently describes how fast, comprehensive scholarly e-collections fuel scientific discovery, research output, and innovation."
         },
         {
           "number": 21,
@@ -1141,7 +1141,7 @@ window.IML302_EXAMS = {
             "D": "Installing barcode scanners at the circulation counter"
           },
           "answer": "B",
-          "explanation": "Facebook group for a summer reading program"
+          "explanation": "The Chapter 2 Module illustrates Discussion Groups & Social Media with a library creating a Facebook group for a summer reading program to engage readers."
         },
         {
           "number": 26,
@@ -1154,7 +1154,7 @@ window.IML302_EXAMS = {
             "D": "Automatic academic citation verification and mandatory peer review"
           },
           "answer": "B",
-          "explanation": "Easy access, low cost, wide variety of sources"
+          "explanation": "The Chapter 2 Mind Map identifies easy access, low cost, and wide variety of sources as the three general advantages of the Internet as a reference resource."
         },
         {
           "number": 27,
@@ -1193,7 +1193,7 @@ window.IML302_EXAMS = {
             "D": "Simultaneous Access"
           },
           "answer": "A",
-          "explanation": "Few Quality Control"
+          "explanation": "Few Quality Control warns that unvetted web pages often suffer from errors, poor editing, and compromised data integrity—making medical or technical misinformation risky."
         },
         {
           "number": 30,
@@ -1258,7 +1258,7 @@ window.IML302_EXAMS = {
             "D": "Simultaneous Access, Speedy Delivery, Globalized Reach, Added Value, R&D"
           },
           "answer": "B",
-          "explanation": "Accuracy, Authority, Objectivity, Currency, Content Relevancy"
+          "explanation": "The 9 Internet Evaluation Criteria split into 5 'Check the Information' criteria (Accuracy, Authority, Objectivity, Currency, Content Relevancy) and 4 'Check the User Experience' criteria."
         },
         {
           "number": 35,
@@ -1284,7 +1284,7 @@ window.IML302_EXAMS = {
             "D": "Access / Workability"
           },
           "answer": "B",
-          "explanation": "Accuracy"
+          "explanation": "Accuracy verifies whether facts, dates, and statistics are error-free and cross-checkable against authoritative official reports and reference sources."
         },
         {
           "number": 37,
@@ -1297,7 +1297,7 @@ window.IML302_EXAMS = {
             "D": "Style and Functionality"
           },
           "answer": "B",
-          "explanation": "Authority"
+          "explanation": "Authority inspects who authored or sponsors the page, their qualifications/credentials, and whether it comes from a credible institutional domain."
         },
         {
           "number": 38,
@@ -1310,7 +1310,7 @@ window.IML302_EXAMS = {
             "D": "Access / Workability"
           },
           "answer": "A",
-          "explanation": "Objectivity"
+          "explanation": "Objectivity checks for balance, fairness, undisclosed sponsorship, commercial sales bias, or emotional/propagandistic language."
         },
         {
           "number": 39,
@@ -1362,7 +1362,7 @@ window.IML302_EXAMS = {
             "D": "Objectivity"
           },
           "answer": "B",
-          "explanation": "Style and Functionality"
+          "explanation": "Style and Functionality covers tone/readability alongside technical working elements such as embedded multimedia, active hyperlinks, and mobile compatibility."
         },
         {
           "number": 43,
@@ -1375,7 +1375,7 @@ window.IML302_EXAMS = {
             "D": "Uniqueness, Format, Scope, and Arrangement"
           },
           "answer": "B",
-          "explanation": "Ease of use, Search ability, Connectivity, Cost/charging policy"
+          "explanation": "Slide 14 breaks Access / Workability down into four sub-factors: Ease of use, Search ability, Connectivity, and Cost/charging policy."
         },
         {
           "number": 44,
@@ -1453,7 +1453,7 @@ window.IML302_EXAMS = {
             "D": "BIOSIS Previews"
           },
           "answer": "C",
-          "explanation": "GreenFILE"
+          "explanation": "GreenFILE (Slide 18) is a specialized bibliographic database covering research on human impacts to the environment (whereas LISTA covers library science and AMED covers allied medicine)."
         },
         {
           "number": 50,
@@ -1479,7 +1479,7 @@ window.IML302_EXAMS = {
             "D": "FAOSTAT"
           },
           "answer": "B",
-          "explanation": "WorldCat"
+          "explanation": "WorldCat is a Catalogue Database acting as a global inventory of library holdings rather than a full-text article repository."
         },
         {
           "number": 52,
@@ -1492,7 +1492,7 @@ window.IML302_EXAMS = {
             "D": "Singapore Business Database"
           },
           "answer": "C",
-          "explanation": "Medical Directory — 120,000 UK medical practitioners"
+          "explanation": "The Medical Directory (Slide 24) is a Referral/Directory database profiling 120,000 medical practitioners in the UK health sector."
         },
         {
           "number": 53,
@@ -1505,7 +1505,7 @@ window.IML302_EXAMS = {
             "D": "Full-Text Journal Databases"
           },
           "answer": "B",
-          "explanation": "Referral / Directory / Address Databases"
+          "explanation": "Gale Directory Library, Yellow Pages, and LinkedIn directories all point users to contact details and profiles of people or organizations, classifying them as Referral / Directory / Address Databases."
         },
         {
           "number": 54,
@@ -1518,7 +1518,7 @@ window.IML302_EXAMS = {
             "D": "Stat-USA, UNSD, and COMTRADE"
           },
           "answer": "B",
-          "explanation": "NetLibrary, Book24x7, SIAM, SCI-TECHnetBASE, CAB eBOOK"
+          "explanation": "NetLibrary, Book24x7, SIAM, SCI-TECHnetBASE, and CAB eBOOK are all Full-Text E-Book platforms listed on Slide 20 (whereas ScienceDirect/JSTOR are journal/article full-text databases)."
         },
         {
           "number": 55,
@@ -1544,7 +1544,7 @@ window.IML302_EXAMS = {
             "D": "FAOSTAT"
           },
           "answer": "C",
-          "explanation": "LABORSTA"
+          "explanation": "LABORSTA (Slide 21) is the statistical Numeric Database operated by the International Labour Office (ILO) Department of Statistics."
         },
         {
           "number": 57,
@@ -1570,7 +1570,7 @@ window.IML302_EXAMS = {
             "D": "Britannica Online, JSTOR, and ScienceDirect"
           },
           "answer": "B",
-          "explanation": "CODIS, IAFIS, ChemFinder"
+          "explanation": "CODIS (DNA), IAFIS (fingerprints), and ChemFinder (chemical data) are the three scientific Numeric Databases featured on Slide 22."
         },
         {
           "number": 59,
@@ -1596,7 +1596,7 @@ window.IML302_EXAMS = {
             "D": "EBSCOHost Image Collection"
           },
           "answer": "C",
-          "explanation": "ChemSpider — >26 million chemical structures"
+          "explanation": "ChemSpider (Slide 23) is a chemical structure/image database offering free access to over 26 million chemical structures and properties."
         },
         {
           "number": 61,
@@ -1622,7 +1622,7 @@ window.IML302_EXAMS = {
             "D": "Authority"
           },
           "answer": "B",
-          "explanation": "Arrangement and Indexing"
+          "explanation": "Arrangement (and Indexing) evaluates how records are structured and searchable—including Boolean logic, wildcards, proximity operators, controlled vocabularies (MeSH), and filters."
         },
         {
           "number": 63,
@@ -1635,7 +1635,7 @@ window.IML302_EXAMS = {
             "D": "Format"
           },
           "answer": "B",
-          "explanation": "Uniqueness"
+          "explanation": "Uniqueness measures how much proprietary, non-duplicated content a database adds beyond collections the library already subscribes to."
         },
         {
           "number": 64,
@@ -1790,7 +1790,7 @@ window.IML302_EXAMS = {
             "D": "Obtrusive, Unobtrusive, and Statistical"
           },
           "answer": "B",
-          "explanation": "Effectiveness, Efficiency, and Relevance"
+          "explanation": "The Chapter 3 Module frames reference evaluation around the triad of Effectiveness (achieving goals), Efficiency (optimal use of resources), and Relevance (meeting current/emergent user needs)."
         },
         {
           "number": 3,
@@ -1803,7 +1803,7 @@ window.IML302_EXAMS = {
             "D": "Reliability"
           },
           "answer": "C",
-          "explanation": "Relevance"
+          "explanation": "Relevance specifically evaluates whether library reference services remain aligned with the current and emerging needs of the community."
         },
         {
           "number": 4,
@@ -1816,7 +1816,7 @@ window.IML302_EXAMS = {
             "D": "Handling complaints that online responses are too slow"
           },
           "answer": "B",
-          "explanation": "Deciding whether to expand chat reference service"
+          "explanation": "In the Chapter 3 Mind Map, deciding whether to expand a chat reference service exemplifies using evaluation evidence to support strategic decision-making."
         },
         {
           "number": 5,
@@ -1829,7 +1829,7 @@ window.IML302_EXAMS = {
             "D": "Eliminating All Physical Reference Desks Permanently"
           },
           "answer": "D",
-          "explanation": "Eliminating All Physical Reference Desks Permanently"
+          "explanation": "Libraries evaluate to improve quality, optimize resources, justify funding, support expansion, and adapt to tech/user shifts—not to permanently eliminate all physical reference desks."
         },
         {
           "number": 6,
@@ -1881,7 +1881,7 @@ window.IML302_EXAMS = {
             "D": "Community Engagement (Level 3)"
           },
           "answer": "B",
-          "explanation": "Human Resources — Input"
+          "explanation": "Staff training, qualifications, and response speed/accuracy fall under Human Resources, which is an Input invested into the reference service."
         },
         {
           "number": 10,
@@ -1907,7 +1907,7 @@ window.IML302_EXAMS = {
             "D": "Collection Size"
           },
           "answer": "C",
-          "explanation": "Outcomes"
+          "explanation": "Measuring actual changes in patron skills (via pre/post-tests) and repeat engagement captures Outcomes—the long-term impact on users rather than raw service counts."
         },
         {
           "number": 12,
@@ -1920,7 +1920,7 @@ window.IML302_EXAMS = {
             "D": "Level 2 — Unobtrusive Testing"
           },
           "answer": "C",
-          "explanation": "Outcomes — Better Research Skills & Academic Success"
+          "explanation": "Independent database searching and better assignments reflect improved research skills and academic success, which are classified as Outcomes in the Input-Output-Outcome model."
         },
         {
           "number": 13,
@@ -1959,7 +1959,7 @@ window.IML302_EXAMS = {
             "D": "Response Bias"
           },
           "answer": "B",
-          "explanation": "Current Relevance"
+          "explanation": "Current Relevance checks whether reference materials are kept up to date with the latest developments in fast-moving disciplines such as engineering."
         },
         {
           "number": 16,
@@ -1972,7 +1972,7 @@ window.IML302_EXAMS = {
             "D": "Number of physical chairs in the reference room"
           },
           "answer": "D",
-          "explanation": "Number of physical chairs in the reference room"
+          "explanation": "Replacing print with electronic sources is weighed using cost, completeness of records, ease of use, and back-file availability—not the number of chairs in the room."
         },
         {
           "number": 17,
@@ -1985,7 +1985,7 @@ window.IML302_EXAMS = {
             "D": "Pre- and post-workshop quizzes"
           },
           "answer": "B",
-          "explanation": "Transaction log analysis [TLA]"
+          "explanation": "The Chapter 3 Lecture Slides highlight Transaction Log Analysis (TLA) as the primary technique for inspecting user search queries and zero-hit patterns in an OPAC."
         },
         {
           "number": 18,
@@ -1998,7 +1998,7 @@ window.IML302_EXAMS = {
             "D": "Staff Approachability"
           },
           "answer": "B",
-          "explanation": "Usability"
+          "explanation": "Usability testing observes real users navigating search interfaces and filters to uncover confusion or friction in electronic resource design."
         },
         {
           "number": 19,
@@ -2011,7 +2011,7 @@ window.IML302_EXAMS = {
             "D": "Adequacy and Print replacement"
           },
           "answer": "A",
-          "explanation": "Easy access and Technical reliability"
+          "explanation": "Remote login failures point to Easy Access barriers, while frequent crashes represent Technical Reliability failures in electronic resource evaluation."
         },
         {
           "number": 20,
@@ -2063,7 +2063,7 @@ window.IML302_EXAMS = {
             "D": "High cost of magnetic tapes"
           },
           "answer": "B",
-          "explanation": "Concerns about personal bias and confidentiality"
+          "explanation": "Peer and user evaluations of staff often suffer from concerns over personal bias and maintaining confidentiality."
         },
         {
           "number": 24,
@@ -2076,7 +2076,7 @@ window.IML302_EXAMS = {
             "D": "Non-users in the community"
           },
           "answer": "B",
-          "explanation": "The librarians themselves"
+          "explanation": "Self-evaluation recognizes that librarians themselves are directly present during interactions and therefore in the best position to observe service quality."
         },
         {
           "number": 25,
@@ -2089,7 +2089,7 @@ window.IML302_EXAMS = {
             "D": "Non-Response Sampling"
           },
           "answer": "B",
-          "explanation": "Management by Objectives [MBO] Model"
+          "explanation": "The Management by Objectives (MBO) Model combines self-evaluation with supervisor and peer assessment against agreed performance goals."
         },
         {
           "number": 26,
@@ -2102,7 +2102,7 @@ window.IML302_EXAMS = {
             "D": "Thomas Childers"
           },
           "answer": "B",
-          "explanation": "Katherine Emerson"
+          "explanation": "Katherine Emerson formulated this classic definition of a reference transaction, emphasizing use, recommendation, interpretation, or instruction by reference staff."
         },
         {
           "number": 27,
@@ -2128,7 +2128,7 @@ window.IML302_EXAMS = {
             "D": "Management by Objectives"
           },
           "answer": "B",
-          "explanation": "Unobtrusive evaluation"
+          "explanation": "Unobtrusive evaluation uses secret shoppers/proxy patrons asking pre-tested factual queries without staff awareness to measure natural, unscripted accuracy."
         },
         {
           "number": 29,
@@ -2154,7 +2154,7 @@ window.IML302_EXAMS = {
             "D": "15% to 20%"
           },
           "answer": "C",
-          "explanation": "50% to 55% — the \"55% Rule\""
+          "explanation": "Hernon and McClure's (1986) landmark unobtrusive studies found that reference librarians gave completely accurate factual answers only 50% to 55% of the time (the '55% Rule')."
         },
         {
           "number": 31,
@@ -2167,7 +2167,7 @@ window.IML302_EXAMS = {
             "D": "Overuse of Management by Objectives (MBO) annual goal setting"
           },
           "answer": "D",
-          "explanation": "Overuse of Management by Objectives annual goal setting"
+          "explanation": "The 55% Rule studies blamed poor reference interviews, stopping too early, unfamiliarity with sources, and guesswork—never MBO goal setting."
         },
         {
           "number": 32,
@@ -2232,7 +2232,7 @@ window.IML302_EXAMS = {
             "D": "Commercial document suppliers"
           },
           "answer": "B",
-          "explanation": "Peer judges"
+          "explanation": "In videotaped transaction evaluations, trained peer judges review the recorded interactions to score communication and service effectiveness."
         },
         {
           "number": 37,
@@ -2284,7 +2284,7 @@ window.IML302_EXAMS = {
             "D": "Unsupervised budget audits"
           },
           "answer": "B",
-          "explanation": "Role-playing exercises or peer feedback"
+          "explanation": "Module Section 3.4.2 recommends role-playing exercises and peer feedback to practice active listening, clear articulation, and effective questioning."
         },
         {
           "number": 41,
@@ -2349,7 +2349,7 @@ window.IML302_EXAMS = {
             "D": "UNESCO"
           },
           "answer": "B",
-          "explanation": "RUSA — Reference and User Services Association, ALA"
+          "explanation": "ALA's Reference and User Services Association (RUSA) publishes the official Guidelines for Evaluation of Reference Services cited on Slide 33."
         },
         {
           "number": 46,
@@ -2362,7 +2362,7 @@ window.IML302_EXAMS = {
             "D": "Premature Search Termination"
           },
           "answer": "B",
-          "explanation": "Response Bias"
+          "explanation": "Response Bias happens when social pressure—such as facilitators standing in the room—skews respondents toward artificially positive survey ratings."
         },
         {
           "number": 47,
@@ -2375,7 +2375,7 @@ window.IML302_EXAMS = {
             "D": "Incomplete Reference Interview"
           },
           "answer": "B",
-          "explanation": "Observer Effect / Hawthorne Effect"
+          "explanation": "The Observer Effect (Hawthorne Effect) occurs when staff or patrons behave unnaturally because they know they are being watched or videotaped."
         },
         {
           "number": 48,
@@ -2388,7 +2388,7 @@ window.IML302_EXAMS = {
             "D": "Predictive Analytics Error"
           },
           "answer": "A",
-          "explanation": "Non-Response Bias"
+          "explanation": "Non-Response Bias arises when survey respondents differ systematically from non-respondents, leaving silent or dissatisfied user groups unrepresented."
         },
         {
           "number": 49,
@@ -2401,7 +2401,7 @@ window.IML302_EXAMS = {
             "D": "Print-Only Replacement"
           },
           "answer": "B",
-          "explanation": "Mixed-Methods Approach / Triangulation"
+          "explanation": "Mixed-Methods Approach (Triangulation) combines quantitative metrics (logs, counts) with qualitative feedback (surveys, focus groups) to offset individual method blind spots."
         },
         {
           "number": 50,
@@ -2587,7 +2587,7 @@ window.IML302_EXAMS = {
             "D": "Biographical Sources and Geographical Atlases"
           },
           "answer": "C",
-          "explanation": "Handbooks and Manuals, and Directories"
+          "explanation": "Chapter 4 focuses specifically on two core ready reference categories: Handbooks & Manuals, and Directories."
         },
         {
           "number": 4,
@@ -2600,7 +2600,7 @@ window.IML302_EXAMS = {
             "D": "*Malaysian Medication Handbook*"
           },
           "answer": "B",
-          "explanation": "*Malaysian Standards Handbook*"
+          "explanation": "The Malaysian Standards Handbook compiles statutory standards and technical quality guidelines for Malaysian engineering and manufacturing sectors."
         },
         {
           "number": 5,
@@ -2613,7 +2613,7 @@ window.IML302_EXAMS = {
             "D": "*Malaysian Business Directory*"
           },
           "answer": "B",
-          "explanation": "*Clinical Practice Guidelines [CPG]* by MOH"
+          "explanation": "The Ministry of Health Malaysia (MOH) publishes Clinical Practice Guidelines (CPG) as authoritative medical protocols and practice standards."
         },
         {
           "number": 6,
@@ -2639,7 +2639,7 @@ window.IML302_EXAMS = {
             "D": "They are multi-volume historical treatises never used for quick reference."
           },
           "answer": "B",
-          "explanation": "More than just *\"how to\"* books"
+          "explanation": "The Chapter 4 Slides emphasize that while handbooks and manuals are used almost interchangeably, they go beyond simple 'how-to' steps to organize authoritative domain data."
         },
         {
           "number": 8,
@@ -2665,7 +2665,7 @@ window.IML302_EXAMS = {
             "D": "`http://www.encyclopedia.com/handbook`"
           },
           "answer": "B",
-          "explanation": "`http://www.thefreedictionary.com/handbook`"
+          "explanation": "Slide 5 cites http://www.thefreedictionary.com/handbook for defining a handbook as a concise manual or reference book providing specific information or instruction."
         },
         {
           "number": 10,
@@ -2795,7 +2795,7 @@ window.IML302_EXAMS = {
             "D": "*The Official Museum Directory*"
           },
           "answer": "B",
-          "explanation": "*The Physicians' Desk Reference [PDR]*"
+          "explanation": "The Physicians' Desk Reference (PDR) provides drug monographs, dosages, interactions, and pharmacokinetics enabling physicians to prescribe safely."
         },
         {
           "number": 20,
@@ -2808,7 +2808,7 @@ window.IML302_EXAMS = {
             "D": "*The Legal Researcher's Desk Reference*"
           },
           "answer": "B",
-          "explanation": "*The Chicago Manual of Style [CMOS]*"
+          "explanation": "The Chicago Manual of Style (CMOS) is the authoritative style manual for formatting citations, bibliographies, footnotes, grammar, and punctuation."
         },
         {
           "number": 21,
@@ -2847,7 +2847,7 @@ window.IML302_EXAMS = {
             "D": "*The Physicians' Desk Reference*"
           },
           "answer": "B",
-          "explanation": "*The Psychology of Safety Handbook* by E. Scott Geller"
+          "explanation": "Slide 3 showcases The Psychology of Safety Handbook by E. Scott Geller and its Behavior–Person–Environment safety triad diagram."
         },
         {
           "number": 24,
@@ -2938,7 +2938,7 @@ window.IML302_EXAMS = {
             "D": "Arrangement"
           },
           "answer": "C",
-          "explanation": "Uniqueness"
+          "explanation": "Uniqueness checks whether a handbook offers exclusive data, special diagrams/tools, or a distinctive presentation not duplicated in other sources."
         },
         {
           "number": 31,
@@ -2964,7 +2964,7 @@ window.IML302_EXAMS = {
             "D": "Teaching Boolean search logic in classrooms"
           },
           "answer": "B",
-          "explanation": "Facilitating connection and communication"
+          "explanation": "Section 4.3.1 identifies facilitating connection and communication as the primary overarching purpose of directories."
         },
         {
           "number": 33,
@@ -2990,7 +2990,7 @@ window.IML302_EXAMS = {
             "D": "Posters, flyers, and bookmarks only"
           },
           "answer": "B",
-          "explanation": "Print, microform, and electronic formats"
+          "explanation": "Slide 15 notes that directories are issued in three formats for libraries: print, microform, and electronic."
         },
         {
           "number": 35,
@@ -3029,7 +3029,7 @@ window.IML302_EXAMS = {
             "D": "Specialized Directories"
           },
           "answer": "B",
-          "explanation": "Local Directories / Telephone Directories"
+          "explanation": "Local Directories (White Pages and Yellow Pages) are the primary ready-reference source for local residents' and businesses' names, addresses, and phone numbers."
         },
         {
           "number": 38,
@@ -3055,7 +3055,7 @@ window.IML302_EXAMS = {
             "D": "`malaysia1000.my` and `sirim.my`"
           },
           "answer": "B",
-          "explanation": "`yellowpages.my` and `whitepages.my`"
+          "explanation": "Slide 18 displays yellowpages.my (Yellow Pages Malaysia) and whitepages.my (Whitepages.my Malaysia) as Malaysian online local directories."
         },
         {
           "number": 40,
@@ -3068,7 +3068,7 @@ window.IML302_EXAMS = {
             "D": "Governmental Directories"
           },
           "answer": "B",
-          "explanation": "Specialized Directories"
+          "explanation": "Specialized Directories target a specific population segment or niche organizations (e.g., Directory of Native American Women, The Official Museum Directory)."
         },
         {
           "number": 41,
@@ -3081,7 +3081,7 @@ window.IML302_EXAMS = {
             "D": "*The World of Learning*"
           },
           "answer": "A",
-          "explanation": "*The Complete Directory for People with Disabilities*"
+          "explanation": "The Complete Directory for People with Disabilities (Slide 22) is a Specialized Directory covering assistive products, rehabilitation programs, and advocacy groups."
         },
         {
           "number": 42,
@@ -3094,7 +3094,7 @@ window.IML302_EXAMS = {
             "D": "*The Physicians' Desk Reference* and *The Chicago Manual of Style*"
           },
           "answer": "B",
-          "explanation": "*The Europa World of Learning* and *General Education Online*"
+          "explanation": "The Europa World of Learning and General Education Online (Slide 20) are Educational Directories profiling accredited universities, faculty, and academic institutions."
         },
         {
           "number": 43,
@@ -3107,7 +3107,7 @@ window.IML302_EXAMS = {
             "D": "Governmental Directories"
           },
           "answer": "C",
-          "explanation": "Trade and Business Directories"
+          "explanation": "Trade and Business Directories list companies by industry sector, revenue, or geographic market for B2B sourcing and market research."
         },
         {
           "number": 44,
@@ -3120,7 +3120,7 @@ window.IML302_EXAMS = {
             "D": "*Responsible Business Directory Ukraine*"
           },
           "answer": "B",
-          "explanation": "*The Blue Pages*"
+          "explanation": "Slide 12 displays the cover of The Blue Pages, subtitled 'A Directory of Companies Rated by Their Politics and Practices' with over 4,000 listings."
         },
         {
           "number": 45,
@@ -3172,7 +3172,7 @@ window.IML302_EXAMS = {
             "D": "7 in Module; Bibliotherapy added on Slide 26"
           },
           "answer": "B",
-          "explanation": "6 in Module; **Indexes** added as 7th criterion on Slide 26"
+          "explanation": "The Chapter 4 Module lists 6 directory evaluation criteria (Arrangement, Currency, Scope, Comprehensiveness, Accuracy, Format), while Slide 26 adds Indexes as the 7th criterion."
         },
         {
           "number": 49,
@@ -3224,7 +3224,7 @@ window.IML302_EXAMS = {
             "D": "Whether it uses a unique comic-book font"
           },
           "answer": "B",
-          "explanation": "How comprehensive it is within its stated scope"
+          "explanation": "Comprehensiveness evaluates how complete a directory's listings are strictly within its stated geographic, sectoral, or organizational scope."
         },
         {
           "number": 53,
@@ -3289,7 +3289,7 @@ window.IML302_EXAMS = {
             "D": "Format"
           },
           "answer": "C",
-          "explanation": "Uniqueness"
+          "explanation": "On the Chapter 4 Mind Map, Uniqueness is an evaluation criterion under Handbooks and Manuals, whereas Directories list Arrangement, Indexes, Currency, Scope, Comprehensiveness, Accuracy, and Format."
         },
         {
           "number": 58,
@@ -3489,7 +3489,7 @@ window.IML302_EXAMS = {
             "D": "Secretive, linear, and unrepeatable"
           },
           "answer": "B",
-          "explanation": "Deliberate, systematic, and flexible"
+          "explanation": "Chapter 5 characterizes an effective search strategy as deliberate (intentional), systematic (step-by-step), and flexible (adaptable when results fall short)."
         },
         {
           "number": 5,
@@ -3515,7 +3515,7 @@ window.IML302_EXAMS = {
             "D": "Retrieving the information"
           },
           "answer": "C",
-          "explanation": "Defining the information need"
+          "explanation": "Clarifying what the patron truly needs—narrowing 'books on Malaysia' to '2024 Malaysian tourism statistics'—is Defining the information need."
         },
         {
           "number": 7,
@@ -3528,7 +3528,7 @@ window.IML302_EXAMS = {
             "D": "Retrieving the information"
           },
           "answer": "A",
-          "explanation": "Determining existence"
+          "explanation": "Determining existence avoids wasted effort by recognizing upfront whether data is unpublished, confidential, or too recent to exist in print/databases."
         },
         {
           "number": 8,
@@ -3541,7 +3541,7 @@ window.IML302_EXAMS = {
             "D": "Defining the information need"
           },
           "answer": "B",
-          "explanation": "Understanding organisation"
+          "explanation": "Understanding organisation means recognizing how tools arrange entries (alphabetically, by call number, chronologically, or by controlled subject descriptors)."
         },
         {
           "number": 9,
@@ -3554,7 +3554,7 @@ window.IML302_EXAMS = {
             "D": "Physical preservation"
           },
           "answer": "B",
-          "explanation": "Optimal use of library resources"
+          "explanation": "Optimal use of library resources ensures subscribed academic databases and curated reference tools are used instead of defaulting solely to unvetted web searches."
         },
         {
           "number": 10,
@@ -3567,7 +3567,7 @@ window.IML302_EXAMS = {
             "D": "Citation chaining"
           },
           "answer": "A",
-          "explanation": "Professional accountability"
+          "explanation": "Professional accountability means a structured strategy can be documented, explained to the patron, repeated, or handed over cleanly to another librarian."
         },
         {
           "number": 11,
@@ -3593,7 +3593,7 @@ window.IML302_EXAMS = {
             "D": "Samuel Swett Green"
           },
           "answer": "C",
-          "explanation": "Carter Alexander, 1936"
+          "explanation": "Carter Alexander proposed the classic six-step systematic search model in 1936 for conducting manual reference searches."
         },
         {
           "number": 13,
@@ -3658,7 +3658,7 @@ window.IML302_EXAMS = {
             "D": "Subject heading tree structure"
           },
           "answer": "B",
-          "explanation": "Current or retrospective"
+          "explanation": "Distinguishing between today's figure and historical trends since Merdeka clarifies the time dimension: Current or retrospective."
         },
         {
           "number": 18,
@@ -3801,7 +3801,7 @@ window.IML302_EXAMS = {
             "D": "Full-text keyword indexing"
           },
           "answer": "C",
-          "explanation": "Browsability and serendipitous discovery"
+          "explanation": "Browsability and serendipitous discovery happen when scanning adjacent print entries or nearby call numbers on a shelf reveals relevant items a keyword search missed."
         },
         {
           "number": 29,
@@ -3840,7 +3840,7 @@ window.IML302_EXAMS = {
             "D": "Printed yearbook"
           },
           "answer": "B",
-          "explanation": "Library discovery system"
+          "explanation": "A Library Discovery System provides a single search box across the OPAC, subscribed e-journals, e-books, and institutional repositories simultaneously."
         },
         {
           "number": 32,
@@ -3853,7 +3853,7 @@ window.IML302_EXAMS = {
             "D": "Arkib Negara Portal"
           },
           "answer": "B",
-          "explanation": "MyCite — Malaysian Citation Index"
+          "explanation": "MyCite (Malaysian Citation Index) is Malaysia's national citation and bibliographic index cited alongside Scopus and Web of Science."
         },
         {
           "number": 33,
@@ -3866,7 +3866,7 @@ window.IML302_EXAMS = {
             "D": "EBSCOhost"
           },
           "answer": "B",
-          "explanation": "UiTM Institutional Repository / IR"
+          "explanation": "The UiTM Institutional Repository (IR) is an open-access institutional repository preserving UiTM theses, dissertations, and staff research."
         },
         {
           "number": 34,
@@ -3892,7 +3892,7 @@ window.IML302_EXAMS = {
             "D": "Single-user physical bottleneck"
           },
           "answer": "B",
-          "explanation": "Loss of context"
+          "explanation": "Loss of context happens in computer-assisted searches when users pull isolated keyword snippets without grasping the broader disciplinary framework."
         },
         {
           "number": 36,
@@ -3918,7 +3918,7 @@ window.IML302_EXAMS = {
             "D": "*university, students, undergraduates*"
           },
           "answer": "B",
-          "explanation": "*the, in, of, on, what, how*"
+          "explanation": "Common functional words like 'the, in, of, on, what, how' carry no topical search value and are discarded as stop words during Concept Breakdown."
         },
         {
           "number": 38,
@@ -3931,7 +3931,7 @@ window.IML302_EXAMS = {
             "D": "Samuel Swett Green (1837–1918)"
           },
           "answer": "B",
-          "explanation": "George Boole, 1815–1864"
+          "explanation": "English mathematician George Boole (1815–1864) developed Boolean algebra, whose AND, OR, and NOT operators govern modern database search logic."
         },
         {
           "number": 39,
@@ -3944,7 +3944,7 @@ window.IML302_EXAMS = {
             "D": "`*`"
           },
           "answer": "B",
-          "explanation": "`AND` — intersection, narrows search, increases Precision"
+          "explanation": "Boolean AND performs set intersection, requiring all joined terms to appear, which narrows the result set and increases Precision."
         },
         {
           "number": 40,
@@ -3957,7 +3957,7 @@ window.IML302_EXAMS = {
             "D": "`TI()`"
           },
           "answer": "C",
-          "explanation": "`OR` — union, broadens search, increases Recall"
+          "explanation": "Boolean OR performs set union, retrieving records containing any of the linked synonyms, which broadens the search and increases Recall."
         },
         {
           "number": 41,
@@ -3996,7 +3996,7 @@ window.IML302_EXAMS = {
             "D": "Field tag (`AU`)"
           },
           "answer": "B",
-          "explanation": "Wildcard `?` or `#`"
+          "explanation": "A Wildcard (? or #) substitutes for a single character inside or at the end of a word to catch spelling variations like wom?n or colo?r."
         },
         {
           "number": 44,
@@ -4009,7 +4009,7 @@ window.IML302_EXAMS = {
             "D": "To exclude both *curriculum* and *syllabus*"
           },
           "answer": "B",
-          "explanation": "Groups `OR` terms so they evaluate before `AND`"
+          "explanation": "Parentheses () enforce order of operations so OR synonym groups are resolved before AND combines the distinct concepts."
         },
         {
           "number": 45,
@@ -4022,7 +4022,7 @@ window.IML302_EXAMS = {
             "D": "`\"academic libraries\"*`"
           },
           "answer": "C",
-          "explanation": "`SU(\"academic libraries\")`"
+          "explanation": "SU stands for Subject Descriptor field limiting (whereas TI is Title, AU is Author, and AB is Abstract)."
         },
         {
           "number": 46,
@@ -4074,7 +4074,7 @@ window.IML302_EXAMS = {
             "D": "Ready reference cross-checking"
           },
           "answer": "B",
-          "explanation": "Specific-to-general approach"
+          "explanation": "Starting from one known item (Katz's book) and tracing its OPAC subject headings to find broader/related books is the Specific-to-General approach."
         },
         {
           "number": 50,
@@ -4087,7 +4087,7 @@ window.IML302_EXAMS = {
             "D": "Stop-word elimination"
           },
           "answer": "B",
-          "explanation": "Forward citation chaining"
+          "explanation": "Forward citation chaining uses 'Cited by' links in Scopus, Web of Science, or Google Scholar to move forward in time to newer citing papers."
         },
         {
           "number": 51,
@@ -4113,7 +4113,7 @@ window.IML302_EXAMS = {
             "D": "USE / Used For (UF)"
           },
           "answer": "D",
-          "explanation": "USE / Used For — UF"
+          "explanation": "USE / Used For (UF) is the syndetic cross-reference linking non-preferred synonyms to the authorized controlled vocabulary heading."
         },
         {
           "number": 53,
@@ -4126,7 +4126,7 @@ window.IML302_EXAMS = {
             "D": "Malaysian Citation Index (MyCite)"
           },
           "answer": "B",
-          "explanation": "Medical Subject Headings — MeSH"
+          "explanation": "Medical Subject Headings (MeSH), maintained by the U.S. National Library of Medicine, uses both alphabetical lists and hierarchical tree structures to index PubMed/MEDLINE."
         },
         {
           "number": 54,
@@ -4139,7 +4139,7 @@ window.IML302_EXAMS = {
             "D": "Research question"
           },
           "answer": "B",
-          "explanation": "Directional question"
+          "explanation": "In William A. Katz's classification, Directional questions ask about building locations or procedures—though librarians must stay alert for hidden research needs behind them."
         },
         {
           "number": 55,
@@ -4152,7 +4152,7 @@ window.IML302_EXAMS = {
             "D": "General-to-specific thesaurus question"
           },
           "answer": "C",
-          "explanation": "Specific-search question / specific needs question"
+          "explanation": "Specific-Search (specific needs) questions are the most frequent academic library inquiries, seeking a focused set of sources for an assignment using most of the 6 search steps."
         }
       ],
       "sectionB": [
@@ -4322,7 +4322,7 @@ window.IML302_EXAMS = {
             "D": "Thomas Childers (1983)"
           },
           "answer": "C",
-          "explanation": "G. F. Khan, 2015"
+          "explanation": "Gohar F. Khan (2015) defined Social Media Analytics as the art and science of extracting business insights from vast semi-structured and unstructured social media data for data-driven decisions."
         },
         {
           "number": 4,
@@ -4361,7 +4361,7 @@ window.IML302_EXAMS = {
             "D": "Measuring physical shelf weight and building floor capacity"
           },
           "answer": "D",
-          "explanation": "Measuring physical shelf weight and building floor capacity"
+          "explanation": "Physical shelf weight and building floor capacity are physical facilities metrics—not Social Media Analytics applications."
         },
         {
           "number": 7,
@@ -4400,7 +4400,7 @@ window.IML302_EXAMS = {
             "D": "Turnstile logs, server hits, shelf audits, acquisitions, bindings, and weeds"
           },
           "answer": "B",
-          "explanation": "Likes, shares, comments, views, mentions, and messages"
+          "explanation": "Slide 2 of Chapter 6 explicitly lists six typical social media data points: Likes, shares, comments, views, mentions, and messages."
         },
         {
           "number": 10,
@@ -4439,7 +4439,7 @@ window.IML302_EXAMS = {
             "D": "Veracity"
           },
           "answer": "B",
-          "explanation": "Velocity"
+          "explanation": "Velocity refers to the rapid, real-time speed at which social media posts, reactions, and inquiries stream in during peak academic periods."
         },
         {
           "number": 13,
@@ -4452,7 +4452,7 @@ window.IML302_EXAMS = {
             "D": "Veracity"
           },
           "answer": "C",
-          "explanation": "Variety"
+          "explanation": "Variety captures the diverse unstructured and semi-structured formats—text, hashtags, audio, video, and geotags—across platforms."
         },
         {
           "number": 14,
@@ -4465,7 +4465,7 @@ window.IML302_EXAMS = {
             "D": "Veracity"
           },
           "answer": "D",
-          "explanation": "Veracity"
+          "explanation": "Veracity addresses data trustworthiness and noise—filtering out spam, bots, fake accounts, and sarcasm before acting on analytics."
         },
         {
           "number": 15,
@@ -4478,7 +4478,7 @@ window.IML302_EXAMS = {
             "D": "Veracity"
           },
           "answer": "A",
-          "explanation": "Volume"
+          "explanation": "Volume refers to the massive scale/quantity of daily user-generated posts, comments, likes, and chat logs."
         },
         {
           "number": 16,
@@ -4491,7 +4491,7 @@ window.IML302_EXAMS = {
             "D": "Circulation Statistics"
           },
           "answer": "B",
-          "explanation": "Enhancing User Engagement"
+          "explanation": "Tracking which collection posts draw higher likes, shares, and comments to spotlight special collections demonstrates Enhancing User Engagement."
         },
         {
           "number": 17,
@@ -4517,7 +4517,7 @@ window.IML302_EXAMS = {
             "D": "Patron Usage Patterns"
           },
           "answer": "B",
-          "explanation": "Feedback and Service Adaptation"
+          "explanation": "Responding to negative comments about a new catalog by launching targeted user tutorials exemplifies Feedback and Service Adaptation."
         },
         {
           "number": 19,
@@ -4530,7 +4530,7 @@ window.IML302_EXAMS = {
             "D": "Circulation Statistics"
           },
           "answer": "A",
-          "explanation": "Promoting Library Programs and Events"
+          "explanation": "Analyzing high engagement on a children's reading hour post to guide future event programming is Promoting Library Programs and Events."
         },
         {
           "number": 20,
@@ -4556,7 +4556,7 @@ window.IML302_EXAMS = {
             "D": "Inventory and Access Management"
           },
           "answer": "B",
-          "explanation": "Crisis Management"
+          "explanation": "Monitoring rumors and immediately clarifying opening hours/services online prevents confusion and illustrates Crisis Management."
         },
         {
           "number": 22,
@@ -4595,7 +4595,7 @@ window.IML302_EXAMS = {
             "D": "Web Server Log Files"
           },
           "answer": "B",
-          "explanation": "Turnstile / Gate Counts"
+          "explanation": "Turnstile / Gate Counts record physical foot traffic entering and exiting the library building."
         },
         {
           "number": 25,
@@ -4608,7 +4608,7 @@ window.IML302_EXAMS = {
             "D": "Web Server Log Files"
           },
           "answer": "B",
-          "explanation": "In-house Resource Usage / reshelving counts"
+          "explanation": "Counting books left on reading tables before reshelving measures In-house Resource Usage (materials consulted locally without formal checkout)."
         },
         {
           "number": 26,
@@ -4621,7 +4621,7 @@ window.IML302_EXAMS = {
             "D": "Turnstile / Gate Counts"
           },
           "answer": "C",
-          "explanation": "Web Server Log Files"
+          "explanation": "Web Server Log Files track technical site traffic such as page views, sessions, and server hits on the library website."
         },
         {
           "number": 27,
@@ -4660,7 +4660,7 @@ window.IML302_EXAMS = {
             "D": "Reference Services Analysis"
           },
           "answer": "B",
-          "explanation": "Inventory and Access Management"
+          "explanation": "Inventory and Access Management monitors missing, damaged, outdated, or hard-to-access items to guide catalog maintenance and replacement."
         },
         {
           "number": 30,
@@ -4673,7 +4673,7 @@ window.IML302_EXAMS = {
             "D": "A turnstile hardware upgrade"
           },
           "answer": "B",
-          "explanation": "A citation workshop — from Chapter 6 Mind Map"
+          "explanation": "The Chapter 6 Mind Map gives organizing a citation workshop as the direct action when Reference Services Analysis reveals frequent citation queries."
         },
         {
           "number": 31,
@@ -4699,7 +4699,7 @@ window.IML302_EXAMS = {
             "D": "High Veracity Filtering Cost"
           },
           "answer": "B",
-          "explanation": "Lacks Qualitative Context"
+          "explanation": "Gate counts tally raw numbers without explaining why patrons visited, whether they succeeded, or how they felt—demonstrating Lacks Qualitative Context."
         },
         {
           "number": 33,
@@ -4712,7 +4712,7 @@ window.IML302_EXAMS = {
             "D": "Sentiment Tracking Bias"
           },
           "answer": "C",
-          "explanation": "Invisibility of Off-Campus Users"
+          "explanation": "Turnstiles and physical desks only observe walk-in users, leaving remote/off-campus e-resource users invisible."
         },
         {
           "number": 34,
@@ -4725,7 +4725,7 @@ window.IML302_EXAMS = {
             "D": "Excessive Volume"
           },
           "answer": "A",
-          "explanation": "Underestimates Digital Reference Inquiries"
+          "explanation": "Manual desk clipboard tallies miss virtual inquiries arriving via social media DMs, comments, and WhatsApp—Underestimating Digital Reference Inquiries."
         },
         {
           "number": 35,
@@ -4842,7 +4842,7 @@ window.IML302_EXAMS = {
             "D": "Scanned PDF copies of shelving policies"
           },
           "answer": "B",
-          "explanation": "Quizzes and live Q&A sessions with authors"
+          "explanation": "In the Merbok Public Library (MPL) case study, interactive quizzes and live author Q&A sessions boosted audience participation and event attendance."
         },
         {
           "number": 44,
@@ -4992,7 +4992,7 @@ window.IML302_EXAMS = {
             "D": "Paid subscriptions, print formatting, and manual indexing"
           },
           "answer": "B",
-          "explanation": "High volume, real-time nature, and diversity"
+          "explanation": "The Chapter 7 Module highlights high volume, real-time nature, and diversity (semi-structured/unstructured formats) as the three traits separating SMA from traditional business analytics."
         },
         {
           "number": 3,
@@ -5096,7 +5096,7 @@ window.IML302_EXAMS = {
             "D": "Metasearch Aggregation"
           },
           "answer": "B",
-          "explanation": "Sentiment Analysis"
+          "explanation": "Sentiment Analysis classifies the emotional polarity (positive, negative, neutral) of unstructured text—flagging complaints like slow Wi-Fi immediately."
         },
         {
           "number": 11,
@@ -5109,7 +5109,7 @@ window.IML302_EXAMS = {
             "D": "In-Link Auditing"
           },
           "answer": "A",
-          "explanation": "Trend Mining"
+          "explanation": "Trend Mining detects rising keywords and recurring subject themes across posts (like 'AI assignment' or 'machine learning') to guide workshops and acquisitions."
         },
         {
           "number": 12,
@@ -5122,7 +5122,7 @@ window.IML302_EXAMS = {
             "D": "Fan Network Mapping"
           },
           "answer": "B",
-          "explanation": "Intent Mining"
+          "explanation": "Intent Mining identifies the underlying user goal or action requested in text—such as seeking remote JSTOR access or e-books."
         },
         {
           "number": 13,
@@ -5174,7 +5174,7 @@ window.IML302_EXAMS = {
             "D": "SEMrush and Moz"
           },
           "answer": "B",
-          "explanation": "Semantria and Lexalytics"
+          "explanation": "Semantria (Excel-integrated text/sentiment tool) and Lexalytics (large-scale sentiment and intent analysis) are the two core Text Analytics tools highlighted in Chapter 7."
         },
         {
           "number": 17,
@@ -5213,7 +5213,7 @@ window.IML302_EXAMS = {
             "D": "Network Density"
           },
           "answer": "C",
-          "explanation": "Degree Centrality"
+          "explanation": "Degree Centrality simply counts how many direct edges/connections a node has, indicating immediate popularity or reach."
         },
         {
           "number": 20,
@@ -5226,7 +5226,7 @@ window.IML302_EXAMS = {
             "D": "Keyword Density"
           },
           "answer": "B",
-          "explanation": "Betweenness Centrality"
+          "explanation": "Betweenness Centrality measures how often a node lies on the shortest path connecting separate clusters—making that student club leader an indispensable bridge."
         },
         {
           "number": 21,
@@ -5239,7 +5239,7 @@ window.IML302_EXAMS = {
             "D": "Retention Centrality"
           },
           "answer": "B",
-          "explanation": "Closeness Centrality"
+          "explanation": "Closeness Centrality measures the average shortest distance from a node to all other nodes, showing how quickly that node can spread information across the network."
         },
         {
           "number": 22,
@@ -5278,7 +5278,7 @@ window.IML302_EXAMS = {
             "D": "Semantria"
           },
           "answer": "B",
-          "explanation": "NodeXL"
+          "explanation": "NodeXL is a free Microsoft Excel add-in specifically built to import and visualize social network graphs from Facebook, Twitter/X, and YouTube."
         },
         {
           "number": 25,
@@ -5343,7 +5343,7 @@ window.IML302_EXAMS = {
             "D": "Postal address, Latitude, Longitude, and IP address"
           },
           "answer": "B",
-          "explanation": "Engagement, Popularity, Influence, and Interest & Intent"
+          "explanation": "The Module and Actions Analytics Infographic state that user actions reveal four core dimensions: Engagement, Popularity, Influence, and Interest & Intent."
         },
         {
           "number": 30,
@@ -5369,7 +5369,7 @@ window.IML302_EXAMS = {
             "D": "Measuring crawler indexing speed"
           },
           "answer": "A",
-          "explanation": "Understanding patron preferences and refining content strategy"
+          "explanation": "Comparing engagement across post formats (short videos vs. infographics vs. carousels vs. posters) helps refine content strategy based on patron preferences."
         },
         {
           "number": 32,
@@ -5382,7 +5382,7 @@ window.IML302_EXAMS = {
             "D": "A static text repository"
           },
           "answer": "B",
-          "explanation": "An amplifier who can support outreach"
+          "explanation": "Users who consistently share posts and tag peers act as organic Amplifiers whom libraries can partner with to widen outreach."
         },
         {
           "number": 33,
@@ -5434,7 +5434,7 @@ window.IML302_EXAMS = {
             "D": "Metasearch Links"
           },
           "answer": "B",
-          "explanation": "Out-Links"
+          "explanation": "Out-Links are hyperlinks originating on the library's page or posts that direct users outward to external resources like JSTOR, Scopus, or tutorials."
         },
         {
           "number": 37,
@@ -5473,7 +5473,7 @@ window.IML302_EXAMS = {
             "D": "Calculating DAU and MAU retention ratios"
           },
           "answer": "B",
-          "explanation": "Separating URLs into in-links, out-links, and co-links"
+          "explanation": "Step 2 ('Organize the links') in the 5-step Hyperlink Analytics workflow sorts captured URLs into In-Links (incoming), Out-Links (outgoing), and Co-Links (linked together)."
         },
         {
           "number": 40,
@@ -5486,7 +5486,7 @@ window.IML302_EXAMS = {
             "D": "Google Trends, SEMrush, Moz"
           },
           "answer": "B",
-          "explanation": "VOSON, Webometric Analyst, Open Site Explorer"
+          "explanation": "VOSON, Webometric Analyst, and Open Site Explorer are the three Hyperlink Analytics tools cited in the Chapter 7 Module and Infographics."
         },
         {
           "number": 41,
@@ -5525,7 +5525,7 @@ window.IML302_EXAMS = {
             "D": "Libraries convert all print books into paid in-app microtransactions."
           },
           "answer": "B",
-          "explanation": "Adapted to service usage and feature value in libraries"
+          "explanation": "Since libraries are non-profit institutions, the commercial 'In-App Purchases & Revenue' mobile metric is adapted to track Service Usage and Feature Value (e.g., book holds vs. journal searches)."
         },
         {
           "number": 44,
@@ -5655,7 +5655,7 @@ window.IML302_EXAMS = {
             "D": "Mixpanel, Countly, NodeXL"
           },
           "answer": "B",
-          "explanation": "Tweepsmap, Google Fusion Tables, Esri"
+          "explanation": "Tweepsmap (follower geography), Google Fusion Tables (tabular geo-mapping), and Esri (GIS spatial mapping) are the three Location Analytics tools cited in Chapter 7."
         },
         {
           "number": 54,
@@ -5668,7 +5668,7 @@ window.IML302_EXAMS = {
             "D": "Degree Centrality and Betweenness Centrality"
           },
           "answer": "B",
-          "explanation": "Search Engine Optimization [SEO] and Search Trend Analytics"
+          "explanation": "Search Engine Analytics combines Search Engine Optimization (SEO for SERP visibility/organic traffic) and Search Trend Analytics (tracking keyword interest over time)."
         },
         {
           "number": 55,
@@ -5694,7 +5694,7 @@ window.IML302_EXAMS = {
             "D": "Likes, retweets, and in-app purchases"
           },
           "answer": "B",
-          "explanation": "Keyword Usage, Inbound Links/In-Links, Page Structure"
+          "explanation": "Chapter 7 highlights three core SEO ranking factors that drive unpaid organic traffic: Keyword Usage, Inbound Links (In-Links), and clean/fast Page Structure."
         },
         {
           "number": 57,

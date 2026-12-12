@@ -34,6 +34,9 @@
         <button class="mode-btn active" data-mode="chapter" role="tab" aria-selected="true">
           By Chapter
         </button>
+        <button class="mode-btn" data-mode="all" role="tab" aria-selected="false">
+          All 385 MCQs
+        </button>
         <button class="mode-btn" data-mode="mixer" role="tab" aria-selected="false">
           Mock Mixer
         </button>
@@ -202,23 +205,29 @@
               <input id="instantModeChk" type="checkbox" checked />
               <span>Instant Feedback</span>
             </label>
-            <label class="toggle-chip" title="Show one question at a time">
-              <input id="focusModeChk" type="checkbox" />
-              <span>Focus Mode (1-by-1)</span>
+            <label class="toggle-chip" title="Interactive one-by-one quiz mode vs full list">
+              <input id="focusModeChk" type="checkbox" checked />
+              <span>Quiz Mode (1-by-1)</span>
             </label>
             <button id="shuffleABtn" class="btn btn-sm btn-secondary" type="button">⇄ Shuffle</button>
-            <button id="submitAllABtn" class="btn btn-sm btn-primary hidden" type="button">Grade Section A</button>
-            <button id="resetChapterABtn" class="btn btn-sm btn-ghost" type="button">Clear A</button>
+            <button id="submitAllABtn" class="btn btn-sm btn-primary hidden" type="button">Grade Quiz</button>
+            <button id="resetChapterABtn" class="btn btn-sm btn-ghost" type="button">Reset Quiz</button>
           </div>
         </div>
 
         <div id="focusNavA" class="focus-nav hidden">
-          <button id="prevMcqBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
-          <span id="focusCounterA" class="focus-counter">Question 1 of 50</span>
-          <button id="nextMcqBtn" class="btn btn-sm btn-secondary" type="button">Next →</button>
+          <div class="focus-nav-row">
+            <button id="prevMcqBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
+            <span id="focusCounterA" class="focus-counter">Question 1 of 50</span>
+            <button id="nextMcqBtn" class="btn btn-sm btn-primary" type="button">Next Question →</button>
+          </div>
+          <div class="progress-track quiz-progress-track">
+            <div id="quizProgressBar" class="progress-fill" style="width: 0%"></div>
+          </div>
         </div>
 
         <div id="mcqList" class="question-list"></div>
+        <div id="quizCompleteCard" class="quiz-complete hidden"></div>
       </section>
 
       <!-- SECTION B PANEL -->

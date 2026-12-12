@@ -165,6 +165,11 @@ def parse_section_b_answers(ans_b_text: str) -> dict[int, str]:
 
 def build_all() -> dict:
     """Parse all 7 chapter markdown files and return bundled dataset."""
+    expl_path = EXAM_DIR / "mcq_explanations.json"
+    rich_expls: dict[str, str] = {}
+    if expl_path.exists():
+        rich_expls = json.loads(expl_path.read_text(encoding="utf-8"))
+
     chapters = []
     total_mcqs = 0
     total_sec_b = 0
@@ -189,7 +194,8 @@ def build_all() -> dict:
             num = q["number"]
             assert num in mcq_keys, f"Ch {ch_num}: missing key for Q{num}"
             q["answer"] = mcq_keys[num]["answer"]
-            q["explanation"] = mcq_keys[num]["explanation"]
+            override_key = f"c{ch_num}_a{num}"
+            q["explanation"] = rich_expls.get(override_key, mcq_keys[num]["explanation"])
 
         sec_b_qs = parse_section_b_questions(sec_b_raw)
         sec_b_ans = parse_section_b_answers(ans_b_raw)
