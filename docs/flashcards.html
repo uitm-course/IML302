@@ -11,18 +11,19 @@
   <script>
     (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
   </script>
+  <link rel="stylesheet" href="vendor/metro/css/metro-all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="quiz-page">
     <header class="quiz-topbar">
       <div class="topbar-left">
-        <a class="btn btn-sm btn-secondary" href="index.html">← All Chapters</a>
-        <a class="btn btn-sm btn-ghost" href="notes.html">Study Notes</a>
-        <a class="btn btn-sm btn-ghost" href="study-bank.html">Exam Bank</a>
+        <a class="btn btn-sm btn-secondary" href="index.html"><span class="mif-home"></span> All Chapters</a>
+        <a class="btn btn-sm btn-ghost" href="notes.html"><span class="mif-open-book"></span> Study Notes</a>
+        <a class="btn btn-sm btn-ghost" href="study-bank.html"><span class="mif-books"></span> Exam Bank</a>
       </div>
       <div class="topbar-right">
-        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
+        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-contrast"></span> Theme</button>
       </div>
     </header>
 
@@ -87,16 +88,16 @@
           <input id="fcSwapChk" type="checkbox" />
           <span>Definition First</span>
         </label>
-        <button id="fcShuffleBtn" class="btn btn-sm btn-secondary" type="button">⇄ Shuffle</button>
-        <button id="fcResetBtn" class="btn btn-sm btn-ghost" type="button">Reset Deck</button>
+        <button id="fcShuffleBtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-shuffle"></span> Shuffle</button>
+        <button id="fcResetBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-refresh"></span> Reset Deck</button>
       </div>
     </div>
 
     <div id="fcNav" class="focus-nav">
       <div class="focus-nav-row">
-        <button id="fcPrevBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
+        <button id="fcPrevBtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-chevron-left"></span> Previous</button>
         <span id="fcCounter" class="focus-counter">Card 1 of 52</span>
-        <button id="fcNextBtn" class="btn btn-sm btn-primary" type="button">Next →</button>
+        <button id="fcNextBtn" class="btn btn-sm btn-primary" type="button">Next <span class="mif-chevron-right"></span></button>
       </div>
       <div class="progress-track quiz-progress-track">
         <div id="fcProgressBar" class="progress-fill" style="width: 0%"></div>

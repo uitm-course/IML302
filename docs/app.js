@@ -363,7 +363,9 @@
     const box = document.getElementById("timerBox");
     const displayVal = state.timer.countdown ? state.simState.remainingSec : state.timer.seconds;
     document.getElementById("timerDisplay").textContent = Core.formatSeconds(displayVal);
-    document.getElementById("timerToggleBtn").textContent = state.timer.running ? "Pause" : "Start";
+    document.getElementById("timerToggleBtn").innerHTML = state.timer.running
+      ? `<span class="mif-pause"></span> Pause`
+      : `<span class="mif-play"></span> Start`;
     box.classList.toggle("timer-warn", state.timer.countdown && state.simState.active && state.simState.remainingSec <= 300);
   }
 
@@ -710,9 +712,9 @@
     topicSelect.value = paper.topics.includes(prevTopic) ? prevTopic : "all";
 
     document.getElementById("submitAllABtn").classList.toggle("hidden", state.instantMode);
-    document.getElementById("submitAllABtn").textContent = state.examSubmittedA[scopeKey]
-      ? "✓ Graded (Re-grade)"
-      : "Grade Section A";
+    document.getElementById("submitAllABtn").innerHTML = state.examSubmittedA[scopeKey]
+      ? `<span class="mif-checkmark"></span> Graded (Re-grade)`
+      : `<span class="mif-checkmark"></span> Grade Section A`;
   }
 
   function renderQuizCompleteCard(paper, list) {
@@ -739,15 +741,15 @@
     const nextCh = state.mode === "chapter" && !state.drillSession && state.activeChapter < 7 ? state.activeChapter + 1 : null;
 
     completeEl.innerHTML = `
-      <h3>${state.drillSession ? "Drill Complete!" : "Quiz Complete!"}</h3>
+      <h3><span class="mif-trophy"></span> ${state.drillSession ? "Drill Complete!" : "Quiz Complete!"}</h3>
       <p class="muted">${Core.escapeHtml(paper.title)} · ${answered} of ${list.length} answered</p>
       <div class="quiz-score-big">${correct} / ${list.length} (${pct}%)</div>
       <p class="muted">${correct} correct · ${wrong} not correct</p>
       <div class="quiz-complete-actions">
-        ${wrong > 0 ? `<button id="retryWrongQuizBtn" class="btn btn-primary" data-wrong="${wrongIds.join(",")}" type="button">Practice ${wrong} Wrong Question${wrong > 1 ? "s" : ""} Only</button>` : ""}
-        <button id="restartQuizBtn" class="btn btn-secondary" type="button">Restart Quiz</button>
+        ${wrong > 0 ? `<button id="retryWrongQuizBtn" class="btn btn-primary" data-wrong="${wrongIds.join(",")}" type="button"><span class="mif-loop2"></span> Practice ${wrong} Wrong Question${wrong > 1 ? "s" : ""} Only</button>` : ""}
+        <button id="restartQuizBtn" class="btn btn-secondary" type="button"><span class="mif-refresh"></span> Restart Quiz</button>
         ${state.drillSession ? `<button id="exitDrillCardBtn" class="btn btn-ghost" type="button">Exit Drill</button>` : ""}
-        ${nextCh ? `<button id="nextChapterQuizBtn" class="btn btn-secondary" data-next="${nextCh}" type="button">Go to Chapter ${nextCh} →</button>` : ""}
+        ${nextCh ? `<button id="nextChapterQuizBtn" class="btn btn-secondary" data-next="${nextCh}" type="button">Go to Chapter ${nextCh} <span class="mif-chevron-right"></span></button>` : ""}
         <button id="reviewAllQuizBtn" class="btn btn-ghost" type="button">Back to Questions</button>
       </div>
     `;
@@ -793,7 +795,9 @@
       document.getElementById("focusCounterA").textContent = `Question ${state.focusIndexA + 1} of ${list.length} (${answeredInList} answered)`;
       document.getElementById("quizProgressBar").style.width = `${pct}%`;
       document.getElementById("prevMcqBtn").disabled = state.focusIndexA === 0;
-      document.getElementById("nextMcqBtn").textContent = state.focusIndexA === list.length - 1 ? "Finish Quiz →" : "Next Question →";
+      document.getElementById("nextMcqBtn").innerHTML = state.focusIndexA === list.length - 1
+        ? `Finish Quiz <span class="mif-chevron-right"></span>`
+        : `Next Question <span class="mif-chevron-right"></span>`;
     } else {
       focusNav.classList.add("hidden");
     }
@@ -841,7 +845,7 @@
           if (isCorrect) {
             feedbackHtml = `
               <div class="feedback-banner correct" aria-live="polite">
-                <div class="feedback-verdict">✓ Correct! (${correctDisp})</div>
+                <div class="feedback-verdict"><span class="mif-checkmark"></span> Correct! (${correctDisp})</div>
                 <div class="feedback-expl"><strong>Explanation:</strong> ${explText}</div>
               </div>`;
           } else {
@@ -851,10 +855,10 @@
                 : "";
             feedbackHtml = `
               <div class="feedback-banner wrong" aria-live="polite">
-                <div class="feedback-verdict">✗ Not Correct — You selected ${userDisp}.</div>
+                <div class="feedback-verdict"><span class="mif-cross"></span> Not Correct — You selected ${userDisp}.</div>
                 ${wrongReason}
                 <div class="feedback-correct-line">Correct Answer: <strong>${correctDisp})</strong> ${Core.formatInlineMarkdown(q.options[q.answer])}</div>
-                <div class="feedback-expl"><strong>Why ${correctDisp} is correct:</strong> ${explText} <a href="notes.html#ch-${chNum}">Review Ch ${chNum} notes →</a></div>
+                <div class="feedback-expl"><strong>Why ${correctDisp} is correct:</strong> ${explText} <a href="notes.html#ch-${chNum}"><span class="mif-open-book"></span> Review Ch ${chNum} notes</a></div>
               </div>`;
           }
         }
@@ -863,7 +867,7 @@
           ? `<div class="quiz-card-footer">
               <span class="quiz-hint">Shortcuts: A–D / 1–4 answer · F flag · R retry · Enter / → next</span>
               <button class="btn btn-sm btn-primary card-next-btn" type="button">
-                ${state.focusIndexA === list.length - 1 ? "Finish &amp; See Results →" : "Next Question →"}
+                ${state.focusIndexA === list.length - 1 ? `Finish &amp; See Results <span class="mif-chevron-right"></span>` : `Next Question <span class="mif-chevron-right"></span>`}
               </button>
             </div>`
           : "";
@@ -877,9 +881,9 @@
                 <span class="q-topic">1 Mark</span>
               </div>
               <div class="q-actions">
-                ${userCanon ? `<button class="flag-btn clear-mcq-btn" data-k="${k}" type="button">Retry</button>` : ""}
+                ${userCanon ? `<button class="flag-btn clear-mcq-btn" data-k="${k}" type="button"><span class="mif-loop2"></span> Retry</button>` : ""}
                 <button class="flag-btn toggle-flag-a ${flagged ? "flagged" : ""}" data-k="${k}" aria-pressed="${flagged ? "true" : "false"}" type="button">
-                  ${flagged ? "★ Flagged" : "☆ Flag"}
+                  <span class="${flagged ? "mif-star-full" : "mif-star-empty"}"></span> ${flagged ? "Flagged" : "Flag"}
                 </button>
               </div>
             </div>
@@ -971,10 +975,10 @@
           const analysis = Core.analyzeDraftKeywords(note, q.rubric, q.modelAnswer);
           kwHtml = `
             <div class="keyword-check-panel">
-              <strong>Key Concept Check (${analysis.matched.length}/${analysis.concepts.length} covered):</strong>
+              <strong><span class="mif-spell-check"></span> Key Concept Check (${analysis.matched.length}/${analysis.concepts.length} covered):</strong>
               <div class="kw-chips">
-                ${analysis.matched.map((c) => `<span class="kw-chip hit">✓ ${Core.escapeHtml(c)}</span>`).join("")}
-                ${analysis.missing.map((c) => `<span class="kw-chip miss">○ ${Core.escapeHtml(c)}</span>`).join("")}
+                ${analysis.matched.map((c) => `<span class="kw-chip hit"><span class="mif-checkmark"></span> ${Core.escapeHtml(c)}</span>`).join("")}
+                ${analysis.missing.map((c) => `<span class="kw-chip miss"><span class="mif-cross"></span> ${Core.escapeHtml(c)}</span>`).join("")}
               </div>
             </div>`;
         }
@@ -989,7 +993,7 @@
               </div>
               <div class="q-actions">
                 <button class="flag-btn toggle-flag-b ${flagged ? "flagged" : ""}" data-k="${k}" aria-pressed="${flagged ? "true" : "false"}" type="button">
-                  ${flagged ? "★ Flagged" : "☆ Flag"}
+                  <span class="${flagged ? "mif-star-full" : "mif-star-empty"}"></span> ${flagged ? "Flagged" : "Flag"}
                 </button>
               </div>
             </div>
@@ -1008,10 +1012,10 @@
             <div class="secb-controls">
               <div class="toolbar-group">
                 <button class="btn btn-sm ${revealed ? "btn-secondary" : "btn-primary"} toggle-ans-b" data-k="${k}" type="button">
-                  ${revealed ? "Hide Model Answer" : "Reveal Model Answer &amp; Rubric"}
+                  <span class="mif-eye"></span> ${revealed ? "Hide Model Answer" : "Reveal Model Answer &amp; Rubric"}
                 </button>
                 <button class="btn btn-sm btn-secondary toggle-kw-b" data-k="${k}" type="button">
-                  ${state.keywordCheckedB[k] ? "Hide Key Points" : "Check Key Points"}
+                  <span class="mif-spell-check"></span> ${state.keywordCheckedB[k] ? "Hide Key Points" : "Check Key Points"}
                 </button>
               </div>
 

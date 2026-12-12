@@ -106,15 +106,15 @@
     const nextCh = state.ch.chapter < 7 ? state.ch.chapter + 1 : null;
 
     card.innerHTML = `
-      <h3>Chapter ${state.ch.chapter} Section B Practice Complete!</h3>
+      <h3><span class="mif-trophy"></span> Chapter ${state.ch.chapter} Section B Practice Complete!</h3>
       <p class="muted">${Core.escapeHtml(state.ch.title)} · ${graded} of ${list.length} self-graded</p>
       <div class="quiz-score-big">${earned} / ${possible} (${pct}%)</div>
       <p class="muted">${weak} question${weak === 1 ? "" : "s"} scored below 70%</p>
       <div class="quiz-complete-actions">
-        ${weak > 0 ? `<button id="retryWeakBBtn" class="btn btn-primary" type="button">Review ${weak} Weak Question${weak > 1 ? "s" : ""} (&lt;70%)</button>` : ""}
-        <a class="btn btn-secondary" href="chapter-${state.ch.chapter}.html">Chapter ${state.ch.chapter} MCQ Quiz</a>
-        ${nextCh ? `<a class="btn btn-secondary" href="section-b-${nextCh}.html">Next: Chapter ${nextCh} Section B →</a>` : ""}
-        <a class="btn btn-ghost" href="index.html">All Chapters Hub</a>
+        ${weak > 0 ? `<button id="retryWeakBBtn" class="btn btn-primary" type="button"><span class="mif-loop2"></span> Review ${weak} Weak Question${weak > 1 ? "s" : ""} (&lt;70%)</button>` : ""}
+        <a class="btn btn-secondary" href="chapter-${state.ch.chapter}.html"><span class="mif-question"></span> Chapter ${state.ch.chapter} MCQ Quiz</a>
+        ${nextCh ? `<a class="btn btn-secondary" href="section-b-${nextCh}.html">Next: Chapter ${nextCh} Section B <span class="mif-chevron-right"></span></a>` : ""}
+        <a class="btn btn-ghost" href="index.html"><span class="mif-home"></span> All Chapters Hub</a>
       </div>
     `;
   }
@@ -130,8 +130,8 @@
       <div class="keyword-check-panel">
         <strong>Key Concept Check (${analysis.matched.length}/${analysis.concepts.length} covered in your draft):</strong>
         <div class="kw-chips">
-          ${analysis.matched.map((c) => `<span class="kw-chip hit">✓ ${Core.escapeHtml(c)}</span>`).join("")}
-          ${analysis.missing.map((c) => `<span class="kw-chip miss">○ ${Core.escapeHtml(c)}</span>`).join("")}
+          ${analysis.matched.map((c) => `<span class="kw-chip hit"><span class="mif-checkmark"></span> ${Core.escapeHtml(c)}</span>`).join("")}
+          ${analysis.missing.map((c) => `<span class="kw-chip miss"><span class="mif-cross"></span> ${Core.escapeHtml(c)}</span>`).join("")}
         </div>
       </div>
     `;
@@ -175,7 +175,9 @@
       document.getElementById("focusCounter").textContent = `Question ${state.index + 1} of ${list.length} (${gradedInList} self-graded)`;
       document.getElementById("quizProgressBar").style.width = `${pct}%`;
       document.getElementById("prevBtn").disabled = state.index === 0;
-      document.getElementById("nextBtn").textContent = state.index === list.length - 1 ? "Finish Section B →" : "Next Question →";
+      document.getElementById("nextBtn").innerHTML = state.index === list.length - 1
+        ? `Finish Section B <span class="mif-chevron-right"></span>`
+        : `Next Question <span class="mif-chevron-right"></span>`;
     } else {
       nav.classList.add("hidden");
     }
@@ -214,7 +216,7 @@
           ? `<div class="quiz-card-footer">
               <span class="quiz-hint">Draft your points above, check key concepts or reveal the guide, then score yourself.</span>
               <button class="btn btn-sm btn-primary card-next-btn" type="button">
-                ${state.index === list.length - 1 ? "Finish &amp; See Summary →" : "Next Question →"}
+                ${state.index === list.length - 1 ? `Finish &amp; See Summary <span class="mif-chevron-right"></span>` : `Next Question <span class="mif-chevron-right"></span>`}
               </button>
             </div>`
           : "";
@@ -229,7 +231,7 @@
               </div>
               <div class="q-actions">
                 <button class="flag-btn toggle-flag-btn ${flagged ? "flagged" : ""}" data-k="${k}" aria-pressed="${flagged ? "true" : "false"}" type="button">
-                  ${flagged ? "★ Flagged" : "☆ Flag"}
+                  <span class="${flagged ? "mif-star-full" : "mif-star-empty"}"></span> ${flagged ? "Flagged" : "Flag"}
                 </button>
               </div>
             </div>
@@ -248,10 +250,10 @@
             <div class="secb-controls">
               <div class="toolbar-group">
                 <button class="btn btn-sm ${revealed ? "btn-secondary" : "btn-primary"} toggle-ans-btn" data-k="${k}" type="button">
-                  ${revealed ? "Hide Model Answer &amp; Rubric" : "Reveal Model Answer &amp; Self-Mark"}
+                  <span class="mif-eye"></span> ${revealed ? "Hide Model Answer &amp; Rubric" : "Reveal Model Answer &amp; Self-Mark"}
                 </button>
                 <button class="btn btn-sm btn-secondary toggle-kw-btn" data-k="${k}" type="button">
-                  ${state.keywordChecked[k] ? "Hide Key Points Check" : "Check Key Points"}
+                  <span class="mif-spell-check"></span> ${state.keywordChecked[k] ? "Hide Key Points Check" : "Check Key Points"}
                 </button>
               </div>
 
@@ -290,7 +292,9 @@
 
   function updateTimerUI() {
     document.getElementById("timerDisplay").textContent = Core.formatSeconds(state.timer.seconds);
-    document.getElementById("timerToggleBtn").textContent = state.timer.running ? "Pause" : "Start";
+    document.getElementById("timerToggleBtn").innerHTML = state.timer.running
+      ? `<span class="mif-pause"></span> Pause`
+      : `<span class="mif-play"></span> Start`;
   }
 
   function advance() {

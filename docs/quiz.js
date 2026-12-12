@@ -157,16 +157,16 @@
     const nextCh = state.ch.chapter < 7 ? state.ch.chapter + 1 : null;
 
     card.innerHTML = `
-      <h3>${state.drill ? "Drill Complete!" : `Chapter ${state.ch.chapter} Quiz Complete!`}</h3>
+      <h3><span class="mif-trophy"></span> ${state.drill ? "Drill Complete!" : `Chapter ${state.ch.chapter} Quiz Complete!`}</h3>
       <p class="muted">${Core.escapeHtml(state.ch.title)} · ${answered} of ${list.length} answered</p>
       <div class="quiz-score-big">${correct} / ${list.length} (${pct}%)</div>
       <p class="muted">${correct} correct · ${wrong} not correct</p>
       <div class="quiz-complete-actions">
-        ${wrong > 0 ? `<button id="retryWrongBtn" class="btn btn-primary" data-wrong="${wrongNumbers.join(",")}" type="button">Practice ${wrong} Wrong Question${wrong > 1 ? "s" : ""} Only</button>` : ""}
-        <button id="restartQuizBtn" class="btn btn-secondary" type="button">${state.drill ? "Re-run Drill" : `Restart Chapter ${state.ch.chapter}`}</button>
-        ${state.drill ? `<button id="backNormalBtn" class="btn btn-ghost" type="button">Back to Chapter ${state.ch.chapter}</button>` : ""}
-        ${!state.drill && nextCh ? `<a class="btn btn-secondary" href="chapter-${nextCh}.html">Next: Chapter ${nextCh} Quiz →</a>` : ""}
-        <a class="btn btn-ghost" href="index.html">All Chapters Hub</a>
+        ${wrong > 0 ? `<button id="retryWrongBtn" class="btn btn-primary" data-wrong="${wrongNumbers.join(",")}" type="button"><span class="mif-loop2"></span> Practice ${wrong} Wrong Question${wrong > 1 ? "s" : ""} Only</button>` : ""}
+        <button id="restartQuizBtn" class="btn btn-secondary" type="button"><span class="mif-refresh"></span> ${state.drill ? "Re-run Drill" : `Restart Chapter ${state.ch.chapter}`}</button>
+        ${state.drill ? `<button id="backNormalBtn" class="btn btn-ghost" type="button"><span class="mif-arrow-left"></span> Back to Chapter ${state.ch.chapter}</button>` : ""}
+        ${!state.drill && nextCh ? `<a class="btn btn-secondary" href="chapter-${nextCh}.html">Next: Chapter ${nextCh} Quiz <span class="mif-chevron-right"></span></a>` : ""}
+        <a class="btn btn-ghost" href="index.html"><span class="mif-home"></span> All Chapters Hub</a>
       </div>
     `;
   }
@@ -208,7 +208,9 @@
       document.getElementById("focusCounter").textContent = `Question ${state.index + 1} of ${list.length} (${answeredInList} answered)`;
       document.getElementById("quizProgressBar").style.width = `${pct}%`;
       document.getElementById("prevBtn").disabled = state.index === 0;
-      document.getElementById("nextBtn").textContent = state.index === list.length - 1 ? "Finish Quiz →" : "Next Question →";
+      document.getElementById("nextBtn").innerHTML = state.index === list.length - 1
+        ? `Finish Quiz <span class="mif-chevron-right"></span>`
+        : `Next Question <span class="mif-chevron-right"></span>`;
     } else {
       nav.classList.add("hidden");
     }
@@ -253,7 +255,7 @@
           if (isCorrect) {
             feedbackHtml = `
               <div class="feedback-banner correct" aria-live="polite">
-                <div class="feedback-verdict">✓ Correct! (${correctDisp})</div>
+                <div class="feedback-verdict"><span class="mif-checkmark"></span> Correct! (${correctDisp})</div>
                 <div class="feedback-expl"><strong>Explanation:</strong> ${explText}</div>
               </div>`;
           } else {
@@ -263,10 +265,10 @@
                 : "";
             feedbackHtml = `
               <div class="feedback-banner wrong" aria-live="polite">
-                <div class="feedback-verdict">✗ Not Correct — You selected ${userDisp}.</div>
+                <div class="feedback-verdict"><span class="mif-cross"></span> Not Correct — You selected ${userDisp}.</div>
                 ${wrongReason}
                 <div class="feedback-correct-line">Correct Answer: <strong>${correctDisp})</strong> ${Core.formatInlineMarkdown(q.options[q.answer])}</div>
-                <div class="feedback-expl"><strong>Why ${correctDisp} is correct:</strong> ${explText} <a href="notes.html#ch-${state.ch.chapter}">Review Ch ${state.ch.chapter} notes →</a></div>
+                <div class="feedback-expl"><strong>Why ${correctDisp} is correct:</strong> ${explText} <a href="notes.html#ch-${state.ch.chapter}"><span class="mif-open-book"></span> Review Ch ${state.ch.chapter} notes</a></div>
               </div>`;
           }
         }
@@ -275,7 +277,7 @@
           ? `<div class="quiz-card-footer">
               <span class="quiz-hint">Shortcuts: A–D / 1–4 answer · F flag · R retry · Enter / → next</span>
               <button class="btn btn-sm btn-primary card-next-btn" type="button">
-                ${state.index === list.length - 1 ? "Finish &amp; See Results →" : "Next Question →"}
+                ${state.index === list.length - 1 ? `Finish &amp; See Results <span class="mif-chevron-right"></span>` : `Next Question <span class="mif-chevron-right"></span>`}
               </button>
             </div>`
           : "";
@@ -289,9 +291,9 @@
                 <span class="q-topic">1 Mark</span>
               </div>
               <div class="q-actions">
-                ${userCanon ? `<button class="flag-btn clear-mcq-btn" data-k="${k}" type="button">Retry</button>` : ""}
+                ${userCanon ? `<button class="flag-btn clear-mcq-btn" data-k="${k}" type="button"><span class="mif-loop2"></span> Retry</button>` : ""}
                 <button class="flag-btn toggle-flag-btn ${flagged ? "flagged" : ""}" data-k="${k}" aria-pressed="${flagged ? "true" : "false"}" type="button">
-                  ${flagged ? "★ Flagged" : "☆ Flag"}
+                  <span class="${flagged ? "mif-star-full" : "mif-star-empty"}"></span> ${flagged ? "Flagged" : "Flag"}
                 </button>
               </div>
             </div>
@@ -306,7 +308,9 @@
 
   function updateTimerUI() {
     document.getElementById("timerDisplay").textContent = Core.formatSeconds(state.timer.seconds);
-    document.getElementById("timerToggleBtn").textContent = state.timer.running ? "Pause" : "Start";
+    document.getElementById("timerToggleBtn").innerHTML = state.timer.running
+      ? `<span class="mif-pause"></span> Pause`
+      : `<span class="mif-play"></span> Start`;
   }
 
   function advanceQuiz() {

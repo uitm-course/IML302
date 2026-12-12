@@ -11,21 +11,22 @@
   <script>
     (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
   </script>
+  <link rel="stylesheet" href="vendor/metro/css/metro-all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-chapter="5">
   <div class="quiz-page">
     <header class="quiz-topbar">
       <div class="topbar-left">
-        <a class="btn btn-sm btn-secondary" href="index.html">← All Chapters</a>
-        <a class="btn btn-sm btn-ghost" href="section-b-4.html">← Ch 4</a>
-        <a class="btn btn-sm btn-ghost" href="section-b-6.html">Ch 6 →</a>
+        <a class="btn btn-sm btn-secondary" href="index.html"><span class="mif-home"></span> All Chapters</a>
+        <a class="btn btn-sm btn-ghost" href="section-b-4.html"><span class="mif-chevron-left"></span> Ch 4</a>
+        <a class="btn btn-sm btn-ghost" href="section-b-6.html">Ch 6 <span class="mif-chevron-right"></span></a>
       </div>
       <div class="topbar-right">
-        <a class="btn btn-sm btn-secondary" href="chapter-5.html">Ch 5 MCQ Quiz</a>
-        <a class="btn btn-sm btn-ghost" href="notes.html#ch-5">Study Notes</a>
-        <a class="btn btn-sm btn-ghost" href="study-bank.html">Mock Mixer</a>
-        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
+        <a class="btn btn-sm btn-secondary" href="chapter-5.html"><span class="mif-question"></span> Ch 5 MCQ Quiz</a>
+        <a class="btn btn-sm btn-ghost" href="notes.html#ch-5"><span class="mif-open-book"></span> Study Notes</a>
+        <a class="btn btn-sm btn-ghost" href="study-bank.html"><span class="mif-magic-wand"></span> Mock Mixer</a>
+        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-contrast"></span> Theme</button>
       </div>
     </header>
 
@@ -33,18 +34,19 @@
       <div class="hero-top">
         <div>
           <div class="hero-pills">
-            <span class="pill pill-accent">Chapter 5 · Section B Structured</span>
+            <span class="pill pill-accent"><span class="mif-assignment"></span> Chapter 5 · Section B Structured</span>
             <span class="pill pill-neutral">CLO1</span>
-            <span class="pill pill-primary">15 Questions · 150 Marks</span>
+            <span class="pill pill-primary"><span class="mif-trophy"></span> 15 Questions · 150 Marks</span>
           </div>
           <h2>Search Strategy & Information Retrieval</h2>
         </div>
 
         <div class="timer-box" aria-label="Study Timer">
+          <span class="mif-alarm"></span>
           <span id="timerDisplay" class="timer-display">00:00</span>
           <div class="timer-controls">
-            <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button">Start</button>
-            <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button">Reset</button>
+            <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-play"></span> Start</button>
+            <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-refresh"></span> Reset</button>
           </div>
         </div>
       </div>
@@ -90,17 +92,17 @@
           <input id="listModeChk" type="checkbox" />
           <span>List View</span>
         </label>
-        <button id="revealAllBtn" class="btn btn-sm btn-secondary hidden" type="button">Reveal All</button>
-        <button id="hideAllBtn" class="btn btn-sm btn-ghost hidden" type="button">Hide All</button>
-        <button id="resetBtn" class="btn btn-sm btn-ghost" type="button">Reset B</button>
+        <button id="revealAllBtn" class="btn btn-sm btn-secondary hidden" type="button"><span class="mif-eye"></span> Reveal All</button>
+        <button id="hideAllBtn" class="btn btn-sm btn-ghost hidden" type="button"><span class="mif-cancel"></span> Hide All</button>
+        <button id="resetBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-refresh"></span> Reset B</button>
       </div>
     </div>
 
     <div id="focusNav" class="focus-nav">
       <div class="focus-nav-row">
-        <button id="prevBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
+        <button id="prevBtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-chevron-left"></span> Previous</button>
         <span id="focusCounter" class="focus-counter">Question 1 of 15</span>
-        <button id="nextBtn" class="btn btn-sm btn-primary" type="button">Next Question →</button>
+        <button id="nextBtn" class="btn btn-sm btn-primary" type="button">Next Question <span class="mif-chevron-right"></span></button>
       </div>
       <div class="progress-track quiz-progress-track">
         <div id="quizProgressBar" class="progress-fill" style="width: 0%"></div>

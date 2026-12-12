@@ -79,13 +79,17 @@
     const showDef = state.definitionFirst ? !state.flipped : state.flipped;
     const sideLabel = showDef ? "Definition" : "Term";
     const bodyText = showDef ? card.definition : card.term;
-    const statusLabel = status === "known" ? "✓ Known" : status === "review" ? "↺ Still Learning" : "Unseen";
+    const statusLabel = status === "known"
+      ? `<span class="mif-checkmark"></span> Known`
+      : status === "review"
+      ? `<span class="mif-loop2"></span> Still Learning`
+      : "Unseen";
 
     stage.innerHTML = `
       <button id="fcFlipCard" class="flashcard-card ${state.flipped ? "is-flipped" : ""}" type="button" aria-label="Flip flashcard">
         <div class="flashcard-meta">
           <div class="q-meta">
-            <span class="pill pill-primary">Chapter ${card.chapter}</span>
+            <span class="pill pill-primary"><span class="mif-bookmark"></span> Chapter ${card.chapter}</span>
             <span class="pill pill-neutral">${Core.escapeHtml(card.difficulty)}</span>
             <span class="pill pill-accent">${sideLabel}</span>
           </div>
@@ -98,9 +102,9 @@
       </button>
 
       <div class="flashcard-actions" style="margin-top:12px;">
-        <button id="fcMarkReviewBtn" class="btn btn-secondary" type="button">1 · Still Learning</button>
-        <button id="fcFlipBtn" class="btn btn-ghost" type="button">Space · Flip Card</button>
-        <button id="fcMarkKnownBtn" class="btn btn-primary" type="button">2 · Got It</button>
+        <button id="fcMarkReviewBtn" class="btn btn-secondary" type="button"><span class="mif-loop2"></span> 1 · Still Learning</button>
+        <button id="fcFlipBtn" class="btn btn-ghost" type="button"><span class="mif-refresh"></span> Space · Flip Card</button>
+        <button id="fcMarkKnownBtn" class="btn btn-primary" type="button"><span class="mif-checkmark"></span> 2 · Got It</button>
       </div>
     `;
   }

@@ -24,7 +24,7 @@
         (n) => `
       <button class="chapter-item ${n.chapter === state.activeChapter ? "active" : ""}" data-ch="${n.chapter}" type="button">
         <div class="chapter-item-top">
-          <span>Chapter ${n.chapter}</span>
+          <span><span class="mif-open-book"></span> Chapter ${n.chapter}</span>
         </div>
         <div class="chapter-item-title">${Core.escapeHtml(n.title.replace(/^Chapter\s+\d+:\s*/i, ""))}</div>
       </button>`
@@ -62,7 +62,7 @@
           <div style="margin-bottom:24px; padding-bottom:18px; border-bottom:1px solid var(--border);">
             <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; flex-wrap:wrap;">
               <h2 style="margin:0; border:none;">${Core.escapeHtml(n.title)}</h2>
-              <button class="btn btn-sm btn-primary open-note-btn" data-ch="${n.chapter}" type="button">Open Chapter ${n.chapter} →</button>
+              <button class="btn btn-sm btn-primary open-note-btn" data-ch="${n.chapter}" type="button">Open Chapter ${n.chapter} <span class="mif-chevron-right"></span></button>
             </div>
             ${Core.formatBlockMarkdown(excerpt)}
           </div>`;
@@ -78,8 +78,8 @@
     const quizLinks =
       note.chapter <= 7
         ? `
-          <a class="btn btn-sm btn-primary" href="chapter-${note.chapter}.html">Ch ${note.chapter} MCQ Quiz</a>
-          <a class="btn btn-sm btn-secondary" href="section-b-${note.chapter}.html">Ch ${note.chapter} Section B</a>`
+          <a class="btn btn-sm btn-primary" href="chapter-${note.chapter}.html"><span class="mif-question"></span> Ch ${note.chapter} MCQ Quiz</a>
+          <a class="btn btn-sm btn-secondary" href="section-b-${note.chapter}.html"><span class="mif-assignment"></span> Ch ${note.chapter} Section B</a>`
         : "";
 
     host.innerHTML = `

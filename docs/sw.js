@@ -1,4 +1,4 @@
-const CACHE_NAME = "iml302-prep-v2";
+const CACHE_NAME = "iml302-prep-v3";
 const ASSETS = [
   "./",
   "./index.html",
@@ -19,6 +19,9 @@ const ASSETS = [
   "./section-b-5.html",
   "./section-b-6.html",
   "./section-b-7.html",
+  "./vendor/metro/css/metro-all.min.css",
+  "./vendor/metro/mif/metro.woff",
+  "./vendor/metro/mif/metro.ttf",
   "./styles.css",
   "./core.js",
   "./app.js",

@@ -11,19 +11,20 @@
   <script>
     (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
   </script>
+  <link rel="stylesheet" href="vendor/metro/css/metro-all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="quiz-page">
     <header class="quiz-topbar">
       <div class="topbar-left">
-        <a class="btn btn-sm btn-secondary" href="index.html">← All Chapters</a>
-        <a class="btn btn-sm btn-ghost" href="flashcards.html">Flashcards</a>
-        <a class="btn btn-sm btn-ghost" href="study-bank.html">Exam Bank</a>
+        <a class="btn btn-sm btn-secondary" href="index.html"><span class="mif-home"></span> All Chapters</a>
+        <a class="btn btn-sm btn-ghost" href="flashcards.html"><span class="mif-flash-on"></span> Flashcards</a>
+        <a class="btn btn-sm btn-ghost" href="study-bank.html"><span class="mif-books"></span> Exam Bank</a>
       </div>
       <div class="topbar-right">
         <input id="notesSearch" class="input input-sm" type="search" placeholder="Search all study notes..." aria-label="Search study notes" />
-        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
+        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-contrast"></span> Theme</button>
       </div>
     </header>
 

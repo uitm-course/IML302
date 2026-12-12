@@ -1,45 +1,45 @@
 :root {
-  --bg: #f4f6fb;
+  --bg: #f3f5f8;
   --surface: #ffffff;
   --surface-alt: #f8fafc;
-  --border: #e2e8f0;
-  --text: #0f172a;
-  --text-muted: #475569;
-  --primary: #1d4ed8;
-  --primary-soft: #eff6ff;
-  --primary-hover: #1e40af;
-  --accent: #0f766e;
-  --accent-soft: #f0fdfa;
-  --success: #15803d;
-  --success-soft: #f0fdf4;
-  --danger: #b91c1c;
-  --danger-soft: #fef2f2;
+  --border: #d8dee6;
+  --text: #111827;
+  --text-muted: #4b5563;
+  --primary: #0078d4;
+  --primary-soft: #e6f2fb;
+  --primary-hover: #005a9e;
+  --accent: #008272;
+  --accent-soft: #e6f7f5;
+  --success: #107c10;
+  --success-soft: #eff9ef;
+  --danger: #c50f1f;
+  --danger-soft: #fdf0f1;
   --warning: #b45309;
-  --warning-soft: #fffbeb;
-  --shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
-  --radius: 12px;
+  --warning-soft: #fff8eb;
+  --shadow: 0 2px 6px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --radius: 6px;
   --sidebar-w: 295px;
 }
 
 [data-theme="dark"] {
-  --bg: #0b1120;
-  --surface: #111827;
-  --surface-alt: #1e293b;
-  --border: #283548;
-  --text: #f1f5f9;
-  --text-muted: #94a3b8;
-  --primary: #60a5fa;
-  --primary-soft: rgba(59, 130, 246, 0.16);
-  --primary-hover: #93c5fd;
+  --bg: #0c121e;
+  --surface: #141c2b;
+  --surface-alt: #1d283a;
+  --border: #2a374d;
+  --text: #f3f4f6;
+  --text-muted: #9ca3af;
+  --primary: #4da6ff;
+  --primary-soft: rgba(0, 120, 212, 0.22);
+  --primary-hover: #7ec0ff;
   --accent: #2dd4bf;
-  --accent-soft: rgba(45, 212, 191, 0.14);
+  --accent-soft: rgba(0, 171, 169, 0.16);
   --success: #4ade80;
-  --success-soft: rgba(34, 197, 94, 0.14);
+  --success-soft: rgba(16, 124, 16, 0.22);
   --danger: #f87171;
-  --danger-soft: rgba(239, 68, 68, 0.16);
+  --danger-soft: rgba(197, 15, 31, 0.22);
   --warning: #fbbf24;
-  --warning-soft: rgba(245, 158, 11, 0.16);
-  --shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+  --warning-soft: rgba(245, 158, 11, 0.18);
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
 }
 
 * {
@@ -49,10 +49,40 @@
 html, body {
   margin: 0;
   padding: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--bg) !important;
+  color: var(--text) !important;
+  font-family: "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
   line-height: 1.55;
+}
+
+/* Restore typography spacing reset by Metro UI CSS */
+.q-stem p, .secb-body p, .model-answer p, .notes-article p, .hub-header p, .quiz-complete p {
+  margin: 0 0 8px;
+}
+
+.q-stem ul, .q-stem ol, .secb-body ul, .secb-body ol, .model-answer ul, .model-answer ol, .notes-article ul, .notes-article ol {
+  margin: 6px 0 10px 20px;
+  padding: 0;
+}
+
+.notes-article h1, .notes-article h2, .notes-article h3, .notes-article h4 {
+  margin: 18px 0 8px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+[class*="mif-"] {
+  line-height: 1;
+  vertical-align: -0.06em;
+}
+
+/* Override Metro UI .panel collision */
+.panel {
+  display: block;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0;
 }
 
 .hidden {
@@ -103,13 +133,14 @@ html, body {
   cursor: pointer;
 }
 
-/* Sidebar */
+/* Sidebar (override Metro UI .sidebar) */
 .sidebar {
   width: var(--sidebar-w);
   flex-shrink: 0;
-  background: var(--surface);
+  background: var(--surface) !important;
+  color: var(--text) !important;
   border-right: 1px solid var(--border);
-  display: flex;
+  display: flex !important;
   flex-direction: column;
   position: sticky;
   top: 0;
@@ -522,27 +553,38 @@ html, body {
   color: var(--danger);
 }
 
-.input {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  color: var(--text);
-  border-radius: 8px;
-  padding: 7px 10px;
+.input,
+select.input,
+input.input {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  line-height: 1.35;
+  background: var(--surface) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text) !important;
+  border-radius: 4px;
+  padding: 7px 10px !important;
   font-size: 0.86rem;
 }
 
-.input-sm {
-  padding: 6px 9px;
+.input-sm,
+select.input-sm,
+input.input-sm {
+  padding: 6px 9px !important;
   font-size: 0.82rem;
 }
 
-/* Toolbar */
+/* Toolbar (override Metro UI .toolbar) */
 .toolbar {
   display: flex;
+  position: static;
+  top: auto;
+  margin-left: 0;
   justify-content: space-between;
   align-items: center;
   gap: 10px;
-  flex-wrap: wrap;
+  flex-flow: row wrap;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -1006,8 +1048,11 @@ html, body {
 }
 
 .card {
-  background: var(--surface);
-  border: 1px solid var(--border);
+  width: 100%;
+  margin: 0;
+  background: var(--surface) !important;
+  color: var(--text) !important;
+  border: 1px solid var(--border) !important;
   border-radius: var(--radius);
   padding: 18px 20px;
   box-shadow: var(--shadow);
@@ -1177,6 +1222,7 @@ code {
 .hub-card {
   background: var(--surface);
   border: 1px solid var(--border);
+  border-top: 4px solid var(--primary);
   border-radius: var(--radius);
   padding: 18px 20px;
   box-shadow: var(--shadow);

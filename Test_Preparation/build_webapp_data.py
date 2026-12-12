@@ -455,12 +455,12 @@ def render_section_b_html(ch: dict) -> str:
     q_count = ch["stats"]["secBCount"]
     total_marks = ch["stats"]["secBMarks"]
     prev_link = (
-        f'<a class="btn btn-sm btn-ghost" href="section-b-{num - 1}.html">← Ch {num - 1}</a>'
+        f'<a class="btn btn-sm btn-ghost" href="section-b-{num - 1}.html"><span class="mif-chevron-left"></span> Ch {num - 1}</a>'
         if num > 1
         else ""
     )
     next_link = (
-        f'<a class="btn btn-sm btn-ghost" href="section-b-{num + 1}.html">Ch {num + 1} →</a>'
+        f'<a class="btn btn-sm btn-ghost" href="section-b-{num + 1}.html">Ch {num + 1} <span class="mif-chevron-right"></span></a>'
         if num < 7
         else ""
     )
@@ -472,21 +472,22 @@ def render_section_b_html(ch: dict) -> str:
   <title>IML302 Chapter {num} Section B Structured — {title}</title>
 {HEAD_PWA_META}
 {HEAD_THEME_SNIPPET}
+  <link rel="stylesheet" href="vendor/metro/css/metro-all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-chapter="{num}">
   <div class="quiz-page">
     <header class="quiz-topbar">
       <div class="topbar-left">
-        <a class="btn btn-sm btn-secondary" href="index.html">← All Chapters</a>
+        <a class="btn btn-sm btn-secondary" href="index.html"><span class="mif-home"></span> All Chapters</a>
         {prev_link}
         {next_link}
       </div>
       <div class="topbar-right">
-        <a class="btn btn-sm btn-secondary" href="chapter-{num}.html">Ch {num} MCQ Quiz</a>
-        <a class="btn btn-sm btn-ghost" href="notes.html#ch-{num}">Study Notes</a>
-        <a class="btn btn-sm btn-ghost" href="study-bank.html">Mock Mixer</a>
-        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
+        <a class="btn btn-sm btn-secondary" href="chapter-{num}.html"><span class="mif-question"></span> Ch {num} MCQ Quiz</a>
+        <a class="btn btn-sm btn-ghost" href="notes.html#ch-{num}"><span class="mif-open-book"></span> Study Notes</a>
+        <a class="btn btn-sm btn-ghost" href="study-bank.html"><span class="mif-magic-wand"></span> Mock Mixer</a>
+        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-contrast"></span> Theme</button>
       </div>
     </header>
 
@@ -494,18 +495,19 @@ def render_section_b_html(ch: dict) -> str:
       <div class="hero-top">
         <div>
           <div class="hero-pills">
-            <span class="pill pill-accent">Chapter {num} · Section B Structured</span>
+            <span class="pill pill-accent"><span class="mif-assignment"></span> Chapter {num} · Section B Structured</span>
             <span class="pill pill-neutral">{clo}</span>
-            <span class="pill pill-primary">{q_count} Questions · {total_marks} Marks</span>
+            <span class="pill pill-primary"><span class="mif-trophy"></span> {q_count} Questions · {total_marks} Marks</span>
           </div>
           <h2>{title}</h2>
         </div>
 
         <div class="timer-box" aria-label="Study Timer">
+          <span class="mif-alarm"></span>
           <span id="timerDisplay" class="timer-display">00:00</span>
           <div class="timer-controls">
-            <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button">Start</button>
-            <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button">Reset</button>
+            <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-play"></span> Start</button>
+            <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-refresh"></span> Reset</button>
           </div>
         </div>
       </div>
@@ -551,17 +553,17 @@ def render_section_b_html(ch: dict) -> str:
           <input id="listModeChk" type="checkbox" />
           <span>List View</span>
         </label>
-        <button id="revealAllBtn" class="btn btn-sm btn-secondary hidden" type="button">Reveal All</button>
-        <button id="hideAllBtn" class="btn btn-sm btn-ghost hidden" type="button">Hide All</button>
-        <button id="resetBtn" class="btn btn-sm btn-ghost" type="button">Reset B</button>
+        <button id="revealAllBtn" class="btn btn-sm btn-secondary hidden" type="button"><span class="mif-eye"></span> Reveal All</button>
+        <button id="hideAllBtn" class="btn btn-sm btn-ghost hidden" type="button"><span class="mif-cancel"></span> Hide All</button>
+        <button id="resetBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-refresh"></span> Reset B</button>
       </div>
     </div>
 
     <div id="focusNav" class="focus-nav">
       <div class="focus-nav-row">
-        <button id="prevBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
+        <button id="prevBtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-chevron-left"></span> Previous</button>
         <span id="focusCounter" class="focus-counter">Question 1 of {q_count}</span>
-        <button id="nextBtn" class="btn btn-sm btn-primary" type="button">Next Question →</button>
+        <button id="nextBtn" class="btn btn-sm btn-primary" type="button">Next Question <span class="mif-chevron-right"></span></button>
       </div>
       <div class="progress-track quiz-progress-track">
         <div id="quizProgressBar" class="progress-fill" style="width: 0%"></div>
@@ -587,12 +589,12 @@ def render_chapter_html(ch: dict) -> str:
     clo = ch["clo"]
     mcq_count = ch["stats"]["mcqCount"]
     prev_link = (
-        f'<a class="btn btn-sm btn-ghost" href="chapter-{num - 1}.html">← Ch {num - 1}</a>'
+        f'<a class="btn btn-sm btn-ghost" href="chapter-{num - 1}.html"><span class="mif-chevron-left"></span> Ch {num - 1}</a>'
         if num > 1
         else ""
     )
     next_link = (
-        f'<a class="btn btn-sm btn-ghost" href="chapter-{num + 1}.html">Ch {num + 1} →</a>'
+        f'<a class="btn btn-sm btn-ghost" href="chapter-{num + 1}.html">Ch {num + 1} <span class="mif-chevron-right"></span></a>'
         if num < 7
         else ""
     )
@@ -604,21 +606,22 @@ def render_chapter_html(ch: dict) -> str:
   <title>IML302 Chapter {num} MCQ Quiz — {title}</title>
 {HEAD_PWA_META}
 {HEAD_THEME_SNIPPET}
+  <link rel="stylesheet" href="vendor/metro/css/metro-all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-chapter="{num}">
   <div class="quiz-page">
     <header class="quiz-topbar">
       <div class="topbar-left">
-        <a class="btn btn-sm btn-secondary" href="index.html">← All Chapters</a>
+        <a class="btn btn-sm btn-secondary" href="index.html"><span class="mif-home"></span> All Chapters</a>
         {prev_link}
         {next_link}
       </div>
       <div class="topbar-right">
-        <a class="btn btn-sm btn-secondary" href="section-b-{num}.html">Ch {num} Section B</a>
-        <a class="btn btn-sm btn-ghost" href="notes.html#ch-{num}">Study Notes</a>
-        <a class="btn btn-sm btn-ghost" href="study-bank.html">Mock Mixer</a>
-        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
+        <a class="btn btn-sm btn-secondary" href="section-b-{num}.html"><span class="mif-assignment"></span> Ch {num} Section B</a>
+        <a class="btn btn-sm btn-ghost" href="notes.html#ch-{num}"><span class="mif-open-book"></span> Study Notes</a>
+        <a class="btn btn-sm btn-ghost" href="study-bank.html"><span class="mif-magic-wand"></span> Mock Mixer</a>
+        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-contrast"></span> Theme</button>
       </div>
     </header>
 
@@ -626,18 +629,19 @@ def render_chapter_html(ch: dict) -> str:
       <div class="hero-top">
         <div>
           <div class="hero-pills">
-            <span class="pill pill-primary">Chapter {num} MCQ Quiz</span>
+            <span class="pill pill-primary"><span class="mif-question"></span> Chapter {num} MCQ Quiz</span>
             <span class="pill pill-neutral">{clo}</span>
-            <span class="pill pill-accent">{mcq_count} Questions</span>
+            <span class="pill pill-accent"><span class="mif-list-numbered"></span> {mcq_count} Questions</span>
           </div>
           <h2>{title}</h2>
         </div>
 
         <div class="timer-box" aria-label="Quiz Timer">
+          <span class="mif-alarm"></span>
           <span id="timerDisplay" class="timer-display">00:00</span>
           <div class="timer-controls">
-            <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button">Start</button>
-            <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button">Reset</button>
+            <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-play"></span> Start</button>
+            <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-refresh"></span> Reset</button>
           </div>
         </div>
       </div>
@@ -688,16 +692,16 @@ def render_chapter_html(ch: dict) -> str:
           <input id="listModeChk" type="checkbox" />
           <span>List View</span>
         </label>
-        <button id="shuffleBtn" class="btn btn-sm btn-secondary" type="button">⇄ Shuffle</button>
-        <button id="resetBtn" class="btn btn-sm btn-ghost" type="button">Reset Quiz</button>
+        <button id="shuffleBtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-shuffle"></span> Shuffle</button>
+        <button id="resetBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-refresh"></span> Reset Quiz</button>
       </div>
     </div>
 
     <div id="focusNav" class="focus-nav">
       <div class="focus-nav-row">
-        <button id="prevBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
+        <button id="prevBtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-chevron-left"></span> Previous</button>
         <span id="focusCounter" class="focus-counter">Question 1 of {mcq_count}</span>
-        <button id="nextBtn" class="btn btn-sm btn-primary" type="button">Next Question →</button>
+        <button id="nextBtn" class="btn btn-sm btn-primary" type="button">Next Question <span class="mif-chevron-right"></span></button>
       </div>
       <div class="progress-track quiz-progress-track">
         <div id="quizProgressBar" class="progress-fill" style="width: 0%"></div>

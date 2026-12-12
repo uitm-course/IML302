@@ -11,29 +11,30 @@
   <script>
     (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
   </script>
+  <link rel="stylesheet" href="vendor/metro/css/metro-all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="hub-page">
     <header class="hub-header">
       <div>
-        <div class="brand-badge">UiTM Cawangan Kedah · IML302</div>
-        <h1>Exam Practice Hub (Chapters 1–7)</h1>
+        <div class="brand-badge"><span class="mif-school"></span> UiTM Cawangan Kedah · IML302</div>
+        <h1><span class="mif-books fg-blue"></span> Exam Practice Hub (Chapters 1–7)</h1>
         <p class="subtitle">Focused chapter study: <strong>385 Section A MCQs</strong> (shuffled options + explanations), <strong>92 Section B Structured Questions</strong> (interactive rubric + keyword check), <strong>Timed Exam Sim</strong>, <strong>Flashcards</strong>, and <strong>Study Notes</strong>.</p>
       </div>
       <div class="hub-header-actions">
-        <a class="btn btn-primary" href="study-bank.html?mode=sim">⏱ Exam Simulation</a>
-        <a class="btn btn-secondary" href="flashcards.html">Flashcards</a>
-        <a class="btn btn-secondary" href="notes.html">Study Notes</a>
-        <a class="btn btn-secondary" href="study-bank.html?mode=mixer">Mock Mixer →</a>
-        <button id="hubThemeBtn" class="btn btn-ghost" type="button">◐ Theme</button>
+        <a class="btn btn-primary" href="study-bank.html?mode=sim"><span class="mif-alarm"></span> Exam Simulation</a>
+        <a class="btn btn-secondary" href="flashcards.html"><span class="mif-flash-on"></span> Flashcards</a>
+        <a class="btn btn-secondary" href="notes.html"><span class="mif-open-book"></span> Study Notes</a>
+        <a class="btn btn-secondary" href="study-bank.html?mode=mixer"><span class="mif-magic-wand"></span> Mock Mixer <span class="mif-chevron-right"></span></a>
+        <button id="hubThemeBtn" class="btn btn-ghost" type="button"><span class="mif-contrast"></span> Theme</button>
       </div>
     </header>
 
     <section class="hub-summary">
       <div class="overall-card hub-overall">
         <div class="overall-row">
-          <strong>Section A (MCQs)</strong>
+          <strong><span class="mif-question"></span> Section A (MCQs)</strong>
           <strong id="hubSecAPct">0%</strong>
         </div>
         <div class="progress-track">
@@ -44,7 +45,7 @@
 
       <div class="overall-card hub-overall">
         <div class="overall-row">
-          <strong>Section B (Structured)</strong>
+          <strong><span class="mif-assignment"></span> Section B (Structured)</strong>
           <strong id="hubSecBPct">0%</strong>
         </div>
         <div class="progress-track">
@@ -54,10 +55,10 @@
       </div>
 
       <div class="toolbar-group">
-        <button id="hubExportBtn" class="btn btn-secondary btn-sm" type="button">↓ Export</button>
-        <button id="hubImportBtn" class="btn btn-secondary btn-sm" type="button">↑ Import</button>
+        <button id="hubExportBtn" class="btn btn-secondary btn-sm" type="button"><span class="mif-download"></span> Export</button>
+        <button id="hubImportBtn" class="btn btn-secondary btn-sm" type="button"><span class="mif-upload"></span> Import</button>
         <input id="hubImportInput" type="file" accept="application/json,.json" class="hidden" />
-        <button id="hubResetBtn" class="btn btn-danger-ghost btn-sm" type="button">↺ Reset All</button>
+        <button id="hubResetBtn" class="btn btn-danger-ghost btn-sm" type="button"><span class="mif-refresh"></span> Reset All</button>
       </div>
     </section>
 
@@ -65,23 +66,23 @@
       <div class="card">
         <div class="mixer-header" style="margin-bottom:6px;">
           <div>
-            <h3>Weakest Topics Across Chapters 1–7</h3>
+            <h3><span class="mif-target"></span> Weakest Topics Across Chapters 1–7</h3>
             <p class="muted" style="margin:0;">Lowest-accuracy or untried subtopics based on your saved MCQ attempts.</p>
           </div>
-          <a class="btn btn-primary btn-sm" href="study-bank.html?mode=weak-topics" style="text-decoration:none;">Drill 3 Weakest →</a>
+          <a class="btn btn-primary btn-sm" href="study-bank.html?mode=weak-topics" style="text-decoration:none;"><span class="mif-fire"></span> Drill 3 Weakest <span class="mif-chevron-right"></span></a>
         </div>
         <div id="hubWeakTopics" class="weak-topic-list"></div>
       </div>
 
       <div class="card">
-        <h3>Spaced Repetition &amp; Recent Sim</h3>
+        <h3><span class="mif-history"></span> Spaced Repetition &amp; Recent Sim</h3>
         <p class="muted">Missed MCQs resurface after 1 day; mastered ones extend to 3, 7, 14, and 30 days.</p>
         <div class="action-stack" style="margin-bottom:10px;">
           <a id="hubSrsBtn" class="btn btn-secondary" href="study-bank.html?mode=srs" style="text-decoration:none;">
-            Review Due MCQs (0)
+            <span class="mif-loop2"></span> Review Due MCQs (0)
           </a>
           <a class="btn btn-ghost" href="flashcards.html" style="text-decoration:none;">
-            <span id="hubFlashcardsLabel">Practice Key-Term Flashcards</span>
+            <span class="mif-flash-on"></span> <span id="hubFlashcardsLabel">Practice Key-Term Flashcards</span>
           </a>
         </div>
         <div id="hubRecentSim" class="source-note">No timed exam simulation recorded yet.</div>
@@ -169,12 +170,12 @@
           return `
             <article class="hub-card">
               <div class="hub-card-top">
-                <span class="pill pill-primary">Chapter ${ch.chapter}</span>
+                <span class="pill pill-primary"><span class="mif-bookmark"></span> Chapter ${ch.chapter}</span>
                 <span class="pill pill-neutral">${Core.escapeHtml(ch.clo)}</span>
-                <span class="pill pill-accent">${ch.stats.totalMarks} Marks</span>
+                <span class="pill pill-accent"><span class="mif-trophy"></span> ${ch.stats.totalMarks} Marks</span>
               </div>
               <h3>${Core.escapeHtml(ch.title)}</h3>
-              <p class="hub-card-topics">${ch.topics.length} topics · ${countA} MCQs · ${countB} Structured · <a href="notes.html#ch-${ch.chapter}">Study Notes</a></p>
+              <p class="hub-card-topics">${ch.topics.length} topics · ${countA} MCQs · ${countB} Structured · <a href="notes.html#ch-${ch.chapter}"><span class="mif-open-book"></span> Study Notes</a></p>
 
               <div class="hub-card-progress">
                 <div class="overall-row">
@@ -188,10 +189,10 @@
 
               <div class="hub-card-dual-actions">
                 <a class="btn btn-primary btn-sm" href="chapter-${ch.chapter}.html">
-                  Section A Quiz (${countA})
+                  <span class="mif-question"></span> Section A (${countA})
                 </a>
                 <a class="btn btn-secondary btn-sm" href="section-b-${ch.chapter}.html">
-                  Section B (${countB} · ${marksB}m)
+                  <span class="mif-assignment"></span> Section B (${countB} · ${marksB}m)
                 </a>
               </div>
             </article>
@@ -230,7 +231,9 @@
           .join("");
 
         const srsBtn = document.getElementById("hubSrsBtn");
-        srsBtn.textContent = srsDueCount > 0 ? `Review ${srsDueCount} Due MCQ${srsDueCount === 1 ? "" : "s"} →` : "No MCQs Due Yet (Practice Missed in Mixer)";
+        srsBtn.innerHTML = srsDueCount > 0
+          ? `<span class="mif-loop2"></span> Review ${srsDueCount} Due MCQ${srsDueCount === 1 ? "" : "s"} <span class="mif-chevron-right"></span>`
+          : `<span class="mif-checkmark"></span> No MCQs Due Yet (Practice Missed in Mixer)`;
 
         const knownCards = Object.values(progress.flashcards || {}).filter((v) => v === "known").length;
         if (knownCards > 0) {

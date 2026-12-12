@@ -11,43 +11,44 @@
   <script>
     (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
   </script>
+  <link rel="stylesheet" href="vendor/metro/css/metro-all.min.css" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="app-shell">
     <header class="mobile-bar">
       <button id="menuToggleBtn" class="icon-btn" aria-label="Toggle menu" title="Chapters &amp; Settings">
-        ☰
+        <span class="mif-menu"></span>
       </button>
       <div class="mobile-title">
         <strong>IML302 Exam Bank</strong>
         <span id="mobileSubtitle">Chapters 1–7</span>
       </div>
       <button id="themeToggleMobile" class="icon-btn" aria-label="Toggle theme" title="Toggle Dark/Light Theme">
-        ◐
+        <span class="mif-contrast"></span>
       </button>
     </header>
 
     <aside id="sidebar" class="sidebar" aria-label="Course Navigation">
       <div class="sidebar-header">
-        <a class="hub-back-link" href="index.html">← Chapter Quizzes Hub</a>
-        <div class="brand-badge">UiTM · IML302</div>
+        <a class="hub-back-link" href="index.html"><span class="mif-home"></span> Chapter Quizzes Hub</a>
+        <div class="brand-badge"><span class="mif-school"></span> UiTM · IML302</div>
         <h1>Exhaustive Exam Bank</h1>
         <p class="subtitle">Chapters 1–7 · 385 MCQs · 92 Structured · 1,305 Marks</p>
       </div>
 
       <div id="modeTablist" class="mode-switch mode-switch-4" role="tablist" aria-label="Study Mode">
         <button class="mode-btn active" data-mode="chapter" role="tab" aria-selected="true">
-          By Chapter
+          <span class="mif-books"></span> By Chapter
         </button>
         <button class="mode-btn" data-mode="all" role="tab" aria-selected="false">
-          All 385 MCQs
+          <span class="mif-layers"></span> All 385 MCQs
         </button>
         <button class="mode-btn" data-mode="mixer" role="tab" aria-selected="false">
-          Mock Mixer
+          <span class="mif-magic-wand"></span> Mock Mixer
         </button>
         <button class="mode-btn" data-mode="sim" role="tab" aria-selected="false">
-          Exam Sim
+          <span class="mif-alarm"></span> Exam Sim
         </button>
       </div>
 
@@ -59,7 +60,7 @@
       <div class="sidebar-footer">
         <div class="overall-card">
           <div class="overall-row">
-            <span>Overall Progress</span>
+            <span><span class="mif-chart-bars"></span> Overall Progress</span>
             <strong id="overallPercent">0%</strong>
           </div>
           <div class="progress-track">
@@ -69,13 +70,13 @@
         </div>
 
         <div class="footer-actions">
-          <button id="themeToggleBtn" class="btn btn-ghost btn-sm" type="button">◐ Theme</button>
-          <button id="printBtn" class="btn btn-ghost btn-sm" type="button">⎙ Print</button>
-          <button id="resetProgressBtn" class="btn btn-danger-ghost btn-sm" type="button">↺ Reset</button>
+          <button id="themeToggleBtn" class="btn btn-ghost btn-sm" type="button"><span class="mif-contrast"></span> Theme</button>
+          <button id="printBtn" class="btn btn-ghost btn-sm" type="button"><span class="mif-printer"></span> Print</button>
+          <button id="resetProgressBtn" class="btn btn-danger-ghost btn-sm" type="button"><span class="mif-refresh"></span> Reset</button>
         </div>
         <div class="footer-actions" style="margin-top:6px;">
-          <button id="exportProgressBtn" class="btn btn-ghost btn-sm" style="flex:1" type="button">↓ Export</button>
-          <button id="importProgressBtn" class="btn btn-ghost btn-sm" style="flex:1" type="button">↑ Import</button>
+          <button id="exportProgressBtn" class="btn btn-ghost btn-sm" style="flex:1" type="button"><span class="mif-download"></span> Export</button>
+          <button id="importProgressBtn" class="btn btn-ghost btn-sm" style="flex:1" type="button"><span class="mif-upload"></span> Import</button>
           <input id="importProgressInput" type="file" accept="application/json,.json" class="hidden" />
         </div>
       </div>
@@ -96,10 +97,11 @@
           </div>
 
           <div id="timerBox" class="timer-box" aria-label="Study Timer">
+            <span class="mif-alarm"></span>
             <span id="timerDisplay" class="timer-display">00:00</span>
             <div class="timer-controls">
-              <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button">Start</button>
-              <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button">Reset</button>
+              <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-play"></span> Start</button>
+              <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-refresh"></span> Reset</button>
             </div>
           </div>
         </div>
@@ -129,13 +131,13 @@
 
         <div id="viewTablist" class="view-tabs" role="tablist" aria-label="Section Views">
           <button id="tabBtnSecA" class="tab-btn active" data-tab="secA" role="tab" aria-selected="true" aria-controls="panelSecA">
-            Section A: MCQs <span id="tabCountA" class="tab-badge">50</span>
+            <span class="mif-question"></span> Section A: MCQs <span id="tabCountA" class="tab-badge">50</span>
           </button>
           <button id="tabBtnSecB" class="tab-btn" data-tab="secB" role="tab" aria-selected="false" aria-controls="panelSecB">
-            Section B: Structured <span id="tabCountB" class="tab-badge">15</span>
+            <span class="mif-assignment"></span> Section B: Structured <span id="tabCountB" class="tab-badge">15</span>
           </button>
           <button id="tabBtnSummary" class="tab-btn" data-tab="summary" role="tab" aria-selected="false" aria-controls="panelSummary">
-            Topic Breakdown &amp; Weak Spots
+            <span class="mif-chart-bars"></span> Topic Breakdown &amp; Weak Spots
           </button>
         </div>
       </section>
@@ -262,17 +264,17 @@
               <input id="focusModeChk" type="checkbox" checked />
               <span>Quiz Mode (1-by-1)</span>
             </label>
-            <button id="shuffleABtn" class="btn btn-sm btn-secondary" type="button">⇄ Shuffle</button>
-            <button id="submitAllABtn" class="btn btn-sm btn-primary hidden" type="button">Grade Quiz</button>
-            <button id="resetChapterABtn" class="btn btn-sm btn-ghost" type="button">Reset Quiz</button>
+            <button id="shuffleABtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-shuffle"></span> Shuffle</button>
+            <button id="submitAllABtn" class="btn btn-sm btn-primary hidden" type="button"><span class="mif-checkmark"></span> Grade Quiz</button>
+            <button id="resetChapterABtn" class="btn btn-sm btn-ghost" type="button"><span class="mif-refresh"></span> Reset Quiz</button>
           </div>
         </div>
 
         <div id="focusNavA" class="focus-nav hidden">
           <div class="focus-nav-row">
-            <button id="prevMcqBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
+            <button id="prevMcqBtn" class="btn btn-sm btn-secondary" type="button"><span class="mif-chevron-left"></span> Previous</button>
             <span id="focusCounterA" class="focus-counter">Question 1 of 50</span>
-            <button id="nextMcqBtn" class="btn btn-sm btn-primary" type="button">Next Question →</button>
+            <button id="nextMcqBtn" class="btn btn-sm btn-primary" type="button">Next Question <span class="mif-chevron-right"></span></button>
           </div>
           <div class="progress-track quiz-progress-track">
             <div id="quizProgressBar" class="progress-fill" style="width: 0%"></div>
@@ -322,16 +324,16 @@
             <p class="muted">Target only what you haven't mastered yet (opens as a fresh drill).</p>
             <div class="action-stack">
               <button id="drillWrongBtn" class="btn btn-primary" type="button">
-                Drill Wrong / Missed MCQs
+                <span class="mif-loop2"></span> Drill Wrong / Missed MCQs
               </button>
               <button id="drillFlaggedBtn" class="btn btn-secondary" type="button">
-                Review Flagged MCQs
+                <span class="mif-star-full"></span> Review Flagged MCQs
               </button>
               <button id="jumpUngradedBBtn" class="btn btn-secondary" type="button">
-                Jump to Ungraded Section B Questions
+                <span class="mif-assignment"></span> Jump to Ungraded Section B Questions
               </button>
               <a id="openNotesLink" class="btn btn-ghost" href="notes.html" style="text-decoration:none;">
-                Open Study Notes →
+                <span class="mif-open-book"></span> Open Study Notes <span class="mif-chevron-right"></span>
               </a>
             </div>
             <div class="source-note">
