@@ -1,0 +1,252 @@
+{
+  "c1_a1": {
+    "A": "Information Services handles frontline patron interactions like reference help, circulation, and user education rather than back-end cataloging and processing.",
+    "C": "Circulation Services is a frontline Information Services unit managing book loans, returns, and holds rather than back-end acquisitions or cataloging.",
+    "D": "Referral Services connect patrons to external agencies or specialists rather than acquiring, classifying, and labeling library materials."
+  },
+  "c1_a2": {
+    "A": "Assigning call numbers and creating MARC records are back-end cataloging tasks performed by Technical Services, not frontline Information Services.",
+    "B": "Purchasing serials and database licenses is an acquisitions function within Technical Services before materials reach patrons.",
+    "D": "Physical binding, barcoding, and archival preservation are Technical Services processing tasks that prepare and maintain the collection."
+  },
+  "c1_a3": {
+    "A": "Without accurate call numbers and cataloging from Technical Services, patrons cannot reliably locate items through the OPAC.",
+    "C": "Circulation Services manages lending and returns and cannot replace Technical Services' cataloging, acquisitions, and processing work.",
+    "D": "Disorganized, uncataloged materials make independent research harder rather than turning patrons into independent researchers."
+  },
+  "c1_a4": {
+    "A": "Information, Instructional, and Guidance services operate cooperatively during patron interactions rather than in strict isolation.",
+    "B": "Librarians routinely combine multiple service categories—such as answering a query while teaching search filters—within a single visit.",
+    "D": "All library users, including undergraduates and public patrons, can receive integrated information, instruction, and guidance services."
+  },
+  "c1_a5": {
+    "A": "IFLA is the international federation of library associations and did not formulate this specific ALA-RUSA definition of information services.",
+    "C": "UNESCO promotes global education, science, and culture policies rather than issuing this specific RUSA operational definition of reference work.",
+    "D": "Persatuan Pustakawan Malaysia (PPM) is Malaysia's national library association and did not author this classic American definition."
+  },
+  "c1_a6": {
+    "A": "Information Provision is one of the four Key Functions of Reference Services, supplying accurate answers and data to patrons.",
+    "B": "Search Assistance is one of the four Key Functions of Reference Services, helping users locate information across library tools.",
+    "C": "Resource Recommendation is one of the four Key Functions of Reference Services, guiding users toward relevant sources."
+  },
+  "c1_a7": {
+    "A": "User Support focuses on helping patrons navigate library systems and resolve immediate barriers rather than specifically fostering independent lifelong learning.",
+    "C": "Resource Facilitation focuses on connecting users to needed materials and external services rather than teaching self-reliant evaluation skills.",
+    "D": "Research Enhancement supports deeper scholarly inquiry and literature retrieval rather than specifically defining the general educational role."
+  },
+  "c1_a8": {
+    "B": "Samuel Swett Green (1876) advocated personal relations between librarians and readers rather than formulating Rothstein's three-variety taxonomy.",
+    "C": "James Wyer (1930) proposed the Conservative, Moderate, and Liberal philosophies of reference service rather than the Three Varieties.",
+    "D": "Thomas Childers is known for defining Information and Referral (I&R) services rather than categorizing reference into these three varieties."
+  },
+  "c1_a9": {
+    "A": "Automated security gates protect physical collections from theft but do not actively transform libraries into hubs of learning and inquiry.",
+    "C": "Restricting book loans limits patron access to materials rather than fostering active learning and inquiry.",
+    "D": "Eliminating print journals alters collection format and reduces print access without turning the library into a learning hub."
+  },
+  "c1_a10": {
+    "A": "Fee-Based Brokering serves specialized, often corporate clients for a fee and represents a minor share of desk traffic.",
+    "C": "Direct Agency Referrals occur when inquiries fall outside library holdings and are less frequent than quick factual questions.",
+    "D": "Bibliographic Verification checks incomplete or distorted citations and occurs less frequently than everyday ready-reference queries."
+  },
+  "c1_a11": {
+    "A": "Complexity, multi-day synthesis, and external interviews describe extended research or referral work rather than quick ready-reference queries.",
+    "C": "Cost-recovery, commercial licensing, and patent searching characterize fee-based information brokering rather than ready reference.",
+    "D": "Confidentiality, clinical therapy, and profiling mix clinical bibliotherapy and SDI concepts that do not define ready-reference questions."
+  },
+  "c1_a12": {
+    "A": "A Directory Inquiry looks up contact details or listings of people, organizations, or businesses rather than a scientific definition.",
+    "C": "Bibliographic Verification confirms or corrects publication metadata such as authors, dates, and DOIs rather than explaining concepts.",
+    "D": "Information & Referral links patrons to external agencies or community services rather than answering encyclopedia questions."
+  },
+  "c1_a13": {
+    "A": "Factual Information covers isolated facts like dates, statistics, or capitals rather than organized contact listings from a directory.",
+    "B": "Brief Explanation provides a short conceptual overview from an encyclopedia rather than business addresses and phone numbers.",
+    "D": "A Research Question requires multi-source synthesis and complex searching rather than a quick lookup in a business directory."
+  },
+  "c1_a14": {
+    "A": "Speed of delivery and shelf placement relate to circulation logistics and DDS turnaround rather than citation verification.",
+    "C": "Patron privacy and fee collection relate to ethical data handling and brokering rather than verifying bibliographic details.",
+    "D": "Keyword expansion and Boolean nesting are database search techniques rather than criteria for verifying existing citations."
+  },
+  "c1_a15": {
+    "A": "Discarding an obscure citation leaves the patron's scholarly verification need unresolved instead of pursuing alternative sources.",
+    "C": "Placing a patron on an SDI profile provides ongoing alerts for future publications rather than verifying an existing conference paper.",
+    "D": "Referring the patron to a social service agency addresses community or welfare needs (I&R), not academic citation verification."
+  },
+  "c1_a16": {
+    "A": "This reverses the two services: ILL borrows from partner libraries while DDS purchases copies from commercial suppliers.",
+    "C": "Both ILL and DDS can supply either digital article copies or physical items depending on library agreements and vendor offerings.",
+    "D": "DDS typically involves commercial purchase or vendor fees, whereas ILL is usually free or subsidized through library consortia."
+  },
+  "c1_a17": {
+    "A": "Samuel Swett Green is recognized for his 1876 paper on personal relations with readers, not this definition of I&R services.",
+    "B": "Samuel Rothstein categorized reference services into three varieties rather than formulating this Information and Referral definition.",
+    "D": "James Wyer authored the 1930 philosophies of reference service (Conservative, Moderate, Liberal) rather than defining I&R."
+  },
+  "c1_a18": {
+    "A": "Law firm libraries serve legal practitioners with specialized legal research rather than providing broad community I&R services.",
+    "C": "Rare book archives preserve historical and special collections rather than linking citizens to local social and government agencies.",
+    "D": "Corporate patent offices focus on intellectual property searches for businesses rather than public community referrals."
+  },
+  "c1_a19": {
+    "A": "Providing information about agencies only gives the patron names, addresses, or phone numbers without contacting the agency or booking an appointment.",
+    "C": "Ready reference verification checks brief factual details using standard reference tools rather than coordinating external housing aid.",
+    "D": "Fee-based brokering performs paid specialized research for clients rather than connecting families with community housing agencies."
+  },
+  "c1_a20": {
+    "A": "Quick two-minute queries are ready-reference questions, whereas research questions require sustained, multi-source investigation.",
+    "C": "Patrons are encouraged and taught to use electronic databases independently rather than being prohibited from searching them.",
+    "D": "Research questions demand synthesizing multiple scholarly sources rather than relying on a single dictionary entry."
+  },
+  "c1_a21": {
+    "A": "A Local Online Catalog (OPAC) indexes only the holdings of a single library or campus system rather than nationwide collections.",
+    "C": "A Fee-Based Patent Broker conducts paid intellectual property searches rather than serving as a shared national catalog utility.",
+    "D": "An Electronic Bulletin Board posts announcements or orientation notices rather than comprehensive nationwide library holdings records."
+  },
+  "c1_a22": {
+    "A": "Standard reference desk assistance is provided free of charge as a core library mission rather than being legally restricted to paid service.",
+    "C": "Students receive standard reference and database access free through tuition and library budgets without paying brokering fees.",
+    "D": "Fee-based brokering is an optional specialized service for external or complex needs and never replaces basic Library Orientation."
+  },
+  "c1_a23": {
+    "A": "Both User Education Programs and Instructional Services belong to frontline Information Services, not back-end Technical Services.",
+    "C": "Both User Education and Instructional Services serve all user groups—students, faculty, and community patrons—rather than being segregated.",
+    "D": "Bibliographic Instruction is one component within User Education Programs rather than something replaced by it."
+  },
+  "c1_a24": {
+    "A": "Providing information on library services and holdings is one of the stated aims of a User Education Program.",
+    "B": "Familiarizing users with the physical layout of the library is a core aim achieved through orientation and tours.",
+    "C": "Creating awareness of specialized library services is one of the five aims of User Education Programs."
+  },
+  "c1_a25": {
+    "B": "User Education treats print and electronic resources as complementary tools rather than claiming physical books are always superior.",
+    "C": "Effective User Education uses diverse formal and informal methods—including tours, point-of-use help, and digital guides—not only lectures.",
+    "D": "User Education encourages independent searching while keeping reference staff welcoming and available whenever patrons need help."
+  },
+  "c1_a26": {
+    "A": "Clinical psychotherapy facilitation belongs to clinical bibliotherapy supervised by mental health professionals, not library orientation.",
+    "C": "Commercial document purchasing describes Document Delivery Service (DDS) rather than an orientation method for new users.",
+    "D": "SDI algorithm matching is an automated current-awareness guidance service rather than a library orientation technique."
+  },
+  "c1_a27": {
+    "A": "Library Orientation introduces physical spaces, rules, and layout rather than focusing on searching local indexes and catalogs.",
+    "C": "Reader's Advisory recommends fiction or non-fiction books based on personal taste rather than teaching local catalog mechanics.",
+    "D": "Term Paper Counselling provides individualized research planning for assignments rather than focusing on general institutional tools."
+  },
+  "c1_a28": {
+    "A": "Opening hours and printing rules are basic orientation details rather than the disciplinary scope of Bibliographic Instruction.",
+    "C": "Self-guided audio tours are a Library Orientation method rather than the delivery mode of Bibliographic Instruction.",
+    "D": "Bibliographic Instruction actively incorporates electronic databases, online indexes, and Internet resources alongside print tools."
+  },
+  "c1_a29": {
+    "B": "Both course-related and course-integrated instruction are core academic library practices rather than high school or public library exclusives.",
+    "C": "Course-integrated instruction is formally embedded into the academic curriculum through faculty partnership, not a commercial fee-based service.",
+    "D": "The two terms differ in depth: course-related supports a single course need while course-integrated embeds multiple modules into the syllabus."
+  },
+  "c1_a30": {
+    "A": "Collaborative Learning describes group-based pedagogical activities rather than a one-shot 50-minute library lecture.",
+    "C": "Point-of-Use Brokering is not an established term; point-of-use refers to informal on-demand help at the desk or stacks.",
+    "D": "Tiered Consultation describes dividing ready reference from in-depth office consultations rather than a single-period class session."
+  },
+  "c1_a31": {
+    "A": "Acquisitions, Cataloging, Processing, and Circulation represent back-end Technical Services and lending operations rather than literacy skills.",
+    "C": "Profiling, Matching, Notification, and Delivery describe the workflow of Selective Dissemination of Information (SDI), not literacy instruction.",
+    "D": "Assessment, Selection, Facilitation, and Integration are the four sequential steps of Bibliotherapy implementation."
+  },
+  "c1_a32": {
+    "B": "Formal video production is a pre-recorded instructional format rather than spontaneous, on-demand interaction at the desk or stacks.",
+    "C": "Electronic bulletin board announcements broadcast general orientation updates rather than delivering personalized one-on-one instruction.",
+    "D": "Self-guided workbook simulations are structured independent exercises rather than spontaneous point-of-use help from a librarian."
+  },
+  "c1_a33": {
+    "A": "Direct agency referral (I&R) connects patrons with external community or government agencies rather than providing academic project tutorials.",
+    "C": "Fee-based brokering delivers paid specialized research for external clients rather than academic consultation tutorials.",
+    "D": "Multi-media orientation introduces general library spaces and rules rather than offering scholarly project tutorials."
+  },
+  "c1_a34": {
+    "A": "This reverses their roles: Instructional Services teach database syntax and search skills, while Guidance Services recommend readings.",
+    "C": "Guidance Services rely heavily on personal interviews and consultations between the librarian and the patron.",
+    "D": "Guidance Services depend on human judgment and consultative dialogue rather than zero-involvement automation."
+  },
+  "c1_a35": {
+    "A": "Personalized Advice is one of the four Guidance execution mechanisms, tailoring suggestions to the user's specific need.",
+    "B": "Selection Assistance is one of the four Guidance mechanisms, helping patrons choose suitable books or databases.",
+    "C": "Interpretative Assistance is one of the four Guidance mechanisms, helping users understand and evaluate unfamiliar materials."
+  },
+  "c1_a36": {
+    "A": "Sending an ILL request borrows an already-identified item from another library rather than assessing a reader's tastes.",
+    "C": "SDI computer algorithms deliver automated scholarly alerts for researchers rather than conducting a reader's advisory conversation.",
+    "D": "A 50-minute classroom lecture is a formal group instruction session rather than a personalized reader's advisory interview."
+  },
+  "c1_a37": {
+    "B": "Both clinical and developmental bibliotherapy use carefully selected fiction, poetry, or non-fiction rather than strictly medical textbooks.",
+    "C": "Clinical bibliotherapy requires supervision by mental health professionals, whereas developmental bibliotherapy supports general personal growth in libraries or schools.",
+    "D": "Clinical bibliotherapy addresses psychological healing rather than academic citations, and developmental bibliotherapy supports life growth rather than job directories."
+  },
+  "c1_a38": {
+    "A": "Selection cannot precede Assessment because the librarian must first assess the patron's needs before choosing suitable texts.",
+    "C": "Profiling, Matching, Notification, and Delivery are the steps of Selective Dissemination of Information (SDI), not Bibliotherapy.",
+    "D": "Facilitation cannot come first because guided reading discussion requires prior assessment of needs and selection of materials."
+  },
+  "c1_a39": {
+    "B": "ILL Loans, DDS Purchases, and Fee-Based Brokering are Information Provision/acquisition services rather than Term Paper Counselling formats.",
+    "C": "Guided Tours, Audio Tours, and Electronic Bulletin Boards are Library Orientation methods rather than Term Paper Counselling forms.",
+    "D": "Acquisitions, Cataloging, and Preservation are Technical Services collection-building functions rather than student research counselling."
+  },
+  "c1_a40": {
+    "A": "Clinical psychotherapy sessions belong to clinical bibliotherapy, not an automated SDI matching cycle.",
+    "C": "Physical shelf browsing is manual patron exploration rather than the algorithmic matching of new database entries to interest profiles.",
+    "D": "Purchasing an agency directory builds a ready-reference or I&R collection rather than executing SDI profile matching."
+  },
+  "c1_a41": {
+    "A": "The World Wide Web was invented in the late 20th century (1989–1990s), over a century after reference service began.",
+    "C": "Facebook and Twitter launched in the 2000s, long after the 19th-century emergence of modern reference work.",
+    "D": "Commercial document delivery companies developed much later in the 20th century rather than triggering 19th-century reference services."
+  },
+  "c1_a42": {
+    "A": "*Journal of Documentation* was founded in 1945 in the UK and could not have published Green's 1876 paper.",
+    "C": "*Information Science Quarterly* is not the historic 1876 publication venue for Samuel Swett Green's seminal paper.",
+    "D": "*Malaysian Journal of Library & Information Science* was established in 1996, well over a century after Green's 1876 paper."
+  },
+  "c1_a43": {
+    "A": "Finding information and presenting it to users was explicitly included in Green's 1876 guidance to librarians.",
+    "B": "Instructing users in encyclopedias and book indexes was one of Green's core 1876 recommendations.",
+    "C": "Inviting users to ask for help when needed information is not readily found was central to Green's 1876 paper."
+  },
+  "c1_a44": {
+    "A": "Tiered reference reorganized how help was delivered rather than eliminating reference assistance altogether.",
+    "C": "Tiered reference separates quick directional/ready-reference help from deep consultation; it does not merge Technical Services with security.",
+    "D": "Tiered academic reference desks provide ready-reference assistance free of charge rather than charging fees for every question."
+  },
+  "c1_a45": {
+    "A": "Electronic cataloguing utilities expanded access across external library networks rather than confining patrons to local shelves.",
+    "C": "Cataloguing utilities complement and link into online databases rather than eliminating the need for them.",
+    "D": "Electronic utilities replaced physical print card catalogs with networked digital records, not the other way around."
+  },
+  "c1_a46": {
+    "A": "Social media platforms emerged in the 2000s, decades after electronic reference began in the 1960s.",
+    "C": "Smartphone OPAC apps appeared in the mobile era of the 2000s–2010s rather than originating electronic reference.",
+    "D": "Email reference desks began in the late 1980s (around 1986), not in 1960 when batch computer systems were starting."
+  },
+  "c1_a47": {
+    "A": "Scopus and ScienceDirect were launched by Elsevier in the late 1990s–2000s, decades after the pioneering 1960s retrieval systems.",
+    "C": "Google Scholar launched in 2004 and WorldCat emerged from OCLC in the 1970s, not as 1960s corporate online systems.",
+    "D": "JSTOR began in 1995 and PubMed launched in 1996–1997, long after Dialog and ORBIT pioneered online searching in the 1960s."
+  },
+  "c1_a48": {
+    "A": "Print card catalogs and postal mail are manual, offline tools that preceded interactive electronic searching.",
+    "C": "Fax machines and microfiche readers transmit static page images rather than supporting interactive remote database querying.",
+    "D": "Audio cassette tours and bulletin boards are library orientation tools rather than technologies enabling interactive online searching."
+  },
+  "c1_a49": {
+    "A": "Email reference did not begin in the late 1960s (before widespread internet email), and *Reference Hub* was not the dominant 1990s name.",
+    "C": "Mid-1970s librarians used mediated command-line searches like ORBIT rather than public email desks, and *ORBIT Desk* was not the 1990s label.",
+    "D": "Academic email reference predated the early 2000s by over a decade, and Facebook launched in 2004 rather than the early 1990s."
+  },
+  "c1_a50": {
+    "A": "Conservative (Minimum) philosophy restricts the librarian to pointing toward catalogs or tools so patrons conduct their own searches.",
+    "B": "Moderate (Middling) philosophy balances instruction with partial assistance rather than having the librarian complete and synthesize the entire search.",
+    "D": "Cooperative (Tiered) is not one of James Wyer's (1930) three classic philosophies (Conservative, Moderate, Liberal)."
+  }
+}

@@ -48,7 +48,12 @@ window.IML302_EXAMS = {
             "D": "Referral Services"
           },
           "answer": "B",
-          "explanation": "Technical Services works behind the scenes on acquiring, cataloging, classifying, and labeling materials so they are discoverable, whereas Information Services handles frontline patron assistance."
+          "explanation": "Technical Services works behind the scenes on acquiring, cataloging, classifying, and labeling materials so they are discoverable, whereas Information Services handles frontline patron assistance.",
+          "wrongExplanations": {
+            "A": "Information Services handles frontline patron interactions like reference help, circulation, and user education rather than back-end cataloging and processing.",
+            "C": "Circulation Services is a frontline Information Services unit managing book loans, returns, and holds rather than back-end acquisitions or cataloging.",
+            "D": "Referral Services connect patrons to external agencies or specialists rather than acquiring, classifying, and labeling library materials."
+          }
         },
         {
           "number": 2,
@@ -61,7 +66,12 @@ window.IML302_EXAMS = {
             "D": "Physical binding, barcoding, and archival preservation"
           },
           "answer": "C",
-          "explanation": "Borrowing/returning books (Circulation), reference help, and user education are frontline Information Services tasks; cataloging, acquisitions, and physical binding belong to Technical Services."
+          "explanation": "Borrowing/returning books (Circulation), reference help, and user education are frontline Information Services tasks; cataloging, acquisitions, and physical binding belong to Technical Services.",
+          "wrongExplanations": {
+            "A": "Assigning call numbers and creating MARC records are back-end cataloging tasks performed by Technical Services, not frontline Information Services.",
+            "B": "Purchasing serials and database licenses is an acquisitions function within Technical Services before materials reach patrons.",
+            "D": "Physical binding, barcoding, and archival preservation are Technical Services processing tasks that prepare and maintain the collection."
+          }
         },
         {
           "number": 3,
@@ -74,7 +84,12 @@ window.IML302_EXAMS = {
             "D": "Patrons become independent researchers immediately."
           },
           "answer": "B",
-          "explanation": "In the Restaurant Analogy, Technical Services is the kitchen preparing resources and Information Services is the waiter serving them; if the kitchen fails to organize materials, the waiter cannot find or serve them to patrons."
+          "explanation": "In the Restaurant Analogy, Technical Services is the kitchen preparing resources and Information Services is the waiter serving them; if the kitchen fails to organize materials, the waiter cannot find or serve them to patrons.",
+          "wrongExplanations": {
+            "A": "Without accurate call numbers and cataloging from Technical Services, patrons cannot reliably locate items through the OPAC.",
+            "C": "Circulation Services manages lending and returns and cannot replace Technical Services' cataloging, acquisitions, and processing work.",
+            "D": "Disorganized, uncataloged materials make independent research harder rather than turning patrons into independent researchers."
+          }
         },
         {
           "number": 4,
@@ -87,7 +102,12 @@ window.IML302_EXAMS = {
             "D": "Only postgraduate students receive all three"
           },
           "answer": "C",
-          "explanation": "They integrate together—guiding what, teaching how, providing answers"
+          "explanation": "They integrate together—guiding what, teaching how, providing answers",
+          "wrongExplanations": {
+            "A": "Information, Instructional, and Guidance services operate cooperatively during patron interactions rather than in strict isolation.",
+            "B": "Librarians routinely combine multiple service categories—such as answering a query while teaching search filters—within a single visit.",
+            "D": "All library users, including undergraduates and public patrons, can receive integrated information, instruction, and guidance services."
+          }
         },
         {
           "number": 5,
@@ -100,7 +120,12 @@ window.IML302_EXAMS = {
             "D": "Persatuan Pustakawan Malaysia (PPM)"
           },
           "answer": "B",
-          "explanation": "The American Library Association's Reference and User Services Association (ALA-RUSA) formulated this comprehensive definition covering personal assistance, directories, signs, reader's advisory, anticipation of user needs, and electronic access."
+          "explanation": "The American Library Association's Reference and User Services Association (ALA-RUSA) formulated this comprehensive definition covering personal assistance, directories, signs, reader's advisory, anticipation of user needs, and electronic access.",
+          "wrongExplanations": {
+            "A": "IFLA is the international federation of library associations and did not formulate this specific ALA-RUSA definition of information services.",
+            "C": "UNESCO promotes global education, science, and culture policies rather than issuing this specific RUSA operational definition of reference work.",
+            "D": "Persatuan Pustakawan Malaysia (PPM) is Malaysia's national library association and did not author this classic American definition."
+          }
         },
         {
           "number": 6,
@@ -113,7 +138,12 @@ window.IML302_EXAMS = {
             "D": "Physical Book Binding"
           },
           "answer": "D",
-          "explanation": "Physical Book Binding belongs to Technical Services (back-end processing/preservation), whereas the four Key Functions of Reference Services are Information Provision, Search Assistance, Resource Recommendation, and Instruction & Education."
+          "explanation": "Physical Book Binding belongs to Technical Services (back-end processing/preservation), whereas the four Key Functions of Reference Services are Information Provision, Search Assistance, Resource Recommendation, and Instruction & Education.",
+          "wrongExplanations": {
+            "A": "Information Provision is one of the four Key Functions of Reference Services, supplying accurate answers and data to patrons.",
+            "B": "Search Assistance is one of the four Key Functions of Reference Services, helping users locate information across library tools.",
+            "C": "Resource Recommendation is one of the four Key Functions of Reference Services, guiding users toward relevant sources."
+          }
         },
         {
           "number": 7,
@@ -126,7 +156,12 @@ window.IML302_EXAMS = {
             "D": "Research Enhancement"
           },
           "answer": "B",
-          "explanation": "Educational Role specifically aims to teach patrons how to independently locate and evaluate information, fostering lifelong learning and self-reliance."
+          "explanation": "Educational Role specifically aims to teach patrons how to independently locate and evaluate information, fostering lifelong learning and self-reliance.",
+          "wrongExplanations": {
+            "A": "User Support focuses on helping patrons navigate library systems and resolve immediate barriers rather than specifically fostering independent lifelong learning.",
+            "C": "Resource Facilitation focuses on connecting users to needed materials and external services rather than teaching self-reliant evaluation skills.",
+            "D": "Research Enhancement supports deeper scholarly inquiry and literature retrieval rather than specifically defining the general educational role."
+          }
         },
         {
           "number": 8,
@@ -139,7 +174,12 @@ window.IML302_EXAMS = {
             "D": "Thomas Childers"
           },
           "answer": "A",
-          "explanation": "Samuel Rothstein categorized Reference Services into three core varieties: Provision of Information, Instruction in the use of libraries/sources, and Guidance in the choice of library materials."
+          "explanation": "Samuel Rothstein categorized Reference Services into three core varieties: Provision of Information, Instruction in the use of libraries/sources, and Guidance in the choice of library materials.",
+          "wrongExplanations": {
+            "B": "Samuel Swett Green (1876) advocated personal relations between librarians and readers rather than formulating Rothstein's three-variety taxonomy.",
+            "C": "James Wyer (1930) proposed the Conservative, Moderate, and Liberal philosophies of reference service rather than the Three Varieties.",
+            "D": "Thomas Childers is known for defining Information and Referral (I&R) services rather than categorizing reference into these three varieties."
+          }
         },
         {
           "number": 9,
@@ -152,7 +192,12 @@ window.IML302_EXAMS = {
             "D": "Eliminating print journals"
           },
           "answer": "B",
-          "explanation": "Reference Services transform libraries from passive book repositories into active, dynamic hubs of learning and inquiry by connecting users with resources and skills."
+          "explanation": "Reference Services transform libraries from passive book repositories into active, dynamic hubs of learning and inquiry by connecting users with resources and skills.",
+          "wrongExplanations": {
+            "A": "Automated security gates protect physical collections from theft but do not actively transform libraries into hubs of learning and inquiry.",
+            "C": "Restricting book loans limits patron access to materials rather than fostering active learning and inquiry.",
+            "D": "Eliminating print journals alters collection format and reduces print access without turning the library into a learning hub."
+          }
         },
         {
           "number": 10,
@@ -165,7 +210,12 @@ window.IML302_EXAMS = {
             "D": "Bibliographic Verification"
           },
           "answer": "B",
-          "explanation": "Answer Ready Reference Questions—quick factual queries answered with 1–2 reference tools—make up the majority of inquiries at public and academic reference desks."
+          "explanation": "Answer Ready Reference Questions—quick factual queries answered with 1–2 reference tools—make up the majority of inquiries at public and academic reference desks.",
+          "wrongExplanations": {
+            "A": "Fee-Based Brokering serves specialized, often corporate clients for a fee and represents a minor share of desk traffic.",
+            "C": "Direct Agency Referrals occur when inquiries fall outside library holdings and are less frequent than quick factual questions.",
+            "D": "Bibliographic Verification checks incomplete or distorted citations and occurs less frequently than everyday ready-reference queries."
+          }
         },
         {
           "number": 11,
@@ -178,7 +228,12 @@ window.IML302_EXAMS = {
             "D": "Confidentiality, clinical therapy, and profiling"
           },
           "answer": "B",
-          "explanation": "Ready Reference questions are characterized by Conciseness (brief direct answers), Efficiency (resolved quickly without prolonged research), and Accessibility (answered with standard tools like dictionaries, almanacs, and directories)."
+          "explanation": "Ready Reference questions are characterized by Conciseness (brief direct answers), Efficiency (resolved quickly without prolonged research), and Accessibility (answered with standard tools like dictionaries, almanacs, and directories).",
+          "wrongExplanations": {
+            "A": "Complexity, multi-day synthesis, and external interviews describe extended research or referral work rather than quick ready-reference queries.",
+            "C": "Cost-recovery, commercial licensing, and patent searching characterize fee-based information brokering rather than ready reference.",
+            "D": "Confidentiality, clinical therapy, and profiling mix clinical bibliotherapy and SDI concepts that do not define ready-reference questions."
+          }
         },
         {
           "number": 12,
@@ -191,7 +246,12 @@ window.IML302_EXAMS = {
             "D": "Information & Referral"
           },
           "answer": "B",
-          "explanation": "Pulling a short conceptual entry like 'What is photosynthesis?' from an encyclopedia is a Brief Explanation, one of the three Ready Reference examples alongside Factual Information and Directory Inquiries."
+          "explanation": "Pulling a short conceptual entry like 'What is photosynthesis?' from an encyclopedia is a Brief Explanation, one of the three Ready Reference examples alongside Factual Information and Directory Inquiries.",
+          "wrongExplanations": {
+            "A": "A Directory Inquiry looks up contact details or listings of people, organizations, or businesses rather than a scientific definition.",
+            "C": "Bibliographic Verification confirms or corrects publication metadata such as authors, dates, and DOIs rather than explaining concepts.",
+            "D": "Information & Referral links patrons to external agencies or community services rather than answering encyclopedia questions."
+          }
         },
         {
           "number": 13,
@@ -204,7 +264,12 @@ window.IML302_EXAMS = {
             "D": "Research Question"
           },
           "answer": "C",
-          "explanation": "Looking up names, addresses, and phone numbers of local firms in a business directory is a Directory Inquiry under Ready Reference."
+          "explanation": "Looking up names, addresses, and phone numbers of local firms in a business directory is a Directory Inquiry under Ready Reference.",
+          "wrongExplanations": {
+            "A": "Factual Information covers isolated facts like dates, statistics, or capitals rather than organized contact listings from a directory.",
+            "B": "Brief Explanation provides a short conceptual overview from an encyclopedia rather than business addresses and phone numbers.",
+            "D": "A Research Question requires multi-source synthesis and complex searching rather than a quick lookup in a business directory."
+          }
         },
         {
           "number": 14,
@@ -217,7 +282,12 @@ window.IML302_EXAMS = {
             "D": "Keyword expansion and Boolean nesting"
           },
           "answer": "B",
-          "explanation": "Bibliographic Verification upholds scholarly integrity by checking two critical aspects: Accuracy in Citations (authors, titles, dates) and Completeness of Records (page numbers, publisher, edition)."
+          "explanation": "Bibliographic Verification upholds scholarly integrity by checking two critical aspects: Accuracy in Citations (authors, titles, dates) and Completeness of Records (page numbers, publisher, edition).",
+          "wrongExplanations": {
+            "A": "Speed of delivery and shelf placement relate to circulation logistics and DDS turnaround rather than citation verification.",
+            "C": "Patron privacy and fee collection relate to ethical data handling and brokering rather than verifying bibliographic details.",
+            "D": "Keyword expansion and Boolean nesting are database search techniques rather than criteria for verifying existing citations."
+          }
         },
         {
           "number": 15,
@@ -230,7 +300,12 @@ window.IML302_EXAMS = {
             "D": "Refer the patron to a social service agency"
           },
           "answer": "B",
-          "explanation": "Contact conference organizers or reach out to other holding libraries"
+          "explanation": "Contact conference organizers or reach out to other holding libraries",
+          "wrongExplanations": {
+            "A": "Discarding an obscure citation leaves the patron's scholarly verification need unresolved instead of pursuing alternative sources.",
+            "C": "Placing a patron on an SDI profile provides ongoing alerts for future publications rather than verifying an existing conference paper.",
+            "D": "Referring the patron to a social service agency addresses community or welfare needs (I&R), not academic citation verification."
+          }
         },
         {
           "number": 16,
@@ -243,7 +318,12 @@ window.IML302_EXAMS = {
             "D": "DDS is exclusively free; ILL always charges commercial fees."
           },
           "answer": "B",
-          "explanation": "ILL borrows from libraries; DDS purchases from commercial suppliers when unavailable or too slow"
+          "explanation": "ILL borrows from libraries; DDS purchases from commercial suppliers when unavailable or too slow",
+          "wrongExplanations": {
+            "A": "This reverses the two services: ILL borrows from partner libraries while DDS purchases copies from commercial suppliers.",
+            "C": "Both ILL and DDS can supply either digital article copies or physical items depending on library agreements and vendor offerings.",
+            "D": "DDS typically involves commercial purchase or vendor fees, whereas ILL is usually free or subsidized through library consortia."
+          }
         },
         {
           "number": 17,
@@ -256,7 +336,12 @@ window.IML302_EXAMS = {
             "D": "James Wyer"
           },
           "answer": "C",
-          "explanation": "Thomas Childers defined the goal of Information and Referral (I&R) services as linking a person with a need to external resources outside the library that can meet that need."
+          "explanation": "Thomas Childers defined the goal of Information and Referral (I&R) services as linking a person with a need to external resources outside the library that can meet that need.",
+          "wrongExplanations": {
+            "A": "Samuel Swett Green is recognized for his 1876 paper on personal relations with readers, not this definition of I&R services.",
+            "B": "Samuel Rothstein categorized reference services into three varieties rather than formulating this Information and Referral definition.",
+            "D": "James Wyer authored the 1930 philosophies of reference service (Conservative, Moderate, Liberal) rather than defining I&R."
+          }
         },
         {
           "number": 18,
@@ -269,7 +354,12 @@ window.IML302_EXAMS = {
             "D": "Corporate patent offices"
           },
           "answer": "B",
-          "explanation": "Information and Referral (I&R) services are a hallmark function of public libraries, connecting citizens with community organizations, social agencies, and government offices."
+          "explanation": "Information and Referral (I&R) services are a hallmark function of public libraries, connecting citizens with community organizations, social agencies, and government offices.",
+          "wrongExplanations": {
+            "A": "Law firm libraries serve legal practitioners with specialized legal research rather than providing broad community I&R services.",
+            "C": "Rare book archives preserve historical and special collections rather than linking citizens to local social and government agencies.",
+            "D": "Corporate patent offices focus on intellectual property searches for businesses rather than public community referrals."
+          }
         },
         {
           "number": 19,
@@ -282,7 +372,12 @@ window.IML302_EXAMS = {
             "D": "Fee-based brokering"
           },
           "answer": "B",
-          "explanation": "Because the librarian actively contacts the housing agency to verify assistance and schedules an appointment rather than just giving a phone number, this is a Direct Referral to agencies."
+          "explanation": "Because the librarian actively contacts the housing agency to verify assistance and schedules an appointment rather than just giving a phone number, this is a Direct Referral to agencies.",
+          "wrongExplanations": {
+            "A": "Providing information about agencies only gives the patron names, addresses, or phone numbers without contacting the agency or booking an appointment.",
+            "C": "Ready reference verification checks brief factual details using standard reference tools rather than coordinating external housing aid.",
+            "D": "Fee-based brokering performs paid specialized research for clients rather than connecting families with community housing agencies."
+          }
         },
         {
           "number": 20,
@@ -295,7 +390,12 @@ window.IML302_EXAMS = {
             "D": "Because it relies solely on a single dictionary"
           },
           "answer": "B",
-          "explanation": "Needs are broader/complex/less concretely defined, requiring dialogue"
+          "explanation": "Needs are broader/complex/less concretely defined, requiring dialogue",
+          "wrongExplanations": {
+            "A": "Quick two-minute queries are ready-reference questions, whereas research questions require sustained, multi-source investigation.",
+            "C": "Patrons are encouraged and taught to use electronic databases independently rather than being prohibited from searching them.",
+            "D": "Research questions demand synthesizing multiple scholarly sources rather than relying on a single dictionary entry."
+          }
         },
         {
           "number": 21,
@@ -308,7 +408,12 @@ window.IML302_EXAMS = {
             "D": "Electronic Bulletin Board"
           },
           "answer": "B",
-          "explanation": "A National Bibliographic Utility (such as WorldCat) aggregates comprehensive book and material holdings records across libraries nationwide, unlike a single local OPAC."
+          "explanation": "A National Bibliographic Utility (such as WorldCat) aggregates comprehensive book and material holdings records across libraries nationwide, unlike a single local OPAC.",
+          "wrongExplanations": {
+            "A": "A Local Online Catalog (OPAC) indexes only the holdings of a single library or campus system rather than nationwide collections.",
+            "C": "A Fee-Based Patent Broker conducts paid intellectual property searches rather than serving as a shared national catalog utility.",
+            "D": "An Electronic Bulletin Board posts announcements or orientation notices rather than comprehensive nationwide library holdings records."
+          }
         },
         {
           "number": 22,
@@ -321,7 +426,12 @@ window.IML302_EXAMS = {
             "D": "Because it replaces Library Orientation"
           },
           "answer": "B",
-          "explanation": "Goes beyond standard free services; substantial staff time/costly databases/expertise for cost-recovery or revenue"
+          "explanation": "Goes beyond standard free services; substantial staff time/costly databases/expertise for cost-recovery or revenue",
+          "wrongExplanations": {
+            "A": "Standard reference desk assistance is provided free of charge as a core library mission rather than being legally restricted to paid service.",
+            "C": "Students receive standard reference and database access free through tuition and library budgets without paying brokering fees.",
+            "D": "Fee-based brokering is an optional specialized service for external or complex needs and never replaces basic Library Orientation."
+          }
         },
         {
           "number": 23,
@@ -334,7 +444,12 @@ window.IML302_EXAMS = {
             "D": "User Education replaces Bibliographic Instruction."
           },
           "answer": "B",
-          "explanation": "User Education sets agenda/objectives; Instructional Services are practical delivery"
+          "explanation": "User Education sets agenda/objectives; Instructional Services are practical delivery",
+          "wrongExplanations": {
+            "A": "Both User Education Programs and Instructional Services belong to frontline Information Services, not back-end Technical Services.",
+            "C": "Both User Education and Instructional Services serve all user groups—students, faculty, and community patrons—rather than being segregated.",
+            "D": "Bibliographic Instruction is one component within User Education Programs rather than something replaced by it."
+          }
         },
         {
           "number": 24,
@@ -347,7 +462,12 @@ window.IML302_EXAMS = {
             "D": "To guarantee librarians perform all searches on behalf of students permanently"
           },
           "answer": "D",
-          "explanation": "User Education Programs aim to empower users to become self-sufficient lifelong learners—never to keep students permanently dependent on librarians to run every search."
+          "explanation": "User Education Programs aim to empower users to become self-sufficient lifelong learners—never to keep students permanently dependent on librarians to run every search.",
+          "wrongExplanations": {
+            "A": "Providing information on library services and holdings is one of the stated aims of a User Education Program.",
+            "B": "Familiarizing users with the physical layout of the library is a core aim achieved through orientation and tours.",
+            "C": "Creating awareness of specialized library services is one of the five aims of User Education Programs."
+          }
         },
         {
           "number": 25,
@@ -360,7 +480,12 @@ window.IML302_EXAMS = {
             "D": "Patrons should never ask reference staff for help."
           },
           "answer": "A",
-          "explanation": "Knowing how to find information is as important as the information found"
+          "explanation": "Knowing how to find information is as important as the information found",
+          "wrongExplanations": {
+            "B": "User Education treats print and electronic resources as complementary tools rather than claiming physical books are always superior.",
+            "C": "Effective User Education uses diverse formal and informal methods—including tours, point-of-use help, and digital guides—not only lectures.",
+            "D": "User Education encourages independent searching while keeping reference staff welcoming and available whenever patrons need help."
+          }
         },
         {
           "number": 26,
@@ -373,7 +498,12 @@ window.IML302_EXAMS = {
             "D": "SDI algorithm matching"
           },
           "answer": "B",
-          "explanation": "Self-guided audio tours, interactive kiosks, electronic bulletin boards"
+          "explanation": "Self-guided audio tours, interactive kiosks, electronic bulletin boards",
+          "wrongExplanations": {
+            "A": "Clinical psychotherapy facilitation belongs to clinical bibliotherapy supervised by mental health professionals, not library orientation.",
+            "C": "Commercial document purchasing describes Document Delivery Service (DDS) rather than an orientation method for new users.",
+            "D": "SDI algorithm matching is an automated current-awareness guidance service rather than a library orientation technique."
+          }
         },
         {
           "number": 27,
@@ -386,7 +516,12 @@ window.IML302_EXAMS = {
             "D": "Term Paper Counselling"
           },
           "answer": "B",
-          "explanation": "Library Instruction emphasizes institution-specific procedures, collections, policies, and local tools/mechanics such as periodical indexes and online catalogs (whereas Orientation introduces spaces and BI goes beyond local boundaries)."
+          "explanation": "Library Instruction emphasizes institution-specific procedures, collections, policies, and local tools/mechanics such as periodical indexes and online catalogs (whereas Orientation introduces spaces and BI goes beyond local boundaries).",
+          "wrongExplanations": {
+            "A": "Library Orientation introduces physical spaces, rules, and layout rather than focusing on searching local indexes and catalogs.",
+            "C": "Reader's Advisory recommends fiction or non-fiction books based on personal taste rather than teaching local catalog mechanics.",
+            "D": "Term Paper Counselling provides individualized research planning for assignments rather than focusing on general institutional tools."
+          }
         },
         {
           "number": 28,
@@ -399,7 +534,12 @@ window.IML302_EXAMS = {
             "D": "BI excludes electronic databases and Internet resources."
           },
           "answer": "B",
-          "explanation": "Goes beyond physical/institutional boundaries to teach discipline literature structure, methodologies, and finding tools"
+          "explanation": "Goes beyond physical/institutional boundaries to teach discipline literature structure, methodologies, and finding tools",
+          "wrongExplanations": {
+            "A": "Opening hours and printing rules are basic orientation details rather than the disciplinary scope of Bibliographic Instruction.",
+            "C": "Self-guided audio tours are a Library Orientation method rather than the delivery mode of Bibliographic Instruction.",
+            "D": "Bibliographic Instruction actively incorporates electronic databases, online indexes, and Internet resources alongside print tools."
+          }
         },
         {
           "number": 29,
@@ -412,7 +552,12 @@ window.IML302_EXAMS = {
             "D": "There is no difference between the two terms."
           },
           "answer": "A",
-          "explanation": "Course-related supports a single course's needs; course-integrated embeds multiple modules into course structure via faculty collaboration"
+          "explanation": "Course-related supports a single course's needs; course-integrated embeds multiple modules into course structure via faculty collaboration",
+          "wrongExplanations": {
+            "B": "Both course-related and course-integrated instruction are core academic library practices rather than high school or public library exclusives.",
+            "C": "Course-integrated instruction is formally embedded into the academic curriculum through faculty partnership, not a commercial fee-based service.",
+            "D": "The two terms differ in depth: course-related supports a single course need while course-integrated embeds multiple modules into the syllabus."
+          }
         },
         {
           "number": 30,
@@ -425,7 +570,12 @@ window.IML302_EXAMS = {
             "D": "Tiered Consultation"
           },
           "answer": "B",
-          "explanation": "A single-session, one-shot lecture squeezed into one class period is commonly known as 'The Fifty-Minute Stand' in academic libraries."
+          "explanation": "A single-session, one-shot lecture squeezed into one class period is commonly known as 'The Fifty-Minute Stand' in academic libraries.",
+          "wrongExplanations": {
+            "A": "Collaborative Learning describes group-based pedagogical activities rather than a one-shot 50-minute library lecture.",
+            "C": "Point-of-Use Brokering is not an established term; point-of-use refers to informal on-demand help at the desk or stacks.",
+            "D": "Tiered Consultation describes dividing ready reference from in-depth office consultations rather than a single-period class session."
+          }
         },
         {
           "number": 31,
@@ -438,7 +588,12 @@ window.IML302_EXAMS = {
             "D": "Assessment, Selection, Facilitation, Integration"
           },
           "answer": "B",
-          "explanation": "Information Literacy Instruction is built around four core competencies: Identification (articulating need), Retrieval (searching), Evaluation (assessing credibility/relevance), and Use (synthesizing and citing ethically)."
+          "explanation": "Information Literacy Instruction is built around four core competencies: Identification (articulating need), Retrieval (searching), Evaluation (assessing credibility/relevance), and Use (synthesizing and citing ethically).",
+          "wrongExplanations": {
+            "A": "Acquisitions, Cataloging, Processing, and Circulation represent back-end Technical Services and lending operations rather than literacy skills.",
+            "C": "Profiling, Matching, Notification, and Delivery describe the workflow of Selective Dissemination of Information (SDI), not literacy instruction.",
+            "D": "Assessment, Selection, Facilitation, and Integration are the four sequential steps of Bibliotherapy implementation."
+          }
         },
         {
           "number": 32,
@@ -451,7 +606,12 @@ window.IML302_EXAMS = {
             "D": "Self-guided workbook simulations"
           },
           "answer": "A",
-          "explanation": "Informal one-on-one or point-of-use instruction happens spontaneously 'on demand' at the reference desk or stacks, making it highly personalized and immediately actionable."
+          "explanation": "Informal one-on-one or point-of-use instruction happens spontaneously 'on demand' at the reference desk or stacks, making it highly personalized and immediately actionable.",
+          "wrongExplanations": {
+            "B": "Formal video production is a pre-recorded instructional format rather than spontaneous, on-demand interaction at the desk or stacks.",
+            "C": "Electronic bulletin board announcements broadcast general orientation updates rather than delivering personalized one-on-one instruction.",
+            "D": "Self-guided workbook simulations are structured independent exercises rather than spontaneous point-of-use help from a librarian."
+          }
         },
         {
           "number": 33,
@@ -464,7 +624,12 @@ window.IML302_EXAMS = {
             "D": "Multi-media orientation"
           },
           "answer": "B",
-          "explanation": "In academic libraries, formal Tutorials focused on in-depth scholarly projects are also known as a Consultation Service."
+          "explanation": "In academic libraries, formal Tutorials focused on in-depth scholarly projects are also known as a Consultation Service.",
+          "wrongExplanations": {
+            "A": "Direct agency referral (I&R) connects patrons with external community or government agencies rather than providing academic project tutorials.",
+            "C": "Fee-based brokering delivers paid specialized research for external clients rather than academic consultation tutorials.",
+            "D": "Multi-media orientation introduces general library spaces and rules rather than offering scholarly project tutorials."
+          }
         },
         {
           "number": 34,
@@ -477,7 +642,12 @@ window.IML302_EXAMS = {
             "D": "Guidance Services are automated with zero human involvement."
           },
           "answer": "B",
-          "explanation": "Guidance is consultative—advising/recommending rather than teaching skills"
+          "explanation": "Guidance is consultative—advising/recommending rather than teaching skills",
+          "wrongExplanations": {
+            "A": "This reverses their roles: Instructional Services teach database syntax and search skills, while Guidance Services recommend readings.",
+            "C": "Guidance Services rely heavily on personal interviews and consultations between the librarian and the patron.",
+            "D": "Guidance Services depend on human judgment and consultative dialogue rather than zero-involvement automation."
+          }
         },
         {
           "number": 35,
@@ -490,7 +660,12 @@ window.IML302_EXAMS = {
             "D": "Automated Shelf Barcoding"
           },
           "answer": "D",
-          "explanation": "Automated Shelf Barcoding is a Technical Services processing task; Guidance Services operate through Personalized Advice, Selection Assistance, Interpretative Assistance, and Referral."
+          "explanation": "Automated Shelf Barcoding is a Technical Services processing task; Guidance Services operate through Personalized Advice, Selection Assistance, Interpretative Assistance, and Referral.",
+          "wrongExplanations": {
+            "A": "Personalized Advice is one of the four Guidance execution mechanisms, tailoring suggestions to the user's specific need.",
+            "B": "Selection Assistance is one of the four Guidance mechanisms, helping patrons choose suitable books or databases.",
+            "C": "Interpretative Assistance is one of the four Guidance mechanisms, helping users understand and evaluate unfamiliar materials."
+          }
         },
         {
           "number": 36,
@@ -503,7 +678,12 @@ window.IML302_EXAMS = {
             "D": "Conducting a 50-minute classroom lecture"
           },
           "answer": "B",
-          "explanation": "Interviewing about favorite books, genres, authors, interests, and reading purpose"
+          "explanation": "Interviewing about favorite books, genres, authors, interests, and reading purpose",
+          "wrongExplanations": {
+            "A": "Sending an ILL request borrows an already-identified item from another library rather than assessing a reader's tastes.",
+            "C": "SDI computer algorithms deliver automated scholarly alerts for researchers rather than conducting a reader's advisory conversation.",
+            "D": "A 50-minute classroom lecture is a formal group instruction session rather than a personalized reader's advisory interview."
+          }
         },
         {
           "number": 37,
@@ -516,7 +696,12 @@ window.IML302_EXAMS = {
             "D": "Clinical bibliotherapy is for academic citations; Developmental bibliotherapy is for job seekers."
           },
           "answer": "A",
-          "explanation": "Clinical = adjunct to psychotherapy/self-understanding; Developmental = personal growth/empathy/self-knowledge"
+          "explanation": "Clinical = adjunct to psychotherapy/self-understanding; Developmental = personal growth/empathy/self-knowledge",
+          "wrongExplanations": {
+            "B": "Both clinical and developmental bibliotherapy use carefully selected fiction, poetry, or non-fiction rather than strictly medical textbooks.",
+            "C": "Clinical bibliotherapy requires supervision by mental health professionals, whereas developmental bibliotherapy supports general personal growth in libraries or schools.",
+            "D": "Clinical bibliotherapy addresses psychological healing rather than academic citations, and developmental bibliotherapy supports life growth rather than job directories."
+          }
         },
         {
           "number": 38,
@@ -529,7 +714,12 @@ window.IML302_EXAMS = {
             "D": "Facilitation → Assessment → Selection → Integration"
           },
           "answer": "B",
-          "explanation": "Bibliotherapy implementation follows four sequential steps: Assessment (understanding needs) → Selection (choosing resonant texts/media) → Facilitation (guided discussion) → Integration (applying insights to life)."
+          "explanation": "Bibliotherapy implementation follows four sequential steps: Assessment (understanding needs) → Selection (choosing resonant texts/media) → Facilitation (guided discussion) → Integration (applying insights to life).",
+          "wrongExplanations": {
+            "A": "Selection cannot precede Assessment because the librarian must first assess the patron's needs before choosing suitable texts.",
+            "C": "Profiling, Matching, Notification, and Delivery are the steps of Selective Dissemination of Information (SDI), not Bibliotherapy.",
+            "D": "Facilitation cannot come first because guided reading discussion requires prior assessment of needs and selection of materials."
+          }
         },
         {
           "number": 39,
@@ -542,7 +732,12 @@ window.IML302_EXAMS = {
             "D": "Acquisitions, Cataloging, and Preservation"
           },
           "answer": "A",
-          "explanation": "Term Paper Clinics, Research Consultation Sessions, Resource Workshops"
+          "explanation": "Term Paper Clinics, Research Consultation Sessions, Resource Workshops",
+          "wrongExplanations": {
+            "B": "ILL Loans, DDS Purchases, and Fee-Based Brokering are Information Provision/acquisition services rather than Term Paper Counselling formats.",
+            "C": "Guided Tours, Audio Tours, and Electronic Bulletin Boards are Library Orientation methods rather than Term Paper Counselling forms.",
+            "D": "Acquisitions, Cataloging, and Preservation are Technical Services collection-building functions rather than student research counselling."
+          }
         },
         {
           "number": 40,
@@ -555,7 +750,12 @@ window.IML302_EXAMS = {
             "D": "The library purchases an agency directory."
           },
           "answer": "B",
-          "explanation": "Computer algorithms match user interest profile against new database/catalog entries"
+          "explanation": "Computer algorithms match user interest profile against new database/catalog entries",
+          "wrongExplanations": {
+            "A": "Clinical psychotherapy sessions belong to clinical bibliotherapy, not an automated SDI matching cycle.",
+            "C": "Physical shelf browsing is manual patron exploration rather than the algorithmic matching of new database entries to interest profiles.",
+            "D": "Purchasing an agency directory builds a ready-reference or I&R collection rather than executing SDI profile matching."
+          }
         },
         {
           "number": 41,
@@ -568,7 +768,12 @@ window.IML302_EXAMS = {
             "D": "Commercial document delivery companies"
           },
           "answer": "B",
-          "explanation": "Modern reference service emerged in the second half of the 19th century largely in response to the spread of education, which brought diverse new readers needing guidance."
+          "explanation": "Modern reference service emerged in the second half of the 19th century largely in response to the spread of education, which brought diverse new readers needing guidance.",
+          "wrongExplanations": {
+            "A": "The World Wide Web was invented in the late 20th century (1989–1990s), over a century after reference service began.",
+            "C": "Facebook and Twitter launched in the 2000s, long after the 19th-century emergence of modern reference work.",
+            "D": "Commercial document delivery companies developed much later in the 20th century rather than triggering 19th-century reference services."
+          }
         },
         {
           "number": 42,
@@ -581,7 +786,12 @@ window.IML302_EXAMS = {
             "D": "*Malaysian Journal of Library & Information Science*"
           },
           "answer": "B",
-          "explanation": "Samuel Swett Green's landmark 1876 paper 'Personal Relations Between Librarians and Readers' appeared in the American Library Journal (now known as Library Journal)."
+          "explanation": "Samuel Swett Green's landmark 1876 paper 'Personal Relations Between Librarians and Readers' appeared in the American Library Journal (now known as Library Journal).",
+          "wrongExplanations": {
+            "A": "*Journal of Documentation* was founded in 1945 in the UK and could not have published Green's 1876 paper.",
+            "C": "*Information Science Quarterly* is not the historic 1876 publication venue for Samuel Swett Green's seminal paper.",
+            "D": "*Malaysian Journal of Library & Information Science* was established in 1996, well over a century after Green's 1876 paper."
+          }
         },
         {
           "number": 43,
@@ -594,7 +804,12 @@ window.IML302_EXAMS = {
             "D": "Replace all physical librarians with automated chatbots"
           },
           "answer": "D",
-          "explanation": "Green (1876) advised librarians to be friendly, invite questions, find/present information, instruct in encyclopedias/indexes, and guide reading—never to replace librarians with chatbots."
+          "explanation": "Green (1876) advised librarians to be friendly, invite questions, find/present information, instruct in encyclopedias/indexes, and guide reading—never to replace librarians with chatbots.",
+          "wrongExplanations": {
+            "A": "Finding information and presenting it to users was explicitly included in Green's 1876 guidance to librarians.",
+            "B": "Instructing users in encyclopedias and book indexes was one of Green's core 1876 recommendations.",
+            "C": "Inviting users to ask for help when needed information is not readily found was central to Green's 1876 paper."
+          }
         },
         {
           "number": 44,
@@ -607,7 +822,12 @@ window.IML302_EXAMS = {
             "D": "To charge fees for every ready-reference question"
           },
           "answer": "B",
-          "explanation": "Tiered system: ready-reference at info desk + in-depth reference in librarians' offices"
+          "explanation": "Tiered system: ready-reference at info desk + in-depth reference in librarians' offices",
+          "wrongExplanations": {
+            "A": "Tiered reference reorganized how help was delivered rather than eliminating reference assistance altogether.",
+            "C": "Tiered reference separates quick directional/ready-reference help from deep consultation; it does not merge Technical Services with security.",
+            "D": "Tiered academic reference desks provide ready-reference assistance free of charge rather than charging fees for every question."
+          }
         },
         {
           "number": 45,
@@ -620,7 +840,12 @@ window.IML302_EXAMS = {
             "D": "They replaced all librarians with print card catalogs."
           },
           "answer": "B",
-          "explanation": "Locate sources in other libraries, aid bibliographic verification, enable cooperative reference across state/Internet"
+          "explanation": "Locate sources in other libraries, aid bibliographic verification, enable cooperative reference across state/Internet",
+          "wrongExplanations": {
+            "A": "Electronic cataloguing utilities expanded access across external library networks rather than confining patrons to local shelves.",
+            "C": "Cataloguing utilities complement and link into online databases rather than eliminating the need for them.",
+            "D": "Electronic utilities replaced physical print card catalogs with networked digital records, not the other way around."
+          }
         },
         {
           "number": 46,
@@ -633,7 +858,12 @@ window.IML302_EXAMS = {
             "D": "With email reference desks in 1960"
           },
           "answer": "B",
-          "explanation": "Electronic reference originated with computer-assisted typesetting and printing, where indexing/abstracting publishers created magnetic tapes that computers could later search for citations."
+          "explanation": "Electronic reference originated with computer-assisted typesetting and printing, where indexing/abstracting publishers created magnetic tapes that computers could later search for citations.",
+          "wrongExplanations": {
+            "A": "Social media platforms emerged in the 2000s, decades after electronic reference began in the 1960s.",
+            "C": "Smartphone OPAC apps appeared in the mobile era of the 2000s–2010s rather than originating electronic reference.",
+            "D": "Email reference desks began in the late 1980s (around 1986), not in 1960 when batch computer systems were starting."
+          }
         },
         {
           "number": 47,
@@ -646,7 +876,12 @@ window.IML302_EXAMS = {
             "D": "JSTOR and PubMed"
           },
           "answer": "B",
-          "explanation": "Lockheed's Dialog and System Development Corporation's (SDC) ORBIT began as single-corporation systems in the 1960s and expanded to universities and government agencies, founding the IR industry."
+          "explanation": "Lockheed's Dialog and System Development Corporation's (SDC) ORBIT began as single-corporation systems in the 1960s and expanded to universities and government agencies, founding the IR industry.",
+          "wrongExplanations": {
+            "A": "Scopus and ScienceDirect were launched by Elsevier in the late 1990s–2000s, decades after the pioneering 1960s retrieval systems.",
+            "C": "Google Scholar launched in 2004 and WorldCat emerged from OCLC in the 1970s, not as 1960s corporate online systems.",
+            "D": "JSTOR began in 1995 and PubMed launched in 1996–1997, long after Dialog and ORBIT pioneered online searching in the 1960s."
+          }
         },
         {
           "number": 48,
@@ -659,7 +894,12 @@ window.IML302_EXAMS = {
             "D": "Audio cassette tours and bulletin boards"
           },
           "answer": "B",
-          "explanation": "Modems removed the need for hardwired terminals by allowing remote access, while faster disk tracks replaced sequential magnetic tapes to enable truly interactive online searching."
+          "explanation": "Modems removed the need for hardwired terminals by allowing remote access, while faster disk tracks replaced sequential magnetic tapes to enable truly interactive online searching.",
+          "wrongExplanations": {
+            "A": "Print card catalogs and postal mail are manual, offline tools that preceded interactive electronic searching.",
+            "C": "Fax machines and microfiche readers transmit static page images rather than supporting interactive remote database querying.",
+            "D": "Audio cassette tours and bulletin boards are library orientation tools rather than technologies enabling interactive online searching."
+          }
         },
         {
           "number": 49,
@@ -672,7 +912,12 @@ window.IML302_EXAMS = {
             "D": "Early 2000s; *Facebook Reference*"
           },
           "answer": "B",
-          "explanation": "Academic libraries began email reference in the late 1980s (with ListServe/literature dating to 1986), and by the early 1990s most web/email services adopted the name 'Ask A Librarian'."
+          "explanation": "Academic libraries began email reference in the late 1980s (with ListServe/literature dating to 1986), and by the early 1990s most web/email services adopted the name 'Ask A Librarian'.",
+          "wrongExplanations": {
+            "A": "Email reference did not begin in the late 1960s (before widespread internet email), and *Reference Hub* was not the dominant 1990s name.",
+            "C": "Mid-1970s librarians used mediated command-line searches like ORBIT rather than public email desks, and *ORBIT Desk* was not the 1990s label.",
+            "D": "Academic email reference predated the early 2000s by over a decade, and Facebook launched in 2004 rather than the early 1990s."
+          }
         },
         {
           "number": 50,
@@ -685,7 +930,12 @@ window.IML302_EXAMS = {
             "D": "Cooperative (Tiered)"
           },
           "answer": "C",
-          "explanation": "Under James Wyer's (1930) framework, Liberal (Maximum) reference involves the librarian executing the full search and delivering synthesized answers—typical in corporate, legal, or medical special libraries."
+          "explanation": "Under James Wyer's (1930) framework, Liberal (Maximum) reference involves the librarian executing the full search and delivering synthesized answers—typical in corporate, legal, or medical special libraries.",
+          "wrongExplanations": {
+            "A": "Conservative (Minimum) philosophy restricts the librarian to pointing toward catalogs or tools so patrons conduct their own searches.",
+            "B": "Moderate (Middling) philosophy balances instruction with partial assistance rather than having the librarian complete and synthesize the entire search.",
+            "D": "Cooperative (Tiered) is not one of James Wyer's (1930) three classic philosophies (Conservative, Moderate, Liberal)."
+          }
         }
       ],
       "sectionB": [
@@ -829,7 +1079,12 @@ window.IML302_EXAMS = {
             "D": "It replaced all online catalogs with printed card drawers."
           },
           "answer": "B",
-          "explanation": "Extended reach beyond physical boundaries; digital access standard; reshapes infrastructure, staff skills, and planning"
+          "explanation": "Extended reach beyond physical boundaries; digital access standard; reshapes infrastructure, staff skills, and planning",
+          "wrongExplanations": {
+            "A": "Information technology actually removed physical reading-room boundaries by enabling remote 24/7 digital access rather than restricting collections.",
+            "C": "IT shifted librarians toward interactive digital discovery, instruction, and query consultation instead of eliminating their professional role.",
+            "D": "Online catalogs (OPACs) replaced printed card drawers, not the reverse."
+          }
         },
         {
           "number": 2,
@@ -842,7 +1097,12 @@ window.IML302_EXAMS = {
             "D": "Fee-only access, reduced database variety, and physical card catalogs"
           },
           "answer": "B",
-          "explanation": "Faster access anytime/anywhere, print-to-digital shift, mobile access via smartphones/tablets"
+          "explanation": "Faster access anytime/anywhere, print-to-digital shift, mobile access via smartphones/tablets",
+          "wrongExplanations": {
+            "A": "Technology produced faster retrieval, digital resources, and mobile device access rather than slower print-only or desktop-locked delivery.",
+            "C": "Remote access expanded through networks while automated indexing replaced manual processes and electronic transmission replaced postal delivery.",
+            "D": "Digital transformation widened database variety and replaced card catalogs rather than enforcing fee-only access and shrinking options."
+          }
         },
         {
           "number": 3,
@@ -855,7 +1115,12 @@ window.IML302_EXAMS = {
             "D": "Interlibrary shipping crates and print-only encyclopedias"
           },
           "answer": "B",
-          "explanation": "Online catalogs OPAC, digital libraries & e-books, virtual reference chat/email, self-service borrowing"
+          "explanation": "Online catalogs OPAC, digital libraries & e-books, virtual reference chat/email, self-service borrowing",
+          "wrongExplanations": {
+            "A": "Physical binding, card sorting, manual stampers, and bookmobiles are traditional manual library operations rather than IT-driven innovations.",
+            "C": "Microfilm readers, fax machines, postal mail, and typewriters represent older analog equipment, not modern digital library innovations.",
+            "D": "Interlibrary shipping crates and print-only encyclopedias reflect physical pre-digital distribution rather than the Mind Map's IT impacts."
+          }
         },
         {
           "number": 4,
@@ -868,7 +1133,12 @@ window.IML302_EXAMS = {
             "D": "Students avoid electronic databases completely."
           },
           "answer": "B",
-          "explanation": "The Chapter 2 Mind Map uses students relying on Google Scholar instead of physical print journals as a concrete example of how IT reshaped patron information-seeking behavior."
+          "explanation": "The Chapter 2 Mind Map uses students relying on Google Scholar instead of physical print journals as a concrete example of how IT reshaped patron information-seeking behavior.",
+          "wrongExplanations": {
+            "A": "The Mind Map highlights students turning to online discovery tools like Google Scholar rather than relying solely on print almanacs.",
+            "C": "Borrowing hardcopy encyclopedias by post contradicts the digital shift toward instant online academic search habits.",
+            "D": "Rather than avoiding electronic databases, modern students heavily favor digital search platforms over print-only journals."
+          }
         },
         {
           "number": 5,
@@ -881,7 +1151,12 @@ window.IML302_EXAMS = {
             "D": "Physical audio cassettes used only inside library booths"
           },
           "answer": "B",
-          "explanation": "Digital-format materials accessed, manipulated, and transmitted electronically via hardware/networks/mobile devices"
+          "explanation": "Digital-format materials accessed, manipulated, and transmitted electronically via hardware/networks/mobile devices",
+          "wrongExplanations": {
+            "A": "Printed reference books in closed stacks are physical print holdings rather than digitally encoded materials.",
+            "C": "Un-digitized handwritten manuscripts remain analog archival items until they are converted into digital format.",
+            "D": "Physical audio cassettes played inside library booths are analog media rather than networked digital e-resources."
+          }
         },
         {
           "number": 6,
@@ -894,7 +1169,12 @@ window.IML302_EXAMS = {
             "D": "Postal interlibrary loan envelopes"
           },
           "answer": "B",
-          "explanation": "Library proxy/authentication services: EZproxy, RemoteXs, OpenAthens, Shibboleth"
+          "explanation": "Library proxy/authentication services: EZproxy, RemoteXs, OpenAthens, Shibboleth",
+          "wrongExplanations": {
+            "A": "Physical turnstile gates control building entry at the library doors and cannot authenticate remote off-campus database logins.",
+            "C": "Manual circulation stamps record physical book due dates at a desk rather than verifying remote electronic access rights.",
+            "D": "Postal interlibrary loan envelopes ship physical items between libraries rather than unlocking licensed online platforms."
+          }
         },
         {
           "number": 7,
@@ -907,7 +1187,12 @@ window.IML302_EXAMS = {
             "D": "Guarantees physical print preservation without electricity"
           },
           "answer": "D",
-          "explanation": "Guarantees physical print preservation without electricity — not in Mind Map"
+          "explanation": "Guarantees physical print preservation without electricity — not in Mind Map",
+          "wrongExplanations": {
+            "A": "Supporting education and research is explicitly listed in the Chapter 2 Mind Map as one of the core reasons e-resources matter.",
+            "B": "Saving time and improving global communication is one of the stated benefits under Why Electronic Resources Matter in the Mind Map.",
+            "C": "Helping decision making is one of the four stated reasons why electronic resources matter in the Chapter 2 Mind Map."
+          }
         },
         {
           "number": 8,
@@ -920,7 +1205,12 @@ window.IML302_EXAMS = {
             "D": "Online Users Tracking"
           },
           "answer": "B",
-          "explanation": "Globalized Reach means digital collections break geographical barriers so authorized users can access scholarly materials from anywhere at any time."
+          "explanation": "Globalized Reach means digital collections break geographical barriers so authorized users can access scholarly materials from anywhere at any time.",
+          "wrongExplanations": {
+            "A": "Less Bulky than Paper concerns saving physical floor and shelf space inside the library rather than worldwide 24/7 remote access.",
+            "C": "Buying and Selling on the WWW refers to online vendor procurement, renewals, and Patron-Driven Acquisition rather than global researcher access.",
+            "D": "Online Users Tracking refers to analyzing usage metrics like COUNTER reports rather than removing geographical access barriers."
+          }
         },
         {
           "number": 9,
@@ -933,7 +1223,12 @@ window.IML302_EXAMS = {
             "D": "Enhance R&D Effectively"
           },
           "answer": "B",
-          "explanation": "Simultaneous Access allows multiple patrons to read the same digital file concurrently without waiting for one physical copy to be returned (subject to vendor licensing)."
+          "explanation": "Simultaneous Access allows multiple patrons to read the same digital file concurrently without waiting for one physical copy to be returned (subject to vendor licensing).",
+          "wrongExplanations": {
+            "A": "Speedy Delivery describes fast electronic transmission of files over the Internet rather than concurrent multi-user reading.",
+            "C": "Easy to Revise, Manipulate, and Merge describes updating figures and combining digital files rather than simultaneous patron access.",
+            "D": "Enhance R&D Effectively focuses on accelerating scholarly innovation rather than allowing multiple students to read one file concurrently."
+          }
         },
         {
           "number": 10,
@@ -946,7 +1241,12 @@ window.IML302_EXAMS = {
             "D": "Online Users Tracking"
           },
           "answer": "A",
-          "explanation": "Easy to Copy, Store, and Disseminate highlights how digital files can be duplicated, archived, emailed, or shared on an LMS like uFuture rapidly without physical wear."
+          "explanation": "Easy to Copy, Store, and Disseminate highlights how digital files can be duplicated, archived, emailed, or shared on an LMS like uFuture rapidly without physical wear.",
+          "wrongExplanations": {
+            "B": "Less Bulky than Paper deals with eliminating physical shelf-storage space rather than emailing or sharing quality-intact digital files.",
+            "C": "Buying and Selling on the WWW addresses online library purchasing and subscription commerce rather than file dissemination via an LMS.",
+            "D": "Online Users Tracking involves monitoring downloads and sessions through usage analytics rather than distributing articles without wear."
+          }
         },
         {
           "number": 11,
@@ -959,7 +1259,12 @@ window.IML302_EXAMS = {
             "D": "Generate Satisfaction Among Users"
           },
           "answer": "B",
-          "explanation": "Easy to Revise, Manipulate, and Merge reflects how electronic data can be updated with new figures, combined into custom reports, and exported to citation managers."
+          "explanation": "Easy to Revise, Manipulate, and Merge reflects how electronic data can be updated with new figures, combined into custom reports, and exported to citation managers.",
+          "wrongExplanations": {
+            "A": "Simultaneous Access refers to multiple patrons reading the same resource at once rather than editing datasets and exporting citations.",
+            "C": "Globalized Reach describes borderless 24/7 retrieval across distances rather than updating, merging, and exporting digital data.",
+            "D": "Generate Satisfaction Among Users describes patron contentment from fast, convenient retrieval rather than data manipulation workflows."
+          }
         },
         {
           "number": 12,
@@ -972,7 +1277,12 @@ window.IML302_EXAMS = {
             "D": "Online Users Tracking"
           },
           "answer": "A",
-          "explanation": "Less Bulky than Paper reduces physical shelf-space demands, letting libraries convert former stack areas into collaborative study hubs and computer labs."
+          "explanation": "Less Bulky than Paper reduces physical shelf-space demands, letting libraries convert former stack areas into collaborative study hubs and computer labs.",
+          "wrongExplanations": {
+            "B": "Speedy Delivery focuses on rapid online article transmission rather than freeing physical stack areas for learning hubs.",
+            "C": "Add Value to Services describes interactive digital enhancements like hyperlinks and multimedia rather than saving physical building space.",
+            "D": "Online Users Tracking involves gathering usage statistics such as COUNTER reports rather than reducing physical shelf footprints."
+          }
         },
         {
           "number": 13,
@@ -985,7 +1295,12 @@ window.IML302_EXAMS = {
             "D": "Simultaneous Access"
           },
           "answer": "B",
-          "explanation": "Speedy Delivery eliminates physical shipping delays by transmitting digital articles over the Internet within seconds."
+          "explanation": "Speedy Delivery eliminates physical shipping delays by transmitting digital articles over the Internet within seconds.",
+          "wrongExplanations": {
+            "A": "Less Bulky than Paper refers to saving shelf space in the library rather than how fast an interlibrary article arrives online.",
+            "C": "Buying and Selling on the WWW covers commercial acquisition and license renewals rather than instantaneous document delivery.",
+            "D": "Simultaneous Access enables concurrent viewing by multiple readers rather than eliminating multi-week postal shipping delays."
+          }
         },
         {
           "number": 14,
@@ -998,7 +1313,12 @@ window.IML302_EXAMS = {
             "D": "Online Users Tracking"
           },
           "answer": "B",
-          "explanation": "Add Value to Services captures interactive digital extras not possible in print—full-text search, hyperlinks, multimedia, citation export, translation, and social sharing."
+          "explanation": "Add Value to Services captures interactive digital extras not possible in print—full-text search, hyperlinks, multimedia, citation export, translation, and social sharing.",
+          "wrongExplanations": {
+            "A": "Save User's Time focuses on rapid search filtering to locate items quickly rather than multimedia and interactive citation tools.",
+            "C": "Less Bulky than Paper pertains to physical storage reduction rather than searchable text, hyperlinks, and embedded translation features.",
+            "D": "Online Users Tracking measures patron usage via analytics rather than enriching resources with interactive digital extras."
+          }
         },
         {
           "number": 15,
@@ -1011,7 +1331,12 @@ window.IML302_EXAMS = {
             "D": "Less Bulky than Paper"
           },
           "answer": "A",
-          "explanation": "Save User's Time comes from Boolean operators, keyword searches, and metadata facets that locate exact items in seconds instead of manual volume browsing."
+          "explanation": "Save User's Time comes from Boolean operators, keyword searches, and metadata facets that locate exact items in seconds instead of manual volume browsing.",
+          "wrongExplanations": {
+            "B": "Buying and Selling on the WWW refers to e-resource procurement and licensing workflows rather than rapid Boolean searching.",
+            "C": "Promote Interaction with Remote Users focuses on virtual reference chat and webinars rather than metadata search speed.",
+            "D": "Less Bulky than Paper addresses physical floor-space savings rather than saving researchers' time through indexed search filters."
+          }
         },
         {
           "number": 16,
@@ -1024,7 +1349,12 @@ window.IML302_EXAMS = {
             "D": "Buying and Selling on the WWW"
           },
           "answer": "A",
-          "explanation": "Generate Satisfaction Among Users arises when 24/7 convenience, fast retrieval, and rich tools fulfill patron needs immediately at the point of need."
+          "explanation": "Generate Satisfaction Among Users arises when 24/7 convenience, fast retrieval, and rich tools fulfill patron needs immediately at the point of need.",
+          "wrongExplanations": {
+            "B": "Easy to Copy, Store, and Disseminate describes duplicating and sharing files without wear rather than patron satisfaction outcomes.",
+            "C": "Less Bulky than Paper relates to physical shelf-space savings rather than immediate point-of-need gratification.",
+            "D": "Buying and Selling on the WWW deals with vendor commerce and PDA rather than user satisfaction from fast retrieval."
+          }
         },
         {
           "number": 17,
@@ -1037,7 +1367,12 @@ window.IML302_EXAMS = {
             "D": "Speedy Delivery"
           },
           "answer": "B",
-          "explanation": "Buying and Selling on the WWW covers online vendor acquisition, automated license renewals, Patron-Driven Acquisition (PDA), and digital divestment."
+          "explanation": "Buying and Selling on the WWW covers online vendor acquisition, automated license renewals, Patron-Driven Acquisition (PDA), and digital divestment.",
+          "wrongExplanations": {
+            "A": "Globalized Reach describes worldwide 24/7 user access rather than online vendor ordering, renewals, and PDA workflows.",
+            "C": "Simultaneous Access refers to concurrent multi-user reading permissions rather than purchasing and divesting digital subscriptions.",
+            "D": "Speedy Delivery describes rapid transmission of requested files to patrons rather than library acquisition commerce."
+          }
         },
         {
           "number": 18,
@@ -1050,7 +1385,12 @@ window.IML302_EXAMS = {
             "D": "Buying and Selling on the WWW"
           },
           "answer": "B",
-          "explanation": "Promote Interaction with Remote Users refers to webinars, live chat help desks, and virtual consultations connecting librarians with off-campus patrons."
+          "explanation": "Promote Interaction with Remote Users refers to webinars, live chat help desks, and virtual consultations connecting librarians with off-campus patrons.",
+          "wrongExplanations": {
+            "A": "Less Bulky than Paper concerns reducing physical stack space rather than live virtual interactions with off-campus patrons.",
+            "C": "Easy to Revise, Manipulate, and Merge describes updating and combining data files rather than hosting webinars and live chat desks.",
+            "D": "Buying and Selling on the WWW addresses subscription purchasing and renewals rather than virtual reference consultations."
+          }
         },
         {
           "number": 19,
@@ -1063,7 +1403,12 @@ window.IML302_EXAMS = {
             "D": "Globalized Reach"
           },
           "answer": "A",
-          "explanation": "Online Users Tracking uses analytics such as COUNTER reports (downloads, sessions, turnaways) to measure cost-per-use and justify subscription renewals."
+          "explanation": "Online Users Tracking uses analytics such as COUNTER reports (downloads, sessions, turnaways) to measure cost-per-use and justify subscription renewals.",
+          "wrongExplanations": {
+            "B": "Simultaneous Access governs how many patrons can open a resource concurrently rather than measuring usage through COUNTER analytics.",
+            "C": "Add Value to Services refers to interactive media and citation tools rather than calculating cost-per-use from download logs.",
+            "D": "Globalized Reach describes worldwide availability across geographic boundaries rather than tracking search sessions and turnaways."
+          }
         },
         {
           "number": 20,
@@ -1076,7 +1421,12 @@ window.IML302_EXAMS = {
             "D": "Easy to Copy, Store, and Disseminate"
           },
           "answer": "B",
-          "explanation": "Enhance R&D Effectively and Efficiently describes how fast, comprehensive scholarly e-collections fuel scientific discovery, research output, and innovation."
+          "explanation": "Enhance R&D Effectively and Efficiently describes how fast, comprehensive scholarly e-collections fuel scientific discovery, research output, and innovation.",
+          "wrongExplanations": {
+            "A": "Less Bulky than Paper addresses physical space savings rather than accelerating scholarly productivity and innovation.",
+            "C": "Buying and Selling on the WWW covers online subscription purchasing rather than fueling scientific research and development.",
+            "D": "Easy to Copy, Store, and Disseminate focuses on replicating and sharing files rather than driving institutional R&D output."
+          }
         },
         {
           "number": 21,
@@ -1089,7 +1439,12 @@ window.IML302_EXAMS = {
             "D": "Digital files degrade in quality after ten simultaneous views."
           },
           "answer": "B",
-          "explanation": "Concurrent user access remains subject to vendor licensing models"
+          "explanation": "Concurrent user access remains subject to vendor licensing models",
+          "wrongExplanations": {
+            "A": "Simultaneous access is widely available for university e-books whenever the library purchases multi-user or unlimited licenses.",
+            "C": "Simultaneous multi-user access is a feature of electronic collections, whereas print periodicals can only be read by one borrower at a time.",
+            "D": "Digital files replicate without physical degradation regardless of how many patrons view them simultaneously."
+          }
         },
         {
           "number": 22,
@@ -1102,7 +1457,12 @@ window.IML302_EXAMS = {
             "D": "As a static CD-ROM network; telephone hotlines and flyers"
           },
           "answer": "B",
-          "explanation": "\"Network of all the other networks\"; Web search engines and Web directories"
+          "explanation": "\"Network of all the other networks\"; Web search engines and Web directories",
+          "wrongExplanations": {
+            "A": "The Internet is a global network of interconnected networks, not a standalone campus LAN, and Web discovery relies on search engines and directories.",
+            "C": "The Internet is not merely a commercial publisher archive, and Web discovery uses search engines and directories instead of postal or fax indexes.",
+            "D": "The Internet is dynamic and globally networked rather than a static CD-ROM system discovered via telephone hotlines."
+          }
         },
         {
           "number": 23,
@@ -1115,7 +1475,12 @@ window.IML302_EXAMS = {
             "D": "Hardware repair, campus shuttle scheduling, cafeteria menus, and payroll"
           },
           "answer": "B",
-          "explanation": "Library catalogue, reference resources & databases, electronic mail, discussion groups/social media"
+          "explanation": "Library catalogue, reference resources & databases, electronic mail, discussion groups/social media",
+          "wrongExplanations": {
+            "A": "Physical binding, shelving, and security gating are manual on-site library operations rather than Internet-facilitated functions.",
+            "C": "Microfilming, photocopying, print archiving, and fine collection represent traditional analog tasks outside the four Internet roles.",
+            "D": "Campus shuttle scheduling, cafeteria menus, and payroll are general campus administration tasks, not library Internet roles."
+          }
         },
         {
           "number": 24,
@@ -1128,7 +1493,12 @@ window.IML302_EXAMS = {
             "D": "Only for external commercial advertising"
           },
           "answer": "B",
-          "explanation": "Delivers circulation notices, newsletters, updates, and responses to reference questions"
+          "explanation": "Delivers circulation notices, newsletters, updates, and responses to reference questions",
+          "wrongExplanations": {
+            "A": "Libraries use email actively for patron-facing reference replies, notices, and newsletters, not merely internal IT error logs.",
+            "C": "Email serves as a communication channel and does not replace structured bibliographic databases.",
+            "D": "Libraries use email for official circulation alerts, service updates, and reference inquiries rather than commercial advertising."
+          }
         },
         {
           "number": 25,
@@ -1141,7 +1511,12 @@ window.IML302_EXAMS = {
             "D": "Installing barcode scanners at the circulation counter"
           },
           "answer": "B",
-          "explanation": "The Chapter 2 Module illustrates Discussion Groups & Social Media with a library creating a Facebook group for a summer reading program to engage readers."
+          "explanation": "The Chapter 2 Module illustrates Discussion Groups & Social Media with a library creating a Facebook group for a summer reading program to engage readers.",
+          "wrongExplanations": {
+            "A": "Mailing overdue invoices by registered post is offline physical correspondence rather than interactive social media engagement.",
+            "C": "Printing physical flyers for shelf stacks is a static print notice rather than an online discussion group.",
+            "D": "Barcode scanners at the circulation counter process physical checkouts and do not foster online reader discussions."
+          }
         },
         {
           "number": 26,
@@ -1154,7 +1529,12 @@ window.IML302_EXAMS = {
             "D": "Automatic academic citation verification and mandatory peer review"
           },
           "answer": "B",
-          "explanation": "The Chapter 2 Mind Map identifies easy access, low cost, and wide variety of sources as the three general advantages of the Internet as a reference resource."
+          "explanation": "The Chapter 2 Mind Map identifies easy access, low cost, and wide variety of sources as the three general advantages of the Internet as a reference resource.",
+          "wrongExplanations": {
+            "A": "The Internet carries privacy risks, unvetted non-peer-reviewed pages, and unstable URLs subject to link rot.",
+            "C": "The Internet lacks a centralized editorial board, contains abundant ads/clickbait, and operates online rather than offline.",
+            "D": "Open web pages have no automatic citation verification or mandatory peer review before publication."
+          }
         },
         {
           "number": 27,
@@ -1167,7 +1547,12 @@ window.IML302_EXAMS = {
             "D": "All Internet content is locked inside university repositories."
           },
           "answer": "B",
-          "explanation": "Quantity vs. quality; no centralized authority/editorial review/standards; opinion posing as fact"
+          "explanation": "Quantity vs. quality; no centralized authority/editorial review/standards; opinion posing as fact",
+          "wrongExplanations": {
+            "A": "Most open websites undergo no scholarly peer review, which is why low-quality and unvetted claims proliferate online.",
+            "C": "The problem is information overload and an excess of unvetted sites, not a scarcity of websites.",
+            "D": "Only a fraction of scholarly material sits inside university repositories, while anyone can freely publish on the open web."
+          }
         },
         {
           "number": 28,
@@ -1180,7 +1565,12 @@ window.IML302_EXAMS = {
             "D": "Free sites cannot display text or images."
           },
           "answer": "B",
-          "explanation": "Commercial developers/publishers market via web; value added + IP protection means fewer sites remain free"
+          "explanation": "Commercial developers/publishers market via web; value added + IP protection means fewer sites remain free",
+          "wrongExplanations": {
+            "A": "Governments have not banned free academic websites; rather, commercial publishers restrict high-value content behind paywalls.",
+            "C": "Open Access journals provide free scholarly access, whereas commercial publishers and database vendors impose subscription paywalls.",
+            "D": "Free websites routinely display text and images; the limitation refers to high-value, curated databases requiring paid access."
+          }
         },
         {
           "number": 29,
@@ -1193,7 +1583,12 @@ window.IML302_EXAMS = {
             "D": "Simultaneous Access"
           },
           "answer": "A",
-          "explanation": "Few Quality Control warns that unvetted web pages often suffer from errors, poor editing, and compromised data integrity—making medical or technical misinformation risky."
+          "explanation": "Few Quality Control warns that unvetted web pages often suffer from errors, poor editing, and compromised data integrity—making medical or technical misinformation risky.",
+          "wrongExplanations": {
+            "B": "Limited Free Information concerns commercial paywalls restricting access rather than typographical errors or altered data integrity.",
+            "C": "Speedy Delivery is an advantage of electronic collections describing fast online transmission, not a Web limitation.",
+            "D": "Simultaneous Access is a beneficial feature enabling concurrent reading rather than a quality-control hazard."
+          }
         },
         {
           "number": 30,
@@ -1206,7 +1601,12 @@ window.IML302_EXAMS = {
             "D": "Bibliographic databases converting into print editions"
           },
           "answer": "B",
-          "explanation": "Web sites changing location with no \"forwarding address\" or disappearing, breaking links"
+          "explanation": "Web sites changing location with no \"forwarding address\" or disappearing, breaking links",
+          "wrongExplanations": {
+            "A": "Link rot refers to broken or moved URLs on the web, not physical malware damaging computer hard drives.",
+            "C": "Link rot is a digital addressing problem with vanished webpages rather than physical degradation of fiber optic cables.",
+            "D": "Bibliographic databases moving online does not cause link rot; vanished or relocated webpages without redirects do."
+          }
         },
         {
           "number": 31,
@@ -1219,7 +1619,12 @@ window.IML302_EXAMS = {
             "D": "Ignoring broken citations and disabling OPAC access"
           },
           "answer": "B",
-          "explanation": "DOIs/handles/permalinks & Wayback Machine for link rot; EZproxy & DOAJ for paywalls"
+          "explanation": "DOIs/handles/permalinks & Wayback Machine for link rot; EZproxy & DOAJ for paywalls",
+          "wrongExplanations": {
+            "A": "Social media polls and anonymous blogs worsen verification and instability problems instead of resolving link rot or paywalls.",
+            "C": "Abandoning online research guides for card catalogs removes digital access rather than fixing broken links or paywalls.",
+            "D": "Ignoring broken citations and disabling OPACs degrades reference service instead of mitigating instability and access barriers."
+          }
         },
         {
           "number": 32,
@@ -1232,7 +1637,12 @@ window.IML302_EXAMS = {
             "D": "Because search engines prohibit academic queries"
           },
           "answer": "B",
-          "explanation": "Not \"published\"/authorized by reputable source, anonymity hides origins, hard to locate among similar sites"
+          "explanation": "Not \"published\"/authorized by reputable source, anonymity hides origins, hard to locate among similar sites",
+          "wrongExplanations": {
+            "A": "Valuable websites are created by diverse authors and are difficult to verify precisely because credentials are often unclear, not guaranteed Nobel-level.",
+            "C": "Webpages generally lack ISBNs and formal publishing metadata, making authoritative verification difficult.",
+            "D": "Search engines readily index academic queries; the obstacle is obscured authorship and indistinguishable look-alike sites."
+          }
         },
         {
           "number": 33,
@@ -1245,7 +1655,12 @@ window.IML302_EXAMS = {
             "D": "Lack of HTML hyperlinks and slow postal transit"
           },
           "answer": "B",
-          "explanation": "Fake news, outdated info, info overload, ads/clickbait, security/privacy risks + two trustworthiness/creator questions"
+          "explanation": "Fake news, outdated info, info overload, ads/clickbait, security/privacy risks + two trustworthiness/creator questions",
+          "wrongExplanations": {
+            "A": "Microfilm scratches and shelf collapse are physical storage hazards rather than Web limitations on the Chapter 2 Mind Map.",
+            "C": "The open web suffers from a lack of peer review and editorial oversight, not excessive editorial strictness.",
+            "D": "HTML hyperlinks and instant online transmission are core web capabilities, whereas slow postal transit is an offline constraint."
+          }
         },
         {
           "number": 34,
@@ -1258,7 +1673,12 @@ window.IML302_EXAMS = {
             "D": "Simultaneous Access, Speedy Delivery, Globalized Reach, Added Value, R&D"
           },
           "answer": "B",
-          "explanation": "The 9 Internet Evaluation Criteria split into 5 'Check the Information' criteria (Accuracy, Authority, Objectivity, Currency, Content Relevancy) and 4 'Check the User Experience' criteria."
+          "explanation": "The 9 Internet Evaluation Criteria split into 5 'Check the Information' criteria (Accuracy, Authority, Objectivity, Currency, Content Relevancy) and 4 'Check the User Experience' criteria.",
+          "wrongExplanations": {
+            "A": "Design & Layout, Navigability, Style & Functionality, and Access/Workability are the four 'Check the User Experience' criteria, not Information Quality.",
+            "C": "Format, Scope, Arrangement, Uniqueness, and Needs of Users are library database selection criteria rather than the 9 Internet evaluation criteria.",
+            "D": "Simultaneous Access, Speedy Delivery, Globalized Reach, Added Value, and R&D are features of electronic collections, not web evaluation criteria."
+          }
         },
         {
           "number": 35,
@@ -1271,7 +1691,12 @@ window.IML302_EXAMS = {
             "D": "Preferring peer-reviewed journals over personal blogs"
           },
           "answer": "A",
-          "explanation": "Polished visual design does not guarantee truthful, unbiased, or verified evidence"
+          "explanation": "Polished visual design does not guarantee truthful, unbiased, or verified evidence",
+          "wrongExplanations": {
+            "B": "Clean headings and legible typography are positive Design & Layout qualities that the Study Note supports rather than warns against.",
+            "C": "Checking whether hyperlinks work is a recommended Navigability and Functionality check, not a trap warned against by the anchor.",
+            "D": "Preferring peer-reviewed journals over personal blogs reflects sound Authority evaluation rather than being misled by visual polish."
+          }
         },
         {
           "number": 36,
@@ -1284,7 +1709,12 @@ window.IML302_EXAMS = {
             "D": "Access / Workability"
           },
           "answer": "B",
-          "explanation": "Accuracy verifies whether facts, dates, and statistics are error-free and cross-checkable against authoritative official reports and reference sources."
+          "explanation": "Accuracy verifies whether facts, dates, and statistics are error-free and cross-checkable against authoritative official reports and reference sources.",
+          "wrongExplanations": {
+            "A": "Navigability assesses menus, search boxes, and ease of moving across pages rather than verifying historical dates and statistics.",
+            "C": "Design and Layout examines typography, visual hierarchy, and layout rather than factual cross-referencing against official reports.",
+            "D": "Access / Workability evaluates connectivity, searchability, and cost/login barriers rather than factual accuracy."
+          }
         },
         {
           "number": 37,
@@ -1297,7 +1727,12 @@ window.IML302_EXAMS = {
             "D": "Style and Functionality"
           },
           "answer": "B",
-          "explanation": "Authority inspects who authored or sponsors the page, their qualifications/credentials, and whether it comes from a credible institutional domain."
+          "explanation": "Authority inspects who authored or sponsors the page, their qualifications/credentials, and whether it comes from a credible institutional domain.",
+          "wrongExplanations": {
+            "A": "Currency checks publication dates, updating frequency, and active links rather than author credentials or institutional domains.",
+            "C": "Navigability examines site menus and link structure rather than who wrote or sponsors the webpage.",
+            "D": "Style and Functionality assesses writing tone, multimedia performance, and mobile compatibility rather than author qualifications."
+          }
         },
         {
           "number": 38,
@@ -1310,7 +1745,12 @@ window.IML302_EXAMS = {
             "D": "Access / Workability"
           },
           "answer": "A",
-          "explanation": "Objectivity checks for balance, fairness, undisclosed sponsorship, commercial sales bias, or emotional/propagandistic language."
+          "explanation": "Objectivity checks for balance, fairness, undisclosed sponsorship, commercial sales bias, or emotional/propagandistic language.",
+          "wrongExplanations": {
+            "B": "Currency measures how recently a page was published or updated rather than detecting commercial bias or propaganda.",
+            "C": "Design and Layout evaluates visual readability and ad clutter rather than separating factual evidence from emotional opinion.",
+            "D": "Access / Workability evaluates ease of use, connectivity, and fee requirements rather than funding disclosures or bias."
+          }
         },
         {
           "number": 39,
@@ -1323,7 +1763,12 @@ window.IML302_EXAMS = {
             "D": "Is the publisher recognized; what are the author's credentials; is it unique?"
           },
           "answer": "B",
-          "explanation": "Reliable updating; host commitment to maintain/stabilize; site evolution vs. one visit sufficient"
+          "explanation": "Reliable updating; host commitment to maintain/stabilize; site evolution vs. one visit sufficient",
+          "wrongExplanations": {
+            "A": "Fact documentation, opinion versus fact, and political bias are diagnostic questions for Accuracy and Objectivity rather than Currency.",
+            "C": "Clickable menus, clean layouts, and login requirements measure Navigability, Design, and Access rather than Currency.",
+            "D": "Publisher recognition, author credentials, and uniqueness assess Authority and Content Relevancy rather than Currency."
+          }
         },
         {
           "number": 40,
@@ -1336,7 +1781,12 @@ window.IML302_EXAMS = {
             "D": "Whether the font size exceeds 16 points"
           },
           "answer": "B",
-          "explanation": "Original vs. derived from other sources; availability in print/CD-ROM"
+          "explanation": "Original vs. derived from other sources; availability in print/CD-ROM",
+          "wrongExplanations": {
+            "A": "Color choices fall under Design and Layout rather than Content / Relevancy's Uniqueness check.",
+            "C": "Paid subscription requirements are evaluated under Access / Workability (cost/charging policy) rather than Content Uniqueness.",
+            "D": "Font size pertains to typography and legibility under Design and Layout rather than whether content is original or available elsewhere."
+          }
         },
         {
           "number": 41,
@@ -1349,7 +1799,12 @@ window.IML302_EXAMS = {
             "D": "Emotion-rousing, commercial, and pop-up driven"
           },
           "answer": "B",
-          "explanation": "Distinct, simple, consistent, familiar, interactive, ordered, accessible, clickable, easy to interpret visual"
+          "explanation": "Distinct, simple, consistent, familiar, interactive, ordered, accessible, clickable, easy to interpret visual",
+          "wrongExplanations": {
+            "A": "Hidden, complex, inconsistent, static, and broken describe poor navigation traits that fail Slide 14's Navigability standards.",
+            "C": "Paid, encrypted, offline, and unindexed relate to Access / Workability barriers rather than ideal menu navigability.",
+            "D": "Emotion-rousing, commercial, and pop-up driven reflect Objectivity bias and intrusive Design flaws rather than Navigability."
+          }
         },
         {
           "number": 42,
@@ -1362,7 +1817,12 @@ window.IML302_EXAMS = {
             "D": "Objectivity"
           },
           "answer": "B",
-          "explanation": "Style and Functionality covers tone/readability alongside technical working elements such as embedded multimedia, active hyperlinks, and mobile compatibility."
+          "explanation": "Style and Functionality covers tone/readability alongside technical working elements such as embedded multimedia, active hyperlinks, and mobile compatibility.",
+          "wrongExplanations": {
+            "A": "Authority evaluates author credentials and publisher reputation rather than academic tone, multimedia playback, or mobile responsiveness.",
+            "C": "Currency checks update frequency and site maintenance rather than language style or working embedded videos.",
+            "D": "Objectivity examines balance and hidden bias rather than technical media functionality and tone."
+          }
         },
         {
           "number": 43,
@@ -1375,7 +1835,12 @@ window.IML302_EXAMS = {
             "D": "Uniqueness, Format, Scope, and Arrangement"
           },
           "answer": "B",
-          "explanation": "Slide 14 breaks Access / Workability down into four sub-factors: Ease of use, Search ability, Connectivity, and Cost/charging policy."
+          "explanation": "Slide 14 breaks Access / Workability down into four sub-factors: Ease of use, Search ability, Connectivity, and Cost/charging policy.",
+          "wrongExplanations": {
+            "A": "Accuracy, Authority, Objectivity, and Currency are four Information Quality criteria, not sub-factors of Access / Workability.",
+            "C": "Globalized reach, Simultaneous access, Speedy delivery, and R&D are features of electronic collections rather than Access sub-factors.",
+            "D": "Uniqueness, Format, Scope, and Arrangement are database selection criteria rather than Slide 14's Access / Workability sub-factors."
+          }
         },
         {
           "number": 44,
@@ -1388,7 +1853,12 @@ window.IML302_EXAMS = {
             "D": "A social media chat thread without search filters"
           },
           "answer": "B",
-          "explanation": "Electronic filing system / organized collection of structured info stored electronically for quick search & retrieval"
+          "explanation": "Electronic filing system / organized collection of structured info stored electronically for quick search & retrieval",
+          "wrongExplanations": {
+            "A": "Random webpage screenshots lack the structured organization and searchable indexing that define a database.",
+            "C": "A physical shelf of uncataloged newspapers is an analog, unindexed collection rather than an electronic filing system.",
+            "D": "A social media chat thread without filters is unstructured messaging rather than an organized, searchable database."
+          }
         },
         {
           "number": 45,
@@ -1401,7 +1871,12 @@ window.IML302_EXAMS = {
             "D": "Reference databases store only TIFF images; Source databases store only email newsletters."
           },
           "answer": "B",
-          "explanation": "Reference = pointers/citations/catalogs/contacts; Source = complete original documents or primary data"
+          "explanation": "Reference = pointers/citations/catalogs/contacts; Source = complete original documents or primary data",
+          "wrongExplanations": {
+            "A": "This reverses the definitions: Source databases supply full-text or primary data directly, whereas Reference databases contain pointers and citations.",
+            "C": "Both Reference and Source databases can be either subscription-based or open access, and both exist electronically.",
+            "D": "Reference databases index citations, holdings, and directories rather than TIFF images, while Source databases hold full-text, numeric, and multimedia data."
+          }
         },
         {
           "number": 46,
@@ -1414,7 +1889,12 @@ window.IML302_EXAMS = {
             "D": "Only raw TIFF photographs without metadata"
           },
           "answer": "B",
-          "explanation": "Analytics like articles/conference papers rather than complete monographs, with keywords/subject terms/abstracts"
+          "explanation": "Analytics like articles/conference papers rather than complete monographs, with keywords/subject terms/abstracts",
+          "wrongExplanations": {
+            "A": "Bibliographic databases index scholarly publications rather than architectural floor plans of library buildings.",
+            "C": "Office phone numbers belong in directory or referral databases rather than bibliographic article-indexing databases.",
+            "D": "Raw TIFF photographs without metadata belong to image databases rather than keyword- and abstract-enriched bibliographic records."
+          }
         },
         {
           "number": 47,
@@ -1427,7 +1907,12 @@ window.IML302_EXAMS = {
             "D": "Into physical interlibrary shipping warehouses"
           },
           "answer": "B",
-          "explanation": "Evolved into full-text digital libraries or converged into disciplinary search engine systems like Chemical Abstracts / Entrez at NCBI"
+          "explanation": "Evolved into full-text digital libraries or converged into disciplinary search engine systems like Chemical Abstracts / Entrez at NCBI",
+          "wrongExplanations": {
+            "A": "Bibliographic databases advanced digitally into full-text libraries and disciplinary search systems rather than reverting to card drawers or fax machines.",
+            "C": "Academic bibliographic databases evolved into scholarly full-text platforms and cross-database engines, not pop-up ad networks.",
+            "D": "Bibliographic evolution moved toward integrated online discovery rather than physical shipping warehouses."
+          }
         },
         {
           "number": 48,
@@ -1440,7 +1925,12 @@ window.IML302_EXAMS = {
             "D": "A United Nations disability statistics portal"
           },
           "answer": "B",
-          "explanation": "Global Query Cross-Database Search System for discrete health science databases at NCBI"
+          "explanation": "Global Query Cross-Database Search System for discrete health science databases at NCBI",
+          "wrongExplanations": {
+            "A": "The Canada Business Directory List is a referral/directory database, whereas Entrez searches NCBI health science databases.",
+            "C": "USPTO trademarks are covered by TRADEMARKSCAN, not NCBI's Entrez health-science cross-database search system.",
+            "D": "United Nations disability statistics are housed in DISTAT rather than Entrez."
+          }
         },
         {
           "number": 49,
@@ -1453,7 +1943,12 @@ window.IML302_EXAMS = {
             "D": "BIOSIS Previews"
           },
           "answer": "C",
-          "explanation": "GreenFILE (Slide 18) is a specialized bibliographic database covering research on human impacts to the environment (whereas LISTA covers library science and AMED covers allied medicine)."
+          "explanation": "GreenFILE (Slide 18) is a specialized bibliographic database covering research on human impacts to the environment (whereas LISTA covers library science and AMED covers allied medicine).",
+          "wrongExplanations": {
+            "A": "AMED (Allied & Alternative Medicine Database) covers complementary and allied health literature rather than human environmental impacts.",
+            "B": "LISTA (Library, Information Science & Technology Abstracts) covers librarianship and information science rather than environmental research.",
+            "D": "BIOSIS Previews covers broad life sciences and biomedical research rather than specifically focusing on human impacts to the environment."
+          }
         },
         {
           "number": 50,
@@ -1466,7 +1961,12 @@ window.IML302_EXAMS = {
             "D": "Art History; Logistics & Trade"
           },
           "answer": "B",
-          "explanation": "AMED = Allied & Alternative Medicine Database; LISTA = Library [Information] Science & Technology Abstracts"
+          "explanation": "AMED = Allied & Alternative Medicine Database; LISTA = Library [Information] Science & Technology Abstracts",
+          "wrongExplanations": {
+            "A": "AMED covers allied and alternative medicine rather than astronomy, and LISTA covers library and information science rather than law.",
+            "C": "Neither AMED nor LISTA focuses on agricultural machinery or linguistic studies; they cover allied medicine and library/information science.",
+            "D": "AMED and LISTA index allied healthcare and library science literature, not art history or logistics."
+          }
         },
         {
           "number": 51,
@@ -1479,7 +1979,12 @@ window.IML302_EXAMS = {
             "D": "FAOSTAT"
           },
           "answer": "B",
-          "explanation": "WorldCat is a Catalogue Database acting as a global inventory of library holdings rather than a full-text article repository."
+          "explanation": "WorldCat is a Catalogue Database acting as a global inventory of library holdings rather than a full-text article repository.",
+          "wrongExplanations": {
+            "A": "ScienceDirect is a full-text source database providing complete journal articles and e-books rather than a global holdings catalogue.",
+            "C": "ChemSpider is a chemical structure/image database rather than a library catalogue of books, music, and videos.",
+            "D": "FAOSTAT is a numeric agricultural statistics database rather than an inventory of worldwide library holdings."
+          }
         },
         {
           "number": 52,
@@ -1492,7 +1997,12 @@ window.IML302_EXAMS = {
             "D": "Singapore Business Database"
           },
           "answer": "C",
-          "explanation": "The Medical Directory (Slide 24) is a Referral/Directory database profiling 120,000 medical practitioners in the UK health sector."
+          "explanation": "The Medical Directory (Slide 24) is a Referral/Directory database profiling 120,000 medical practitioners in the UK health sector.",
+          "wrongExplanations": {
+            "A": "Gale Directory Library provides broad reference directories of organizations and publishers rather than profiling 120,000 UK medical practitioners.",
+            "B": "Canada Business Directory List compiles Canadian business listings rather than UK health-sector physicians.",
+            "D": "Singapore Business Database lists commercial enterprises in Singapore rather than medical practitioners in the United Kingdom."
+          }
         },
         {
           "number": 53,
@@ -1505,7 +2015,12 @@ window.IML302_EXAMS = {
             "D": "Full-Text Journal Databases"
           },
           "answer": "B",
-          "explanation": "Gale Directory Library, Yellow Pages, and LinkedIn directories all point users to contact details and profiles of people or organizations, classifying them as Referral / Directory / Address Databases."
+          "explanation": "Gale Directory Library, Yellow Pages, and LinkedIn directories all point users to contact details and profiles of people or organizations, classifying them as Referral / Directory / Address Databases.",
+          "wrongExplanations": {
+            "A": "Numeric Databases store quantitative statistical or scientific datasets rather than contact profiles and organizational directories.",
+            "C": "Multimedia / Image Databases host photographs, audio, and video assets rather than business or professional address listings.",
+            "D": "Full-Text Journal Databases provide complete scholarly articles rather than directory pointers to people and companies."
+          }
         },
         {
           "number": 54,
@@ -1518,7 +2033,12 @@ window.IML302_EXAMS = {
             "D": "Stat-USA, UNSD, and COMTRADE"
           },
           "answer": "B",
-          "explanation": "NetLibrary, Book24x7, SIAM, SCI-TECHnetBASE, and CAB eBOOK are all Full-Text E-Book platforms listed on Slide 20 (whereas ScienceDirect/JSTOR are journal/article full-text databases)."
+          "explanation": "NetLibrary, Book24x7, SIAM, SCI-TECHnetBASE, and CAB eBOOK are all Full-Text E-Book platforms listed on Slide 20 (whereas ScienceDirect/JSTOR are journal/article full-text databases).",
+          "wrongExplanations": {
+            "A": "Harvard Business Review and ProQuest represent periodical/article full-text sources rather than dedicated e-book platforms.",
+            "C": "Academic American Encyclopaedia and Britannica Online are online reference encyclopedias rather than the e-book platforms listed on Slide 20.",
+            "D": "Stat-USA, UNSD, and COMTRADE are statistical numeric databases rather than full-text e-book collections."
+          }
         },
         {
           "number": 55,
@@ -1531,7 +2051,12 @@ window.IML302_EXAMS = {
             "D": "Over 26 million chemical structures"
           },
           "answer": "B",
-          "explanation": "Full-text articles from newspapers, magazines, and other publications"
+          "explanation": "Full-text articles from newspapers, magazines, and other publications",
+          "wrongExplanations": {
+            "A": "Active US trademark images are provided by TRADEMARKSCAN rather than Lexis-Nexis.",
+            "C": "DNA forensic profiles are stored in CODIS (a scientific numeric database), not Lexis-Nexis.",
+            "D": "Over 26 million chemical structures are hosted in ChemSpider, whereas Lexis-Nexis supplies full-text news, magazine, and legal content."
+          }
         },
         {
           "number": 56,
@@ -1544,7 +2069,12 @@ window.IML302_EXAMS = {
             "D": "FAOSTAT"
           },
           "answer": "C",
-          "explanation": "LABORSTA (Slide 21) is the statistical Numeric Database operated by the International Labour Office (ILO) Department of Statistics."
+          "explanation": "LABORSTA (Slide 21) is the statistical Numeric Database operated by the International Labour Office (ILO) Department of Statistics.",
+          "wrongExplanations": {
+            "A": "COMTRADE provides United Nations commercial trade statistics rather than International Labour Office labor data.",
+            "B": "DISTAT compiles United Nations disability statistics rather than ILO labor statistics.",
+            "D": "FAOSTAT covers Food and Agriculture Organization statistics rather than International Labour Office statistics."
+          }
         },
         {
           "number": 57,
@@ -1557,7 +2087,12 @@ window.IML302_EXAMS = {
             "D": "UK doctors; Singapore businesses; Canadian companies"
           },
           "answer": "A",
-          "explanation": "Stat-USA = US imports/exports; DISTAT = UN disability stats; COMTRADE = UN commercial trade stats"
+          "explanation": "Stat-USA = US imports/exports; DISTAT = UN disability stats; COMTRADE = UN commercial trade stats",
+          "wrongExplanations": {
+            "B": "Stat-USA, DISTAT, and COMTRADE focus on US trade, UN disability stats, and UN commercial trade rather than census maps or agriculture.",
+            "C": "Chemical structures, DNA indexes, and fingerprint scans belong to ChemFinder/ChemSpider, CODIS, and IAFIS rather than these three economic/social datasets.",
+            "D": "UK doctors, Singapore businesses, and Canadian companies are directory database entries, not UN/US statistical numeric databases."
+          }
         },
         {
           "number": 58,
@@ -1570,7 +2105,12 @@ window.IML302_EXAMS = {
             "D": "Britannica Online, JSTOR, and ScienceDirect"
           },
           "answer": "B",
-          "explanation": "CODIS (DNA), IAFIS (fingerprints), and ChemFinder (chemical data) are the three scientific Numeric Databases featured on Slide 22."
+          "explanation": "CODIS (DNA), IAFIS (fingerprints), and ChemFinder (chemical data) are the three scientific Numeric Databases featured on Slide 22.",
+          "wrongExplanations": {
+            "A": "World Bank Open Data, DOSM, and IMF eLibrary are socio-economic and demographic numeric databases rather than scientific forensic/chemical systems.",
+            "C": "Scopus, Web of Science, and ERIC are bibliographic databases containing citations and abstracts rather than scientific numeric databases.",
+            "D": "Britannica Online, JSTOR, and ScienceDirect are full-text encyclopedia and journal source databases rather than Slide 22's scientific numeric examples."
+          }
         },
         {
           "number": 59,
@@ -1583,7 +2123,12 @@ window.IML302_EXAMS = {
             "D": "Because it provides exclusively audio podcasts."
           },
           "answer": "B",
-          "explanation": "Textual abstracts/keywords + numeric dosage amounts/clinical trial statistics"
+          "explanation": "Textual abstracts/keywords + numeric dosage amounts/clinical trial statistics",
+          "wrongExplanations": {
+            "A": "MEDLINE stores medical citations, abstracts, and quantitative clinical figures rather than TIFF images of hospital buildings.",
+            "C": "Company phone numbers belong to referral/directory databases rather than MEDLINE's biomedical literature and clinical data.",
+            "D": "MEDLINE indexes biomedical literature with text and numeric findings rather than serving exclusively audio podcasts."
+          }
         },
         {
           "number": 60,
@@ -1596,7 +2141,12 @@ window.IML302_EXAMS = {
             "D": "EBSCOHost Image Collection"
           },
           "answer": "C",
-          "explanation": "ChemSpider (Slide 23) is a chemical structure/image database offering free access to over 26 million chemical structures and properties."
+          "explanation": "ChemSpider (Slide 23) is a chemical structure/image database offering free access to over 26 million chemical structures and properties.",
+          "wrongExplanations": {
+            "A": "TRADEMARKSCAN covers active registered US trademarks and service marks rather than millions of chemical structures.",
+            "B": "USC-SIPI Image Database holds digitized research images in TIFF format rather than chemical structures.",
+            "D": "EBSCOHost Image Collection provides general editorial and historical photographs rather than 26 million chemical structures."
+          }
         },
         {
           "number": 61,
@@ -1609,7 +2159,12 @@ window.IML302_EXAMS = {
             "D": "None of them contain visual media."
           },
           "answer": "A",
-          "explanation": "TRADEMARKSCAN = USPTO marks; USC-SIPI = digitized TIFF images; Smithsonian Open Access = 2D/3D images, audio, videos"
+          "explanation": "TRADEMARKSCAN = USPTO marks; USC-SIPI = digitized TIFF images; Smithsonian Open Access = 2D/3D images, audio, videos",
+          "wrongExplanations": {
+            "B": "These three collections host trademarks, TIFF test images, and museum 2D/3D/AV media, not corporate financial spreadsheets.",
+            "C": "DNA profiles, ILO labor stats, and UK medical biographies belong to CODIS, LABORSTA, and Medical Directory rather than these image collections.",
+            "D": "All three are visual/multimedia source databases specifically rich in images or audio-visual records."
+          }
         },
         {
           "number": 62,
@@ -1622,7 +2177,12 @@ window.IML302_EXAMS = {
             "D": "Authority"
           },
           "answer": "B",
-          "explanation": "Arrangement (and Indexing) evaluates how records are structured and searchable—including Boolean logic, wildcards, proximity operators, controlled vocabularies (MeSH), and filters."
+          "explanation": "Arrangement (and Indexing) evaluates how records are structured and searchable—including Boolean logic, wildcards, proximity operators, controlled vocabularies (MeSH), and filters.",
+          "wrongExplanations": {
+            "A": "Format evaluates delivery platforms, mobile app support, and API capabilities rather than search syntax and controlled vocabularies.",
+            "C": "Cost examines subscription pricing, FTE models, and concurrent user licensing rather than Boolean search architecture.",
+            "D": "Authority assesses the publisher or aggregator's reputation and scholarly rigor rather than indexing and search operators."
+          }
         },
         {
           "number": 63,
@@ -1635,7 +2195,12 @@ window.IML302_EXAMS = {
             "D": "Format"
           },
           "answer": "B",
-          "explanation": "Uniqueness measures how much proprietary, non-duplicated content a database adds beyond collections the library already subscribes to."
+          "explanation": "Uniqueness measures how much proprietary, non-duplicated content a database adds beyond collections the library already subscribes to.",
+          "wrongExplanations": {
+            "A": "Special Features evaluates value-added tools like SDI alerts, citation exports, and translation rather than content overlap.",
+            "C": "Needs of Users assesses how well a database supports local curriculum and research priorities rather than duplication rates.",
+            "D": "Format examines web, mobile, and API delivery modes rather than the exclusivity of indexed titles."
+          }
         },
         {
           "number": 64,
@@ -1648,7 +2213,12 @@ window.IML302_EXAMS = {
             "D": "Special Features = pop-up ads; Cost = link rot"
           },
           "answer": "B",
-          "explanation": "Special Features = SDI, RIS/BibTeX/EndNote exports, translation; Cost/Licensing = FTE pricing, 1U vs. Unlimited, multi-campus rights"
+          "explanation": "Special Features = SDI, RIS/BibTeX/EndNote exports, translation; Cost/Licensing = FTE pricing, 1U vs. Unlimited, multi-campus rights",
+          "wrongExplanations": {
+            "A": "TIFF images belong to image databases and DOIs are persistent identifiers, neither of which accurately pairs Special Features with Cost & Licensing.",
+            "C": "Shelf labels and binding glue are physical print processing supplies rather than digital database features or licensing terms.",
+            "D": "Pop-up ads and link rot are negative web limitations rather than value-added database features or licensing models."
+          }
         },
         {
           "number": 65,
@@ -1661,7 +2231,12 @@ window.IML302_EXAMS = {
             "D": "Selling patron search histories to commercial advertisers"
           },
           "answer": "B",
-          "explanation": "Gatekeeper balancing comprehensiveness & quality control; managing DRM, data preservation, digital divide, equitable access"
+          "explanation": "Gatekeeper balancing comprehensiveness & quality control; managing DRM, data preservation, digital divide, equitable access",
+          "wrongExplanations": {
+            "A": "Libraries embrace digital tools as curated gatekeepers to broaden access rather than eliminating e-resources to cut costs.",
+            "C": "Libraries champion equitable digital access for patrons and communities rather than locking the internet to staff only.",
+            "D": "Selling patron search histories violates library confidentiality ethics and patron privacy rather than reflecting their gatekeeper role."
+          }
         }
       ],
       "sectionB": [
@@ -1777,7 +2352,12 @@ window.IML302_EXAMS = {
             "D": "To automate book shelving and reduce physical library seating"
           },
           "answer": "B",
-          "explanation": "To establish the value of the services offered and to relate to the quality of the service"
+          "explanation": "To establish the value of the services offered and to relate to the quality of the service",
+          "wrongExplanations": {
+            "A": "Reference evaluation guides service improvement and technology adaptation rather than replacing librarians with chatbots or eliminating print collections.",
+            "C": "Libraries evaluate reference services to expand equitable access and demonstrate value, not to restrict users or charge brokering fees.",
+            "D": "Automated book shelving and seating reduction are facility logistics unrelated to the core evaluation goals of establishing service value and quality."
+          }
         },
         {
           "number": 2,
@@ -1790,7 +2370,12 @@ window.IML302_EXAMS = {
             "D": "Obtrusive, Unobtrusive, and Statistical"
           },
           "answer": "B",
-          "explanation": "The Chapter 3 Module frames reference evaluation around the triad of Effectiveness (achieving goals), Efficiency (optimal use of resources), and Relevance (meeting current/emergent user needs)."
+          "explanation": "The Chapter 3 Module frames reference evaluation around the triad of Effectiveness (achieving goals), Efficiency (optimal use of resources), and Relevance (meeting current/emergent user needs).",
+          "wrongExplanations": {
+            "A": "Acquisitions, cataloging, and circulation are core library technical and lending functions rather than the three evaluation dimensions.",
+            "C": "Reference evaluation focuses on service quality and community alignment rather than commercial profitability or speed alone.",
+            "D": "Obtrusive, unobtrusive, and statistical describe specific Level 2 transaction evaluation techniques rather than the three overarching evaluation dimensions."
+          }
         },
         {
           "number": 3,
@@ -1803,7 +2388,12 @@ window.IML302_EXAMS = {
             "D": "Reliability"
           },
           "answer": "C",
-          "explanation": "Relevance specifically evaluates whether library reference services remain aligned with the current and emerging needs of the community."
+          "explanation": "Relevance specifically evaluates whether library reference services remain aligned with the current and emerging needs of the community.",
+          "wrongExplanations": {
+            "A": "Efficiency focuses on cost-effectiveness, resource utilization, and response workflows rather than alignment with emerging community needs.",
+            "B": "Effectiveness measures how successfully a reference service achieves its stated informational and instructional goals, not community alignment.",
+            "D": "Reliability refers to consistent system uptime or dependable performance rather than one of the three overarching evaluation dimensions."
+          }
         },
         {
           "number": 4,
@@ -1816,7 +2406,12 @@ window.IML302_EXAMS = {
             "D": "Handling complaints that online responses are too slow"
           },
           "answer": "B",
-          "explanation": "In the Chapter 3 Mind Map, deciding whether to expand a chat reference service exemplifies using evaluation evidence to support strategic decision-making."
+          "explanation": "In the Chapter 3 Mind Map, deciding whether to expand a chat reference service exemplifies using evaluation evidence to support strategic decision-making.",
+          "wrongExplanations": {
+            "A": "Checking whether users receive accurate answers evaluates transaction output quality rather than strategic expansion decision-making.",
+            "C": "Reporting monthly patron volume to university management exemplifies justifying funding and stakeholder support, not deciding on service expansion.",
+            "D": "Handling complaints about slow online responses addresses immediate service quality improvement rather than deciding whether to expand a service."
+          }
         },
         {
           "number": 5,
@@ -1829,7 +2424,12 @@ window.IML302_EXAMS = {
             "D": "Eliminating All Physical Reference Desks Permanently"
           },
           "answer": "D",
-          "explanation": "Libraries evaluate to improve quality, optimize resources, justify funding, support expansion, and adapt to tech/user shifts—not to permanently eliminate all physical reference desks."
+          "explanation": "Libraries evaluate to improve quality, optimize resources, justify funding, support expansion, and adapt to tech/user shifts—not to permanently eliminate all physical reference desks.",
+          "wrongExplanations": {
+            "A": "Improvement of service quality is one of the five core reasons libraries evaluate reference services to fix bottlenecks and errors.",
+            "B": "Efficient use of human and physical resources is a core evaluation goal for optimizing staffing and subscription budgets.",
+            "C": "Justification for funding is a primary evaluation objective used to prove tangible value to administrators and stakeholders."
+          }
         },
         {
           "number": 6,
@@ -1842,7 +2442,12 @@ window.IML302_EXAMS = {
             "D": "Canceling unused databases"
           },
           "answer": "B",
-          "explanation": "Improving services — reducing waiting time and improving answer accuracy"
+          "explanation": "Improving services — reducing waiting time and improving answer accuracy",
+          "wrongExplanations": {
+            "A": "Reducing queue times and correcting citation errors directly improve service delivery rather than adapting to AI chatbots.",
+            "C": "Fixing desk wait times and citation advice targets service quality improvement rather than justifying funding for new library buildings.",
+            "D": "Resolving patron wait times and inaccurate advice concerns reference service quality rather than canceling underused database subscriptions."
+          }
         },
         {
           "number": 7,
@@ -1855,7 +2460,12 @@ window.IML302_EXAMS = {
             "D": "Hiding usage statistics from university management"
           },
           "answer": "A",
-          "explanation": "Adding more librarians during peak hours and canceling unused databases"
+          "explanation": "Adding more librarians during peak hours and canceling unused databases",
+          "wrongExplanations": {
+            "B": "Keeping staffing fixed regardless of seasonal demand wastes human resources during quiet weeks and leaves peak hours understaffed.",
+            "C": "Refusing to adopt virtual reference platforms ignores changing user needs rather than optimizing physical or human resource allocation.",
+            "D": "Concealing usage statistics undermines accountability and prevents evidence-based staffing or subscription decisions."
+          }
         },
         {
           "number": 8,
@@ -1868,7 +2478,12 @@ window.IML302_EXAMS = {
             "D": "Number of workshops delivered and reference desk tallies"
           },
           "answer": "B",
-          "explanation": "Reference materials — printed/electronic — and staff — reference librarians/assistants"
+          "explanation": "Reference materials — printed/electronic — and staff — reference librarians/assistants",
+          "wrongExplanations": {
+            "A": "Answered factual questions are Outputs and improved library skills are Outcomes, not resource Inputs invested upfront.",
+            "C": "User satisfaction surveys and follow-up rates measure patron Outcomes and immediate reactions rather than foundational Inputs.",
+            "D": "Workshops delivered and reference desk tallies represent quantitative service Outputs rather than resource Inputs."
+          }
         },
         {
           "number": 9,
@@ -1881,7 +2496,12 @@ window.IML302_EXAMS = {
             "D": "Community Engagement (Level 3)"
           },
           "answer": "B",
-          "explanation": "Staff training, qualifications, and response speed/accuracy fall under Human Resources, which is an Input invested into the reference service."
+          "explanation": "Staff training, qualifications, and response speed/accuracy fall under Human Resources, which is an Input invested into the reference service.",
+          "wrongExplanations": {
+            "A": "Material Resources cover print books and electronic databases, whereas staff training and capabilities belong to Human Resources.",
+            "C": "User Satisfaction measures patron perceptions as an Outcome, whereas post-training staff speed and accuracy evaluate staff Inputs.",
+            "D": "Level 3 community engagement assesses holistic department impact across users and non-users rather than individual staff training gains."
+          }
         },
         {
           "number": 10,
@@ -1894,7 +2514,12 @@ window.IML302_EXAMS = {
             "D": "Hiring qualified reference assistants"
           },
           "answer": "B",
-          "explanation": "Number of inquiries handled across channels and accuracy of information given"
+          "explanation": "Number of inquiries handled across channels and accuracy of information given",
+          "wrongExplanations": {
+            "A": "Subscribing to databases like JSTOR, Scopus, and ProQuest represents Material Resource Inputs rather than delivered Outputs.",
+            "C": "Long-term growth in students' independent research skills is an Outcome reflecting enduring user impact, not a direct Output.",
+            "D": "Hiring qualified reference assistants is a Human Resource Input invested before any reference transaction occurs."
+          }
         },
         {
           "number": 11,
@@ -1907,7 +2532,12 @@ window.IML302_EXAMS = {
             "D": "Collection Size"
           },
           "answer": "C",
-          "explanation": "Measuring actual changes in patron skills (via pre/post-tests) and repeat engagement captures Outcomes—the long-term impact on users rather than raw service counts."
+          "explanation": "Measuring actual changes in patron skills (via pre/post-tests) and repeat engagement captures Outcomes—the long-term impact on users rather than raw service counts.",
+          "wrongExplanations": {
+            "A": "Inputs represent resources invested beforehand, such as staff qualifications and databases, rather than measured learning gains.",
+            "B": "Outputs count immediate deliverables like the number of workshops held, not pre- and post-test skill improvements.",
+            "D": "Collection Size evaluates the breadth of print and electronic holdings at Level 1 rather than patron skill transformation."
+          }
         },
         {
           "number": 12,
@@ -1920,7 +2550,12 @@ window.IML302_EXAMS = {
             "D": "Level 2 — Unobtrusive Testing"
           },
           "answer": "C",
-          "explanation": "Independent database searching and better assignments reflect improved research skills and academic success, which are classified as Outcomes in the Input-Output-Outcome model."
+          "explanation": "Independent database searching and better assignments reflect improved research skills and academic success, which are classified as Outcomes in the Input-Output-Outcome model.",
+          "wrongExplanations": {
+            "A": "Reference Collections are Level 1 Material Inputs rather than long-term student research skill Outcomes.",
+            "B": "Referral services are operational Outputs during transactions, whereas independent searching and stronger assignments reflect Outcomes.",
+            "D": "Unobtrusive testing is a Level 2 secret-shopper technique measuring staff factual accuracy, not student skill Outcomes."
+          }
         },
         {
           "number": 13,
@@ -1933,7 +2568,12 @@ window.IML302_EXAMS = {
             "D": "Availability of audio tours, kiosks, and billboards"
           },
           "answer": "B",
-          "explanation": "Currency / up-to-date, use made of the materials, and reputation in standard lists"
+          "explanation": "Currency / up-to-date, use made of the materials, and reputation in standard lists",
+          "wrongExplanations": {
+            "A": "Physical traits like price, binding color, and shelf height do not measure informational currency, usage, or scholarly reputation.",
+            "C": "Author nationality, page count, and publication frequency are bibliographic details rather than the three collection evaluation criteria.",
+            "D": "Audio tours, kiosks, and billboards are library outreach or facility features unrelated to evaluating reference tools."
+          }
         },
         {
           "number": 14,
@@ -1946,7 +2586,12 @@ window.IML302_EXAMS = {
             "D": "Electronic collections must completely replace all staff interactions."
           },
           "answer": "B",
-          "explanation": "Small enough for staff familiarity with all tools, yet large enough to resolve inquiries quickly"
+          "explanation": "Small enough for staff familiarity with all tools, yet large enough to resolve inquiries quickly",
+          "wrongExplanations": {
+            "A": "Maximizing collection size regardless of staff familiarity defeats the dilemma because librarians cannot effectively use unfamiliar tools.",
+            "C": "Imposing an arbitrary cap of 100 print volumes ignores the need to resolve a reasonable proportion of diverse inquiries quickly.",
+            "D": "Replacing all staff interactions with electronic collections ignores the human mediation central to reference work and the size dilemma."
+          }
         },
         {
           "number": 15,
@@ -1959,7 +2604,12 @@ window.IML302_EXAMS = {
             "D": "Response Bias"
           },
           "answer": "B",
-          "explanation": "Current Relevance checks whether reference materials are kept up to date with the latest developments in fast-moving disciplines such as engineering."
+          "explanation": "Current Relevance checks whether reference materials are kept up to date with the latest developments in fast-moving disciplines such as engineering.",
+          "wrongExplanations": {
+            "A": "Reputation assesses inclusion in standard bibliographic lists and peer reviews rather than keeping engineering sources technologically current.",
+            "C": "Technical Downtime evaluates electronic platform stability and uptime rather than the subject-matter currency of engineering texts.",
+            "D": "Response Bias is a survey distortion where patrons give expected answers, unrelated to updating engineering reference collections."
+          }
         },
         {
           "number": 16,
@@ -1972,7 +2622,12 @@ window.IML302_EXAMS = {
             "D": "Number of physical chairs in the reference room"
           },
           "answer": "D",
-          "explanation": "Replacing print with electronic sources is weighed using cost, completeness of records, ease of use, and back-file availability—not the number of chairs in the room."
+          "explanation": "Replacing print with electronic sources is weighed using cost, completeness of records, ease of use, and back-file availability—not the number of chairs in the room.",
+          "wrongExplanations": {
+            "A": "Cost is an essential criterion weighed when comparing electronic subscription fees against maintaining print editions.",
+            "B": "Completeness of records determines whether an electronic version retains all charts, indexes, and content found in print.",
+            "C": "Ease of use and back-file availability are explicitly checked to confirm patrons can search historical issues effectively online."
+          }
         },
         {
           "number": 17,
@@ -1985,7 +2640,12 @@ window.IML302_EXAMS = {
             "D": "Pre- and post-workshop quizzes"
           },
           "answer": "B",
-          "explanation": "The Chapter 3 Lecture Slides highlight Transaction Log Analysis (TLA) as the primary technique for inspecting user search queries and zero-hit patterns in an OPAC."
+          "explanation": "The Chapter 3 Lecture Slides highlight Transaction Log Analysis (TLA) as the primary technique for inspecting user search queries and zero-hit patterns in an OPAC.",
+          "wrongExplanations": {
+            "A": "Mystery shopper telephone calls evaluate live staff factual accuracy at Level 2 rather than automated OPAC search behavior.",
+            "C": "Videotaping peer judges applies to observing interpersonal reference interviews, not analyzing OPAC catalog search logs.",
+            "D": "Pre- and post-workshop quizzes measure patron information literacy Outcomes rather than OPAC catalog performance."
+          }
         },
         {
           "number": 18,
@@ -1998,7 +2658,12 @@ window.IML302_EXAMS = {
             "D": "Staff Approachability"
           },
           "answer": "B",
-          "explanation": "Usability testing observes real users navigating search interfaces and filters to uncover confusion or friction in electronic resource design."
+          "explanation": "Usability testing observes real users navigating search interfaces and filters to uncover confusion or friction in electronic resource design.",
+          "wrongExplanations": {
+            "A": "Technical Reliability tracks server uptime, loading speed, and authentication stability rather than user interface navigation friction.",
+            "C": "Reputation in Standard Lists evaluates authoritative collection selection rather than observing users interacting with database search filters.",
+            "D": "Staff Approachability measures librarian interpersonal demeanor at the desk rather than electronic database interface design."
+          }
         },
         {
           "number": 19,
@@ -2011,7 +2676,12 @@ window.IML302_EXAMS = {
             "D": "Adequacy and Print replacement"
           },
           "answer": "A",
-          "explanation": "Remote login failures point to Easy Access barriers, while frequent crashes represent Technical Reliability failures in electronic resource evaluation."
+          "explanation": "Remote login failures point to Easy Access barriers, while frequent crashes represent Technical Reliability failures in electronic resource evaluation.",
+          "wrongExplanations": {
+            "B": "Currency and Authority evaluate content freshness and publisher credibility rather than remote authentication errors or system crashes.",
+            "C": "Response bias and Observer effect are methodological hurdles in surveys and recordings, not technical database failures.",
+            "D": "Adequacy and Print replacement assess collection breadth and format migration decisions rather than login barriers and uptime."
+          }
         },
         {
           "number": 20,
@@ -2024,7 +2694,12 @@ window.IML302_EXAMS = {
             "D": "Survey response rate and OPAC uptime"
           },
           "answer": "B",
-          "explanation": "Characteristics of the employee and employee's performance of the job itself"
+          "explanation": "Characteristics of the employee and employee's performance of the job itself",
+          "wrongExplanations": {
+            "A": "Seniority and salary grade are administrative HR classifications rather than the two staff evaluation criteria of characteristics and job performance.",
+            "C": "Cataloging volume and shelf-reading speed measure technical services tasks rather than reference librarian characteristics and service delivery.",
+            "D": "Survey response rate and OPAC uptime evaluate user surveys and catalog reliability rather than reference personnel."
+          }
         },
         {
           "number": 21,
@@ -2037,7 +2712,12 @@ window.IML302_EXAMS = {
             "D": "Marketing, fundraising, and software coding"
           },
           "answer": "B",
-          "explanation": "Approachability, knowledge of reference sources in collection and on the Web, ability to investigate thoroughly"
+          "explanation": "Approachability, knowledge of reference sources in collection and on the Web, ability to investigate thoroughly",
+          "wrongExplanations": {
+            "A": "Typing speed, graphic design, and accounting are general office skills rather than the reference characteristics highlighted in the slides.",
+            "C": "Physical strength, binding, and barcode scanning relate to circulation and shelving operations rather than reference inquiry work.",
+            "D": "Marketing, fundraising, and software coding are administrative or IT roles rather than core reference librarian evaluation traits."
+          }
         },
         {
           "number": 22,
@@ -2050,7 +2730,12 @@ window.IML302_EXAMS = {
             "D": "Reference transactions take less than one second."
           },
           "answer": "B",
-          "explanation": "Impossible to observe in detail without intruding upon the interaction between librarian and user"
+          "explanation": "Impossible to observe in detail without intruding upon the interaction between librarian and user",
+          "wrongExplanations": {
+            "A": "Reference librarians staff physical desks as well as virtual channels, so remote-only work is not why observation is difficult.",
+            "C": "Supervisors are permitted in the library; the barrier is preserving natural patron privacy and rapport during live consultations.",
+            "D": "Reference transactions require substantive dialogue and search steps that take minutes, not less than one second."
+          }
         },
         {
           "number": 23,
@@ -2063,7 +2748,12 @@ window.IML302_EXAMS = {
             "D": "High cost of magnetic tapes"
           },
           "answer": "B",
-          "explanation": "Peer and user evaluations of staff often suffer from concerns over personal bias and maintaining confidentiality."
+          "explanation": "Peer and user evaluations of staff often suffer from concerns over personal bias and maintaining confidentiality.",
+          "wrongExplanations": {
+            "A": "Co-workers and patrons do not need special internet infrastructure to complete peer or user feedback forms.",
+            "C": "Librarians and library users can readily evaluate service delivery without issues reading print reference dictionaries.",
+            "D": "Magnetic tapes are obsolete storage media unrelated to modern peer or patron evaluation of reference staff."
+          }
         },
         {
           "number": 24,
@@ -2076,7 +2766,12 @@ window.IML302_EXAMS = {
             "D": "Non-users in the community"
           },
           "answer": "B",
-          "explanation": "Self-evaluation recognizes that librarians themselves are directly present during interactions and therefore in the best position to observe service quality."
+          "explanation": "Self-evaluation recognizes that librarians themselves are directly present during interactions and therefore in the best position to observe service quality.",
+          "wrongExplanations": {
+            "A": "Secret shoppers observe only brief, scripted factual queries rather than the full context of a librarian's daily practice.",
+            "C": "Library vendors supply databases and software but do not observe internal reference desk interactions.",
+            "D": "Non-users do not interact with reference staff and therefore cannot directly observe reference service quality."
+          }
         },
         {
           "number": 25,
@@ -2089,7 +2784,12 @@ window.IML302_EXAMS = {
             "D": "Non-Response Sampling"
           },
           "answer": "B",
-          "explanation": "The Management by Objectives (MBO) Model combines self-evaluation with supervisor and peer assessment against agreed performance goals."
+          "explanation": "The Management by Objectives (MBO) Model combines self-evaluation with supervisor and peer assessment against agreed performance goals.",
+          "wrongExplanations": {
+            "A": "Transaction Log Analysis inspects automated OPAC search logs rather than combining self, peer, and supervisor staff reviews.",
+            "C": "Unobtrusive Proxy Testing evaluates staff covertly without their knowledge, unlike collaborative goal-setting across staff and supervisors.",
+            "D": "Non-Response Sampling refers to survey sampling challenges rather than a multi-rater personnel evaluation framework."
+          }
         },
         {
           "number": 26,
@@ -2102,7 +2802,12 @@ window.IML302_EXAMS = {
             "D": "Thomas Childers"
           },
           "answer": "B",
-          "explanation": "Katherine Emerson formulated this classic definition of a reference transaction, emphasizing use, recommendation, interpretation, or instruction by reference staff."
+          "explanation": "Katherine Emerson formulated this classic definition of a reference transaction, emphasizing use, recommendation, interpretation, or instruction by reference staff.",
+          "wrongExplanations": {
+            "A": "Samuel Swett Green pioneered early American reference service advocacy in 1876 but did not author this formal transaction definition.",
+            "C": "James Wyer authored a classic 1930 reference textbook outlining conservative, moderate, and liberal theories rather than this definition.",
+            "D": "Thomas Childers is known for pioneering unobtrusive reference testing studies rather than formulating Emerson's transaction definition."
+          }
         },
         {
           "number": 27,
@@ -2115,7 +2820,12 @@ window.IML302_EXAMS = {
             "D": "Community Engagement, Sustainability, and Innovation"
           },
           "answer": "B",
-          "explanation": "Accuracy of information provided, Clarity of communication, and Timeliness"
+          "explanation": "Accuracy of information provided, Clarity of communication, and Timeliness",
+          "wrongExplanations": {
+            "A": "Budget, staffing, and collection size represent Level 1 Resource Inputs rather than Level 2 transaction interaction quality.",
+            "C": "Currency, reputation, and back-file availability are Level 1 criteria for evaluating print and electronic reference collections.",
+            "D": "Community engagement, sustainability, and innovation relate to holistic Level 3 impact rather than individual transaction metrics."
+          }
         },
         {
           "number": 28,
@@ -2128,7 +2838,12 @@ window.IML302_EXAMS = {
             "D": "Management by Objectives"
           },
           "answer": "B",
-          "explanation": "Unobtrusive evaluation uses secret shoppers/proxy patrons asking pre-tested factual queries without staff awareness to measure natural, unscripted accuracy."
+          "explanation": "Unobtrusive evaluation uses secret shoppers/proxy patrons asking pre-tested factual queries without staff awareness to measure natural, unscripted accuracy.",
+          "wrongExplanations": {
+            "A": "Obtrusive user surveys are transparent questionnaires where both staff and patrons know an evaluation is taking place.",
+            "C": "Compilation of reference statistics merely tallies question counts without deploying secret proxies to test factual accuracy.",
+            "D": "Management by Objectives is a collaborative staff goal-setting framework rather than covert mystery-shopper testing."
+          }
         },
         {
           "number": 29,
@@ -2141,7 +2856,12 @@ window.IML302_EXAMS = {
             "D": "It collects only user opinions rather than factual accuracy."
           },
           "answer": "B",
-          "explanation": "Examines only one aspect — factual accuracy — and must not be taken as indicative of all services"
+          "explanation": "Examines only one aspect — factual accuracy — and must not be taken as indicative of all services",
+          "wrongExplanations": {
+            "A": "Unobtrusive studies require recruiting, training, and paying proxy shoppers, so they are neither free nor zero-cost.",
+            "C": "Unobtrusive testing is hidden from staff, so staff do not alter behavior from seeing a camera, which is the obtrusive observer effect.",
+            "D": "Measuring factual accuracy against pre-set answers is objective testing, whereas collecting user opinions occurs in obtrusive surveys."
+          }
         },
         {
           "number": 30,
@@ -2154,7 +2874,12 @@ window.IML302_EXAMS = {
             "D": "15% to 20%"
           },
           "answer": "C",
-          "explanation": "Hernon and McClure's (1986) landmark unobtrusive studies found that reference librarians gave completely accurate factual answers only 50% to 55% of the time (the '55% Rule')."
+          "explanation": "Hernon and McClure's (1986) landmark unobtrusive studies found that reference librarians gave completely accurate factual answers only 50% to 55% of the time (the '55% Rule').",
+          "wrongExplanations": {
+            "A": "Achieving 95% to 98% accuracy far exceeds actual empirical results, which averaged nearly half that rate in Hernon and McClure's studies.",
+            "B": "An 80% to 85% accuracy rate overstates real-world unobtrusive performance by roughly 30 percentage points.",
+            "D": "A 15% to 20% score is far below the 50% to 55% accuracy benchmark established by Hernon and McClure (1986)."
+          }
         },
         {
           "number": 31,
@@ -2167,7 +2892,12 @@ window.IML302_EXAMS = {
             "D": "Overuse of Management by Objectives (MBO) annual goal setting"
           },
           "answer": "D",
-          "explanation": "The 55% Rule studies blamed poor reference interviews, stopping too early, unfamiliarity with sources, and guesswork—never MBO goal setting."
+          "explanation": "The 55% Rule studies blamed poor reference interviews, stopping too early, unfamiliarity with sources, and guesswork—never MBO goal setting.",
+          "wrongExplanations": {
+            "A": "Incomplete or skipped reference interviews were explicitly identified as a primary cause of misunderstood queries in the 55% Rule studies.",
+            "B": "Premature search termination after checking just one source frequently caused librarians to miss correct or complete answers.",
+            "C": "Guessing and failing to refer patrons to subject specialists were documented contributors to the 45% error rate."
+          }
         },
         {
           "number": 32,
@@ -2180,7 +2910,12 @@ window.IML302_EXAMS = {
             "D": "It only tracks catalog zero-hit searches."
           },
           "answer": "B",
-          "explanation": "No element of surprise, and library staff usually conduct it directly"
+          "explanation": "No element of surprise, and library staff usually conduct it directly",
+          "wrongExplanations": {
+            "A": "Keeping staff and users unaware of an evaluation defines unobtrusive testing, the exact opposite of obtrusive user surveys.",
+            "C": "Secret-proxy factual testing describes unobtrusive methodology, whereas obtrusive surveys openly gather patron perceptions.",
+            "D": "Tracking catalog zero-hit searches is performed via Transaction Log Analysis on OPACs rather than user surveys."
+          }
         },
         {
           "number": 33,
@@ -2193,7 +2928,12 @@ window.IML302_EXAMS = {
             "D": "Measures only back-file availability, uptime, and subscription price"
           },
           "answer": "B",
-          "explanation": "Opinions rather than facts; users understate/overstate success; prone to response bias"
+          "explanation": "Opinions rather than facts; users understate/overstate success; prone to response bias",
+          "wrongExplanations": {
+            "A": "Ethical deception and lack of staff consent are weaknesses of unobtrusive secret-shopper testing, not transparent user surveys.",
+            "C": "Surveys can be distributed quickly online via QR codes or popups and specifically focus on capturing user feelings and opinions.",
+            "D": "Back-file availability, uptime, and subscription price are Level 1 electronic resource metrics rather than survey weaknesses."
+          }
         },
         {
           "number": 34,
@@ -2206,7 +2946,12 @@ window.IML302_EXAMS = {
             "D": "Librarians skip the reference interview during peak hours."
           },
           "answer": "B",
-          "explanation": "Respondents reply as they think they are expected to reply, not as they feel"
+          "explanation": "Respondents reply as they think they are expected to reply, not as they feel",
+          "wrongExplanations": {
+            "A": "Patrons refusing to complete a questionnaire describes non-response or low response rates, not response bias.",
+            "C": "Answering factual questions with a single encyclopedia reflects premature search termination in reference transactions, not survey bias.",
+            "D": "Skipping the reference interview during peak periods is a transaction error highlighted by Hernon and McClure rather than survey bias."
+          }
         },
         {
           "number": 35,
@@ -2219,7 +2964,12 @@ window.IML302_EXAMS = {
             "D": "To count physical books reshelved per month"
           },
           "answer": "B",
-          "explanation": "Ascertain extent to which open and closed questions are used and associated with transaction success"
+          "explanation": "Ascertain extent to which open and closed questions are used and associated with transaction success",
+          "wrongExplanations": {
+            "A": "Database subscription costs are financial Input metrics that cannot be measured by recording reference desk audio.",
+            "C": "Remote EZproxy login speeds measure Level 1 electronic technical reliability rather than interpersonal interview technique.",
+            "D": "Counting reshelved print books tracks in-house collection usage rather than audio analysis of reference questioning."
+          }
         },
         {
           "number": 36,
@@ -2232,7 +2982,12 @@ window.IML302_EXAMS = {
             "D": "Commercial document suppliers"
           },
           "answer": "B",
-          "explanation": "In videotaped transaction evaluations, trained peer judges review the recorded interactions to score communication and service effectiveness."
+          "explanation": "In videotaped transaction evaluations, trained peer judges review the recorded interactions to score communication and service effectiveness.",
+          "wrongExplanations": {
+            "A": "Secret mystery shoppers conduct covert unobtrusive tests rather than scoring recorded obtrusive video interactions.",
+            "C": "Automated OPAC transaction logs record catalog search strings and cannot evaluate interpersonal video recordings.",
+            "D": "Commercial document suppliers fulfill interlibrary articles and have no role in reviewing library video recordings."
+          }
         },
         {
           "number": 37,
@@ -2245,7 +3000,12 @@ window.IML302_EXAMS = {
             "D": "It replaces the need for user surveys and focus groups."
           },
           "answer": "B",
-          "explanation": "Oldest and most widespread practice, tallying questions answered during a given period at a service point"
+          "explanation": "Oldest and most widespread practice, tallying questions answered during a given period at a service point",
+          "wrongExplanations": {
+            "A": "Tallying reference questions is the oldest, simplest manual tracking practice in libraries rather than a 2024 AI invention.",
+            "C": "Reference tallies only count transaction volume and cannot verify answer accuracy or communication clarity.",
+            "D": "Because statistics lack qualitative depth and patron context, they cannot replace user surveys or focus groups."
+          }
         },
         {
           "number": 38,
@@ -2258,7 +3018,12 @@ window.IML302_EXAMS = {
             "D": "Grading student assignments and publishing bibliographies"
           },
           "answer": "B",
-          "explanation": "Improve scheduling of staff at service points and justify extension of reference services"
+          "explanation": "Improve scheduling of staff at service points and justify extension of reference services",
+          "wrongExplanations": {
+            "A": "Reference statistics count question volume and do not detect survey response bias or eliminate ethical consent requirements.",
+            "C": "Raw desk tallies do not determine print-to-electronic replacement criteria or monitor database server uptime.",
+            "D": "Reference question counts track service demand at desks rather than grading student coursework or publishing bibliographies."
+          }
         },
         {
           "number": 39,
@@ -2271,7 +3036,12 @@ window.IML302_EXAMS = {
             "D": "They measure only qualitative emotional satisfaction."
           },
           "answer": "B",
-          "explanation": "Makes assumptions about quality without truly measuring it; cannot distinguish completed vs. unhelped transactions"
+          "explanation": "Makes assumptions about quality without truly measuring it; cannot distinguish completed vs. unhelped transactions",
+          "wrongExplanations": {
+            "A": "Libraries routinely log reference tallies during peak exam weeks specifically to document high demand.",
+            "C": "Staff themselves record desk tallies openly, so reference statistics do not rely on covert surveillance of staff.",
+            "D": "Reference statistics record purely quantitative counts of transactions rather than qualitative emotional satisfaction."
+          }
         },
         {
           "number": 40,
@@ -2284,7 +3054,12 @@ window.IML302_EXAMS = {
             "D": "Unsupervised budget audits"
           },
           "answer": "B",
-          "explanation": "Module Section 3.4.2 recommends role-playing exercises and peer feedback to practice active listening, clear articulation, and effective questioning."
+          "explanation": "Module Section 3.4.2 recommends role-playing exercises and peer feedback to practice active listening, clear articulation, and effective questioning.",
+          "wrongExplanations": {
+            "A": "Secret shopping tests factual accuracy covertly and database cancellation manages budgets, neither of which trains staff communication.",
+            "C": "Deleting OPAC transaction logs removes valuable search diagnostics rather than practicing active listening or questioning skills.",
+            "D": "Unsupervised budget audits review financial records and do not develop interpersonal reference interview techniques."
+          }
         },
         {
           "number": 41,
@@ -2297,7 +3072,12 @@ window.IML302_EXAMS = {
             "D": "Complete elimination of print reference tools"
           },
           "answer": "B",
-          "explanation": "A clear statement of the goals and objectives of the reference department"
+          "explanation": "A clear statement of the goals and objectives of the reference department",
+          "wrongExplanations": {
+            "A": "Installing desk video cameras is an obtrusive Level 2 recording technique, not a prerequisite for holistic Level 3 evaluation.",
+            "C": "Hiring 100 mystery shoppers relates to Level 2 unobtrusive testing rather than defining department-wide Level 3 goals.",
+            "D": "Eliminating print reference tools is neither required nor advisable before conducting Level 3 departmental evaluation."
+          }
         },
         {
           "number": 42,
@@ -2310,7 +3090,12 @@ window.IML302_EXAMS = {
             "D": "Only commercial database vendors"
           },
           "answer": "B",
-          "explanation": "The entire community — both users and non-users — whether or not they perceive the library as a source"
+          "explanation": "The entire community — both users and non-users — whether or not they perceive the library as a source",
+          "wrongExplanations": {
+            "A": "Sampling only recent PhD visitors excludes undergraduates, faculty, and non-users, failing to represent the wider community.",
+            "C": "Surveying only internal staff captures provider perspectives rather than community awareness and unmet public needs.",
+            "D": "Commercial database vendors are external suppliers rather than members of the library's served community."
+          }
         },
         {
           "number": 43,
@@ -2323,7 +3108,12 @@ window.IML302_EXAMS = {
             "D": "First-time visitors who refuse surveys"
           },
           "answer": "B",
-          "explanation": "Lecturers, department heads, faculty deans, or student union leaders"
+          "explanation": "Lecturers, department heads, faculty deans, or student union leaders",
+          "wrongExplanations": {
+            "A": "Secret shoppers are anonymous test proxies used in Level 2 evaluations rather than institutional key informants.",
+            "C": "Limiting interviews solely to server administrators overlooks academic stakeholders who understand student and faculty information needs.",
+            "D": "Non-responsive first-time visitors cannot provide the broad, informed institutional insights expected of key informants."
+          }
         },
         {
           "number": 44,
@@ -2336,7 +3126,12 @@ window.IML302_EXAMS = {
             "D": "Weather conditions and semester holidays"
           },
           "answer": "B",
-          "explanation": "Differences between communities served by library types, and organizational structure"
+          "explanation": "Differences between communities served by library types, and organizational structure",
+          "wrongExplanations": {
+            "A": "Visual handout details like font size and paint color do not dictate which evaluation methodology fits an institution.",
+            "C": "Computer counts and parking spaces reflect physical capacity rather than structural or community factors shaping evaluation choice.",
+            "D": "Weather conditions and holidays cause short-term attendance shifts rather than fundamental methodological constraints across library types."
+          }
         },
         {
           "number": 45,
@@ -2349,7 +3144,12 @@ window.IML302_EXAMS = {
             "D": "UNESCO"
           },
           "answer": "B",
-          "explanation": "ALA's Reference and User Services Association (RUSA) publishes the official Guidelines for Evaluation of Reference Services cited on Slide 33."
+          "explanation": "ALA's Reference and User Services Association (RUSA) publishes the official Guidelines for Evaluation of Reference Services cited on Slide 33.",
+          "wrongExplanations": {
+            "A": "ISO develops international technical and quality management standards rather than specific American library reference guidelines.",
+            "C": "IEEE publishes engineering and computing standards rather than library reference service evaluation guidelines.",
+            "D": "UNESCO promotes global education, culture, and heritage initiatives rather than authoring the cited ALA reference evaluation guide."
+          }
         },
         {
           "number": 46,
@@ -2362,7 +3162,12 @@ window.IML302_EXAMS = {
             "D": "Premature Search Termination"
           },
           "answer": "B",
-          "explanation": "Response Bias happens when social pressure—such as facilitators standing in the room—skews respondents toward artificially positive survey ratings."
+          "explanation": "Response Bias happens when social pressure—such as facilitators standing in the room—skews respondents toward artificially positive survey ratings.",
+          "wrongExplanations": {
+            "A": "Non-Response Bias occurs when non-participants differ from respondents, whereas here present participants inflated ratings due to social pressure.",
+            "C": "The Hawthorne Effect alters live work behavior under observation, whereas skewed answers to please standing facilitators reflect Response Bias.",
+            "D": "Premature Search Termination occurs when librarians stop searching after one source, unrelated to post-workshop survey bias."
+          }
         },
         {
           "number": 47,
@@ -2375,7 +3180,12 @@ window.IML302_EXAMS = {
             "D": "Incomplete Reference Interview"
           },
           "answer": "B",
-          "explanation": "The Observer Effect (Hawthorne Effect) occurs when staff or patrons behave unnaturally because they know they are being watched or videotaped."
+          "explanation": "The Observer Effect (Hawthorne Effect) occurs when staff or patrons behave unnaturally because they know they are being watched or videotaped.",
+          "wrongExplanations": {
+            "A": "Non-Response Bias affects unreturned survey samples rather than live behavioral changes triggered by visible video cameras.",
+            "C": "The Collection Size Dilemma concerns balancing reference collection breadth against staff familiarity, not video recording behavior.",
+            "D": "An Incomplete Reference Interview occurs when staff skip clarifying questions, not when cameras make participants self-conscious."
+          }
         },
         {
           "number": 48,
@@ -2388,7 +3198,12 @@ window.IML302_EXAMS = {
             "D": "Predictive Analytics Error"
           },
           "answer": "A",
-          "explanation": "Non-Response Bias arises when survey respondents differ systematically from non-respondents, leaving silent or dissatisfied user groups unrepresented."
+          "explanation": "Non-Response Bias arises when survey respondents differ systematically from non-respondents, leaving silent or dissatisfied user groups unrepresented.",
+          "wrongExplanations": {
+            "B": "Technical Reliability Failure describes server downtime or broken login links rather than unrepresentative survey respondent pools.",
+            "C": "Privacy Breach involves unauthorized disclosure of patron data rather than skewed participation in feedback surveys.",
+            "D": "Predictive Analytics Error refers to inaccurate demand forecasting rather than sampling bias from unreturned surveys."
+          }
         },
         {
           "number": 49,
@@ -2401,7 +3216,12 @@ window.IML302_EXAMS = {
             "D": "Print-Only Replacement"
           },
           "answer": "B",
-          "explanation": "Mixed-Methods Approach (Triangulation) combines quantitative metrics (logs, counts) with qualitative feedback (surveys, focus groups) to offset individual method blind spots."
+          "explanation": "Mixed-Methods Approach (Triangulation) combines quantitative metrics (logs, counts) with qualitative feedback (surveys, focus groups) to offset individual method blind spots.",
+          "wrongExplanations": {
+            "A": "Unobtrusive Deception refers to ethical concerns with secret-shopper testing rather than combining quantitative and qualitative methods.",
+            "C": "Single-Source Termination is a reference search error identified by Hernon and McClure, not a multi-method evaluation strategy.",
+            "D": "Print-Only Replacement is not an evaluation strategy and contradicts modern digital reference integration."
+          }
         },
         {
           "number": 50,
@@ -2414,7 +3234,12 @@ window.IML302_EXAMS = {
             "D": "By conducting secret shopper tests on lecturers"
           },
           "answer": "B",
-          "explanation": "Noticed mobile access trend in usage data, built mobile-friendly catalog/collections interface, confirmed higher satisfaction and usage"
+          "explanation": "Noticed mobile access trend in usage data, built mobile-friendly catalog/collections interface, confirmed higher satisfaction and usage",
+          "wrongExplanations": {
+            "A": "Reverting to card catalogs and canceling digital resources directly contradicts technology integration and mobile access trends.",
+            "C": "Banning smartphones ignores user behavior instead of adapting library interfaces to support mobile patrons.",
+            "D": "Conducting secret-shopper tests on lecturers evaluates neither mobile interface adoption nor technology integration."
+          }
         }
       ],
       "sectionB": [
@@ -2561,7 +3386,12 @@ window.IML302_EXAMS = {
             "D": "Because print encyclopedias are no longer subject to copyright"
           },
           "answer": "B",
-          "explanation": "Users increasingly demand immediate, authoritative, and dependable information"
+          "explanation": "Users increasingly demand immediate, authoritative, and dependable information",
+          "wrongExplanations": {
+            "A": "Libraries continue to expand online database subscriptions rather than dropping them, as digital platforms power modern ready reference delivery.",
+            "C": "Ready reference sources support rapid fact-checking but do not eliminate the librarian's duty to verify bibliographic authority and accuracy.",
+            "D": "Print encyclopedias remain protected by standard copyright law, which has no bearing on the digital-era rise of ready reference tools."
+          }
         },
         {
           "number": 2,
@@ -2574,7 +3404,12 @@ window.IML302_EXAMS = {
             "D": "Shelf labeling, RFID tagging, and archival conservation"
           },
           "answer": "B",
-          "explanation": "Fact-checking, quick reference / rapid query resolution, and instructional support"
+          "explanation": "Fact-checking, quick reference / rapid query resolution, and instructional support",
+          "wrongExplanations": {
+            "A": "Acquisitions, cataloging, and physical binding are back-office technical services workflows rather than public-facing ready reference functions.",
+            "C": "Interlibrary loan, fee-based brokering, and bibliotherapy represent specialized document delivery or reader advisory services, not core ready reference uses.",
+            "D": "Shelf labeling, RFID tagging, and archival conservation are physical collection management tasks rather than information retrieval purposes."
+          }
         },
         {
           "number": 3,
@@ -2587,7 +3422,12 @@ window.IML302_EXAMS = {
             "D": "Biographical Sources and Geographical Atlases"
           },
           "answer": "C",
-          "explanation": "Chapter 4 focuses specifically on two core ready reference categories: Handbooks & Manuals, and Directories."
+          "explanation": "Chapter 4 focuses specifically on two core ready reference categories: Handbooks & Manuals, and Directories.",
+          "wrongExplanations": {
+            "A": "Dictionaries and encyclopedias are general ready reference tools covered elsewhere in the syllabus rather than the core pair examined in Chapter 4.",
+            "B": "Almanacs and yearbooks focus on annual statistics and chronological events, whereas Chapter 4 centers on handbooks, manuals, and directories.",
+            "D": "Biographical sources and geographical atlases belong to separate reference categories outside Chapter 4's focus on practical guides and contact rosters."
+          }
         },
         {
           "number": 4,
@@ -2600,7 +3440,12 @@ window.IML302_EXAMS = {
             "D": "*Malaysian Medication Handbook*"
           },
           "answer": "B",
-          "explanation": "The Malaysian Standards Handbook compiles statutory standards and technical quality guidelines for Malaysian engineering and manufacturing sectors."
+          "explanation": "The Malaysian Standards Handbook compiles statutory standards and technical quality guidelines for Malaysian engineering and manufacturing sectors.",
+          "wrongExplanations": {
+            "A": "*Clinical Practice Guidelines (CPG)* is a Malaysian Ministry of Health medical protocol handbook, not an engineering or manufacturing standards resource.",
+            "C": "*Malaysian Business Directory* compiles corporate contact and sector profiles rather than statutory engineering or quality standards.",
+            "D": "*Malaysian Medication Handbook* supplies pharmaceutical dosages, side effects, and drug interactions for healthcare rather than industrial engineering."
+          }
         },
         {
           "number": 5,
@@ -2613,7 +3458,12 @@ window.IML302_EXAMS = {
             "D": "*Malaysian Business Directory*"
           },
           "answer": "B",
-          "explanation": "The Ministry of Health Malaysia (MOH) publishes Clinical Practice Guidelines (CPG) as authoritative medical protocols and practice standards."
+          "explanation": "The Ministry of Health Malaysia (MOH) publishes Clinical Practice Guidelines (CPG) as authoritative medical protocols and practice standards.",
+          "wrongExplanations": {
+            "A": "*The Physicians' Desk Reference* is a classic American prescription drug monograph handbook, not a Ministry of Health Malaysia publication.",
+            "C": "*The Oxford Companion to Medicine* provides encyclopedic historical and cultural background on medicine rather than official Malaysian MOH clinical protocols.",
+            "D": "*Malaysian Business Directory* lists commercial companies and contacts rather than medical diagnostic guidelines or pharmacotherapy standards."
+          }
         },
         {
           "number": 6,
@@ -2626,7 +3476,12 @@ window.IML302_EXAMS = {
             "D": "It converts all handbooks into alphabetical telephone directories."
           },
           "answer": "B",
-          "explanation": "Real-time updates, hyperlinked cross-references, full-text search, interactive features, overcoming print obsolescence"
+          "explanation": "Real-time updates, hyperlinked cross-references, full-text search, interactive features, overcoming print obsolescence",
+          "wrongExplanations": {
+            "A": "Digital ready reference platforms enable remote web and mobile access rather than confining users to physical on-campus library terminals.",
+            "C": "Digital formats require even stricter indexing and authority evaluation rather than removing the need for information verification.",
+            "D": "Transitioning to digital formats enhances handbooks with interactive search and hyperlinks without converting them into telephone directories."
+          }
         },
         {
           "number": 7,
@@ -2639,7 +3494,12 @@ window.IML302_EXAMS = {
             "D": "They are multi-volume historical treatises never used for quick reference."
           },
           "answer": "B",
-          "explanation": "The Chapter 4 Slides emphasize that while handbooks and manuals are used almost interchangeably, they go beyond simple 'how-to' steps to organize authoritative domain data."
+          "explanation": "The Chapter 4 Slides emphasize that while handbooks and manuals are used almost interchangeably, they go beyond simple 'how-to' steps to organize authoritative domain data.",
+          "wrongExplanations": {
+            "A": "Handbooks and manuals are authoritative technical and subject-specific reference tools, never leisure fiction reading lists.",
+            "C": "Telephone numbers and mailing addresses are the core content of directories, not handbooks and manuals.",
+            "D": "Handbooks and manuals are typically compact, single-volume quick-reference works rather than multi-volume historical treatises."
+          }
         },
         {
           "number": 8,
@@ -2652,7 +3512,12 @@ window.IML302_EXAMS = {
             "D": "A commercial database restricted exclusively to patent attorneys"
           },
           "answer": "B",
-          "explanation": "Compilation of miscellaneous info in compact handy form; single-volume compact book with concise factual info systematically organized"
+          "explanation": "Compilation of miscellaneous info in compact handy form; single-volume compact book with concise factual info systematically organized",
+          "wrongExplanations": {
+            "A": "Multi-volume chronological histories of world civilizations describe historical encyclopedias or chronicles rather than compact subject handbooks.",
+            "C": "Alphabetical or classified listings of local tradespeople and retail stores describe Yellow Pages local directories, not handbooks.",
+            "D": "Handbooks serve diverse academic, medical, legal, and technical practitioners rather than existing solely as restricted patent-attorney databases."
+          }
         },
         {
           "number": 9,
@@ -2665,7 +3530,12 @@ window.IML302_EXAMS = {
             "D": "`http://www.encyclopedia.com/handbook`"
           },
           "answer": "B",
-          "explanation": "Slide 5 cites http://www.thefreedictionary.com/handbook for defining a handbook as a concise manual or reference book providing specific information or instruction."
+          "explanation": "Slide 5 cites http://www.thefreedictionary.com/handbook for defining a handbook as a concise manual or reference book providing specific information or instruction.",
+          "wrongExplanations": {
+            "A": "Slide 5 specifically attributes the quoted definition to The Free Dictionary rather than Merriam-Webster's online entry.",
+            "C": "Oxford Dictionaries is not the source cited on Slide 5 for that exact wording of the handbook definition.",
+            "D": "Encyclopedia.com is not the dictionary reference cited on Slide 5 for defining a handbook."
+          }
         },
         {
           "number": 10,
@@ -2678,7 +3548,12 @@ window.IML302_EXAMS = {
             "D": "A handbook is meant for casual readers; a manual is strictly for museum curators."
           },
           "answer": "B",
-          "explanation": "Handbook = compact compendium of facts/formulas/knowledge [*what*]; Manual = procedural step-by-step operating/maintenance instructions [*how*]"
+          "explanation": "Handbook = compact compendium of facts/formulas/knowledge [*what*]; Manual = procedural step-by-step operating/maintenance instructions [*how*]",
+          "wrongExplanations": {
+            "A": "Both handbooks and manuals exist in print and digital formats, so medium does not distinguish them.",
+            "C": "Both handbooks and manuals span government, academic, medical, and industrial domains rather than splitting by sector.",
+            "D": "Handbooks target users with foundational subject knowledge rather than casual readers, and manuals serve broad technical operators beyond museum curators."
+          }
         },
         {
           "number": 11,
@@ -2691,7 +3566,12 @@ window.IML302_EXAMS = {
             "D": "Fiction book reviews and leisure reading recommendations"
           },
           "answer": "B",
-          "explanation": "Quick facts, charts, formulas, tables, statistical information, and historical background"
+          "explanation": "Quick facts, charts, formulas, tables, statistical information, and historical background",
+          "wrongExplanations": {
+            "A": "Residential addresses and email contacts belong in local or personal directories rather than chemistry or physics handbooks.",
+            "C": "Corporate balance sheets and political campaign ratings appear in business directories like *The Blue Pages*, not science subject handbooks.",
+            "D": "Fiction book reviews and leisure reading lists belong to readers' advisory tools rather than technical subject handbooks."
+          }
         },
         {
           "number": 12,
@@ -2704,7 +3584,12 @@ window.IML302_EXAMS = {
             "D": "Handbooks are updated only once every fifty years."
           },
           "answer": "B",
-          "explanation": "Geared to those with basic subject knowledge; language/info may be difficult for casual readers"
+          "explanation": "Geared to those with basic subject knowledge; language/info may be difficult for casual readers",
+          "wrongExplanations": {
+            "A": "Specialized handbooks assume foundational subject familiarity and use technical terminology that can challenge casual readers, not primary-school prose.",
+            "C": "Handbooks frequently supply bibliographic references and cross-references to guide users toward deeper information.",
+            "D": "Handbooks require frequent updates—especially in dynamic fields like medicine and technology—rather than fifty-year revision cycles."
+          }
         },
         {
           "number": 13,
@@ -2717,7 +3602,12 @@ window.IML302_EXAMS = {
             "D": "Legal citation rules for academic footnotes and bibliographies"
           },
           "answer": "B",
-          "explanation": "Dosages, common side effects, and drug interactions tailored to Malaysian pharmaceutical products and standards"
+          "explanation": "Dosages, common side effects, and drug interactions tailored to Malaysian pharmaceutical products and standards",
+          "wrongExplanations": {
+            "A": "Architectural permits and hospital construction blueprints belong to civil engineering records rather than a clinical medication handbook.",
+            "C": "Vice-chancellor contact details are found in educational directories like *The Europa World of Learning*, not pharmaceutical handbooks.",
+            "D": "Academic citation and bibliography rules are covered by style manuals like *The Chicago Manual of Style*, not medication references."
+          }
         },
         {
           "number": 14,
@@ -2730,7 +3620,12 @@ window.IML302_EXAMS = {
             "D": "It serves as an encyclopedic history of ancient medicine."
           },
           "answer": "B",
-          "explanation": "Precise instructions on setup, operation, and troubleshooting for accurate, reproducible results"
+          "explanation": "Precise instructions on setup, operation, and troubleshooting for accurate, reproducible results",
+          "wrongExplanations": {
+            "A": "Staff residential addresses are private personnel records or directory data, not operational instrument guidance.",
+            "C": "Corporate environmental sustainability ratings belong in ethical business directories like *The Blue Pages*, not lab equipment manuals.",
+            "D": "Historical overviews of ancient medicine belong in encyclopedic medical companions rather than step-by-step instrument manuals."
+          }
         },
         {
           "number": 15,
@@ -2743,7 +3638,12 @@ window.IML302_EXAMS = {
             "D": "Universal Non-Specialized Scope"
           },
           "answer": "D",
-          "explanation": "Universal Non-Specialized Scope — handbooks have *Field-Specific Utility*, not universal non-specialized scope"
+          "explanation": "Universal Non-Specialized Scope — handbooks have *Field-Specific Utility*, not universal non-specialized scope",
+          "wrongExplanations": {
+            "A": "*Concise Information* is explicitly one of the three core characteristics of handbooks and manuals in Section 4.2.2.",
+            "B": "*Field-Specific Utility* is explicitly one of the three core characteristics because handbooks serve specialized disciplines.",
+            "C": "*Dynamic Content* is explicitly one of the three core characteristics reflecting the need for continuous updates."
+          }
         },
         {
           "number": 16,
@@ -2756,7 +3656,12 @@ window.IML302_EXAMS = {
             "D": "To increase physical shelf space requirements in small libraries"
           },
           "answer": "B",
-          "explanation": "Non-arbitrary organization in bullets/tables/charts for rapid scanning without reading extensive text"
+          "explanation": "Non-arbitrary organization in bullets/tables/charts for rapid scanning without reading extensive text",
+          "wrongExplanations": {
+            "A": "Bullet points, tables, and diagrams eliminate lengthy narrative prose so users can locate exact figures immediately.",
+            "C": "Compact visual formatting makes essential formulas transparent and scannable for practitioners rather than concealing them.",
+            "D": "Single-volume compact design reduces physical shelf footprint rather than increasing library storage requirements."
+          }
         },
         {
           "number": 17,
@@ -2769,7 +3674,12 @@ window.IML302_EXAMS = {
             "D": "A statistical compendium of Olympic gold medalists since 1896"
           },
           "answer": "A",
-          "explanation": "Handbook for national teaching standards with methodologies/benchmarks relevant to Malaysia's national curriculum"
+          "explanation": "Handbook for national teaching standards with methodologies/benchmarks relevant to Malaysia's national curriculum",
+          "wrongExplanations": {
+            "B": "A Yellow Pages listing of restaurants is a local commercial directory rather than a field-specific educational handbook.",
+            "C": "A global diplomatic embassy listing belongs to governmental directories rather than a subject-specific teaching handbook.",
+            "D": "An Olympic medalist compendium illustrates a sports handbook rather than a Malaysian education-sector teaching standards example."
+          }
         },
         {
           "number": 18,
@@ -2782,7 +3692,12 @@ window.IML302_EXAMS = {
             "D": "Because programming manuals are organized alphabetically by street address"
           },
           "answer": "B",
-          "explanation": "Developers need current updates on new programming languages, coding practices, and software patches"
+          "explanation": "Developers need current updates on new programming languages, coding practices, and software patches",
+          "wrongExplanations": {
+            "A": "Past Olympic records are fixed historical facts and do not drive weekly revisions in software development manuals.",
+            "C": "Software manuals face no legal ban on printing; they simply favor dynamic digital updates because technology evolves rapidly.",
+            "D": "Programming manuals are organized topically by syntax, functions, or tasks rather than alphabetically by street address."
+          }
         },
         {
           "number": 19,
@@ -2795,7 +3710,12 @@ window.IML302_EXAMS = {
             "D": "*The Official Museum Directory*"
           },
           "answer": "B",
-          "explanation": "The Physicians' Desk Reference (PDR) provides drug monographs, dosages, interactions, and pharmacokinetics enabling physicians to prescribe safely."
+          "explanation": "The Physicians' Desk Reference (PDR) provides drug monographs, dosages, interactions, and pharmacokinetics enabling physicians to prescribe safely.",
+          "wrongExplanations": {
+            "A": "*The Chicago Manual of Style* governs publishing style, grammar, and citations rather than clinical drug prescribing.",
+            "C": "*The Complete Book of the Olympics* compiles Olympic sports records and medalists rather than pharmaceutical monographs.",
+            "D": "*The Official Museum Directory* is a specialized directory of museum institutions and curators rather than a medical drug guide."
+          }
         },
         {
           "number": 20,
@@ -2808,7 +3728,12 @@ window.IML302_EXAMS = {
             "D": "*The Legal Researcher's Desk Reference*"
           },
           "answer": "B",
-          "explanation": "The Chicago Manual of Style (CMOS) is the authoritative style manual for formatting citations, bibliographies, footnotes, grammar, and punctuation."
+          "explanation": "The Chicago Manual of Style (CMOS) is the authoritative style manual for formatting citations, bibliographies, footnotes, grammar, and punctuation.",
+          "wrongExplanations": {
+            "A": "*The Merck Manual of Diagnosis and Therapy* is a clinical reference for diagnosing and treating diseases, not a writing style manual.",
+            "C": "*ETRTO Standards Manual* specifies engineering tolerances for tyres and rims rather than bibliographic or punctuation rules.",
+            "D": "*The Legal Researcher's Desk Reference* covers court directories and statutory codes rather than general editorial grammar and copyediting."
+          }
         },
         {
           "number": 21,
@@ -2821,7 +3746,12 @@ window.IML302_EXAMS = {
             "D": "*The Merck Manual* is only available in print, while *The Oxford Companion* is a business directory."
           },
           "answer": "B",
-          "explanation": "*Oxford Companion* = encyclopedic historical/cultural/contemporary perspectives; *Merck Manual* = current practical diagnosis and therapy, freely available on the Web"
+          "explanation": "*Oxford Companion* = encyclopedic historical/cultural/contemporary perspectives; *Merck Manual* = current practical diagnosis and therapy, freely available on the Web",
+          "wrongExplanations": {
+            "A": "Both titles are authoritative medical handbooks/companions rather than telephone directories for local clinics.",
+            "C": "Tyre engineering standards belong to *ETRTO*, and citation style belongs to *CMOS*, whereas both of these titles are medical references.",
+            "D": "*The Merck Manual* is freely available on the Web, and *The Oxford Companion to Medicine* is an encyclopedic reference, not a business directory."
+          }
         },
         {
           "number": 22,
@@ -2834,7 +3764,12 @@ window.IML302_EXAMS = {
             "D": "*Encyclopedia of Associations* and *The International Foundation Directory*"
           },
           "answer": "B",
-          "explanation": "*The Legal Researcher's Desk Reference* and *The Complete Book of the Olympics*"
+          "explanation": "*The Legal Researcher's Desk Reference* and *The Complete Book of the Olympics*",
+          "wrongExplanations": {
+            "A": "*Publishers Directory* and *World Guide to Libraries* are directory titles featured in the Directories section, not subject handbooks on Slide 9.",
+            "C": "*The Blue Pages* is a business directory and *General Education Online* is an educational directory, not Slide 9 subject handbooks.",
+            "D": "*Encyclopedia of Associations* and *The International Foundation Directory* are organizational directories featured later, not non-medical handbooks on Slide 9."
+          }
         },
         {
           "number": 23,
@@ -2847,7 +3782,12 @@ window.IML302_EXAMS = {
             "D": "*The Physicians' Desk Reference*"
           },
           "answer": "B",
-          "explanation": "Slide 3 showcases The Psychology of Safety Handbook by E. Scott Geller and its Behavior–Person–Environment safety triad diagram."
+          "explanation": "Slide 3 showcases The Psychology of Safety Handbook by E. Scott Geller and its Behavior–Person–Environment safety triad diagram.",
+          "wrongExplanations": {
+            "A": "*The Biomedical Engineering Handbook* covers bioinstrumentation and medical imaging rather than E. Scott Geller's behavioral safety triad.",
+            "C": "*ETRTO Standards Manual 2004* specifies automotive tyre and rim dimensions rather than workplace safety psychology.",
+            "D": "*The Physicians' Desk Reference* compiles prescription drug monographs rather than Geller's *Behavior–Person–Environment* safety model."
+          }
         },
         {
           "number": 24,
@@ -2860,7 +3800,12 @@ window.IML302_EXAMS = {
             "D": "*Directory of Malaysia 1000 Companies* and *The European Foundations Directory*"
           },
           "answer": "B",
-          "explanation": "*The Biomedical Engineering Handbook* [2nd Ed., Vol. I, Joseph D. Bronzino] and *ETRTO Standards Manual 2004*"
+          "explanation": "*The Biomedical Engineering Handbook* [2nd Ed., Vol. I, Joseph D. Bronzino] and *ETRTO Standards Manual 2004*",
+          "wrongExplanations": {
+            "A": "*The Chicago Manual of Style* is a publishing guide and *The Merck Manual* is a medical text, neither being an engineering work on Slide 3.",
+            "C": "*The Oxford Companion to Medicine* and *The Complete Book of the Olympics* are medical and sports references rather than engineering titles.",
+            "D": "*Directory of Malaysia 1000 Companies* and *The European Foundations Directory* are corporate and philanthropic directories, not engineering handbooks."
+          }
         },
         {
           "number": 25,
@@ -2873,7 +3818,12 @@ window.IML302_EXAMS = {
             "D": "Profiling, Matching, Notification, Delivery, Referrals, Fees"
           },
           "answer": "B",
-          "explanation": "Accuracy, Indexing, Format, Currency, Comprehensiveness, Uniqueness"
+          "explanation": "Accuracy, Indexing, Format, Currency, Comprehensiveness, Uniqueness",
+          "wrongExplanations": {
+            "A": "Arrangement and Scope belong to the evaluation criteria for directories rather than the six handbook and manual criteria.",
+            "C": "Cost, circulation, binding, color, and shelf height are physical or administrative metrics rather than Slide 10–11 handbook criteria.",
+            "D": "Profiling, matching, notification, delivery, referrals, and fees describe selective dissemination or reference workflows rather than handbook evaluation."
+          }
         },
         {
           "number": 26,
@@ -2886,7 +3836,12 @@ window.IML302_EXAMS = {
             "D": "Because accuracy is unimportant in medicine, law, and engineering"
           },
           "answer": "B",
-          "explanation": "New discoveries and developments may render previously accurate information outdated or incorrect"
+          "explanation": "New discoveries and developments may render previously accurate information outdated or incorrect",
+          "wrongExplanations": {
+            "A": "Outdated scientific or medical facts pose serious reliability and safety risks rather than turning into humor.",
+            "C": "Reputable publishers rely on peer reviews and comparative checks, yet ongoing scientific advances still require continual reevaluation.",
+            "D": "Accuracy is especially vital in medicine, law, and engineering where faulty data can cause catastrophic failures."
+          }
         },
         {
           "number": 27,
@@ -2899,7 +3854,12 @@ window.IML302_EXAMS = {
             "D": "It should only list the publisher's sales offices."
           },
           "answer": "B",
-          "explanation": "Helpful, accurate, internally consistent in style/terminology, and complementing overall arrangement"
+          "explanation": "Helpful, accurate, internally consistent in style/terminology, and complementing overall arrangement",
+          "wrongExplanations": {
+            "A": "Omitting cross-references weakens a handbook's usability because users need *see* and *see also* links to locate related data quickly.",
+            "C": "Inconsistent or random index terminology confuses users instead of matching the main text's vocabulary and structure.",
+            "D": "Listing publisher sales offices provides commercial contact details rather than serving as a subject and formula retrieval index."
+          }
         },
         {
           "number": 28,
@@ -2912,7 +3872,12 @@ window.IML302_EXAMS = {
             "D": "The work is issued exclusively on microform."
           },
           "answer": "A",
-          "explanation": "Logical, clear, user-friendly organization aligned with how users search"
+          "explanation": "Logical, clear, user-friendly organization aligned with how users search",
+          "wrongExplanations": {
+            "B": "Bright neon cover colors have no impact on internal structural clarity, logical headings, or typographic legibility.",
+            "C": "Burying formulas inside unstructured prose defeats rapid ready-reference scanning and indicates poor format design.",
+            "D": "Limiting a handbook strictly to microform reduces everyday usability rather than defining high-quality format organization."
+          }
         },
         {
           "number": 29,
@@ -2925,7 +3890,12 @@ window.IML302_EXAMS = {
             "D": "It gains higher uniqueness scores."
           },
           "answer": "B",
-          "explanation": "It has little value because omissions diminish reliability as a single-stop source"
+          "explanation": "It has little value because omissions diminish reliability as a single-stop source",
+          "wrongExplanations": {
+            "A": "Incompleteness lowers a handbook's reference value rather than transforming its genre into a directory.",
+            "C": "Omissions make a handbook unreliable as a comprehensive tool rather than qualifying it as an introductory dictionary.",
+            "D": "Failing comprehensiveness reduces overall utility and reliability rather than boosting uniqueness scores."
+          }
         },
         {
           "number": 30,
@@ -2938,7 +3908,12 @@ window.IML302_EXAMS = {
             "D": "Arrangement"
           },
           "answer": "C",
-          "explanation": "Uniqueness checks whether a handbook offers exclusive data, special diagrams/tools, or a distinctive presentation not duplicated in other sources."
+          "explanation": "Uniqueness checks whether a handbook offers exclusive data, special diagrams/tools, or a distinctive presentation not duplicated in other sources.",
+          "wrongExplanations": {
+            "A": "Currency assesses publication dates and update frequency to ensure data is not obsolete, not exclusive presentation features.",
+            "B": "Indexing evaluates how consistently and accurately entries and cross-references help users retrieve data within the volume.",
+            "D": "Arrangement is a directory evaluation criterion concerning alphabetical or classified order, not a handbook uniqueness check."
+          }
         },
         {
           "number": 31,
@@ -2951,7 +3926,12 @@ window.IML302_EXAMS = {
             "D": "A historical encyclopedia of medical ethics and terminology"
           },
           "answer": "B",
-          "explanation": "Systematically arranged list of persons/organizations in alphabetical/classed order giving addresses/affiliations for individuals and addresses/officers/functions for organizations"
+          "explanation": "Systematically arranged list of persons/organizations in alphabetical/classed order giving addresses/affiliations for individuals and addresses/officers/functions for organizations",
+          "wrongExplanations": {
+            "A": "Step-by-step equipment troubleshooting instructions define a procedural manual rather than a directory.",
+            "C": "Peer-reviewed clinical trials and pharmacokinetics belong to medical handbooks like *The Merck Manual* or *PDR*, not directories.",
+            "D": "Historical surveys of medical ethics and terminology describe encyclopedic companions like *The Oxford Companion to Medicine*."
+          }
         },
         {
           "number": 32,
@@ -2964,7 +3944,12 @@ window.IML302_EXAMS = {
             "D": "Teaching Boolean search logic in classrooms"
           },
           "answer": "B",
-          "explanation": "Section 4.3.1 identifies facilitating connection and communication as the primary overarching purpose of directories."
+          "explanation": "Section 4.3.1 identifies facilitating connection and communication as the primary overarching purpose of directories.",
+          "wrongExplanations": {
+            "A": "Academic footnote formatting and copyediting are governed by style manuals such as *CMOS*, not directories.",
+            "C": "Manufacturing tolerances are found in technical standards manuals like *ETRTO*, not contact directories.",
+            "D": "Boolean search logic belongs to Chapter 5 database search strategy instruction rather than directory usage."
+          }
         },
         {
           "number": 33,
@@ -2977,7 +3962,12 @@ window.IML302_EXAMS = {
             "D": "Learn how to calibrate an industrial tyre rim"
           },
           "answer": "A",
-          "explanation": "Individual/firm address/email/phone, full legal name, manufacturer product/service description, firm president/school head/advertising or manuscript buyer"
+          "explanation": "Individual/firm address/email/phone, full legal name, manufacturer product/service description, firm president/school head/advertising or manuscript buyer",
+          "wrongExplanations": {
+            "B": "Chemical thermodynamics and clinical drug dosages are retrieved from scientific or medical handbooks, not directories.",
+            "C": "Historical Olympic biographies and medal records belong in sports handbooks like *The Complete Book of the Olympics*.",
+            "D": "Tyre rim calibration rules come from technical standards manuals like *ETRTO*, not organizational directories."
+          }
         },
         {
           "number": 34,
@@ -2990,7 +3980,12 @@ window.IML302_EXAMS = {
             "D": "Posters, flyers, and bookmarks only"
           },
           "answer": "B",
-          "explanation": "Slide 15 notes that directories are issued in three formats for libraries: print, microform, and electronic."
+          "explanation": "Slide 15 notes that directories are issued in three formats for libraries: print, microform, and electronic.",
+          "wrongExplanations": {
+            "A": "Clay tablets, papyrus, and parchment are ancient writing media rather than the formats used in modern libraries.",
+            "C": "Cassette tapes, vinyl, and VHS are analog audio-visual carriers rather than standard library directory formats.",
+            "D": "Posters, flyers, and bookmarks are promotional ephemera rather than the three formal library directory formats."
+          }
         },
         {
           "number": 35,
@@ -3003,7 +3998,12 @@ window.IML302_EXAMS = {
             "D": "They store historical drug patents from the 19th century."
           },
           "answer": "B",
-          "explanation": "Verified provider specialties/qualifications for referrals and rapid access to helplines, emergency assistance, counseling"
+          "explanation": "Verified provider specialties/qualifications for referrals and rapid access to helplines, emergency assistance, counseling",
+          "wrongExplanations": {
+            "A": "Step-by-step surgical procedures belong in clinical manuals and textbooks rather than contact-oriented medical directories.",
+            "C": "Directories locate verified providers and helplines for referrals rather than replacing *The Merck Manual* for clinical diagnosis.",
+            "D": "Historical 19th-century drug patents belong to patent archives rather than active emergency and healthcare directories."
+          }
         },
         {
           "number": 36,
@@ -3016,7 +4016,12 @@ window.IML302_EXAMS = {
             "D": "They restrict listings strictly to one city per website."
           },
           "answer": "B",
-          "explanation": "Real-time updates, interactive search, faceted filters, communication links, interactive maps"
+          "explanation": "Real-time updates, interactive search, faceted filters, communication links, interactive maps",
+          "wrongExplanations": {
+            "A": "Digital directories preserve alphabetical, geographical, and categorical indexing while adding dynamic filtering and keyword search.",
+            "C": "Contact accuracy remains critical in digital directories because turnover and relocations still require verification.",
+            "D": "Digital directories expand geographic coverage nationwide or globally rather than restricting listings to a single city."
+          }
         },
         {
           "number": 37,
@@ -3029,7 +4034,12 @@ window.IML302_EXAMS = {
             "D": "Specialized Directories"
           },
           "answer": "B",
-          "explanation": "Local Directories (White Pages and Yellow Pages) are the primary ready-reference source for local residents' and businesses' names, addresses, and phone numbers."
+          "explanation": "Local Directories (White Pages and Yellow Pages) are the primary ready-reference source for local residents' and businesses' names, addresses, and phone numbers.",
+          "wrongExplanations": {
+            "A": "Governmental directories cover ministries, civil services, and international agencies rather than local household and neighborhood businesses.",
+            "C": "Educational directories profile schools, colleges, and universities rather than serving as general local telephone listings.",
+            "D": "Specialized directories focus on niche demographics or organizations like museums rather than general local area residents."
+          }
         },
         {
           "number": 38,
@@ -3042,7 +4052,12 @@ window.IML302_EXAMS = {
             "D": "White Pages list medical drugs; Yellow Pages list academic citations."
           },
           "answer": "B",
-          "explanation": "White Pages = alphabetical individuals/households; Yellow Pages = classified commercial businesses"
+          "explanation": "White Pages = alphabetical individuals/households; Yellow Pages = classified commercial businesses",
+          "wrongExplanations": {
+            "A": "Universities worldwide belong in educational directories and government ministries in governmental directories, not White or Yellow Pages.",
+            "C": "Both White Pages and Yellow Pages have long existed in print and online formats rather than splitting into electronic-only versus microform.",
+            "D": "Medical drugs are covered in pharmacological handbooks and citations in style manuals, not local telephone directories."
+          }
         },
         {
           "number": 39,
@@ -3055,7 +4070,12 @@ window.IML302_EXAMS = {
             "D": "`malaysia1000.my` and `sirim.my`"
           },
           "answer": "B",
-          "explanation": "Slide 18 displays yellowpages.my (Yellow Pages Malaysia) and whitepages.my (Whitepages.my Malaysia) as Malaysian online local directories."
+          "explanation": "Slide 18 displays yellowpages.my (Yellow Pages Malaysia) and whitepages.my (Whitepages.my Malaysia) as Malaysian online local directories.",
+          "wrongExplanations": {
+            "A": "`pdr.my` and `merck.my` reference medical handbooks rather than Malaysian local telephone directory portals.",
+            "C": "`europa.my` and `bluepages.my` allude to international educational or corporate ethics directories rather than Slide 18's local portals.",
+            "D": "`malaysia1000.my` and `sirim.my` evoke corporate rankings and industrial standards rather than the local phone portals shown on Slide 18."
+          }
         },
         {
           "number": 40,
@@ -3068,7 +4088,12 @@ window.IML302_EXAMS = {
             "D": "Governmental Directories"
           },
           "answer": "B",
-          "explanation": "Specialized Directories target a specific population segment or niche organizations (e.g., Directory of Native American Women, The Official Museum Directory)."
+          "explanation": "Specialized Directories target a specific population segment or niche organizations (e.g., Directory of Native American Women, The Official Museum Directory).",
+          "wrongExplanations": {
+            "A": "Local directories list general residents and commercial businesses within a geographic area rather than niche demographic or museum groups.",
+            "C": "Trade and business directories profile commercial industries, manufacturers, and B2B markets rather than cultural or demographic segments.",
+            "D": "Governmental directories document state ministries, officials, and intergovernmental agencies rather than specialized community populations."
+          }
         },
         {
           "number": 41,
@@ -3081,7 +4106,12 @@ window.IML302_EXAMS = {
             "D": "*The World of Learning*"
           },
           "answer": "A",
-          "explanation": "The Complete Directory for People with Disabilities (Slide 22) is a Specialized Directory covering assistive products, rehabilitation programs, and advocacy groups."
+          "explanation": "The Complete Directory for People with Disabilities (Slide 22) is a Specialized Directory covering assistive products, rehabilitation programs, and advocacy groups.",
+          "wrongExplanations": {
+            "B": "*Publishers Directory* profiles commercial and specialty book publishers rather than disability rehabilitation and advocacy services.",
+            "C": "*Worldwide Government Directory* lists national leaders and diplomatic missions rather than assistive products for people with disabilities.",
+            "D": "*The World of Learning* is an educational directory covering universities and academies rather than disability support organizations."
+          }
         },
         {
           "number": 42,
@@ -3094,7 +4124,12 @@ window.IML302_EXAMS = {
             "D": "*The Physicians' Desk Reference* and *The Chicago Manual of Style*"
           },
           "answer": "B",
-          "explanation": "The Europa World of Learning and General Education Online (Slide 20) are Educational Directories profiling accredited universities, faculty, and academic institutions."
+          "explanation": "The Europa World of Learning and General Education Online (Slide 20) are Educational Directories profiling accredited universities, faculty, and academic institutions.",
+          "wrongExplanations": {
+            "A": "*The Blue Pages* rates companies by politics and *ETRTO Standards Manual* covers tyre specs, neither profiling accredited universities.",
+            "C": "*Directory of Native American Women* and *The Official Museum Directory* are specialized demographic and cultural directories, not higher education portals.",
+            "D": "*The Physicians' Desk Reference* and *The Chicago Manual of Style* are medical and publishing handbooks rather than university directories."
+          }
         },
         {
           "number": 43,
@@ -3107,7 +4142,12 @@ window.IML302_EXAMS = {
             "D": "Governmental Directories"
           },
           "answer": "C",
-          "explanation": "Trade and Business Directories list companies by industry sector, revenue, or geographic market for B2B sourcing and market research."
+          "explanation": "Trade and Business Directories list companies by industry sector, revenue, or geographic market for B2B sourcing and market research.",
+          "wrongExplanations": {
+            "A": "Local directories list general neighborhood residents and businesses without deep B2B industry rankings or market-strength profiles.",
+            "B": "Educational directories catalog schools, faculties, and university accreditations rather than commercial industry competitors.",
+            "D": "Governmental directories cover civil service agencies and state leadership rather than private-sector market research and B2B sourcing."
+          }
         },
         {
           "number": 44,
@@ -3120,7 +4160,12 @@ window.IML302_EXAMS = {
             "D": "*Responsible Business Directory Ukraine*"
           },
           "answer": "B",
-          "explanation": "Slide 12 displays the cover of The Blue Pages, subtitled 'A Directory of Companies Rated by Their Politics and Practices' with over 4,000 listings."
+          "explanation": "Slide 12 displays the cover of The Blue Pages, subtitled 'A Directory of Companies Rated by Their Politics and Practices' with over 4,000 listings.",
+          "wrongExplanations": {
+            "A": "*The European Foundations Directory* profiles philanthropic foundations across Europe rather than rating companies on politics and practices.",
+            "C": "*Direktori Syarikat-Syarikat Malaysia 1000* profiles top Malaysian corporations by financial performance without that political-rating tagline.",
+            "D": "*Responsible Business Directory Ukraine* highlights corporate responsibility in Ukraine rather than carrying the 4,000-listing *Blue Pages* subtitle."
+          }
         },
         {
           "number": 45,
@@ -3133,7 +4178,12 @@ window.IML302_EXAMS = {
             "D": "*Whitepages.my Malaysia*"
           },
           "answer": "B",
-          "explanation": "*Direktori Syarikat-Syarikat Malaysia 1000 / Directory of Malaysia 1000 Companies*"
+          "explanation": "*Direktori Syarikat-Syarikat Malaysia 1000 / Directory of Malaysia 1000 Companies*",
+          "wrongExplanations": {
+            "A": "*Malaysian Standards Handbook* is an engineering standards handbook rather than a corporate directory cover on Slide 12.",
+            "C": "*Yellow Pages Malaysia* is a local commercial directory portal featured on Slide 18 rather than the corporate top-1000 cover on Slide 12.",
+            "D": "*Whitepages.my Malaysia* is a local residential lookup portal on Slide 18 rather than Slide 12's corporate directory."
+          }
         },
         {
           "number": 46,
@@ -3146,7 +4196,12 @@ window.IML302_EXAMS = {
             "D": "*Dialog ORBIT Directory* and *WorldCat Index*"
           },
           "answer": "A",
-          "explanation": "*European Foundations Directory*, *Responsible Business Directory Ukraine*, *Encyclopedias of Associations*, *International Foundation Directory*, *World Guide to Libraries*, *Publishers Directory*, *International Research Centers Directory*"
+          "explanation": "*European Foundations Directory*, *Responsible Business Directory Ukraine*, *Encyclopedias of Associations*, *International Foundation Directory*, *World Guide to Libraries*, *Publishers Directory*, *International Research Centers Directory*",
+          "wrongExplanations": {
+            "B": "*The Oxford Companion to Medicine*, *The Merck Manual*, and *CMOS* are handbooks and manuals from Slide 9, not Slide 12 or 22 directories.",
+            "C": "*The Psychology of Safety Handbook* and *The Biomedical Engineering Handbook* are technical handbooks showcased on Slide 3.",
+            "D": "*Dialog ORBIT Directory* and *WorldCat Index* are bibliographic database references outside Chapter 4's directory examples."
+          }
         },
         {
           "number": 47,
@@ -3159,7 +4214,12 @@ window.IML302_EXAMS = {
             "D": "Published exclusively by pharmaceutical firms; *Physicians' Desk Reference*"
           },
           "answer": "B",
-          "explanation": "Both privately published and published by government agencies; *Worldwide Government Directory with Intergovernmental Organizations*"
+          "explanation": "Both privately published and published by government agencies; *Worldwide Government Directory with Intergovernmental Organizations*",
+          "wrongExplanations": {
+            "A": "Local retail businesses do not exclusively publish governmental directories, and *Yellow Pages* is a local commercial directory.",
+            "C": "University presses are not the sole publishers of governmental directories, and *General Education Online* is an educational directory.",
+            "D": "Pharmaceutical firms do not publish governmental directories, and *Physicians' Desk Reference* is a medical drug handbook."
+          }
         },
         {
           "number": 48,
@@ -3172,7 +4232,12 @@ window.IML302_EXAMS = {
             "D": "7 in Module; Bibliotherapy added on Slide 26"
           },
           "answer": "B",
-          "explanation": "The Chapter 4 Module lists 6 directory evaluation criteria (Arrangement, Currency, Scope, Comprehensiveness, Accuracy, Format), while Slide 26 adds Indexes as the 7th criterion."
+          "explanation": "The Chapter 4 Module lists 6 directory evaluation criteria (Arrangement, Currency, Scope, Comprehensiveness, Accuracy, Format), while Slide 26 adds Indexes as the 7th criterion.",
+          "wrongExplanations": {
+            "A": "The Module lists six criteria rather than four, and Uniqueness belongs to handbooks rather than Slide 26's directory criteria.",
+            "C": "The Module lists six directory criteria rather than five, and Cost Recovery is not the 7th criterion added on Slide 26.",
+            "D": "The Module lists six criteria rather than seven, and Bibliotherapy is a reader-advisory concept rather than a directory evaluation criterion."
+          }
         },
         {
           "number": 49,
@@ -3185,7 +4250,12 @@ window.IML302_EXAMS = {
             "D": "Whether the cover uses red or blue ink"
           },
           "answer": "B",
-          "explanation": "Index, alphabetical or classified/geographical entry order, and subject categories at the top of the page"
+          "explanation": "Index, alphabetical or classified/geographical entry order, and subject categories at the top of the page",
+          "wrongExplanations": {
+            "A": "Paper gloss and weight relate to physical Format and durability rather than how entries are ordered under Arrangement.",
+            "C": "Drug pharmacokinetics belong to medical handbooks like *PDR*, not the organizational arrangement of directory entries.",
+            "D": "Cover ink color is a superficial aesthetic choice with no bearing on alphabetical, classified, or geographical entry arrangement."
+          }
         },
         {
           "number": 50,
@@ -3198,7 +4268,12 @@ window.IML302_EXAMS = {
             "D": "Because digital directories cannot be updated once published"
           },
           "answer": "B",
-          "explanation": "Turnover, mergers, and relocations degrade contact data quickly, leading to misinformed decisions and missed opportunities"
+          "explanation": "Turnover, mergers, and relocations degrade contact data quickly, leading to misinformed decisions and missed opportunities",
+          "wrongExplanations": {
+            "A": "Outdated directories lose practical referral reliability rather than becoming valuable antiques upon expiration.",
+            "C": "Directories are typically updated annually or continuously online rather than once every century.",
+            "D": "Digital directories enable real-time updates, which is a key advantage over static print editions."
+          }
         },
         {
           "number": 51,
@@ -3211,7 +4286,12 @@ window.IML302_EXAMS = {
             "D": "*Author, Editor, Printer*; verified in the ISBN barcode"
           },
           "answer": "B",
-          "explanation": "Who, what, and where; verified in prefatory material of print directories"
+          "explanation": "Who, what, and where; verified in prefatory material of print directories",
+          "wrongExplanations": {
+            "A": "Directory scope asks *Who, What, and Where* in the prefatory material rather than *Why, When, How* on the back cover.",
+            "C": "Price, weight, and size describe physical bibliographic attributes on spine or catalog records, not directory scope boundaries.",
+            "D": "Author, editor, and printer identify publication credits near the ISBN rather than defining inclusion scope."
+          }
         },
         {
           "number": 52,
@@ -3224,7 +4304,12 @@ window.IML302_EXAMS = {
             "D": "Whether it uses a unique comic-book font"
           },
           "answer": "B",
-          "explanation": "Comprehensiveness evaluates how complete a directory's listings are strictly within its stated geographic, sectoral, or organizational scope."
+          "explanation": "Comprehensiveness evaluates how complete a directory's listings are strictly within its stated geographic, sectoral, or organizational scope.",
+          "wrongExplanations": {
+            "A": "A local directory is not expected to cover every country worldwide; comprehensiveness is judged strictly within its stated geographic scope.",
+            "C": "Software troubleshooting steps belong in procedural manuals rather than measuring a directory's listing completeness.",
+            "D": "Typography belongs under Format and legibility rather than determining whether all qualifying entities within scope are listed."
+          }
         },
         {
           "number": 53,
@@ -3237,7 +4322,12 @@ window.IML302_EXAMS = {
             "D": "It lists every entry in reverse chronological order."
           },
           "answer": "B",
-          "explanation": "Preface/introduction provides clues on editorial verification methodology and potential accuracy"
+          "explanation": "Preface/introduction provides clues on editorial verification methodology and potential accuracy",
+          "wrongExplanations": {
+            "A": "Directory prefaces explain editorial data-collection practices rather than disclosing personal hobbies of the compiler.",
+            "C": "Even rigorous verification in a preface cannot guarantee permanently active phone numbers amid ongoing turnover.",
+            "D": "Directories arrange entries alphabetically, geographically, or by class rather than in reverse chronological order."
+          }
         },
         {
           "number": 54,
@@ -3250,7 +4340,12 @@ window.IML302_EXAMS = {
             "D": "Whether the directory excludes all alphabetical headings"
           },
           "answer": "A",
-          "explanation": "Consistent entry arrangement, page-top headers, print paper/readability/binding, digital UI/responsiveness/navigation"
+          "explanation": "Consistent entry arrangement, page-top headers, print paper/readability/binding, digital UI/responsiveness/navigation",
+          "wrongExplanations": {
+            "B": "Clinical diagnostic algorithms belong in medical handbooks like *The Merck Manual* rather than directory format checklists.",
+            "C": "Page count is irrelevant to Format evaluation, which assesses layout consistency, durability, legibility, and digital navigation.",
+            "D": "Excluding alphabetical headings would harm usability rather than satisfying directory format standards."
+          }
         },
         {
           "number": 55,
@@ -3263,7 +4358,12 @@ window.IML302_EXAMS = {
             "D": "Chronological index, birth-year index, medal index, and font index"
           },
           "answer": "B",
-          "explanation": "Personal name index, geographic index, title or organization name index, and subject index"
+          "explanation": "Personal name index, geographic index, title or organization name index, and subject index",
+          "wrongExplanations": {
+            "A": "Formula, chemical structure, patent, and ISBN indexes belong to scientific handbooks or bibliographic catalogs rather than general directories.",
+            "C": "Author biography, price, weather, and citation indexes do not match the four access points checked in directory evaluation.",
+            "D": "Chronological, birth-year, medal, and font indexes apply to almanacs, sports compendia, or typography rather than Slide 26's directory indexes."
+          }
         },
         {
           "number": 56,
@@ -3276,7 +4376,12 @@ window.IML302_EXAMS = {
             "D": "Evaluation criteria are optional once digital formats are adopted."
           },
           "answer": "B",
-          "explanation": "Handbooks/manuals offer detailed guidance; directories facilitate connections"
+          "explanation": "Handbooks/manuals offer detailed guidance; directories facilitate connections",
+          "wrongExplanations": {
+            "A": "Directories and handbooks support diverse research, clinical, technical, and B2B needs far beyond emergency dialing.",
+            "C": "Handbooks and directories serve complementary purposes (guidance versus connections) rather than one replacing the other.",
+            "D": "Digital formats increase the need for rigorous accuracy, currency, and usability evaluation rather than making criteria optional."
+          }
         },
         {
           "number": 57,
@@ -3289,7 +4394,12 @@ window.IML302_EXAMS = {
             "D": "Format"
           },
           "answer": "C",
-          "explanation": "On the Chapter 4 Mind Map, Uniqueness is an evaluation criterion under Handbooks and Manuals, whereas Directories list Arrangement, Indexes, Currency, Scope, Comprehensiveness, Accuracy, and Format."
+          "explanation": "On the Chapter 4 Mind Map, Uniqueness is an evaluation criterion under Handbooks and Manuals, whereas Directories list Arrangement, Indexes, Currency, Scope, Comprehensiveness, Accuracy, and Format.",
+          "wrongExplanations": {
+            "A": "Accuracy appears as an evaluation criterion under both Handbooks and Manuals and Directories on the Mind Map.",
+            "B": "Currency appears under both source families because scientific facts and contact listings both degrade over time.",
+            "D": "Format appears under both Handbooks and Manuals and Directories to assess logical organization and usability."
+          }
         },
         {
           "number": 58,
@@ -3302,7 +4412,12 @@ window.IML302_EXAMS = {
             "D": "A **Specialized Museum Directory**, prioritizing curatorial contacts"
           },
           "answer": "B",
-          "explanation": "Handbook / technical Standards Manual, prioritizing Accuracy and Indexing"
+          "explanation": "Handbook / technical Standards Manual, prioritizing Accuracy and Indexing",
+          "wrongExplanations": {
+            "A": "A Local Directory supplies residential and commercial phone numbers rather than physical constants or reactor safety formulas.",
+            "C": "A Governmental Directory lists state officials and agencies rather than thermodynamic tables or engineering tolerances.",
+            "D": "A Specialized Museum Directory profiles museum collections and curators rather than chemical engineering constants."
+          }
         },
         {
           "number": 59,
@@ -3315,7 +4430,12 @@ window.IML302_EXAMS = {
             "D": "*The Chicago Manual of Style*"
           },
           "answer": "B",
-          "explanation": "*Direktori Syarikat-Syarikat Malaysia 1000 / Directory of Malaysia 1000 Companies*"
+          "explanation": "*Direktori Syarikat-Syarikat Malaysia 1000 / Directory of Malaysia 1000 Companies*",
+          "wrongExplanations": {
+            "A": "*The Merck Manual of Diagnosis and Therapy* is a clinical medical handbook rather than a Malaysian corporate B2B directory.",
+            "C": "*The Complete Book of the Olympics* compiles historical sports medalists and records rather than Malaysian companies.",
+            "D": "*The Chicago Manual of Style* provides editorial and citation rules rather than corporate director rosters or financial classifications."
+          }
         },
         {
           "number": 60,
@@ -3328,7 +4448,12 @@ window.IML302_EXAMS = {
             "D": "Handwritten sticky notes at a reference desk"
           },
           "answer": "B",
-          "explanation": "*Yellow Pages*, *The Europa World of Learning*, *Worldwide Government Directory*, *Encyclopedia of Associations*, *Directory of Malaysia 1000 Companies*"
+          "explanation": "*Yellow Pages*, *The Europa World of Learning*, *Worldwide Government Directory*, *Encyclopedia of Associations*, *Directory of Malaysia 1000 Companies*",
+          "wrongExplanations": {
+            "A": "Ancient clay catalogs are archaeological artifacts that do not exemplify modern print-and-electronic library directories.",
+            "C": "*The Merck Manual* and *The Chicago Manual of Style* are medical and style handbooks/manuals rather than directories.",
+            "D": "Handwritten desk sticky notes are informal personal reminders rather than published print and electronic directories."
+          }
         }
       ],
       "sectionB": [
@@ -3450,7 +4575,12 @@ window.IML302_EXAMS = {
             "D": "There is no practical difference because modern search engines rank all authoritative answers first."
           },
           "answer": "B",
-          "explanation": "Unplanned relies on luck; planned succeeds by design through systematic understanding, source selection, and evaluation"
+          "explanation": "Unplanned relies on luck; planned succeeds by design through systematic understanding, source selection, and evaluation",
+          "wrongExplanations": {
+            "A": "Neither search type is locked to a single medium, as planned searches routinely use subscribed databases and unplanned searches often hit the web.",
+            "C": "Unplanned searching occurs across all query levels, and planned searching is needed for everyday reference tasks as well as advanced research.",
+            "D": "Search engines rank by relevance algorithms and SEO rather than guaranteed authority, so unsystematic queries still miss reliable sources."
+          }
         },
         {
           "number": 2,
@@ -3463,7 +4593,12 @@ window.IML302_EXAMS = {
             "D": "Users are required to memorize Library of Congress call numbers before logging in."
           },
           "answer": "B",
-          "explanation": "Information overload, misinformation, and AI-generated content make a strategy essential as a filter"
+          "explanation": "Information overload, misinformation, and AI-generated content make a strategy essential as a filter",
+          "wrongExplanations": {
+            "A": "Print encyclopaedias remain valued in academic libraries for authoritative background overviews and controlled entry points.",
+            "C": "Modern discovery systems rely heavily on keyword queries alongside subject headings and filters rather than prohibiting them.",
+            "D": "Library discovery systems allow keyword and subject searching without requiring users to memorize call numbers beforehand."
+          }
         },
         {
           "number": 3,
@@ -3476,7 +4611,12 @@ window.IML302_EXAMS = {
             "D": "A user survey and a circulation statistic"
           },
           "answer": "B",
-          "explanation": "A process for fastest/most efficient answers AND a comprehensive plan for finding information"
+          "explanation": "A process for fastest/most efficient answers AND a comprehensive plan for finding information",
+          "wrongExplanations": {
+            "A": "Cataloguing rules (like RDA) and shelf-labelling standards organize collection items rather than defining a reference search plan.",
+            "C": "Database licences govern vendor access rights and ILL receipts track borrowed items, neither of which defines how a search is conducted.",
+            "D": "User surveys gather feedback and circulation statistics count checkouts, serving evaluation rather than defining a search strategy."
+          }
         },
         {
           "number": 4,
@@ -3489,7 +4629,12 @@ window.IML302_EXAMS = {
             "D": "Secretive, linear, and unrepeatable"
           },
           "answer": "B",
-          "explanation": "Chapter 5 characterizes an effective search strategy as deliberate (intentional), systematic (step-by-step), and flexible (adaptable when results fall short)."
+          "explanation": "Chapter 5 characterizes an effective search strategy as deliberate (intentional), systematic (step-by-step), and flexible (adaptable when results fall short).",
+          "wrongExplanations": {
+            "A": "A good search strategy is intentional rather than random, and adaptable rather than rigid when initial results fall short.",
+            "C": "Effective search strategies aim for speed and efficiency rather than being slow, and do not require costly or exhaustive sweeps for every query.",
+            "D": "A strong search strategy is transparent, repeatable, and cyclic rather than secretive, linear, or unrepeatable."
+          }
         },
         {
           "number": 5,
@@ -3502,7 +4647,12 @@ window.IML302_EXAMS = {
             "D": "Search strategy applies only to manual books, whereas search technique applies only to digital catalogues."
           },
           "answer": "B",
-          "explanation": "Strategy = overall plan; Technique = tactics inside a source like Boolean/truncation; Tool = source/system like OPAC/database"
+          "explanation": "Strategy = overall plan; Technique = tactics inside a source like Boolean/truncation; Tool = source/system like OPAC/database",
+          "wrongExplanations": {
+            "A": "This reverses the concepts: `AND` is a search technique, Google Scholar is a search tool, and the reference interview clarifies the need.",
+            "C": "A search tool is the system or source being searched, whereas a search technique is an operational tactic applied within that tool.",
+            "D": "Both overall search strategies and specific search techniques apply across both print reference books and digital discovery systems."
+          }
         },
         {
           "number": 6,
@@ -3515,7 +4665,12 @@ window.IML302_EXAMS = {
             "D": "Retrieving the information"
           },
           "answer": "C",
-          "explanation": "Clarifying what the patron truly needs—narrowing 'books on Malaysia' to '2024 Malaysian tourism statistics'—is Defining the information need."
+          "explanation": "Clarifying what the patron truly needs—narrowing 'books on Malaysia' to '2024 Malaysian tourism statistics'—is Defining the information need.",
+          "wrongExplanations": {
+            "A": "Understanding organisation involves knowing how a source arranges its entries (e.g., alphabetically or chronologically), not uncovering the patron's true question.",
+            "B": "Determining existence checks whether recorded data actually exists yet, rather than clarifying the patron's underlying topic.",
+            "D": "Retrieving the information happens after the need is clarified and appropriate tools are selected and searched."
+          }
         },
         {
           "number": 7,
@@ -3528,7 +4683,12 @@ window.IML302_EXAMS = {
             "D": "Retrieving the information"
           },
           "answer": "A",
-          "explanation": "Determining existence avoids wasted effort by recognizing upfront whether data is unpublished, confidential, or too recent to exist in print/databases."
+          "explanation": "Determining existence avoids wasted effort by recognizing upfront whether data is unpublished, confidential, or too recent to exist in print/databases.",
+          "wrongExplanations": {
+            "B": "Determining the form identifies which document type (e.g., statistical yearbook, journal article, or website) will hold the answer once it exists.",
+            "C": "Understanding organisation focuses on how entries are indexed or sorted inside a source rather than whether the data exists at all.",
+            "D": "Retrieving the information is the final extraction step after confirming the data exists and locating the right source."
+          }
         },
         {
           "number": 8,
@@ -3541,7 +4701,12 @@ window.IML302_EXAMS = {
             "D": "Defining the information need"
           },
           "answer": "B",
-          "explanation": "Understanding organisation means recognizing how tools arrange entries (alphabetically, by call number, chronologically, or by controlled subject descriptors)."
+          "explanation": "Understanding organisation means recognizing how tools arrange entries (alphabetically, by call number, chronologically, or by controlled subject descriptors).",
+          "wrongExplanations": {
+            "A": "Determining existence evaluates whether information has been published at all, not how entries are arranged inside a reference tool.",
+            "C": "Determining location checks where the physical or digital copy resides (e.g., reference shelf or OPAC), not its internal entry order.",
+            "D": "Defining the information need clarifies what the user actually wants to know before inspecting how individual sources are organized."
+          }
         },
         {
           "number": 9,
@@ -3554,7 +4719,12 @@ window.IML302_EXAMS = {
             "D": "Physical preservation"
           },
           "answer": "B",
-          "explanation": "Optimal use of library resources ensures subscribed academic databases and curated reference tools are used instead of defaulting solely to unvetted web searches."
+          "explanation": "Optimal use of library resources ensures subscribed academic databases and curated reference tools are used instead of defaulting solely to unvetted web searches.",
+          "wrongExplanations": {
+            "A": "User satisfaction measures how well the patron's information need was met rather than specifically maximizing the return on subscribed collections.",
+            "C": "Information avoidance is a cognitive bias where users evade unwelcome facts, not a positive goal promoting database usage.",
+            "D": "Physical preservation protects fragile print items from damage rather than encouraging active use of subscription electronic databases."
+          }
         },
         {
           "number": 10,
@@ -3567,7 +4737,12 @@ window.IML302_EXAMS = {
             "D": "Citation chaining"
           },
           "answer": "A",
-          "explanation": "Professional accountability means a structured strategy can be documented, explained to the patron, repeated, or handed over cleanly to another librarian."
+          "explanation": "Professional accountability means a structured strategy can be documented, explained to the patron, repeated, or handed over cleanly to another librarian.",
+          "wrongExplanations": {
+            "B": "Serendipitous browsability describes discovering unexpected adjacent items on shelves or lists, not documenting a search for handover.",
+            "C": "Remote access enables off-campus login to digital resources rather than ensuring search transparency and repeatability.",
+            "D": "Citation chaining tracks references backward or forward from a seed paper rather than serving as an accountability framework."
+          }
         },
         {
           "number": 11,
@@ -3580,7 +4755,12 @@ window.IML302_EXAMS = {
             "D": "Librarians should hide controversial materials from undergraduate students."
           },
           "answer": "B",
-          "explanation": "Information avoidance: systematic strategy protects against user blind spots/selective bias while respecting user limits via Step 1 clarification"
+          "explanation": "Information avoidance: systematic strategy protects against user blind spots/selective bias while respecting user limits via Step 1 clarification",
+          "wrongExplanations": {
+            "A": "Clarifying questions during the reference interview are essential to uncover real needs and protect against user blind spots.",
+            "C": "Search systems retrieve matches based on query terms and algorithms rather than automatically deleting results users might dislike.",
+            "D": "Library ethics uphold intellectual freedom and unbiased access rather than censoring or hiding controversial materials from students."
+          }
         },
         {
           "number": 12,
@@ -3593,7 +4773,12 @@ window.IML302_EXAMS = {
             "D": "Samuel Swett Green"
           },
           "answer": "C",
-          "explanation": "Carter Alexander proposed the classic six-step systematic search model in 1936 for conducting manual reference searches."
+          "explanation": "Carter Alexander proposed the classic six-step systematic search model in 1936 for conducting manual reference searches.",
+          "wrongExplanations": {
+            "A": "William A. Katz is known for classifying reference questions (directional, ready reference, specific-search, research), not the 1936 six-step search model.",
+            "B": "George Boole (1815–1864) formulated Boolean algebra (`AND`, `OR`, `NOT`), not the 1936 six-step reference search model.",
+            "D": "Samuel Swett Green pioneered reference service philosophy in 1876, decades before Carter Alexander's 1936 six-step model."
+          }
         },
         {
           "number": 13,
@@ -3606,7 +4791,12 @@ window.IML302_EXAMS = {
             "D": "It begins with searching the materials before clarifying the question."
           },
           "answer": "B",
-          "explanation": "Cyclic, not linear — Step 6 loops back to Step 1/earlier steps until need is met or referral is made"
+          "explanation": "Cyclic, not linear — Step 6 loops back to Step 1/earlier steps until need is met or referral is made",
+          "wrongExplanations": {
+            "A": "Alexander's model explicitly includes Step 6 evaluation that loops back to earlier steps rather than terminating linearly at Step 5.",
+            "C": "Although originally framed for manual collections, the six-step cyclic logic applies directly to modern databases, discovery systems, and AI tools.",
+            "D": "Step 1 must clarify the patron's question before materials are selected, located, and searched."
+          }
         },
         {
           "number": 14,
@@ -3619,7 +4809,12 @@ window.IML302_EXAMS = {
             "D": "Clarify the question → Locate sources → Search materials → Prioritise sources → Select materials → Repeat"
           },
           "answer": "B",
-          "explanation": "Clarify → Select → Prioritise → Locate → Search → Evaluate and repeat"
+          "explanation": "Clarify → Select → Prioritise → Locate → Search → Evaluate and repeat",
+          "wrongExplanations": {
+            "A": "Materials cannot be selected before the librarian clarifies what the user actually needs in Step 1, nor located before being prioritised.",
+            "C": "Prioritising sources requires first clarifying the question and selecting candidate materials rather than ranking unknown sources upfront.",
+            "D": "Searching materials cannot occur before sources are selected, prioritised, and located, nor does it precede material selection."
+          }
         },
         {
           "number": 15,
@@ -3632,7 +4827,12 @@ window.IML302_EXAMS = {
             "D": "Because all disciplines share identical controlled vocabularies."
           },
           "answer": "B",
-          "explanation": "Polysemy/domain disambiguation, e.g., *virus* in medicine vs. CS; *mercury* as element, planet, or Roman god"
+          "explanation": "Polysemy/domain disambiguation, e.g., *virus* in medicine vs. CS; *mercury* as element, planet, or Roman god",
+          "wrongExplanations": {
+            "A": "Reference librarians assist patrons across all faculties and subjects rather than enforcing a one-faculty-per-day limit.",
+            "C": "Identifying the subject discipline disambiguates terminology and guides source selection rather than determining library fine rates.",
+            "D": "Each discipline uses specialized controlled vocabularies (e.g., MeSH in medicine vs. ERIC in education) rather than a single universal list."
+          }
         },
         {
           "number": 16,
@@ -3645,7 +4845,12 @@ window.IML302_EXAMS = {
             "D": "A shelf-reading log"
           },
           "answer": "B",
-          "explanation": "Dictionary or encyclopaedia, e.g., subject dictionary, *Kamus Dewan*, *The Encyclopedia of Malaysia*"
+          "explanation": "Dictionary or encyclopaedia, e.g., subject dictionary, *Kamus Dewan*, *The Encyclopedia of Malaysia*",
+          "wrongExplanations": {
+            "A": "A citation index like Web of Science tracks scholarly articles and citations rather than providing quick introductory definitions of unfamiliar terms.",
+            "C": "An inter-library loan form requests items from external libraries rather than supplying quick background terminology.",
+            "D": "A shelf-reading log tracks inventory order on library shelves rather than explaining unfamiliar subject concepts."
+          }
         },
         {
           "number": 17,
@@ -3658,7 +4863,12 @@ window.IML302_EXAMS = {
             "D": "Subject heading tree structure"
           },
           "answer": "B",
-          "explanation": "Distinguishing between today's figure and historical trends since Merdeka clarifies the time dimension: Current or retrospective."
+          "explanation": "Distinguishing between today's figure and historical trends since Merdeka clarifies the time dimension: Current or retrospective.",
+          "wrongExplanations": {
+            "A": "Format preference asks whether the patron wants print, PDF, or video rather than comparing current figures against historical trends.",
+            "C": "Familiarity with the topic assesses how technical or introductory the source should be, not the time span of the data.",
+            "D": "Subject heading tree structures belong to controlled vocabulary browsing (such as MeSH), not clarifying current versus retrospective time scope."
+          }
         },
         {
           "number": 18,
@@ -3671,7 +4881,12 @@ window.IML302_EXAMS = {
             "D": "Time needed only affects manual searches, not computer-assisted searches."
           },
           "answer": "A",
-          "explanation": "10 minutes = local shelf/immediate sources; 2 weeks = ILL or document delivery possible"
+          "explanation": "10 minutes = local shelf/immediate sources; 2 weeks = ILL or document delivery possible",
+          "wrongExplanations": {
+            "B": "Backward citation chaining is a deep scholarly method for tracing older literature, not a requirement imposed by tight ten-minute deadlines.",
+            "C": "Directional signage helps users navigate physical library spaces and has no connection to two-week research timelines.",
+            "D": "User deadlines govern source choice in both manual and computer-assisted searches, such as deciding whether ILL delivery is feasible."
+          }
         },
         {
           "number": 19,
@@ -3684,7 +4899,12 @@ window.IML302_EXAMS = {
             "D": "Because LCSH is strictly for medical terminology."
           },
           "answer": "B",
-          "explanation": "Emerging topics are too new for standard reference books or subject headings; journal databases update far more frequently"
+          "explanation": "Emerging topics are too new for standard reference books or subject headings; journal databases update far more frequently",
+          "wrongExplanations": {
+            "A": "Printed encyclopaedias such as the *Encyclopedia of Library and Information Sciences* do cover library science, though they lag behind cutting-edge topics.",
+            "C": "Scopus indexes peer-reviewed academic journals, conference papers, and books across disciplines rather than directional library questions.",
+            "D": "LCSH (Library of Congress Subject Headings) is a general multidisciplinary list covering all fields, whereas MeSH is the medical vocabulary."
+          }
         },
         {
           "number": 20,
@@ -3697,7 +4917,12 @@ window.IML302_EXAMS = {
             "D": "Drawing on the librarian's knowledge of the reference collection, its arrangement, strengths, and limitations"
           },
           "answer": "C",
-          "explanation": "*\"Does this completely answer your question?\"* is Step 6 evaluation, not Step 2 material selection"
+          "explanation": "*\"Does this completely answer your question?\"* is Step 6 evaluation, not Step 2 material selection",
+          "wrongExplanations": {
+            "A": "Judging whether a topic is established enough for encyclopaedias or textbooks is a core decision in Step 2 material selection.",
+            "B": "Checking subject heading lists like LCSH or Sears List helps identify formal descriptors and appropriate tools during Step 2.",
+            "D": "Relying on knowledge of the reference collection's scope, arrangement, and limits is essential when selecting candidate materials in Step 2."
+          }
         },
         {
           "number": 21,
@@ -3710,7 +4935,12 @@ window.IML302_EXAMS = {
             "D": "Alphabetical title order and number of authors"
           },
           "answer": "B",
-          "explanation": "Level of detail desired and level of understanding shown by the user"
+          "explanation": "Level of detail desired and level of understanding shown by the user",
+          "wrongExplanations": {
+            "A": "Database subscription costs and publisher nationality do not determine which source best fits a patron's comprehension level and required depth.",
+            "C": "Physical shelf height and book binding colour are irrelevant to information quality or suitability for the user's need.",
+            "D": "Alphabetical titles and author counts do not measure whether a source matches the patron's background knowledge and depth requirements."
+          }
         },
         {
           "number": 22,
@@ -3723,7 +4953,12 @@ window.IML302_EXAMS = {
             "D": "A printed chemical abstracts index from 1975"
           },
           "answer": "B",
-          "explanation": "Consumer health portal like MyHEALTH or general encyclopaedia using plain language, rather than technical PubMed"
+          "explanation": "Consumer health portal like MyHEALTH or general encyclopaedia using plain language, rather than technical PubMed",
+          "wrongExplanations": {
+            "A": "Technical clinical trial datasets in PubMed assume specialist biomedical knowledge and would overwhelm a layperson needing basic understanding.",
+            "C": "A doctoral thesis in pharmacology is highly specialized research literature unsuitable as a first source for a general member of the public.",
+            "D": "A 1975 printed chemical abstracts index is both outdated for current health guidance and far too technical for a layperson."
+          }
         },
         {
           "number": 23,
@@ -3736,7 +4971,12 @@ window.IML302_EXAMS = {
             "D": "Is the term a Broader Term? Is it a Narrower Term? Is it a Related Term?"
           },
           "answer": "B",
-          "explanation": "In reference area? Held by library via OPAC/discovery? Need to contact another location/branch/ILL/external agency like PNM, Arkib Negara, DOSM?"
+          "explanation": "In reference area? Held by library via OPAC/discovery? Need to contact another location/branch/ILL/external agency like PNM, Arkib Negara, DOSM?",
+          "wrongExplanations": {
+            "A": "Evaluating peer review, citation counts, and open-access status concerns source quality assessment rather than physically or digitally locating items.",
+            "C": "Precision, recall, and Boolean operators measure search query performance rather than checking where a source is held.",
+            "D": "Broader, Narrower, and Related Terms belong to thesaurus syndetic structures used in general-to-specific searching, not Step 4 location checks."
+          }
         },
         {
           "number": 24,
@@ -3749,7 +4989,12 @@ window.IML302_EXAMS = {
             "D": "Locating sources always precedes clarifying the question."
           },
           "answer": "B",
-          "explanation": "A perfect source unavailable for two weeks may be less useful than a good source on the shelf today"
+          "explanation": "A perfect source unavailable for two weeks may be less useful than a good source on the shelf today",
+          "wrongExplanations": {
+            "A": "Located sources include both physical shelf items in the reference area and electronic resources accessible via OPAC or databases.",
+            "C": "Step 4 explicitly includes referring users to external agencies like DOSM, PNM, or Arkib Negara Malaysia when local holdings are insufficient.",
+            "D": "In Alexander's sequence, clarifying the question (Step 1), selecting (Step 2), and prioritising (Step 3) all precede locating sources (Step 4)."
+          }
         },
         {
           "number": 25,
@@ -3762,7 +5007,12 @@ window.IML302_EXAMS = {
             "D": "The librarian delegates evaluation to an automated chatbot without checking."
           },
           "answer": "A",
-          "explanation": "Continuously judges suitability for the user's need and knows when to stop searching a source"
+          "explanation": "Continuously judges suitability for the user's need and knows when to stop searching a source",
+          "wrongExplanations": {
+            "B": "Reading every page cover to cover is inefficient and unselective, contradicting the targeted evaluation required in Step 5.",
+            "C": "Merely counting typed keywords ignores whether retrieved passages actually match the user's comprehension level, currency, and depth needs.",
+            "D": "Automated chatbots cannot replace the librarian's professional judgment in verifying suitability and authority against the patron's need."
+          }
         },
         {
           "number": 26,
@@ -3775,7 +5025,12 @@ window.IML302_EXAMS = {
             "D": "Discarding the user's request without explanation if the first query returns zero hits"
           },
           "answer": "D",
-          "explanation": "Never discard without explanation; the 4 actions are accept, ask for clarification/loop back, ask for more time, or refer"
+          "explanation": "Never discard without explanation; the 4 actions are accept, ask for clarification/loop back, ask for more time, or refer",
+          "wrongExplanations": {
+            "A": "Accepting the answer after confirming satisfaction with the user is one of the four legitimate outcomes of Step 6 evaluation.",
+            "B": "Asking for further clarification and looping back to Step 1 is a core cyclic action when initial results fall short.",
+            "C": "Requesting more time for complex queries or referring the user to another specialist/agency are valid Step 6 options."
+          }
         },
         {
           "number": 27,
@@ -3788,7 +5043,12 @@ window.IML302_EXAMS = {
             "D": "Generative AI prompts and browser cookies"
           },
           "answer": "B",
-          "explanation": "Alphabetical arrangement, TOC, index, *\"see\"/\"see also\"* cross-references, shelf classification"
+          "explanation": "Alphabetical arrangement, TOC, index, *\"see\"/\"see also\"* cross-references, shelf classification",
+          "wrongExplanations": {
+            "A": "Truncation symbols (`*`) and field tags (`TI`) are computer-assisted database syntax rather than print book access points.",
+            "C": "Single-box discovery APIs and citation-tracking graphs are digital retrieval features unavailable inside printed reference volumes.",
+            "D": "Generative AI prompts and browser cookies belong to web and AI interfaces, not manual print reference searching."
+          }
         },
         {
           "number": 28,
@@ -3801,7 +5061,12 @@ window.IML302_EXAMS = {
             "D": "Full-text keyword indexing"
           },
           "answer": "C",
-          "explanation": "Browsability and serendipitous discovery happen when scanning adjacent print entries or nearby call numbers on a shelf reveals relevant items a keyword search missed."
+          "explanation": "Browsability and serendipitous discovery happen when scanning adjacent print entries or nearby call numbers on a shelf reveals relevant items a keyword search missed.",
+          "wrongExplanations": {
+            "A": "Currency is typically a limitation of print manual searches because printed volumes update much more slowly than online databases.",
+            "B": "Remote 24/7 access is an advantage of computer-assisted online resources, whereas print volumes require physical library presence.",
+            "D": "Full-text keyword indexing is a feature of digital databases, whereas manual print sources rely on selective human-created indexes."
+          }
         },
         {
           "number": 29,
@@ -3814,7 +5079,12 @@ window.IML302_EXAMS = {
             "D": "Because printed gazettes support Boolean `AND` queries natively."
           },
           "answer": "A",
-          "explanation": "Many historical, local, and grey materials exist only in print and are undigitised"
+          "explanation": "Many historical, local, and grey materials exist only in print and are undigitised",
+          "wrongExplanations": {
+            "B": "Printed materials remain static after publication and cannot update automatically without human revisions and new editions.",
+            "C": "A single physical volume can only be consulted by one reader at a time, unlike multi-user digital platforms.",
+            "D": "Printed gazettes rely on tables of contents and manual indexes rather than supporting automated Boolean `AND` query execution."
+          }
         },
         {
           "number": 30,
@@ -3827,7 +5097,12 @@ window.IML302_EXAMS = {
             "D": "Overwhelming results in the hundreds of thousands"
           },
           "answer": "B",
-          "explanation": "Limited access points — only indexer headings, not full text — and slow currency in fast-moving fields"
+          "explanation": "Limited access points — only indexer headings, not full text — and slow currency in fast-moving fields",
+          "wrongExplanations": {
+            "A": "Dependence on internet connectivity and licensing is a limitation of computer-assisted searches, whereas print sources work offline once owned.",
+            "C": "Printed reference sources typically offer strong edited, authoritative context, whereas isolated digital snippets can cause context loss.",
+            "D": "Overwhelming hit counts in the hundreds of thousands characterize unrefined online searches rather than manual print lookups."
+          }
         },
         {
           "number": 31,
@@ -3840,7 +5115,12 @@ window.IML302_EXAMS = {
             "D": "Printed yearbook"
           },
           "answer": "B",
-          "explanation": "A Library Discovery System provides a single search box across the OPAC, subscribed e-journals, e-books, and institutional repositories simultaneously."
+          "explanation": "A Library Discovery System provides a single search box across the OPAC, subscribed e-journals, e-books, and institutional repositories simultaneously.",
+          "wrongExplanations": {
+            "A": "A printed card catalogue only lists physical holdings drawer by drawer and cannot search e-journals or digital full text.",
+            "C": "The Sears List of Subject Headings is a controlled vocabulary tool for small libraries rather than a unified search platform.",
+            "D": "A printed yearbook compiles annual statistics and events in a single volume rather than searching across library collections."
+          }
         },
         {
           "number": 32,
@@ -3853,7 +5133,12 @@ window.IML302_EXAMS = {
             "D": "Arkib Negara Portal"
           },
           "answer": "B",
-          "explanation": "MyCite (Malaysian Citation Index) is Malaysia's national citation and bibliographic index cited alongside Scopus and Web of Science."
+          "explanation": "MyCite (Malaysian Citation Index) is Malaysia's national citation and bibliographic index cited alongside Scopus and Web of Science.",
+          "wrongExplanations": {
+            "A": "MyHEALTH is a Ministry of Health Malaysia consumer health portal rather than an academic bibliographic and citation database.",
+            "C": "Kamus Dewan is an authoritative Malay-language dictionary published by DBP, not a scholarly citation index.",
+            "D": "Arkib Negara Portal provides access to national archival records rather than serving as a scholarly citation index like Scopus."
+          }
         },
         {
           "number": 33,
@@ -3866,7 +5151,12 @@ window.IML302_EXAMS = {
             "D": "EBSCOhost"
           },
           "answer": "B",
-          "explanation": "The UiTM Institutional Repository (IR) is an open-access institutional repository preserving UiTM theses, dissertations, and staff research."
+          "explanation": "The UiTM Institutional Repository (IR) is an open-access institutional repository preserving UiTM theses, dissertations, and staff research.",
+          "wrongExplanations": {
+            "A": "Emerald Insight is a commercial subscription publisher database rather than a university's open-access institutional repository.",
+            "C": "MeSH (Medical Subject Headings) is a controlled medical vocabulary used by PubMed rather than a document repository.",
+            "D": "EBSCOhost is a commercial aggregator platform hosting subscribed databases rather than an open-access institutional repository."
+          }
         },
         {
           "number": 34,
@@ -3879,7 +5169,12 @@ window.IML302_EXAMS = {
             "D": "They guarantee 100% precision and 100% recall automatically."
           },
           "answer": "B",
-          "explanation": "Can produce inaccurate or fabricated references; must verify against authoritative sources"
+          "explanation": "Can produce inaccurate or fabricated references; must verify against authoritative sources",
+          "wrongExplanations": {
+            "A": "Generative AI tools can readily suggest keywords and summarize text, though their factual accuracy and citations still require checking.",
+            "C": "AI-assisted tools operate on digital language models and web/electronic data rather than searching physical card catalogues.",
+            "D": "AI tools neither calculate nor guarantee 100% precision and recall, and frequently fabricate citations or omit key authoritative works."
+          }
         },
         {
           "number": 35,
@@ -3892,7 +5187,12 @@ window.IML302_EXAMS = {
             "D": "Single-user physical bottleneck"
           },
           "answer": "B",
-          "explanation": "Loss of context happens in computer-assisted searches when users pull isolated keyword snippets without grasping the broader disciplinary framework."
+          "explanation": "Loss of context happens in computer-assisted searches when users pull isolated keyword snippets without grasping the broader disciplinary framework.",
+          "wrongExplanations": {
+            "A": "Physical presence requirement is a limitation of print manual sources, whereas computer-assisted tools support remote access.",
+            "C": "Fixed publication currency limits printed books, whereas online databases and web platforms are continuously updated.",
+            "D": "Single-user physical bottlenecks occur with unique print copies on a shelf, not with digital databases."
+          }
         },
         {
           "number": 36,
@@ -3905,7 +5205,12 @@ window.IML302_EXAMS = {
             "D": "Because stop words must be repeated three times in every query."
           },
           "answer": "A",
-          "explanation": "Databases operate on formal indexing languages, controlled vocabularies, and Boolean logic, not natural language prose"
+          "explanation": "Databases operate on formal indexing languages, controlled vocabularies, and Boolean logic, not natural language prose",
+          "wrongExplanations": {
+            "B": "Reference interviews actively encourage patrons to speak and explain their questions in natural language before translation.",
+            "C": "Search engines and bibliographic databases process words, symbols, and controlled terms rather than requiring Roman numerals.",
+            "D": "Stop words are non-topical functional words that are discarded during concept breakdown, not repeated."
+          }
         },
         {
           "number": 37,
@@ -3918,7 +5223,12 @@ window.IML302_EXAMS = {
             "D": "*university, students, undergraduates*"
           },
           "answer": "B",
-          "explanation": "Common functional words like 'the, in, of, on, what, how' carry no topical search value and are discarded as stop words during Concept Breakdown."
+          "explanation": "Common functional words like 'the, in, of, on, what, how' carry no topical search value and are discarded as stop words during Concept Breakdown.",
+          "wrongExplanations": {
+            "A": "*Social*, *media*, and *addiction* are core topical terms representing Concept 1 that must be retained in the search query.",
+            "C": "*Academic*, *performance*, and *GPA* are substantive outcome terms representing Concept 2 rather than meaningless stop words.",
+            "D": "*University*, *students*, and *undergraduates* define the target population (Concept 3) and are essential search terms."
+          }
         },
         {
           "number": 38,
@@ -3931,7 +5241,12 @@ window.IML302_EXAMS = {
             "D": "Samuel Swett Green (1837–1918)"
           },
           "answer": "B",
-          "explanation": "English mathematician George Boole (1815–1864) developed Boolean algebra, whose AND, OR, and NOT operators govern modern database search logic."
+          "explanation": "English mathematician George Boole (1815–1864) developed Boolean algebra, whose AND, OR, and NOT operators govern modern database search logic.",
+          "wrongExplanations": {
+            "A": "Carter Alexander proposed the six-step reference search model in 1936 rather than inventing Boolean algebra.",
+            "C": "William A. Katz authored *Introduction to Reference Work* and classified reference questions, rather than developing Boolean logic.",
+            "D": "Samuel Swett Green pioneered modern reference librarianship in 1876 rather than formulating Boolean mathematical logic."
+          }
         },
         {
           "number": 39,
@@ -3944,7 +5259,12 @@ window.IML302_EXAMS = {
             "D": "`*`"
           },
           "answer": "B",
-          "explanation": "Boolean AND performs set intersection, requiring all joined terms to appear, which narrows the result set and increases Precision."
+          "explanation": "Boolean AND performs set intersection, requiring all joined terms to appear, which narrows the result set and increases Precision.",
+          "wrongExplanations": {
+            "A": "`OR` performs set union rather than intersection, broadening the search and increasing Recall instead of Precision.",
+            "C": "`NOT` performs set exclusion to eliminate unwanted terms rather than requiring both terms to be present.",
+            "D": "`*` is a truncation operator for matching multiple word endings on a root stem, not a Boolean intersection operator."
+          }
         },
         {
           "number": 40,
@@ -3957,7 +5277,12 @@ window.IML302_EXAMS = {
             "D": "`TI()`"
           },
           "answer": "C",
-          "explanation": "Boolean OR performs set union, retrieving records containing any of the linked synonyms, which broadens the search and increases Recall."
+          "explanation": "Boolean OR performs set union, retrieving records containing any of the linked synonyms, which broadens the search and increases Recall.",
+          "wrongExplanations": {
+            "A": "`AND` performs set intersection, narrowing the search to documents with all terms and increasing Precision rather than Recall.",
+            "B": "`NOT` excludes specified terms from the result set rather than forming a union that broadens coverage.",
+            "D": "`TI()` is a field-limiting command restricting matches to the title field rather than a Boolean union operator."
+          }
         },
         {
           "number": 41,
@@ -3970,7 +5295,12 @@ window.IML302_EXAMS = {
             "D": "It replaces parentheses in nested queries."
           },
           "answer": "B",
-          "explanation": "Risk of inadvertently removing relevant documents that happen to mention the excluded term"
+          "explanation": "Risk of inadvertently removing relevant documents that happen to mention the excluded term",
+          "wrongExplanations": {
+            "A": "Using `NOT` remains a computer-assisted Boolean operation and does not switch a database into manual mode.",
+            "C": "`NOT` narrows results by excluding records containing the negated term rather than broadening results infinitely.",
+            "D": "`NOT` is an exclusion operator that serves a completely different function from grouping parentheses `()`."
+          }
         },
         {
           "number": 42,
@@ -3983,7 +5313,12 @@ window.IML302_EXAMS = {
             "D": "Single-character variations such as *labrar*"
           },
           "answer": "B",
-          "explanation": "Root stem words: *library, libraries, librarian, librarians, librarianship*"
+          "explanation": "Root stem words: *library, libraries, librarian, librarians, librarianship*",
+          "wrongExplanations": {
+            "A": "Without truncation, searching *library* retrieves only that word, whereas `librar*` expands to all suffixes sharing the stem.",
+            "C": "Truncation matches word-stem variations in database records regardless of whether physical copies sit in the reference area.",
+            "D": "Internal single-character substitutions like *labrar* require a wildcard (`?` or `#`), not right-hand truncation (`*`)."
+          }
         },
         {
           "number": 43,
@@ -3996,7 +5331,12 @@ window.IML302_EXAMS = {
             "D": "Field tag (`AU`)"
           },
           "answer": "B",
-          "explanation": "A Wildcard (? or #) substitutes for a single character inside or at the end of a word to catch spelling variations like wom?n or colo?r."
+          "explanation": "A Wildcard (? or #) substitutes for a single character inside or at the end of a word to catch spelling variations like wom?n or colo?r.",
+          "wrongExplanations": {
+            "A": "Phrase searching (`\"\"`) requires multiple words to appear adjacent in exact order rather than substituting single characters inside a word.",
+            "C": "Nesting parentheses (`()`) control Boolean evaluation order rather than acting as character-level spelling substitutes.",
+            "D": "Field tag `AU` limits searches to the author metadata field rather than matching internal spelling variants."
+          }
         },
         {
           "number": 44,
@@ -4009,7 +5349,12 @@ window.IML302_EXAMS = {
             "D": "To exclude both *curriculum* and *syllabus*"
           },
           "answer": "B",
-          "explanation": "Parentheses () enforce order of operations so OR synonym groups are resolved before AND combines the distinct concepts."
+          "explanation": "Parentheses () enforce order of operations so OR synonym groups are resolved before AND combines the distinct concepts.",
+          "wrongExplanations": {
+            "A": "Parentheses enforce Boolean operator precedence inside database and discovery queries rather than turning Boolean logic off.",
+            "C": "Restricting searches to author names requires field tags like `AU()`, whereas parentheses group logical clauses.",
+            "D": "Parentheses group `curriculum OR syllabus` as required alternatives rather than excluding them like the `NOT` operator."
+          }
         },
         {
           "number": 45,
@@ -4022,7 +5367,12 @@ window.IML302_EXAMS = {
             "D": "`\"academic libraries\"*`"
           },
           "answer": "C",
-          "explanation": "SU stands for Subject Descriptor field limiting (whereas TI is Title, AU is Author, and AB is Abstract)."
+          "explanation": "SU stands for Subject Descriptor field limiting (whereas TI is Title, AU is Author, and AB is Abstract).",
+          "wrongExplanations": {
+            "A": "`TI(\"academic libraries\")` restricts the search to the Title field rather than Subject Descriptors.",
+            "B": "`AU(\"academic libraries\")` restricts the search to the Author field rather than Subject Descriptors.",
+            "D": "`\"academic libraries\"*` combines phrase quotes with truncation syntax rather than applying a Subject Descriptor field tag."
+          }
         },
         {
           "number": 46,
@@ -4035,7 +5385,12 @@ window.IML302_EXAMS = {
             "D": "$\\frac{\\text{Total Relevant Documents in Database}}{\\text{Total Documents in Database}} \\times 100\\%$"
           },
           "answer": "B",
-          "explanation": "$\\frac{\\text{Number of Relevant Documents Retrieved}}{\\text{Total Number of Documents Retrieved}} \\times 100\\%$"
+          "explanation": "$\\frac{\\text{Number of Relevant Documents Retrieved}}{\\text{Total Number of Documents Retrieved}} \\times 100\\%$",
+          "wrongExplanations": {
+            "A": "This inverts the Precision ratio by putting total retrieved documents in the numerator, which can produce values above 100%.",
+            "C": "Dividing relevant documents retrieved by total relevant documents existing in the database defines **Recall**, not Precision.",
+            "D": "Comparing total relevant items in the database against the entire database measures collection proportion, not search Precision."
+          }
         },
         {
           "number": 47,
@@ -4048,7 +5403,12 @@ window.IML302_EXAMS = {
             "D": "Precision = 80%, Recall = 25%"
           },
           "answer": "B",
-          "explanation": "Precision = $40/50 \\times 100\\% = 80\\%$; Recall = $40/200 \\times 100\\% = 20\\%$"
+          "explanation": "Precision = $40/50 \\times 100\\% = 80\\%$; Recall = $40/200 \\times 100\\% = 20\\%$",
+          "wrongExplanations": {
+            "A": "This swaps the two metrics: Precision is $40/50 = 80\\%$, whereas Recall is $40/200 = 20\\%$.",
+            "C": "This miscalculates using raw counts ($40$ and $50$) instead of computing the ratios $40/50 = 80\\%$ and $40/200 = 20\\%$.",
+            "D": "Recall divides $40$ relevant retrieved by $200$ total relevant in the database ($20\\%$), not by $160$ ($25\\%$)."
+          }
         },
         {
           "number": 48,
@@ -4061,7 +5421,12 @@ window.IML302_EXAMS = {
             "D": "Has no effect on either Precision or Recall"
           },
           "answer": "B",
-          "explanation": "Increases Recall, decreases Precision — yields more documents with higher noise"
+          "explanation": "Increases Recall, decreases Precision — yields more documents with higher noise",
+          "wrongExplanations": {
+            "A": "Expanding terms with `OR` and `*` broadens retrieval, which raises Recall and lowers Precision—the exact opposite effect.",
+            "C": "Precision and Recall stand in an inverse trade-off, so broadening a query generally lowers Precision while increasing Recall.",
+            "D": "Adding `OR` synonyms and truncation directly alters retrieval breadth, shifting both Recall upward and Precision downward."
+          }
         },
         {
           "number": 49,
@@ -4074,7 +5439,12 @@ window.IML302_EXAMS = {
             "D": "Ready reference cross-checking"
           },
           "answer": "B",
-          "explanation": "Starting from one known item (Katz's book) and tracing its OPAC subject headings to find broader/related books is the Specific-to-General approach."
+          "explanation": "Starting from one known item (Katz's book) and tracing its OPAC subject headings to find broader/related books is the Specific-to-General approach.",
+          "wrongExplanations": {
+            "A": "The general-to-specific approach starts broadly in a thesaurus or subject heading list before narrowing down, rather than starting from a known book.",
+            "C": "Directional guidance points patrons to physical locations or facilities rather than tracing subject headings from an OPAC record.",
+            "D": "Ready reference cross-checking verifies quick facts across almanacs or directories rather than expanding from one monograph's OPAC record."
+          }
         },
         {
           "number": 50,
@@ -4087,7 +5457,12 @@ window.IML302_EXAMS = {
             "D": "Stop-word elimination"
           },
           "answer": "B",
-          "explanation": "Forward citation chaining uses 'Cited by' links in Scopus, Web of Science, or Google Scholar to move forward in time to newer citing papers."
+          "explanation": "Forward citation chaining uses 'Cited by' links in Scopus, Web of Science, or Google Scholar to move forward in time to newer citing papers.",
+          "wrongExplanations": {
+            "A": "Backward citation chaining inspects a paper's reference list to find **older** sources it cited, moving backward in time.",
+            "C": "Alphabetical thesaurus browsing navigates controlled vocabulary terms (BT/NT/RT) rather than tracking later citing articles.",
+            "D": "Stop-word elimination removes common function words like *the* or *of* during concept breakdown rather than tracing citations."
+          }
         },
         {
           "number": 51,
@@ -4100,7 +5475,12 @@ window.IML302_EXAMS = {
             "D": "A floor plan showing library call number ranges"
           },
           "answer": "B",
-          "explanation": "Network of relationships between terms in a thesaurus/subject heading list mapping concepts and vocabulary"
+          "explanation": "Network of relationships between terms in a thesaurus/subject heading list mapping concepts and vocabulary",
+          "wrongExplanations": {
+            "A": "A broken hyperlink is a web connectivity error, whereas a syndetic structure is the deliberate cross-reference map inside a thesaurus.",
+            "C": "Stop-word lists contain functional words excluded from queries, not the hierarchical and associative term links of a vocabulary.",
+            "D": "A floor plan shows physical shelf arrangements in a building rather than conceptual relationships among controlled terms."
+          }
         },
         {
           "number": 52,
@@ -4113,7 +5493,12 @@ window.IML302_EXAMS = {
             "D": "USE / Used For (UF)"
           },
           "answer": "D",
-          "explanation": "USE / Used For (UF) is the syndetic cross-reference linking non-preferred synonyms to the authorized controlled vocabulary heading."
+          "explanation": "USE / Used For (UF) is the syndetic cross-reference linking non-preferred synonyms to the authorized controlled vocabulary heading.",
+          "wrongExplanations": {
+            "A": "Broader Term (BT) links an authorised term up to a wider parent concept rather than redirecting from a non-preferred synonym.",
+            "B": "Narrower Term (NT) links an authorised term down to a more specific subtopic rather than replacing a non-preferred term.",
+            "C": "Related Term (RT) connects distinct authorised terms at the same hierarchical level rather than directing from unauthorised synonyms."
+          }
         },
         {
           "number": 53,
@@ -4126,7 +5511,12 @@ window.IML302_EXAMS = {
             "D": "Malaysian Citation Index (MyCite)"
           },
           "answer": "B",
-          "explanation": "Medical Subject Headings (MeSH), maintained by the U.S. National Library of Medicine, uses both alphabetical lists and hierarchical tree structures to index PubMed/MEDLINE."
+          "explanation": "Medical Subject Headings (MeSH), maintained by the U.S. National Library of Medicine, uses both alphabetical lists and hierarchical tree structures to index PubMed/MEDLINE.",
+          "wrongExplanations": {
+            "A": "Sears List of Subject Headings (SLSH) is designed for small public and school libraries, not medical indexing in PubMed.",
+            "C": "Library of Congress Subject Headings (LCSH) is a general-purpose library vocabulary rather than NLM's specialized biomedical tree system.",
+            "D": "MyCite is Malaysia's national citation database rather than a U.S. National Library of Medicine controlled vocabulary."
+          }
         },
         {
           "number": 54,
@@ -4139,7 +5529,12 @@ window.IML302_EXAMS = {
             "D": "Research question"
           },
           "answer": "B",
-          "explanation": "In William A. Katz's classification, Directional questions ask about building locations or procedures—though librarians must stay alert for hidden research needs behind them."
+          "explanation": "In William A. Katz's classification, Directional questions ask about building locations or procedures—though librarians must stay alert for hidden research needs behind them.",
+          "wrongExplanations": {
+            "A": "Ready reference questions seek quick factual answers from handbooks or directories rather than building locations or room-booking procedures.",
+            "C": "Specific-search questions request a focused set of books or articles on an assignment topic rather than library facility directions.",
+            "D": "Research questions require extensive, multi-source investigation rather than simple directional guidance about the library building."
+          }
         },
         {
           "number": 55,
@@ -4152,7 +5547,12 @@ window.IML302_EXAMS = {
             "D": "General-to-specific thesaurus question"
           },
           "answer": "C",
-          "explanation": "Specific-Search (specific needs) questions are the most frequent academic library inquiries, seeking a focused set of sources for an assignment using most of the 6 search steps."
+          "explanation": "Specific-Search (specific needs) questions are the most frequent academic library inquiries, seeking a focused set of sources for an assignment using most of the 6 search steps.",
+          "wrongExplanations": {
+            "A": "Directional questions ask about building locations or policies and are answered immediately without needing the six-step search process.",
+            "B": "Ready reference questions require a single quick fact from a factual tool rather than a curated selection of books and reports.",
+            "D": "General-to-specific thesaurus searching is a bibliographic search approach, not one of Katz's four reference question types."
+          }
         }
       ],
       "sectionB": [
@@ -4296,7 +5696,12 @@ window.IML302_EXAMS = {
             "D": "Social media platforms have completely replaced library catalogs."
           },
           "answer": "B",
-          "explanation": "Patrons increasingly consume information through digital channels and mobile devices rather than purely physical transactions"
+          "explanation": "Patrons increasingly consume information through digital channels and mobile devices rather than purely physical transactions",
+          "wrongExplanations": {
+            "A": "Libraries still maintain print collections and track checkouts through OPAC/ILS circulation records alongside digital services.",
+            "C": "University management actively uses traditional analytics for reporting rather than prohibiting them.",
+            "D": "Library OPAC and discovery catalogs remain central to resource discovery and have not been replaced by social media platforms."
+          }
         },
         {
           "number": 2,
@@ -4309,7 +5714,12 @@ window.IML302_EXAMS = {
             "D": "The financial accounting of annual database subscription renewals"
           },
           "answer": "B",
-          "explanation": "The systematic analysis of data generated through library interactions on various social media platforms"
+          "explanation": "The systematic analysis of data generated through library interactions on various social media platforms",
+          "wrongExplanations": {
+            "A": "Counting physical patrons entering through turnstiles is a core metric of traditional library analytics, not social media analytics.",
+            "C": "Auditing damaged and outdated print monographs falls under traditional inventory and access management rather than social media data analysis.",
+            "D": "Calculating annual database subscription renewals is internal financial administration rather than analyzing social media platform interactions."
+          }
         },
         {
           "number": 3,
@@ -4322,7 +5732,12 @@ window.IML302_EXAMS = {
             "D": "Thomas Childers (1983)"
           },
           "answer": "C",
-          "explanation": "Gohar F. Khan (2015) defined Social Media Analytics as the art and science of extracting business insights from vast semi-structured and unstructured social media data for data-driven decisions."
+          "explanation": "Gohar F. Khan (2015) defined Social Media Analytics as the art and science of extracting business insights from vast semi-structured and unstructured social media data for data-driven decisions.",
+          "wrongExplanations": {
+            "A": "Samuel Swett Green (1876) was a 19th-century pioneer of personal reference assistance, long before modern social media analytics existed.",
+            "B": "James Wyer (1930) formulated early theories of reference work (conservative, moderate, liberal) rather than Social Media Analytics.",
+            "D": "Thomas Childers (1983) studied reference service effectiveness and unobtrusive testing rather than defining Social Media Analytics."
+          }
         },
         {
           "number": 4,
@@ -4335,7 +5750,12 @@ window.IML302_EXAMS = {
             "D": "Replacing library OPAC circulation databases with paid advertising software"
           },
           "answer": "D",
-          "explanation": "Replacing library OPAC circulation databases with paid advertising software"
+          "explanation": "Replacing library OPAC circulation databases with paid advertising software",
+          "wrongExplanations": {
+            "A": "Connecting with patrons is one of the primary ways libraries use social media platforms alongside businesses.",
+            "B": "Promoting library services and upcoming events is a standard social media purpose highlighted in Chapter 6.",
+            "C": "Gauging public interest and satisfaction with library offerings is a key reason libraries monitor social media platforms."
+          }
         },
         {
           "number": 5,
@@ -4348,7 +5768,12 @@ window.IML302_EXAMS = {
             "D": "Rebinding torn print reference encyclopedias"
           },
           "answer": "B",
-          "explanation": "Engaging in real-time on Facebook or Twitter with users seeking reference help or recommendations"
+          "explanation": "Engaging in real-time on Facebook or Twitter with users seeking reference help or recommendations",
+          "wrongExplanations": {
+            "A": "Recording annual physical book reshelving counts on clipboards is a slow, traditional in-house usage metric rather than real-time social media interaction.",
+            "C": "Conducting an annual paper-based exit survey is a delayed, retrospective traditional assessment rather than real-time online engagement.",
+            "D": "Rebinding torn print encyclopedias is a physical collection preservation task unrelated to social media reference interactions."
+          }
         },
         {
           "number": 6,
@@ -4361,7 +5786,12 @@ window.IML302_EXAMS = {
             "D": "Measuring physical shelf weight and building floor capacity"
           },
           "answer": "D",
-          "explanation": "Physical shelf weight and building floor capacity are physical facilities metrics—not Social Media Analytics applications."
+          "explanation": "Physical shelf weight and building floor capacity are physical facilities metrics—not Social Media Analytics applications.",
+          "wrongExplanations": {
+            "A": "Understanding patron sentiment towards services and collections is explicitly listed as one of the four library applications of SMA.",
+            "B": "Detecting emerging research topics and unmet information needs is a core SMA application in library reference management.",
+            "C": "Identifying student influencers and campus communication networks is explicitly one of the four library-specific SMA applications."
+          }
         },
         {
           "number": 7,
@@ -4374,7 +5804,12 @@ window.IML302_EXAMS = {
             "D": "By calculating overdue fine revenue in the Integrated Library System (ILS)"
           },
           "answer": "B",
-          "explanation": "By evaluating the effectiveness of information literacy campaigns"
+          "explanation": "By evaluating the effectiveness of information literacy campaigns",
+          "wrongExplanations": {
+            "A": "Counting turnstile rotations only measures physical building foot traffic and reveals nothing about online outreach impact.",
+            "C": "Auditing physical barcodes on print periodicals tracks inventory status rather than outreach campaign effectiveness.",
+            "D": "Calculating overdue fine revenue in the ILS reflects borrowing penalties rather than how patrons respond to outreach initiatives."
+          }
         },
         {
           "number": 8,
@@ -4387,7 +5822,12 @@ window.IML302_EXAMS = {
             "D": "Neither approach is useful unless the library eliminates physical services."
           },
           "answer": "B",
-          "explanation": "SMA shows real-time reactions; Traditional shows long-term patterns; using both gives a more complete view"
+          "explanation": "SMA shows real-time reactions; Traditional shows long-term patterns; using both gives a more complete view",
+          "wrongExplanations": {
+            "A": "Chapter 6 emphasizes integrating social media analytics with traditional analytics rather than completely replacing traditional metrics.",
+            "C": "This reverses the two approaches because traditional analytics tracks checkouts while social media analytics captures online comments and reactions.",
+            "D": "Both analytics approaches remain valuable alongside physical library services and do not require eliminating them."
+          }
         },
         {
           "number": 9,
@@ -4400,7 +5840,12 @@ window.IML302_EXAMS = {
             "D": "Turnstile logs, server hits, shelf audits, acquisitions, bindings, and weeds"
           },
           "answer": "B",
-          "explanation": "Slide 2 of Chapter 6 explicitly lists six typical social media data points: Likes, shares, comments, views, mentions, and messages."
+          "explanation": "Slide 2 of Chapter 6 explicitly lists six typical social media data points: Likes, shares, comments, views, mentions, and messages.",
+          "wrongExplanations": {
+            "A": "Gate counts, checkouts, reshelving, surveys, fines, and ILL requests are traditional library operational metrics rather than social media data points.",
+            "C": "MARC tags, call numbers, ISBNs, DOIs, ISSNs, and barcodes are bibliographic cataloging identifiers rather than social media engagement metrics.",
+            "D": "Turnstile logs, server hits, shelf audits, acquisitions, bindings, and weeds represent internal library and web infrastructure records rather than social media data."
+          }
         },
         {
           "number": 10,
@@ -4413,7 +5858,12 @@ window.IML302_EXAMS = {
             "D": "Likes can only be counted once a year during inventory audits."
           },
           "answer": "B",
-          "explanation": "SMA also analyzes shares, comments, views, mentions, messages, sentiment, peak inquiry times, and emerging needs to guide decisions"
+          "explanation": "SMA also analyzes shares, comments, views, mentions, messages, sentiment, peak inquiry times, and emerging needs to guide decisions",
+          "wrongExplanations": {
+            "A": "Likes originate primarily from external patrons and followers engaging with library posts rather than only from library staff.",
+            "C": "Likes are unstructured or semi-structured social platform engagement metrics rather than structured records inside the library's ILS.",
+            "D": "Social media likes accumulate continuously in real time and are not restricted to annual inventory audit cycles."
+          }
         },
         {
           "number": 11,
@@ -4426,7 +5876,12 @@ window.IML302_EXAMS = {
             "D": "Purely binary machine codes without text or visual media"
           },
           "answer": "B",
-          "explanation": "Semi-structured and unstructured: text, emojis, video, images, links"
+          "explanation": "Semi-structured and unstructured: text, emojis, video, images, links",
+          "wrongExplanations": {
+            "A": "Strictly structured, numerical, and clean describes Traditional Library Analytics data rather than Social Media Analytics data.",
+            "C": "Paper clipboards are used for manual traditional desk tallies, whereas social media analytics processes digital platform data.",
+            "D": "Social media data consists of rich human-generated text, emojis, images, videos, and links rather than raw binary machine code."
+          }
         },
         {
           "number": 12,
@@ -4439,7 +5894,12 @@ window.IML302_EXAMS = {
             "D": "Veracity"
           },
           "answer": "B",
-          "explanation": "Velocity refers to the rapid, real-time speed at which social media posts, reactions, and inquiries stream in during peak academic periods."
+          "explanation": "Velocity refers to the rapid, real-time speed at which social media posts, reactions, and inquiries stream in during peak academic periods.",
+          "wrongExplanations": {
+            "A": "Volume refers to the sheer quantity or scale of generated social data rather than the speed at which it streams in.",
+            "C": "Variety refers to the diversity of data formats such as text, hashtags, audio, video, and geotags rather than arrival speed.",
+            "D": "Veracity concerns data trustworthiness and filtering noise like bots or spam rather than the speed of incoming reactions."
+          }
         },
         {
           "number": 13,
@@ -4452,7 +5912,12 @@ window.IML302_EXAMS = {
             "D": "Veracity"
           },
           "answer": "C",
-          "explanation": "Variety captures the diverse unstructured and semi-structured formats—text, hashtags, audio, video, and geotags—across platforms."
+          "explanation": "Variety captures the diverse unstructured and semi-structured formats—text, hashtags, audio, video, and geotags—across platforms.",
+          "wrongExplanations": {
+            "A": "Volume measures the total amount of data generated rather than the range of different media formats involved.",
+            "B": "Velocity measures how fast data arrives rather than the diversity of unstructured and semi-structured formats.",
+            "D": "Veracity focuses on data accuracy and reliability rather than the mix of text, audio, video, and geotag formats."
+          }
         },
         {
           "number": 14,
@@ -4465,7 +5930,12 @@ window.IML302_EXAMS = {
             "D": "Veracity"
           },
           "answer": "D",
-          "explanation": "Veracity addresses data trustworthiness and noise—filtering out spam, bots, fake accounts, and sarcasm before acting on analytics."
+          "explanation": "Veracity addresses data trustworthiness and noise—filtering out spam, bots, fake accounts, and sarcasm before acting on analytics.",
+          "wrongExplanations": {
+            "A": "Volume addresses the massive daily quantity of social media data rather than removing inaccurate or misleading noise.",
+            "B": "Velocity refers to the rapid stream of incoming posts rather than verifying data credibility against bots and sarcasm.",
+            "C": "Variety concerns the different formats of social media content rather than filtering out unreliable spam accounts."
+          }
         },
         {
           "number": 15,
@@ -4478,7 +5948,12 @@ window.IML302_EXAMS = {
             "D": "Veracity"
           },
           "answer": "A",
-          "explanation": "Volume refers to the massive scale/quantity of daily user-generated posts, comments, likes, and chat logs."
+          "explanation": "Volume refers to the massive scale/quantity of daily user-generated posts, comments, likes, and chat logs.",
+          "wrongExplanations": {
+            "B": "Velocity describes the rapid speed at which social data flows in rather than the overall daily quantity accumulated.",
+            "C": "Variety refers to the multiple formats of social media data rather than its sheer daily count.",
+            "D": "Veracity concerns the trustworthiness and quality of social data rather than the total daily amount generated."
+          }
         },
         {
           "number": 16,
@@ -4491,7 +5966,12 @@ window.IML302_EXAMS = {
             "D": "Circulation Statistics"
           },
           "answer": "B",
-          "explanation": "Tracking which collection posts draw higher likes, shares, and comments to spotlight special collections demonstrates Enhancing User Engagement."
+          "explanation": "Tracking which collection posts draw higher likes, shares, and comments to spotlight special collections demonstrates Enhancing User Engagement.",
+          "wrongExplanations": {
+            "A": "Crisis Management involves addressing urgent rumors, closures, or emergencies online rather than promoting popular archival collections.",
+            "C": "Inventory and Access Management is a traditional analytics function for checking missing, damaged, or outdated physical items.",
+            "D": "Circulation Statistics is a traditional metric tracking physical checkouts and e-resource loans rather than social media post engagement."
+          }
         },
         {
           "number": 17,
@@ -4504,7 +5984,12 @@ window.IML302_EXAMS = {
             "D": "Replace virtual reference with annual paper surveys"
           },
           "answer": "B",
-          "explanation": "Schedule more online reference staff during peak after-school hours or create dedicated posts addressing common questions"
+          "explanation": "Schedule more online reference staff during peak after-school hours or create dedicated posts addressing common questions",
+          "wrongExplanations": {
+            "A": "Closing social media accounts after 5:00 PM ignores peak patron demand instead of improving digital reference responsiveness.",
+            "C": "Removing scientific journals contradicts the demand revealed by high after-hours inquiries about scientific research.",
+            "D": "Replacing virtual reference with annual paper surveys delays feedback and fails to answer real-time after-hours questions."
+          }
         },
         {
           "number": 18,
@@ -4517,7 +6002,12 @@ window.IML302_EXAMS = {
             "D": "Patron Usage Patterns"
           },
           "answer": "B",
-          "explanation": "Responding to negative comments about a new catalog by launching targeted user tutorials exemplifies Feedback and Service Adaptation."
+          "explanation": "Responding to negative comments about a new catalog by launching targeted user tutorials exemplifies Feedback and Service Adaptation.",
+          "wrongExplanations": {
+            "A": "Community Building focuses on engaging active library ambassadors to promote services rather than fixing usability issues with a new catalog.",
+            "C": "Crisis Management deals with urgent public confusion or misinformation such as closure rumors rather than software navigation tutorials.",
+            "D": "Patron Usage Patterns is a traditional analytics component analyzing building entrance times and computer use rather than social feedback."
+          }
         },
         {
           "number": 19,
@@ -4530,7 +6020,12 @@ window.IML302_EXAMS = {
             "D": "Circulation Statistics"
           },
           "answer": "A",
-          "explanation": "Analyzing high engagement on a children's reading hour post to guide future event programming is Promoting Library Programs and Events."
+          "explanation": "Analyzing high engagement on a children's reading hour post to guide future event programming is Promoting Library Programs and Events.",
+          "wrongExplanations": {
+            "B": "Crisis Management addresses urgent misinformation or operational emergencies rather than scheduling popular reading programs.",
+            "C": "Reference Services Analysis is a traditional analytics function examining desk inquiry logs rather than social event promotion.",
+            "D": "Circulation Statistics tracks item borrowing trends rather than measuring promotional post engagement for library events."
+          }
         },
         {
           "number": 20,
@@ -4543,7 +6038,12 @@ window.IML302_EXAMS = {
             "D": "By restricting social media comments exclusively to faculty members"
           },
           "answer": "B",
-          "explanation": "Identifying the most active/influential users who frequently share posts and inviting them to become library ambassadors"
+          "explanation": "Identifying the most active/influential users who frequently share posts and inviting them to become library ambassadors",
+          "wrongExplanations": {
+            "A": "Penalizing frequent commenters discourages participation instead of nurturing loyal, active community advocates.",
+            "C": "Physical turnstile counts and print fiction borrowing are traditional operational metrics that do not identify online social influencers.",
+            "D": "Restricting comments to faculty excludes students and other community members who could serve as library ambassadors."
+          }
         },
         {
           "number": 21,
@@ -4556,7 +6056,12 @@ window.IML302_EXAMS = {
             "D": "Inventory and Access Management"
           },
           "answer": "B",
-          "explanation": "Monitoring rumors and immediately clarifying opening hours/services online prevents confusion and illustrates Crisis Management."
+          "explanation": "Monitoring rumors and immediately clarifying opening hours/services online prevents confusion and illustrates Crisis Management.",
+          "wrongExplanations": {
+            "A": "Enhancing User Engagement focuses on boosting likes, shares, and comments on collection posts rather than dispelling urgent closure rumors.",
+            "C": "Promoting Library Programs and Events uses engagement data to plan activities like reading hours rather than correcting holiday hour rumors.",
+            "D": "Inventory and Access Management is a traditional analytics component addressing missing or damaged items rather than online rumor control."
+          }
         },
         {
           "number": 22,
@@ -4569,7 +6074,12 @@ window.IML302_EXAMS = {
             "D": "It eliminates the need for librarians in virtual reference environments."
           },
           "answer": "C",
-          "explanation": "Extends reach and responsiveness beyond circulation/visitation, solidifying libraries as vital, responsive community hubs"
+          "explanation": "Extends reach and responsiveness beyond circulation/visitation, solidifying libraries as vital, responsive community hubs",
+          "wrongExplanations": {
+            "A": "Social media analytics expands reach to off-campus and remote communities rather than isolating the library.",
+            "B": "Passive retrospective reporting is a limitation of traditional analytics, whereas social media analytics enables real-time responsiveness.",
+            "D": "Social media analytics supports librarians in delivering better virtual reference rather than eliminating the need for them."
+          }
         },
         {
           "number": 23,
@@ -4582,7 +6092,12 @@ window.IML302_EXAMS = {
             "D": "Borderless analysis of campus student influencers across external social networks"
           },
           "answer": "B",
-          "explanation": "Focus on quantitative and qualitative data gathered from within library operations and user interactions to understand resource use, identify gaps, and improve management"
+          "explanation": "Focus on quantitative and qualitative data gathered from within library operations and user interactions to understand resource use, identify gaps, and improve management",
+          "wrongExplanations": {
+            "A": "Real-time sentiment extraction from emojis and hashtags on Instagram and TikTok describes Social Media Analytics, not Traditional Library Analytics.",
+            "C": "Filtering bots and spam from social media feeds relates to the Veracity dimension of Social Media Analytics rather than traditional library data.",
+            "D": "Analyzing external student influencers across social networks is a Social Media Analytics application outside internal traditional metrics."
+          }
         },
         {
           "number": 24,
@@ -4595,7 +6110,12 @@ window.IML302_EXAMS = {
             "D": "Web Server Log Files"
           },
           "answer": "B",
-          "explanation": "Turnstile / Gate Counts record physical foot traffic entering and exiting the library building."
+          "explanation": "Turnstile / Gate Counts record physical foot traffic entering and exiting the library building.",
+          "wrongExplanations": {
+            "A": "Reference Desk Tally Sheets track reference questions answered by staff rather than overall building foot traffic.",
+            "C": "In-house Resource Usage counts books left on reading tables to measure unborrowed local material consultation, not doorway entries.",
+            "D": "Web Server Log Files measure online website visits, page views, and server hits rather than physical entrances."
+          }
         },
         {
           "number": 25,
@@ -4608,7 +6128,12 @@ window.IML302_EXAMS = {
             "D": "Web Server Log Files"
           },
           "answer": "B",
-          "explanation": "Counting books left on reading tables before reshelving measures In-house Resource Usage (materials consulted locally without formal checkout)."
+          "explanation": "Counting books left on reading tables before reshelving measures In-house Resource Usage (materials consulted locally without formal checkout).",
+          "wrongExplanations": {
+            "A": "Circulation & Checkouts only records materials formally borrowed via the OPAC/ILS, missing books consulted solely inside the library.",
+            "C": "Turnstile / Gate Counts record how many people enter the building without tracking which books they read at tables.",
+            "D": "Web Server Log Files capture digital website traffic rather than physical print books left on reading tables."
+          }
         },
         {
           "number": 26,
@@ -4621,7 +6146,12 @@ window.IML302_EXAMS = {
             "D": "Turnstile / Gate Counts"
           },
           "answer": "C",
-          "explanation": "Web Server Log Files track technical site traffic such as page views, sessions, and server hits on the library website."
+          "explanation": "Web Server Log Files track technical site traffic such as page views, sessions, and server hits on the library website.",
+          "wrongExplanations": {
+            "A": "Reference Desk Tally Sheets manually record patron questions at service desks rather than automated website server traffic.",
+            "B": "Circulation & Checkouts track physical and digital item loans in the ILS rather than web page views and hits.",
+            "D": "Turnstile / Gate Counts measure physical foot traffic entering the library building rather than website sessions."
+          }
         },
         {
           "number": 27,
@@ -4634,7 +6164,12 @@ window.IML302_EXAMS = {
             "D": "Closing the library during evenings"
           },
           "answer": "B",
-          "explanation": "Adjusting the library's budget to expand digital collections and future acquisitions"
+          "explanation": "Adjusting the library's budget to expand digital collections and future acquisitions",
+          "wrongExplanations": {
+            "A": "Stopping digital acquisitions would contradict the observed increase in digital media usage among patrons.",
+            "C": "Declining print loans and rising digital use relate to collection budgeting rather than discontinuing user satisfaction surveys.",
+            "D": "Evening operating hours are informed by Patron Usage Patterns such as entrance counts, not by declining print circulation."
+          }
         },
         {
           "number": 28,
@@ -4647,7 +6182,12 @@ window.IML302_EXAMS = {
             "D": "Stopping social media announcements"
           },
           "answer": "B",
-          "explanation": "Tailoring staffing levels and extending operating hours in the evenings to better serve the community"
+          "explanation": "Tailoring staffing levels and extending operating hours in the evenings to better serve the community",
+          "wrongExplanations": {
+            "A": "Locking doors at 5:00 PM directly contradicts the finding of high patron demand during evening hours.",
+            "C": "Replacing computers with paper card catalogs ignores the high computer usage observed during evening periods.",
+            "D": "Stopping social media announcements reduces patron communication and does not address evening facility demand."
+          }
         },
         {
           "number": 29,
@@ -4660,7 +6200,12 @@ window.IML302_EXAMS = {
             "D": "Reference Services Analysis"
           },
           "answer": "B",
-          "explanation": "Inventory and Access Management monitors missing, damaged, outdated, or hard-to-access items to guide catalog maintenance and replacement."
+          "explanation": "Inventory and Access Management monitors missing, damaged, outdated, or hard-to-access items to guide catalog maintenance and replacement.",
+          "wrongExplanations": {
+            "A": "Circulation Statistics analyzes borrowing trends between print and digital items rather than tracking damaged or missing stock.",
+            "C": "User Satisfaction Surveys gather patron opinions on service quality rather than auditing missing or outdated catalog items.",
+            "D": "Reference Services Analysis examines the types of inquiries handled at the reference desk rather than physical stock condition."
+          }
         },
         {
           "number": 30,
@@ -4673,7 +6218,12 @@ window.IML302_EXAMS = {
             "D": "A turnstile hardware upgrade"
           },
           "answer": "B",
-          "explanation": "The Chapter 6 Mind Map gives organizing a citation workshop as the direct action when Reference Services Analysis reveals frequent citation queries."
+          "explanation": "The Chapter 6 Mind Map gives organizing a citation workshop as the direct action when Reference Services Analysis reveals frequent citation queries.",
+          "wrongExplanations": {
+            "A": "A children's reading hour is a public engagement event cited under Promoting Library Programs and Events, not a response to citation queries.",
+            "C": "A quiet-area layout redesign addresses study space complaints rather than frequent patron questions about citations.",
+            "D": "A turnstile hardware upgrade improves physical entrance counting and does not help students with citation skills."
+          }
         },
         {
           "number": 31,
@@ -4686,7 +6236,12 @@ window.IML302_EXAMS = {
             "D": "They allow two-way conversations between librarians and remote influencers."
           },
           "answer": "B",
-          "explanation": "Reports what happened in the past month/year based on historical data; cannot guide immediate real-time adjustments"
+          "explanation": "Reports what happened in the past month/year based on historical data; cannot guide immediate real-time adjustments",
+          "wrongExplanations": {
+            "A": "Capturing live TikTok reactions in real time is a strength of Social Media Analytics, the opposite of passive retrospective reporting.",
+            "C": "Focusing on emojis and multimedia links characterizes unstructured social media data rather than traditional historical tallies.",
+            "D": "Two-way engagement with remote influencers is an interactive feature of Social Media Analytics rather than traditional reporting."
+          }
         },
         {
           "number": 32,
@@ -4699,7 +6254,12 @@ window.IML302_EXAMS = {
             "D": "High Veracity Filtering Cost"
           },
           "answer": "B",
-          "explanation": "Gate counts tally raw numbers without explaining why patrons visited, whether they succeeded, or how they felt—demonstrating Lacks Qualitative Context."
+          "explanation": "Gate counts tally raw numbers without explaining why patrons visited, whether they succeeded, or how they felt—demonstrating Lacks Qualitative Context.",
+          "wrongExplanations": {
+            "A": "Invisibility of Off-Campus Users refers to remote students missed by physical metrics, whereas this scenario involves on-campus students entering through turnstiles.",
+            "C": "Underestimates Digital Reference Inquiries refers to unrecorded DMs or WhatsApp questions rather than unexplained turnstile counts.",
+            "D": "Veracity filtering cost applies to cleaning bots and spam in social media data rather than interpreting physical gate counts."
+          }
         },
         {
           "number": 33,
@@ -4712,7 +6272,12 @@ window.IML302_EXAMS = {
             "D": "Sentiment Tracking Bias"
           },
           "answer": "C",
-          "explanation": "Turnstiles and physical desks only observe walk-in users, leaving remote/off-campus e-resource users invisible."
+          "explanation": "Turnstiles and physical desks only observe walk-in users, leaving remote/off-campus e-resource users invisible.",
+          "wrongExplanations": {
+            "A": "Passive & Retrospective describes the time lag of historical reporting rather than the geographic exclusion of remote users.",
+            "B": "Lacks Qualitative Context refers to missing the reasons or feelings behind physical visits rather than failing to count off-campus logins.",
+            "D": "Sentiment Tracking Bias is not the limitation illustrated here, because turnstiles fail to detect remote users altogether."
+          }
         },
         {
           "number": 34,
@@ -4725,7 +6290,12 @@ window.IML302_EXAMS = {
             "D": "Excessive Volume"
           },
           "answer": "A",
-          "explanation": "Manual desk clipboard tallies miss virtual inquiries arriving via social media DMs, comments, and WhatsApp—Underestimating Digital Reference Inquiries."
+          "explanation": "Manual desk clipboard tallies miss virtual inquiries arriving via social media DMs, comments, and WhatsApp—Underestimating Digital Reference Inquiries.",
+          "wrongExplanations": {
+            "B": "High Feedback Latency refers to delayed monthly or annual reporting cycles rather than missing virtual reference channels on tally sheets.",
+            "C": "One-way Reporting describes management-focused communication flow rather than undercounting questions sent via DMs and WhatsApp.",
+            "D": "Excessive Volume is a Big Data characteristic of social media streams rather than a limitation of manual clipboard hash marks."
+          }
         },
         {
           "number": 35,
@@ -4738,7 +6308,12 @@ window.IML302_EXAMS = {
             "D": "Neither approach supports user feedback."
           },
           "answer": "B",
-          "explanation": "Traditional = one-way reporting; Social Media = multi-directional, conversational, communal"
+          "explanation": "Traditional = one-way reporting; Social Media = multi-directional, conversational, communal",
+          "wrongExplanations": {
+            "A": "This reverses the comparison matrix because Traditional Analytics is one-way reporting while Social Media Analytics is multi-directional and communal.",
+            "C": "Social Media Analytics enables two-way and communal interactions rather than strictly one-way upward reporting.",
+            "D": "Social Media Analytics directly supports conversational user feedback, and traditional surveys also gather periodic feedback."
+          }
         },
         {
           "number": 36,
@@ -4751,7 +6326,12 @@ window.IML302_EXAMS = {
             "D": "Sentiment tracking is only used in Inventory and Access Management."
           },
           "answer": "B",
-          "explanation": "Traditional lacks sentiment tracking; Social Media has high sentiment tracking: positive, neutral, negative polarity"
+          "explanation": "Traditional lacks sentiment tracking; Social Media has high sentiment tracking: positive, neutral, negative polarity",
+          "wrongExplanations": {
+            "A": "This inverts the matrix because Traditional Analytics lacks sentiment tracking while Social Media Analytics offers high sentiment polarity tracking.",
+            "C": "Traditional numerical metrics such as gate counts and checkouts cannot measure emotional sentiment the way social media text analysis does.",
+            "D": "Sentiment tracking is a core feature of Social Media Analytics rather than a tool restricted to Inventory and Access Management."
+          }
         },
         {
           "number": 37,
@@ -4764,7 +6344,12 @@ window.IML302_EXAMS = {
             "D": "It cannot capture online conversations or user sentiment."
           },
           "answer": "C",
-          "explanation": "May emphasize visible reactions more than deeper usage patterns — Slide 5"
+          "explanation": "May emphasize visible reactions more than deeper usage patterns — Slide 5",
+          "wrongExplanations": {
+            "A": "Confinement to physical campus premises is a limitation of Traditional Library Analytics, whereas Social Media Analytics has borderless reach.",
+            "B": "Multi-month feedback latency characterizes Traditional Library Analytics, whereas Social Media Analytics operates in real time.",
+            "D": "Capturing online conversations and sentiment is a primary strength of Social Media Analytics rather than its limitation."
+          }
         },
         {
           "number": 38,
@@ -4777,7 +6362,12 @@ window.IML302_EXAMS = {
             "D": "Eliminates the need to track circulation statistics or satisfaction surveys"
           },
           "answer": "D",
-          "explanation": "Integration combines both rather than eliminating circulation statistics or surveys"
+          "explanation": "Integration combines both rather than eliminating circulation statistics or surveys",
+          "wrongExplanations": {
+            "A": "Achieving a more complete understanding of users is one of the five stated benefits of integrating both analytics approaches.",
+            "B": "Balancing long-term trends with real-time reactions is explicitly listed as a key integration benefit on Slide 6.",
+            "C": "Revealing patterns and discrepancies across data sources is another core benefit of combining both analytics methods."
+          }
         },
         {
           "number": 39,
@@ -4790,7 +6380,12 @@ window.IML302_EXAMS = {
             "D": "Traditional data handles crisis management; Social Media data handles physical binding."
           },
           "answer": "A",
-          "explanation": "Traditional data shows what users do; Social Media data shows what users say and react to — Mind Map"
+          "explanation": "Traditional data shows what users do; Social Media data shows what users say and react to — Mind Map",
+          "wrongExplanations": {
+            "B": "Traditional data does not capture what users say online, and social media data does not measure physical book damage.",
+            "C": "Traditional data tracks physical metrics like turnstiles and loans, whereas social media data captures online reactions and discourse.",
+            "D": "Crisis management is an application of Social Media Analytics, while physical binding relates to traditional collection maintenance."
+          }
         },
         {
           "number": 40,
@@ -4803,7 +6398,12 @@ window.IML302_EXAMS = {
             "D": "That all young adults preferred quiet study zones over author events"
           },
           "answer": "B",
-          "explanation": "Steady decline in physical book checkouts, particularly among young adults, alongside increase in e-book loans and digital resource use"
+          "explanation": "Steady decline in physical book checkouts, particularly among young adults, alongside increase in e-book loans and digital resource use",
+          "wrongExplanations": {
+            "A": "MPL actually observed the opposite trend: declining physical book checkouts alongside growing e-book and digital resource usage.",
+            "C": "MPL's User Satisfaction Surveys showed that elderly patrons actively visited and requested accessible technology training sessions.",
+            "D": "Study space complaints and author event attendance were revealed through social media feedback and event analytics rather than circulation statistics."
+          }
         },
         {
           "number": 41,
@@ -4816,7 +6416,12 @@ window.IML302_EXAMS = {
             "D": "High use of microfilm; requests to remove all e-books"
           },
           "answer": "B",
-          "explanation": "High foot traffic on weekday evenings/weekends prompting extended hours; elderly patrons needing accessible technology training sessions"
+          "explanation": "High foot traffic on weekday evenings/weekends prompting extended hours; elderly patrons needing accessible technology training sessions",
+          "wrongExplanations": {
+            "A": "MPL's peak foot traffic occurred during weekday evenings and weekends rather than weekday mornings, and surveys highlighted elderly tech training needs.",
+            "C": "MPL saw high weekend foot traffic and identified elderly technology training needs rather than parking fee complaints.",
+            "D": "MPL's usage patterns and surveys did not report high microfilm use or requests to eliminate e-books."
+          }
         },
         {
           "number": 42,
@@ -4829,7 +6434,12 @@ window.IML302_EXAMS = {
             "D": "Elderly patrons' survey requests for technology training"
           },
           "answer": "B",
-          "explanation": "Negative feedback on social media regarding inadequate study spaces"
+          "explanation": "Negative feedback on social media regarding inadequate study spaces",
+          "wrongExplanations": {
+            "A": "High engagement on local history posts guided event theme marketing rather than prompting a physical layout redesign.",
+            "C": "Declining print circulation statistics guided digital collection investment rather than physical quiet-area layout changes.",
+            "D": "Elderly survey requests led to accessible technology training sessions rather than redesigning quiet study spaces."
+          }
         },
         {
           "number": 43,
@@ -4842,7 +6452,12 @@ window.IML302_EXAMS = {
             "D": "Scanned PDF copies of shelving policies"
           },
           "answer": "B",
-          "explanation": "In the Merbok Public Library (MPL) case study, interactive quizzes and live author Q&A sessions boosted audience participation and event attendance."
+          "explanation": "In the Merbok Public Library (MPL) case study, interactive quizzes and live author Q&A sessions boosted audience participation and event attendance.",
+          "wrongExplanations": {
+            "A": "Long text-only financial reports do not generate interactive social engagement or boost library event attendance.",
+            "C": "Automated overdue fine reminders are transactional account notices rather than engaging promotional social media content.",
+            "D": "Scanned PDF copies of shelving policies are static administrative documents rather than interactive audience-building activities."
+          }
         },
         {
           "number": 44,
@@ -4855,7 +6470,12 @@ window.IML302_EXAMS = {
             "D": "Both tools showed that patrons already knew how to access every database."
           },
           "answer": "A",
-          "explanation": "Traditional showed rising e-book use; social media revealed lack of awareness about digital resources, prompting targeted educational campaigns"
+          "explanation": "Traditional showed rising e-book use; social media revealed lack of awareness about digital resources, prompting targeted educational campaigns",
+          "wrongExplanations": {
+            "B": "Rising e-book usage encouraged expanding and promoting digital resources rather than cancelling subscriptions.",
+            "C": "Traditional analytics showed increasing e-book loans rather than hatred of e-books, and social media actively surfaced patron feedback.",
+            "D": "Social media feedback specifically exposed a lack of awareness about available digital resources rather than universal patron mastery."
+          }
         },
         {
           "number": 45,
@@ -4868,7 +6488,12 @@ window.IML302_EXAMS = {
             "D": "Both tools focused exclusively on eliminating weekend programming."
           },
           "answer": "A",
-          "explanation": "Traditional identified peak usage times for scheduling; social media revealed strong interest in technology and local history themes"
+          "explanation": "Traditional identified peak usage times for scheduling; social media revealed strong interest in technology and local history themes",
+          "wrongExplanations": {
+            "B": "Traditional patron usage patterns (not social media) identified peak hours, and social media revealed popular event themes rather than circulation dictating quizzes.",
+            "C": "MPL tailored themes like technology and local history from broad social media engagement rather than relying solely on elderly survey respondents.",
+            "D": "High weekend foot traffic led MPL to extend operating hours and boost attendance rather than eliminate weekend programming."
+          }
         }
       ],
       "sectionB": [
@@ -4979,7 +6604,12 @@ window.IML302_EXAMS = {
             "D": "A legal framework governing copyright on academic journals"
           },
           "answer": "B",
-          "explanation": "Field merging art and science to extract insights from vast, semi-structured, and unstructured user-generated social media data"
+          "explanation": "Field merging art and science to extract insights from vast, semi-structured, and unstructured user-generated social media data",
+          "wrongExplanations": {
+            "A": "Counting physical book loans is traditional library circulation tracking, not automated analysis of unstructured user-generated social media data.",
+            "C": "Printing MARC catalog cards describes legacy bibliographic cataloging hardware rather than an analytics discipline for social media insights.",
+            "D": "Journal copyright governance is an intellectual property legal framework, whereas social media analytics extracts insights from user-generated data."
+          }
         },
         {
           "number": 2,
@@ -4992,7 +6622,12 @@ window.IML302_EXAMS = {
             "D": "Paid subscriptions, print formatting, and manual indexing"
           },
           "answer": "B",
-          "explanation": "The Chapter 7 Module highlights high volume, real-time nature, and diversity (semi-structured/unstructured formats) as the three traits separating SMA from traditional business analytics."
+          "explanation": "The Chapter 7 Module highlights high volume, real-time nature, and diversity (semi-structured/unstructured formats) as the three traits separating SMA from traditional business analytics.",
+          "wrongExplanations": {
+            "A": "Static volume, delayed batches, and single-format spreadsheets describe traditional business analytics rather than fast, diverse social media data.",
+            "C": "Social media data is massive, live, and unstructured, contradicting claims of low volume, offline storage, and strict relational schemas.",
+            "D": "Paid subscriptions, print formatting, and manual indexing reflect conventional publishing workflows rather than real-time social data characteristics."
+          }
         },
         {
           "number": 3,
@@ -5005,7 +6640,12 @@ window.IML302_EXAMS = {
             "D": "Thomas Childers (1976); each layer applies strictly to corporate retail banks"
           },
           "answer": "B",
-          "explanation": "Gohar F. Khan [2015]; each layer can be analyzed independently or in conjunction for a holistic picture"
+          "explanation": "Gohar F. Khan [2015]; each layer can be analyzed independently or in conjunction for a holistic picture",
+          "wrongExplanations": {
+            "A": "Samuel Swett Green pioneered reference service in 1876, and Khan's layers can be analyzed independently or together rather than in one fixed batch.",
+            "C": "James Wyer wrote a 1930 reference textbook, and any combination of Khan's seven layers—not only Layers 1 and 7—can be integrated.",
+            "D": "Thomas Childers studied unobtrusive reference evaluation in the 1970s, and Khan's framework applies broadly to organizations including libraries, not just retail banks."
+          }
         },
         {
           "number": 4,
@@ -5018,7 +6658,12 @@ window.IML302_EXAMS = {
             "D": "Eliminating social media channels to focus exclusively on print directories"
           },
           "answer": "B",
-          "explanation": "Transitioning from vanity metrics into deep institutional insights"
+          "explanation": "Transitioning from vanity metrics into deep institutional insights",
+          "wrongExplanations": {
+            "A": "Moving back to simple follower counts reverses Khan's goal, which is to advance beyond superficial counts toward actionable institutional insights.",
+            "C": "Replacing virtual reference desks with physical bulletin boards eliminates digital engagement instead of leveraging social media analytics for service improvement.",
+            "D": "Abandoning social channels for print directories contradicts the framework's purpose of mining online user interactions for strategic library decisions."
+          }
         },
         {
           "number": 5,
@@ -5031,7 +6676,12 @@ window.IML302_EXAMS = {
             "D": "User Queries → Print Indexes → Manual Filings → Archiving"
           },
           "answer": "B",
-          "explanation": "Social Media Data → Analysis → Insights → Better Library Services"
+          "explanation": "Social Media Data → Analysis → Insights → Better Library Services",
+          "wrongExplanations": {
+            "A": "Book cataloging, shelving, and physical loans describe traditional print circulation workflows rather than the social media analytics pipeline.",
+            "C": "Generating advertising revenue for acquisitions reflects a commercial ad-driven cycle rather than how libraries convert social data into better services.",
+            "D": "Print indexes, manual filings, and archiving represent legacy paper-based record management instead of analyzing social media data for insights."
+          }
         },
         {
           "number": 6,
@@ -5044,7 +6694,12 @@ window.IML302_EXAMS = {
             "D": "Eliminating all off-campus database authentication"
           },
           "answer": "D",
-          "explanation": "Eliminating off-campus database authentication is not one of the 4 pillars"
+          "explanation": "Eliminating off-campus database authentication is not one of the 4 pillars",
+          "wrongExplanations": {
+            "A": "Improving reference services is one of the four core pillars showing how the seven analytics layers strengthen library support.",
+            "B": "Making smarter collection decisions is explicitly included among the four pillars of library social media analytics.",
+            "C": "Achieving stronger outreach and more personalized user support is one of the four foundational pillars in the Examples Infographic."
+          }
         },
         {
           "number": 7,
@@ -5057,7 +6712,12 @@ window.IML302_EXAMS = {
             "D": "NLP, Graph Theory, Clicks, Backlinks, Wi-Fi, Postal Codes, Metadata"
           },
           "answer": "B",
-          "explanation": "Text, Networks, Actions, Hyperlinks, Mobile, Location, Search Engines"
+          "explanation": "Text, Networks, Actions, Hyperlinks, Mobile, Location, Search Engines",
+          "wrongExplanations": {
+            "A": "Circulation, cataloging, and acquisitions are internal library technical operations rather than layers in Khan's Seven Layers framework.",
+            "C": "Sentiment, hashtags, followers, emails, tablets, GPS, and directories mix specific metrics, tools, or channels instead of naming Khan's seven layers.",
+            "D": "NLP, graph theory, clicks, backlinks, Wi-Fi, postal codes, and metadata list underlying techniques or data artifacts rather than the seven layer names."
+          }
         },
         {
           "number": 8,
@@ -5070,7 +6730,12 @@ window.IML302_EXAMS = {
             "D": "Network edge weights and server IP addresses"
           },
           "answer": "B",
-          "explanation": "Unstructured textual content such as tweets, blog posts, comments, reviews, chat messages, and forum discussions"
+          "explanation": "Unstructured textual content such as tweets, blog posts, comments, reviews, chat messages, and forum discussions",
+          "wrongExplanations": {
+            "A": "Structured SQL financial ledgers belong to traditional transactional databases, whereas text mining targets unstructured user-generated language.",
+            "C": "Latitude and longitude GPS coordinates are geospatial data analyzed in Location Analytics rather than unstructured textual content.",
+            "D": "Network edge weights and server IP addresses belong to Network Analytics and Location/IT logging rather than Text Analytics."
+          }
         },
         {
           "number": 9,
@@ -5083,7 +6748,12 @@ window.IML302_EXAMS = {
             "D": "Dynamic text requires GIS software; static text requires Google Trends."
           },
           "answer": "B",
-          "explanation": "Dynamic = real-time, short, fluid, continuously updated; Static = structured, longer-form, unchanged after posting"
+          "explanation": "Dynamic = real-time, short, fluid, continuously updated; Static = structured, longer-form, unchanged after posting",
+          "wrongExplanations": {
+            "A": "Both dynamic and static texts in social media analytics refer to digital online postings, not printed books or telephone conversations.",
+            "C": "Dynamic and static classifications describe update frequency and structure, not whether the emotional sentiment is negative or positive.",
+            "D": "GIS software belongs to Location Analytics and Google Trends to Search Engine Analytics, neither of which defines dynamic versus static text."
+          }
         },
         {
           "number": 10,
@@ -5096,7 +6766,12 @@ window.IML302_EXAMS = {
             "D": "Metasearch Aggregation"
           },
           "answer": "B",
-          "explanation": "Sentiment Analysis classifies the emotional polarity (positive, negative, neutral) of unstructured text—flagging complaints like slow Wi-Fi immediately."
+          "explanation": "Sentiment Analysis classifies the emotional polarity (positive, negative, neutral) of unstructured text—flagging complaints like slow Wi-Fi immediately.",
+          "wrongExplanations": {
+            "A": "Hyperlink Co-link Analysis examines websites linked together by a third source rather than emotional polarity inside a tweet.",
+            "C": "Betweenness Centrality is a Social Network Analysis metric measuring bridge nodes across clusters, not text emotion.",
+            "D": "Metasearch Aggregation combines search results from multiple search engines rather than classifying positive or negative sentiment."
+          }
         },
         {
           "number": 11,
@@ -5109,7 +6784,12 @@ window.IML302_EXAMS = {
             "D": "In-Link Auditing"
           },
           "answer": "A",
-          "explanation": "Trend Mining detects rising keywords and recurring subject themes across posts (like 'AI assignment' or 'machine learning') to guide workshops and acquisitions."
+          "explanation": "Trend Mining detects rising keywords and recurring subject themes across posts (like 'AI assignment' or 'machine learning') to guide workshops and acquisitions.",
+          "wrongExplanations": {
+            "B": "IP-Based Geolocation maps a user's city or region from an IP address rather than identifying rising keywords in posts.",
+            "C": "Mobile App Retention Tracking measures repeated app usage over time (Layer 4) rather than emerging textual subject themes.",
+            "D": "In-Link Auditing evaluates external hyperlinks pointing to a site (Layer 5) rather than recurring topic keywords in social posts."
+          }
         },
         {
           "number": 12,
@@ -5122,7 +6802,12 @@ window.IML302_EXAMS = {
             "D": "Fan Network Mapping"
           },
           "answer": "B",
-          "explanation": "Intent Mining identifies the underlying user goal or action requested in text—such as seeking remote JSTOR access or e-books."
+          "explanation": "Intent Mining identifies the underlying user goal or action requested in text—such as seeking remote JSTOR access or e-books.",
+          "wrongExplanations": {
+            "A": "Dynamic Text Formatting describes short, fluid real-time text attributes rather than inferring the user's underlying goal or request.",
+            "C": "Directory Submission refers to submitting websites to human-edited web directories under Search Engine Analytics, not detecting user intent.",
+            "D": "Fan Network Mapping belongs to Social Network Analysis (Layer 3) on platforms like YouTube rather than interpreting textual user requests."
+          }
         },
         {
           "number": 13,
@@ -5135,7 +6820,12 @@ window.IML302_EXAMS = {
             "D": "Backlink scraping and Yahoo Directory submission"
           },
           "answer": "B",
-          "explanation": "Tokenization, stemming, lemmatization, stop-word removal; LDA / Voyant Tools"
+          "explanation": "Tokenization, stemming, lemmatization, stop-word removal; LDA / Voyant Tools",
+          "wrongExplanations": {
+            "A": "GPS tagging, IP geocoding, and Esri mapping are geospatial techniques and tools belonging to Location Analytics (Layer 7).",
+            "C": "Click-through rate, DAU/MAU, and screen resolution logging measure user actions and mobile usage (Layers 2 and 4) rather than NLP preprocessing.",
+            "D": "Backlink scraping and Yahoo Directory submission belong to Hyperlink Analytics (Layer 5) and Search Engine Analytics (Layer 6), not NLP."
+          }
         },
         {
           "number": 14,
@@ -5148,7 +6838,12 @@ window.IML302_EXAMS = {
             "D": "Clean & Organize Text → Generate Insights → Collect Text Data → Analyze Patterns → Take Action"
           },
           "answer": "B",
-          "explanation": "Collect Text Data → Clean & Organize Text → Analyze Patterns → Generate Insights → Take Action"
+          "explanation": "Collect Text Data → Clean & Organize Text → Analyze Patterns → Generate Insights → Take Action",
+          "wrongExplanations": {
+            "A": "Taking action cannot occur first because patterns and insights must be derived from collected and cleaned text data beforehand.",
+            "C": "Analyzing patterns before cleaning and collecting text reverses the workflow, and taking action must follow insight generation.",
+            "D": "Text cannot be cleaned or turned into insights before raw text data is first collected and analyzed for patterns."
+          }
         },
         {
           "number": 15,
@@ -5161,7 +6856,12 @@ window.IML302_EXAMS = {
             "D": "Mapping follower postal codes to justify a new mobile library bus route"
           },
           "answer": "B",
-          "explanation": "Mining repeated questions such as *\"How do I access JSTOR?\"* or *\"Where can I borrow laptops?\"* to improve FAQs, scripts, and reference support"
+          "explanation": "Mining repeated questions such as *\"How do I access JSTOR?\"* or *\"Where can I borrow laptops?\"* to improve FAQs, scripts, and reference support",
+          "wrongExplanations": {
+            "A": "Measuring smartphone screen resolution is a Mobile Web Analytics metric (Layer 4) rather than a Text Analytics application.",
+            "C": "Calculating inbound links for SERP ranking combines Hyperlink Analytics (Layer 5) and SEO (Layer 6) rather than mining text questions.",
+            "D": "Mapping follower postal codes to plan mobile bus routes is a Location Analytics (Layer 7) application rather than Text Analytics."
+          }
         },
         {
           "number": 16,
@@ -5174,7 +6874,12 @@ window.IML302_EXAMS = {
             "D": "SEMrush and Moz"
           },
           "answer": "B",
-          "explanation": "Semantria (Excel-integrated text/sentiment tool) and Lexalytics (large-scale sentiment and intent analysis) are the two core Text Analytics tools highlighted in Chapter 7."
+          "explanation": "Semantria (Excel-integrated text/sentiment tool) and Lexalytics (large-scale sentiment and intent analysis) are the two core Text Analytics tools highlighted in Chapter 7.",
+          "wrongExplanations": {
+            "A": "NodeXL and Pajek are Social Network Analysis (Layer 3) tools for mapping graph nodes and edges, not text mining tools.",
+            "C": "Mixpanel and Countly are Mobile Analytics (Layer 4) platforms for tracking app sessions and retention, not Text Analytics tools.",
+            "D": "SEMrush and Moz are Search Engine Analytics (Layer 6) tools used for SEO auditing and keyword rankings."
+          }
         },
         {
           "number": 17,
@@ -5187,7 +6892,12 @@ window.IML302_EXAMS = {
             "D": "Nodes represent web crawlers; links represent SEO keywords."
           },
           "answer": "B",
-          "explanation": "Nodes = entities/users/organizations; Links/Edges = relationships/interactions"
+          "explanation": "Nodes = entities/users/organizations; Links/Edges = relationships/interactions",
+          "wrongExplanations": {
+            "A": "SQL tables and primary keys belong to relational database architecture rather than graph-based Social Network Analysis entities and interactions.",
+            "C": "Mobile apps and GPS satellites pertain to Mobile and Location Analytics technologies rather than SNA vertices and edges.",
+            "D": "Web crawlers and SEO keywords belong to Search Engine Analytics (Layer 6) rather than representing social network actors and ties."
+          }
         },
         {
           "number": 18,
@@ -5200,7 +6910,12 @@ window.IML302_EXAMS = {
             "D": "Both Twitter follows and Facebook friendships are strictly directed."
           },
           "answer": "B",
-          "explanation": "Directed = one-way like Twitter follow; Undirected = mutual like Facebook friendship"
+          "explanation": "Directed = one-way like Twitter follow; Undirected = mutual like Facebook friendship",
+          "wrongExplanations": {
+            "A": "This swaps the definitions: Facebook friendships require mutual confirmation (undirected), whereas Twitter follows can be one-way (directed).",
+            "C": "Twitter follows do not require mutual reciprocation, so they are directed edges rather than undirected ties.",
+            "D": "Facebook friendships are always mutual two-way connections, making them undirected rather than directed relationships."
+          }
         },
         {
           "number": 19,
@@ -5213,7 +6928,12 @@ window.IML302_EXAMS = {
             "D": "Network Density"
           },
           "answer": "C",
-          "explanation": "Degree Centrality simply counts how many direct edges/connections a node has, indicating immediate popularity or reach."
+          "explanation": "Degree Centrality simply counts how many direct edges/connections a node has, indicating immediate popularity or reach.",
+          "wrongExplanations": {
+            "A": "Betweenness Centrality measures how often a node sits on shortest paths bridging other nodes, not its count of direct links.",
+            "B": "Closeness Centrality measures a node's average shortest distance to all other nodes (diffusion speed), not its raw direct link count.",
+            "D": "Network Density describes the overall proportion of possible ties present in the whole graph rather than an individual node's direct connections."
+          }
         },
         {
           "number": 20,
@@ -5226,7 +6946,12 @@ window.IML302_EXAMS = {
             "D": "Keyword Density"
           },
           "answer": "B",
-          "explanation": "Betweenness Centrality measures how often a node lies on the shortest path connecting separate clusters—making that student club leader an indispensable bridge."
+          "explanation": "Betweenness Centrality measures how often a node lies on the shortest path connecting separate clusters—making that student club leader an indispensable bridge.",
+          "wrongExplanations": {
+            "A": "Degree Centrality only counts direct connections and does not capture a node's strategic role bridging otherwise disconnected clusters.",
+            "C": "Inbound Link Authority is a Hyperlink/SEO concept measuring external webpage backlinks rather than an SNA bridge metric.",
+            "D": "Keyword Density is an on-page SEO text measure rather than a social network centrality metric."
+          }
         },
         {
           "number": 21,
@@ -5239,7 +6964,12 @@ window.IML302_EXAMS = {
             "D": "Retention Centrality"
           },
           "answer": "B",
-          "explanation": "Closeness Centrality measures the average shortest distance from a node to all other nodes, showing how quickly that node can spread information across the network."
+          "explanation": "Closeness Centrality measures the average shortest distance from a node to all other nodes, showing how quickly that node can spread information across the network.",
+          "wrongExplanations": {
+            "A": "Betweenness Centrality identifies brokers lying between clusters rather than measuring how close a node is to every other node.",
+            "C": "Co-link Centrality is not a standard SNA metric; co-links belong to Hyperlink Analytics (Layer 5) when third parties link two sites.",
+            "D": "Retention Centrality is not an SNA metric; user retention belongs to Mobile Analytics (Layer 4)."
+          }
         },
         {
           "number": 22,
@@ -5252,7 +6982,12 @@ window.IML302_EXAMS = {
             "D": "Follow-Following Networks → LinkedIn; Friendship Networks → YouTube"
           },
           "answer": "B",
-          "explanation": "Friendship = Facebook; Follow-Following = Twitter; Fan = YouTube; Professional = LinkedIn"
+          "explanation": "Friendship = Facebook; Follow-Following = Twitter; Fan = YouTube; Professional = LinkedIn",
+          "wrongExplanations": {
+            "A": "This reverses the platforms: Facebook is a mutual Friendship Network, while Twitter is a one-way Follow-Following Network.",
+            "C": "LinkedIn is a Professional Network and YouTube is a Fan Network, so this pairing swaps the two platform categories.",
+            "D": "LinkedIn is a Professional Network (not primarily follow-following) and YouTube is a Fan Network (not a mutual Friendship Network)."
+          }
         },
         {
           "number": 23,
@@ -5265,7 +7000,12 @@ window.IML302_EXAMS = {
             "D": "By restricting the mobile app to iOS devices only"
           },
           "answer": "B",
-          "explanation": "Identifying influential patrons/student leaders/lecturers/partners to act as ambassadors"
+          "explanation": "Identifying influential patrons/student leaders/lecturers/partners to act as ambassadors",
+          "wrongExplanations": {
+            "A": "Deleting high-follower accounts would eliminate influential reach rather than leveraging key nodes to promote library webinars.",
+            "C": "Disabling external hyperlinks on LibGuides restricts resource discovery and does not use SNA to identify outreach ambassadors.",
+            "D": "Restricting a mobile app to iOS excludes Android patrons and has nothing to do with network-based webinar promotion."
+          }
         },
         {
           "number": 24,
@@ -5278,7 +7018,12 @@ window.IML302_EXAMS = {
             "D": "Semantria"
           },
           "answer": "B",
-          "explanation": "NodeXL is a free Microsoft Excel add-in specifically built to import and visualize social network graphs from Facebook, Twitter/X, and YouTube."
+          "explanation": "NodeXL is a free Microsoft Excel add-in specifically built to import and visualize social network graphs from Facebook, Twitter/X, and YouTube.",
+          "wrongExplanations": {
+            "A": "UCINET is standalone Windows SNA software bundled with NetDraw rather than a free Microsoft Excel add-in.",
+            "C": "Pajek is a standalone Windows program built for very large networks with thousands of nodes, not an Excel add-in.",
+            "D": "Semantria is an Excel-integrated Text Analytics tool for sentiment and text mining rather than a Social Network Analysis graph tool."
+          }
         },
         {
           "number": 25,
@@ -5291,7 +7036,12 @@ window.IML302_EXAMS = {
             "D": "NetMiner and Gephi are exclusively used for measuring website page-loading speed."
           },
           "answer": "A",
-          "explanation": "UCINET/NetDraw, Pajek, Flocker, Reach, Mentionmapp accurately matched"
+          "explanation": "UCINET/NetDraw, Pajek, Flocker, Reach, Mentionmapp accurately matched",
+          "wrongExplanations": {
+            "B": "UCINET, Pajek, and Flocker are all Social Network Analysis tools rather than SEO, mobile push-notification, or sentiment plugins.",
+            "C": "Reach and Mentionmapp visualize Twitter hashtag and mention networks under SNA (Layer 3), whereas Esri makes GIS spatial software.",
+            "D": "NetMiner and Gephi are SNA visualization and graph-analysis tools rather than website page-speed diagnostics."
+          }
         },
         {
           "number": 26,
@@ -5304,7 +7054,12 @@ window.IML302_EXAMS = {
             "D": "Crawling HTML metadata for Google indexing"
           },
           "answer": "B",
-          "explanation": "Explicit user actions: likes, dislikes, shares, retweets, comments, mentions, tags, clicks"
+          "explanation": "Explicit user actions: likes, dislikes, shares, retweets, comments, mentions, tags, clicks",
+          "wrongExplanations": {
+            "A": "Measuring webpage load speed on smartphones belongs to Mobile Web Analytics and technical SEO rather than Actions Analytics.",
+            "C": "Mapping patron postal codes is a Location Analytics (Layer 7) activity rather than tracking social media user interactions.",
+            "D": "Crawling HTML metadata for indexing describes search engine crawler behavior under Search Engine Analytics (Layer 6)."
+          }
         },
         {
           "number": 27,
@@ -5317,7 +7072,12 @@ window.IML302_EXAMS = {
             "D": "Mentions/Tagging = measures mobile app crash rates; Retweets = replaces Search Engine Optimization"
           },
           "answer": "A",
-          "explanation": "Shares/Retweets = reach/virality; Mentions/Tagging = connection/influencers; Comments = detailed opinions/questions"
+          "explanation": "Shares/Retweets = reach/virality; Mentions/Tagging = connection/influencers; Comments = detailed opinions/questions",
+          "wrongExplanations": {
+            "B": "Likes/Dislikes measure user approval or sentiment rather than server uptime, and clicks measure link interest rather than GPS coordinates.",
+            "C": "Comments can be positive, neutral, or inquisitive rather than always negative, and shares amplify reach instead of hiding content.",
+            "D": "Mentions/Tagging reveal social connections rather than app crash rates, and retweets amplify posts rather than replacing SEO."
+          }
         },
         {
           "number": 28,
@@ -5330,7 +7090,12 @@ window.IML302_EXAMS = {
             "D": "Followers do not have internet access."
           },
           "answer": "B",
-          "explanation": "Users are interested even without visible reactions; clicks still matter"
+          "explanation": "Users are interested even without visible reactions; clicks still matter",
+          "wrongExplanations": {
+            "A": "Likes are passive reactions and not the sole measure of success; high link clicks demonstrate active patron interest in the archive.",
+            "C": "Deleting a post that drives strong link clicks would remove an effective traffic channel just because users did not click Like.",
+            "D": "Generating many link clicks requires active internet access, directly refuting the claim that followers lack connectivity."
+          }
         },
         {
           "number": 29,
@@ -5343,7 +7108,12 @@ window.IML302_EXAMS = {
             "D": "Postal address, Latitude, Longitude, and IP address"
           },
           "answer": "B",
-          "explanation": "The Module and Actions Analytics Infographic state that user actions reveal four core dimensions: Engagement, Popularity, Influence, and Interest & Intent."
+          "explanation": "The Module and Actions Analytics Infographic state that user actions reveal four core dimensions: Engagement, Popularity, Influence, and Interest & Intent.",
+          "wrongExplanations": {
+            "A": "Tokenization, stemming, lemmatization, and stop-word removal are NLP preprocessing steps in Text Analytics (Layer 1), not Actions dimensions.",
+            "C": "In-links, out-links, co-links, and SERPs belong to Hyperlink Analytics (Layer 5) and Search Engine Analytics (Layer 6).",
+            "D": "Postal address, latitude, longitude, and IP address are geospatial data sources used in Location Analytics (Layer 7)."
+          }
         },
         {
           "number": 30,
@@ -5356,7 +7126,12 @@ window.IML302_EXAMS = {
             "D": "$\\text{Engagement Rate} = \\frac{\\text{Inbound Links}}{\\text{Outbound Links}} \\times 100\\%$"
           },
           "answer": "B",
-          "explanation": "$\\frac{\\text{Interactions (Likes + Shares + Comments)}}{\\text{Impressions / Followers}} \\times 100\\%$"
+          "explanation": "$\\frac{\\text{Interactions (Likes + Shares + Comments)}}{\\text{Impressions / Followers}} \\times 100\\%$",
+          "wrongExplanations": {
+            "A": "This formula inverts the numerator and denominator, dividing impressions or followers by interactions instead of interactions by impressions or followers.",
+            "C": "Dividing zero-result searches by total OPAC visits calculates a discovery failure rate under Search Engine Analytics, not Engagement Rate.",
+            "D": "Dividing inbound links by outbound links compares web hyperlink ratios (Layer 5) rather than social media engagement."
+          }
         },
         {
           "number": 31,
@@ -5369,7 +7144,12 @@ window.IML302_EXAMS = {
             "D": "Measuring crawler indexing speed"
           },
           "answer": "A",
-          "explanation": "Comparing engagement across post formats (short videos vs. infographics vs. carousels vs. posters) helps refine content strategy based on patron preferences."
+          "explanation": "Comparing engagement across post formats (short videos vs. infographics vs. carousels vs. posters) helps refine content strategy based on patron preferences.",
+          "wrongExplanations": {
+            "B": "Comparing post formats evaluates content engagement (Layer 2) rather than mapping physical campus branch locations (Layer 7).",
+            "C": "Auditing MARC21 catalog records is bibliographic quality control rather than testing social media post format performance.",
+            "D": "Measuring crawler indexing speed relates to Search Engine Optimization (Layer 6) rather than comparing video, infographic, and carousel engagement."
+          }
         },
         {
           "number": 32,
@@ -5382,7 +7162,12 @@ window.IML302_EXAMS = {
             "D": "A static text repository"
           },
           "answer": "B",
-          "explanation": "Users who consistently share posts and tag peers act as organic Amplifiers whom libraries can partner with to widen outreach."
+          "explanation": "Users who consistently share posts and tag peers act as organic Amplifiers whom libraries can partner with to widen outreach.",
+          "wrongExplanations": {
+            "A": "A crawler bot is an automated search engine indexing program (Layer 6), whereas this student is an engaged human patron.",
+            "C": "A zero-result searcher is a user whose OPAC or site query returns no matches, not someone actively sharing library posts.",
+            "D": "A static text repository stores unchanging long-form articles (Layer 1) rather than actively amplifying social media outreach."
+          }
         },
         {
           "number": 33,
@@ -5395,7 +7180,12 @@ window.IML302_EXAMS = {
             "D": "Tweepsmap, Google Fusion Tables, Esri; metrics: heat maps, geo-distribution, high-demand areas"
           },
           "answer": "B",
-          "explanation": "Hootsuite, Facebook Insights, TweetReach; metrics: engagement rate, click-throughs, shares"
+          "explanation": "Hootsuite, Facebook Insights, TweetReach; metrics: engagement rate, click-throughs, shares",
+          "wrongExplanations": {
+            "A": "VOSON, Webometric Analyst, and Open Site Explorer along with in-links and out-links belong to Hyperlink Analytics (Layer 5).",
+            "C": "Google Mobile Analytics, Mixpanel, and Countly with session duration and retention belong to Mobile Analytics (Layer 4).",
+            "D": "Tweepsmap, Google Fusion Tables, and Esri with heat maps and geo-distribution belong to Location Analytics (Layer 7)."
+          }
         },
         {
           "number": 34,
@@ -5408,7 +7198,12 @@ window.IML302_EXAMS = {
             "D": "Smartphone battery consumption during app sessions"
           },
           "answer": "B",
-          "explanation": "Hyperlinks/URLs embedded in tweets, posts, comments, and webpages"
+          "explanation": "Hyperlinks/URLs embedded in tweets, posts, comments, and webpages",
+          "wrongExplanations": {
+            "A": "Audio recordings from reference interviews are verbal interaction logs rather than web URLs analyzed by Hyperlink Analytics.",
+            "C": "Physical barcode stickers track print circulation inventory inside the library rather than online hyperlink connectivity.",
+            "D": "Smartphone battery consumption is a device hardware metric unrelated to analyzing URLs across webpages and social posts."
+          }
         },
         {
           "number": 35,
@@ -5421,7 +7216,12 @@ window.IML302_EXAMS = {
             "D": "A Broken Linktree; it blocks proxy authentication."
           },
           "answer": "B",
-          "explanation": "In-Link / inbound link / backlink; drives external traffic and supports visibility/SEO"
+          "explanation": "In-Link / inbound link / backlink; drives external traffic and supports visibility/SEO",
+          "wrongExplanations": {
+            "A": "An Out-Link originates on the library's own page to send users elsewhere, whereas a university blog linking to the library creates an In-Link.",
+            "C": "A Co-Link occurs when a third site links to two different sites together and does not delete duplicate URLs.",
+            "D": "A Broken Linktree is a malfunctioning social bio referral page rather than a valid inbound link from a university blog."
+          }
         },
         {
           "number": 36,
@@ -5434,7 +7234,12 @@ window.IML302_EXAMS = {
             "D": "Metasearch Links"
           },
           "answer": "B",
-          "explanation": "Out-Links are hyperlinks originating on the library's page or posts that direct users outward to external resources like JSTOR, Scopus, or tutorials."
+          "explanation": "Out-Links are hyperlinks originating on the library's page or posts that direct users outward to external resources like JSTOR, Scopus, or tutorials.",
+          "wrongExplanations": {
+            "A": "In-Links point from external sites into the library's portal, whereas these links go outward from the library to external databases.",
+            "C": "Co-Links occur when two separate sites both receive links from a common third-party source, not when the library links outward.",
+            "D": "Metasearch Links is not a hyperlink category; metasearch engines belong to Search Engine Analytics (Layer 6)."
+          }
         },
         {
           "number": 37,
@@ -5447,7 +7252,12 @@ window.IML302_EXAMS = {
             "D": "A paid advertisement link on Google Search"
           },
           "answer": "B",
-          "explanation": "Two different websites both linked by the same third-party source, indicating similarity/shared relevance"
+          "explanation": "Two different websites both linked by the same third-party source, indicating similarity/shared relevance",
+          "wrongExplanations": {
+            "A": "A link that fails to load on mobile browsers is simply a broken link or mobile compatibility error, not a Co-Link.",
+            "C": "Two pages linking directly back and forth to each other represent reciprocal in-links and out-links rather than third-party co-linking.",
+            "D": "A paid Google Search ad link is sponsored search marketing rather than an organic structural relationship between two co-cited sites."
+          }
         },
         {
           "number": 38,
@@ -5460,7 +7270,12 @@ window.IML302_EXAMS = {
             "D": "Identifying peak seasonal demand for resume-building workshops"
           },
           "answer": "A",
-          "explanation": "Diagnosing broken bio linktrees and tracking external referral traffic to catalogs/LibGuides"
+          "explanation": "Diagnosing broken bio linktrees and tracking external referral traffic to catalogs/LibGuides",
+          "wrongExplanations": {
+            "B": "Running LDA topic modeling on comment threads is a Text Analytics (Layer 1) technique rather than a Hyperlink Analytics application.",
+            "C": "Measuring Android versus iOS device share belongs to Mobile Analytics (Layer 4) rather than hyperlink analysis.",
+            "D": "Identifying seasonal demand peaks for resume workshops is a Search Trend Analytics (Layer 6) application using Google Trends."
+          }
         },
         {
           "number": 39,
@@ -5473,7 +7288,12 @@ window.IML302_EXAMS = {
             "D": "Calculating DAU and MAU retention ratios"
           },
           "answer": "B",
-          "explanation": "Step 2 ('Organize the links') in the 5-step Hyperlink Analytics workflow sorts captured URLs into In-Links (incoming), Out-Links (outgoing), and Co-Links (linked together)."
+          "explanation": "Step 2 ('Organize the links') in the 5-step Hyperlink Analytics workflow sorts captured URLs into In-Links (incoming), Out-Links (outgoing), and Co-Links (linked together).",
+          "wrongExplanations": {
+            "A": "Removing stop-words and stemming are NLP text-cleaning steps in Text Analytics (Layer 1), not organizing hyperlinks.",
+            "C": "Grouping users by postal code and coordinates belongs to Location Analytics (Layer 7) rather than Step 2 of Hyperlink Analytics.",
+            "D": "Calculating DAU and MAU retention ratios is an Engagement & Retention step in Mobile Analytics (Layer 4)."
+          }
         },
         {
           "number": 40,
@@ -5486,7 +7306,12 @@ window.IML302_EXAMS = {
             "D": "Google Trends, SEMrush, Moz"
           },
           "answer": "B",
-          "explanation": "VOSON, Webometric Analyst, and Open Site Explorer are the three Hyperlink Analytics tools cited in the Chapter 7 Module and Infographics."
+          "explanation": "VOSON, Webometric Analyst, and Open Site Explorer are the three Hyperlink Analytics tools cited in the Chapter 7 Module and Infographics.",
+          "wrongExplanations": {
+            "A": "Semantria, Lexalytics, and Voyant Tools are Text Analytics (Layer 1) tools for sentiment and topic mining, not hyperlink tools.",
+            "C": "Flocker, Reach, and Mentionmapp are Social Network Analysis (Layer 3) tools for mapping Twitter retweet and mention graphs.",
+            "D": "Google Trends, SEMrush, and Moz are Search Engine Analytics (Layer 6) tools for keyword trends and SEO."
+          }
         },
         {
           "number": 41,
@@ -5499,7 +7324,12 @@ window.IML302_EXAMS = {
             "D": "There is no distinction between mobile websites and mobile apps."
           },
           "answer": "B",
-          "explanation": "Mobile Web = mobile-optimized websites [device, screen size, OS]; Mobile Apps = interactions inside apps [usage, sessions, features, retention]"
+          "explanation": "Mobile Web = mobile-optimized websites [device, screen size, OS]; Mobile Apps = interactions inside apps [usage, sessions, features, retention]",
+          "wrongExplanations": {
+            "A": "Mobile Web Analytics tracks mobile browser interactions, not physical book checkouts, and Mobile Apps Analytics tracks native apps, not desktop cookies.",
+            "C": "Both Mobile Web and Mobile Apps Analytics operate across major mobile platforms including Android and iOS, not exclusive OS silos.",
+            "D": "Chapter 7 explicitly separates mobile browser tracking (Mobile Web) from in-app behavior tracking (Mobile Apps) as two distinct areas."
+          }
         },
         {
           "number": 42,
@@ -5512,7 +7342,12 @@ window.IML302_EXAMS = {
             "D": "Directory Submission to Human Editors"
           },
           "answer": "D",
-          "explanation": "Directory Submission to Human Editors belongs to Search Engine Analytics"
+          "explanation": "Directory Submission to Human Editors belongs to Search Engine Analytics",
+          "wrongExplanations": {
+            "A": "User Behavior Tracking (taps, swipes, screens, navigation paths) is explicitly listed as one of the four Key Aspects of Mobile Analytics.",
+            "B": "User Demographics (age, location, device type) is one of the four Key Aspects of Mobile Analytics in the Chapter 7 Module.",
+            "C": "Engagement & Retention (session duration, frequency, DAU/MAU) is explicitly included among the four Key Aspects of Mobile Analytics."
+          }
         },
         {
           "number": 43,
@@ -5525,7 +7360,12 @@ window.IML302_EXAMS = {
             "D": "Libraries convert all print books into paid in-app microtransactions."
           },
           "answer": "B",
-          "explanation": "Since libraries are non-profit institutions, the commercial 'In-App Purchases & Revenue' mobile metric is adapted to track Service Usage and Feature Value (e.g., book holds vs. journal searches)."
+          "explanation": "Since libraries are non-profit institutions, the commercial 'In-App Purchases & Revenue' mobile metric is adapted to track Service Usage and Feature Value (e.g., book holds vs. journal searches).",
+          "wrongExplanations": {
+            "A": "Libraries operate as non-profit service agencies and do not charge commercial fees per OPAC search.",
+            "C": "Libraries actively track mobile app usage (like UiTM Mobile Library) rather than ignoring mobile analytics.",
+            "D": "Converting print books into paid in-app microtransactions contradicts free academic/public library access principles."
+          }
         },
         {
           "number": 44,
@@ -5538,7 +7378,12 @@ window.IML302_EXAMS = {
             "D": "Stop tracking session duration"
           },
           "answer": "B",
-          "explanation": "Prioritize improving journal access and promote/simplify book holds"
+          "explanation": "Prioritize improving journal access and promote/simplify book holds",
+          "wrongExplanations": {
+            "A": "Removing journal search would eliminate the very feature patrons value and use most heavily in the app.",
+            "C": "Disabling the app and reverting to paper slips abandons digital convenience instead of fixing underused hold workflows.",
+            "D": "Stopping session duration tracking removes diagnostic visibility instead of improving popular and underperforming app features."
+          }
         },
         {
           "number": 45,
@@ -5551,7 +7396,12 @@ window.IML302_EXAMS = {
             "D": "Block WhatsApp reference inquiries"
           },
           "answer": "A",
-          "explanation": "Optimize design/compatibility for smartphone screens and create a clearer mobile guide/FAQ for remote database access"
+          "explanation": "Optimize design/compatibility for smartphone screens and create a clearer mobile guide/FAQ for remote database access",
+          "wrongExplanations": {
+            "B": "Designing exclusively for 27-inch desktops ignores data showing most patrons visit on small smartphone screens.",
+            "C": "Forcing students to visit the physical desk contradicts remote mobile convenience and fails to solve the remote access confusion.",
+            "D": "Blocking WhatsApp reference inquiries cuts off a popular mobile support channel instead of clarifying remote access instructions."
+          }
         },
         {
           "number": 46,
@@ -5564,7 +7414,12 @@ window.IML302_EXAMS = {
             "D": "Organize the data → Collect mobile data → Take action → Analyze patterns → Generate insights"
           },
           "answer": "A",
-          "explanation": "Collect mobile data → Organize → Analyze patterns → Generate insights → Take action"
+          "explanation": "Collect mobile data → Organize → Analyze patterns → Generate insights → Take action",
+          "wrongExplanations": {
+            "B": "Taking action cannot precede data collection, organization, pattern analysis, and insight generation in the workflow.",
+            "C": "Analyzing patterns and generating insights cannot happen before mobile data has been collected and organized.",
+            "D": "Organizing data and taking action before collecting mobile data reverses the sequential logic of the 5-step process."
+          }
         },
         {
           "number": 47,
@@ -5577,7 +7432,12 @@ window.IML302_EXAMS = {
             "D": "Tweepsmap, Google Fusion Tables, Esri; metrics: heat maps, geo-distribution, high-demand areas"
           },
           "answer": "B",
-          "explanation": "Google Mobile Analytics, Mixpanel, Countly; metrics: session duration, feature usage, retention"
+          "explanation": "Google Mobile Analytics, Mixpanel, Countly; metrics: session duration, feature usage, retention",
+          "wrongExplanations": {
+            "A": "Hootsuite, Facebook Insights, and TweetReach with shares, likes, and retweets belong to Actions Analytics (Layer 2).",
+            "C": "VOSON, Webometric Analyst, and Open Site Explorer with in-links, out-links, and co-links belong to Hyperlink Analytics (Layer 5).",
+            "D": "Tweepsmap, Google Fusion Tables, and Esri with heat maps and geo-distribution belong to Location Analytics (Layer 7)."
+          }
         },
         {
           "number": 48,
@@ -5590,7 +7450,12 @@ window.IML302_EXAMS = {
             "D": "Tracking retweet cascades on hashtags"
           },
           "answer": "B",
-          "explanation": "Collecting/analyzing geospatial data to understand user location, movement, and location-based needs"
+          "explanation": "Collecting/analyzing geospatial data to understand user location, movement, and location-based needs",
+          "wrongExplanations": {
+            "A": "Analyzing text sentiment polarity in book reviews is the focus of Text Analytics (Layer 1), not spatial analysis.",
+            "C": "Crawling external backlinks for search ranking belongs to Hyperlink Analytics (Layer 5) and SEO (Layer 6).",
+            "D": "Tracking retweet cascades on hashtags is performed in Network Analytics (Layer 3) and Actions Analytics (Layer 2)."
+          }
         },
         {
           "number": 49,
@@ -5603,7 +7468,12 @@ window.IML302_EXAMS = {
             "D": "GPS-Based = manually categorized web directory; Postal Address = smartphone screen resolution"
           },
           "answer": "B",
-          "explanation": "Postal Address, Latitude & Longitude, GPS-Based, IP-Based accurately matched"
+          "explanation": "Postal Address, Latitude & Longitude, GPS-Based, IP-Based accurately matched",
+          "wrongExplanations": {
+            "A": "This reverses the definitions: Postal Address gives city/postcode level data, whereas GPS-Based provides exact real-time mobile tracking.",
+            "C": "IP-Based estimates general city/region location from internet addresses, and Latitude & Longitude are numeric Earth coordinates, not handles.",
+            "D": "GPS-Based uses satellite positioning rather than web directories, and Postal Address identifies geographic locality rather than screen size."
+          }
         },
         {
           "number": 50,
@@ -5616,7 +7486,12 @@ window.IML302_EXAMS = {
             "D": "Business data-driven is illegal for public libraries."
           },
           "answer": "A",
-          "explanation": "Business data-driven uses internal customer DBs; Social media data-driven uses GPS/IP data from social platforms"
+          "explanation": "Business data-driven uses internal customer DBs; Social media data-driven uses GPS/IP data from social platforms",
+          "wrongExplanations": {
+            "B": "Business data-driven location analytics relies on internal customer databases, not Twitter hashtags, while social media location analytics uses GPS/IP data, not postal mail.",
+            "C": "Google Search Console logs belong to Search Engine Analytics (Layer 6), whereas both location approaches analyze geospatial coordinates or addresses.",
+            "D": "Using internal patron/branch address data for library planning is standard and legal when anonymized under privacy guidelines, not illegal."
+          }
         },
         {
           "number": 51,
@@ -5629,7 +7504,12 @@ window.IML302_EXAMS = {
             "D": "Blocking IP addresses from that neighborhood"
           },
           "answer": "B",
-          "explanation": "Justifying a new physical branch, mobile library stops, or targeted outreach in the underserved area"
+          "explanation": "Justifying a new physical branch, mobile library stops, or targeted outreach in the underserved area",
+          "wrongExplanations": {
+            "A": "Closing all existing branches would reduce overall community access instead of expanding services to the underserved neighborhood.",
+            "C": "Removing e-books from the catalog harms the very digital library users active in that underserved neighborhood.",
+            "D": "Blocking IP addresses from an active user neighborhood would cut off engaged patrons rather than meeting their demonstrated demand."
+          }
         },
         {
           "number": 52,
@@ -5642,7 +7522,12 @@ window.IML302_EXAMS = {
             "D": "Users prefer print encyclopedias at midnight."
           },
           "answer": "B",
-          "explanation": "Urban users may rely heavily on remote access services after work hours"
+          "explanation": "Urban users may rely heavily on remote access services after work hours",
+          "wrongExplanations": {
+            "A": "High evening logins prove that city-centre residents actively use digital library resources rather than avoiding them.",
+            "C": "Regular evening login clusters reflect human after-work study habits rather than indicating a GPS satellite malfunction.",
+            "D": "Digital app logins at night demonstrate online remote resource usage rather than a preference for physical print encyclopedias."
+          }
         },
         {
           "number": 53,
@@ -5655,7 +7540,12 @@ window.IML302_EXAMS = {
             "D": "Mixpanel, Countly, NodeXL"
           },
           "answer": "B",
-          "explanation": "Tweepsmap (follower geography), Google Fusion Tables (tabular geo-mapping), and Esri (GIS spatial mapping) are the three Location Analytics tools cited in Chapter 7."
+          "explanation": "Tweepsmap (follower geography), Google Fusion Tables (tabular geo-mapping), and Esri (GIS spatial mapping) are the three Location Analytics tools cited in Chapter 7.",
+          "wrongExplanations": {
+            "A": "Google Trends, Google Search Console, and Moz are Search Engine Analytics (Layer 6) tools for SEO and keyword trends.",
+            "C": "Semantria and Lexalytics belong to Text Analytics (Layer 1), and Hootsuite belongs to Actions Analytics (Layer 2).",
+            "D": "Mixpanel and Countly are Mobile Analytics (Layer 4) platforms, and NodeXL is a Social Network Analysis (Layer 3) add-in."
+          }
         },
         {
           "number": 54,
@@ -5668,7 +7558,12 @@ window.IML302_EXAMS = {
             "D": "Degree Centrality and Betweenness Centrality"
           },
           "answer": "B",
-          "explanation": "Search Engine Analytics combines Search Engine Optimization (SEO for SERP visibility/organic traffic) and Search Trend Analytics (tracking keyword interest over time)."
+          "explanation": "Search Engine Analytics combines Search Engine Optimization (SEO for SERP visibility/organic traffic) and Search Trend Analytics (tracking keyword interest over time).",
+          "wrongExplanations": {
+            "A": "Sentiment Analysis and Intent Mining are core techniques of Text Analytics (Layer 1), not Search Engine Analytics.",
+            "C": "Mobile Web Analytics and Mobile Apps Analytics are the two main areas of Mobile Analytics (Layer 4).",
+            "D": "Degree Centrality and Betweenness Centrality are graph centrality metrics from Social Network Analysis (Layer 3)."
+          }
         },
         {
           "number": 55,
@@ -5681,7 +7576,12 @@ window.IML302_EXAMS = {
             "D": "Metasearch engines are social networking apps similar to LinkedIn."
           },
           "answer": "A",
-          "explanation": "Crawler-Based = Google/Bing; Directories = Yahoo Directory [human editors]; Metasearch = Dogpile"
+          "explanation": "Crawler-Based = Google/Bing; Directories = Yahoo Directory [human editors]; Metasearch = Dogpile",
+          "wrongExplanations": {
+            "B": "This mixes up all three types: Google/Bing are Crawler-Based, Yahoo Directory is a human-edited Directory, and Dogpile is a Metasearch Engine.",
+            "C": "Only Directories rely on human editors; Crawler-Based engines use automated bots and Metasearch engines aggregate other engines.",
+            "D": "Metasearch engines aggregate search results from multiple search engines rather than functioning as professional social networks like LinkedIn."
+          }
         },
         {
           "number": 56,
@@ -5694,7 +7594,12 @@ window.IML302_EXAMS = {
             "D": "Likes, retweets, and in-app purchases"
           },
           "answer": "B",
-          "explanation": "Chapter 7 highlights three core SEO ranking factors that drive unpaid organic traffic: Keyword Usage, Inbound Links (In-Links), and clean/fast Page Structure."
+          "explanation": "Chapter 7 highlights three core SEO ranking factors that drive unpaid organic traffic: Keyword Usage, Inbound Links (In-Links), and clean/fast Page Structure.",
+          "wrongExplanations": {
+            "A": "Paid banner ads generate paid traffic rather than organic SEO rankings, while follower counts and GPS coordinates belong to other layers.",
+            "C": "Dynamic text, static text, and word clouds are Text Analytics (Layer 1) concepts rather than SEO ranking factors.",
+            "D": "Likes and retweets are Actions Analytics (Layer 2) metrics, and in-app purchases belong to Mobile Analytics (Layer 4)."
+          }
         },
         {
           "number": 57,
@@ -5707,7 +7612,12 @@ window.IML302_EXAMS = {
             "D": "Restrict Google Trends access to library directors only"
           },
           "answer": "B",
-          "explanation": "Schedule and promote resume-building workshops online during January and early summer peaks"
+          "explanation": "Schedule and promote resume-building workshops online during January and early summer peaks",
+          "wrongExplanations": {
+            "A": "Canceling career workshops wastes an evident seasonal surge in patron demand for resume assistance.",
+            "C": "Deleting career guides from the OPAC removes relevant resources right when search interest peaks.",
+            "D": "Restricting Google Trends access to directors prevents outreach and reference librarians from acting on seasonal demand insights."
+          }
         },
         {
           "number": 58,
@@ -5720,7 +7630,12 @@ window.IML302_EXAMS = {
             "D": "Hide the internal search bar on the library homepage"
           },
           "answer": "A",
-          "explanation": "Create visible JSTOR guides/FAQs, add natural-language metadata to OPAC records, monitor CTR and zero-result searches"
+          "explanation": "Create visible JSTOR guides/FAQs, add natural-language metadata to OPAC records, monitor CTR and zero-result searches",
+          "wrongExplanations": {
+            "B": "Penalizing students for natural phrasing fails to support user-centered discovery when adding natural language metadata solves the mismatch.",
+            "C": "Canceling JSTOR because patrons search how to access it removes a sought-after database instead of fixing access guidance.",
+            "D": "Hiding the search bar prevents librarians from diagnosing zero-result queries and removes a vital discovery tool for patrons."
+          }
         },
         {
           "number": 59,
@@ -5733,7 +7648,12 @@ window.IML302_EXAMS = {
             "D": "Collect GPS data → Organize URLs → Analyze sentiment → Generate word clouds → Take action"
           },
           "answer": "A",
-          "explanation": "Collect search data → Organize keywords/queries → Analyze patterns/rankings → Generate insights → Take action"
+          "explanation": "Collect search data → Organize keywords/queries → Analyze patterns/rankings → Generate insights → Take action",
+          "wrongExplanations": {
+            "B": "Taking action and generating insights cannot precede collecting search data, organizing queries, and analyzing patterns.",
+            "C": "Analyzing rankings before collecting search data and taking action mid-stream breaks the 5-step sequential workflow.",
+            "D": "GPS data, URLs, sentiment, and word clouds belong to Location, Hyperlink, and Text Analytics rather than Search Engine Analytics."
+          }
         },
         {
           "number": 60,
@@ -5746,7 +7666,12 @@ window.IML302_EXAMS = {
             "D": "Google Mobile Analytics, Mixpanel, Countly, Esri; metrics: session duration, retention, heat maps"
           },
           "answer": "B",
-          "explanation": "Google Trends, Google Search Console, SEMrush, Moz; metrics: keyword trends, ranking, search queries"
+          "explanation": "Google Trends, Google Search Console, SEMrush, Moz; metrics: keyword trends, ranking, search queries",
+          "wrongExplanations": {
+            "A": "NodeXL, UCINET, Pajek, and NetMiner along with centrality metrics belong to Social Network Analysis (Layer 3).",
+            "C": "Hootsuite, Facebook Insights, TweetReach, and Flocker with likes, shares, and retweets belong to Actions and Network Analytics (Layers 2–3).",
+            "D": "Google Mobile Analytics, Mixpanel, Countly, and Esri with session duration, retention, and heat maps span Mobile (Layer 4) and Location Analytics (Layer 7)."
+          }
         }
       ],
       "sectionB": [

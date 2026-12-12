@@ -170,6 +170,12 @@ def build_all() -> dict:
     if expl_path.exists():
         rich_expls = json.loads(expl_path.read_text(encoding="utf-8"))
 
+    wrong_expls: dict[str, dict[str, str]] = {}
+    for ch_idx in range(1, 8):
+        w_path = EXAM_DIR / f"wrong_explanations_ch{ch_idx}.json"
+        if w_path.exists():
+            wrong_expls.update(json.loads(w_path.read_text(encoding="utf-8")))
+
     chapters = []
     total_mcqs = 0
     total_sec_b = 0
@@ -196,6 +202,15 @@ def build_all() -> dict:
             q["answer"] = mcq_keys[num]["answer"]
             override_key = f"c{ch_num}_a{num}"
             q["explanation"] = rich_expls.get(override_key, mcq_keys[num]["explanation"])
+            w_map = wrong_expls.get(override_key, {})
+            expected_wrong = {"A", "B", "C", "D"} - {q["answer"]}
+            assert set(w_map.keys()) == expected_wrong, (
+                f"{override_key}: wrongExplanations keys {set(w_map.keys())} != {expected_wrong}"
+            )
+            assert all(isinstance(w_map[k], str) and len(w_map[k].strip()) >= 15 for k in expected_wrong), (
+                f"{override_key}: empty or short wrong explanation"
+            )
+            q["wrongExplanations"] = w_map
 
         sec_b_qs = parse_section_b_questions(sec_b_raw)
         sec_b_ans = parse_section_b_answers(ans_b_raw)

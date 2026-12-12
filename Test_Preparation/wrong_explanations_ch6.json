@@ -1,0 +1,227 @@
+{
+  "c6_a1": {
+    "A": "Libraries still maintain print collections and track checkouts through OPAC/ILS circulation records alongside digital services.",
+    "C": "University management actively uses traditional analytics for reporting rather than prohibiting them.",
+    "D": "Library OPAC and discovery catalogs remain central to resource discovery and have not been replaced by social media platforms."
+  },
+  "c6_a2": {
+    "A": "Counting physical patrons entering through turnstiles is a core metric of traditional library analytics, not social media analytics.",
+    "C": "Auditing damaged and outdated print monographs falls under traditional inventory and access management rather than social media data analysis.",
+    "D": "Calculating annual database subscription renewals is internal financial administration rather than analyzing social media platform interactions."
+  },
+  "c6_a3": {
+    "A": "Samuel Swett Green (1876) was a 19th-century pioneer of personal reference assistance, long before modern social media analytics existed.",
+    "B": "James Wyer (1930) formulated early theories of reference work (conservative, moderate, liberal) rather than Social Media Analytics.",
+    "D": "Thomas Childers (1983) studied reference service effectiveness and unobtrusive testing rather than defining Social Media Analytics."
+  },
+  "c6_a4": {
+    "A": "Connecting with patrons is one of the primary ways libraries use social media platforms alongside businesses.",
+    "B": "Promoting library services and upcoming events is a standard social media purpose highlighted in Chapter 6.",
+    "C": "Gauging public interest and satisfaction with library offerings is a key reason libraries monitor social media platforms."
+  },
+  "c6_a5": {
+    "A": "Recording annual physical book reshelving counts on clipboards is a slow, traditional in-house usage metric rather than real-time social media interaction.",
+    "C": "Conducting an annual paper-based exit survey is a delayed, retrospective traditional assessment rather than real-time online engagement.",
+    "D": "Rebinding torn print encyclopedias is a physical collection preservation task unrelated to social media reference interactions."
+  },
+  "c6_a6": {
+    "A": "Understanding patron sentiment towards services and collections is explicitly listed as one of the four library applications of SMA.",
+    "B": "Detecting emerging research topics and unmet information needs is a core SMA application in library reference management.",
+    "C": "Identifying student influencers and campus communication networks is explicitly one of the four library-specific SMA applications."
+  },
+  "c6_a7": {
+    "A": "Counting turnstile rotations only measures physical building foot traffic and reveals nothing about online outreach impact.",
+    "C": "Auditing physical barcodes on print periodicals tracks inventory status rather than outreach campaign effectiveness.",
+    "D": "Calculating overdue fine revenue in the ILS reflects borrowing penalties rather than how patrons respond to outreach initiatives."
+  },
+  "c6_a8": {
+    "A": "Chapter 6 emphasizes integrating social media analytics with traditional analytics rather than completely replacing traditional metrics.",
+    "C": "This reverses the two approaches because traditional analytics tracks checkouts while social media analytics captures online comments and reactions.",
+    "D": "Both analytics approaches remain valuable alongside physical library services and do not require eliminating them."
+  },
+  "c6_a9": {
+    "A": "Gate counts, checkouts, reshelving, surveys, fines, and ILL requests are traditional library operational metrics rather than social media data points.",
+    "C": "MARC tags, call numbers, ISBNs, DOIs, ISSNs, and barcodes are bibliographic cataloging identifiers rather than social media engagement metrics.",
+    "D": "Turnstile logs, server hits, shelf audits, acquisitions, bindings, and weeds represent internal library and web infrastructure records rather than social media data."
+  },
+  "c6_a10": {
+    "A": "Likes originate primarily from external patrons and followers engaging with library posts rather than only from library staff.",
+    "C": "Likes are unstructured or semi-structured social platform engagement metrics rather than structured records inside the library's ILS.",
+    "D": "Social media likes accumulate continuously in real time and are not restricted to annual inventory audit cycles."
+  },
+  "c6_a11": {
+    "A": "Strictly structured, numerical, and clean describes Traditional Library Analytics data rather than Social Media Analytics data.",
+    "C": "Paper clipboards are used for manual traditional desk tallies, whereas social media analytics processes digital platform data.",
+    "D": "Social media data consists of rich human-generated text, emojis, images, videos, and links rather than raw binary machine code."
+  },
+  "c6_a12": {
+    "A": "Volume refers to the sheer quantity or scale of generated social data rather than the speed at which it streams in.",
+    "C": "Variety refers to the diversity of data formats such as text, hashtags, audio, video, and geotags rather than arrival speed.",
+    "D": "Veracity concerns data trustworthiness and filtering noise like bots or spam rather than the speed of incoming reactions."
+  },
+  "c6_a13": {
+    "A": "Volume measures the total amount of data generated rather than the range of different media formats involved.",
+    "B": "Velocity measures how fast data arrives rather than the diversity of unstructured and semi-structured formats.",
+    "D": "Veracity focuses on data accuracy and reliability rather than the mix of text, audio, video, and geotag formats."
+  },
+  "c6_a14": {
+    "A": "Volume addresses the massive daily quantity of social media data rather than removing inaccurate or misleading noise.",
+    "B": "Velocity refers to the rapid stream of incoming posts rather than verifying data credibility against bots and sarcasm.",
+    "C": "Variety concerns the different formats of social media content rather than filtering out unreliable spam accounts."
+  },
+  "c6_a15": {
+    "B": "Velocity describes the rapid speed at which social data flows in rather than the overall daily quantity accumulated.",
+    "C": "Variety refers to the multiple formats of social media data rather than its sheer daily count.",
+    "D": "Veracity concerns the trustworthiness and quality of social data rather than the total daily amount generated."
+  },
+  "c6_a16": {
+    "A": "Crisis Management involves addressing urgent rumors, closures, or emergencies online rather than promoting popular archival collections.",
+    "C": "Inventory and Access Management is a traditional analytics function for checking missing, damaged, or outdated physical items.",
+    "D": "Circulation Statistics is a traditional metric tracking physical checkouts and e-resource loans rather than social media post engagement."
+  },
+  "c6_a17": {
+    "A": "Closing social media accounts after 5:00 PM ignores peak patron demand instead of improving digital reference responsiveness.",
+    "C": "Removing scientific journals contradicts the demand revealed by high after-hours inquiries about scientific research.",
+    "D": "Replacing virtual reference with annual paper surveys delays feedback and fails to answer real-time after-hours questions."
+  },
+  "c6_a18": {
+    "A": "Community Building focuses on engaging active library ambassadors to promote services rather than fixing usability issues with a new catalog.",
+    "C": "Crisis Management deals with urgent public confusion or misinformation such as closure rumors rather than software navigation tutorials.",
+    "D": "Patron Usage Patterns is a traditional analytics component analyzing building entrance times and computer use rather than social feedback."
+  },
+  "c6_a19": {
+    "B": "Crisis Management addresses urgent misinformation or operational emergencies rather than scheduling popular reading programs.",
+    "C": "Reference Services Analysis is a traditional analytics function examining desk inquiry logs rather than social event promotion.",
+    "D": "Circulation Statistics tracks item borrowing trends rather than measuring promotional post engagement for library events."
+  },
+  "c6_a20": {
+    "A": "Penalizing frequent commenters discourages participation instead of nurturing loyal, active community advocates.",
+    "C": "Physical turnstile counts and print fiction borrowing are traditional operational metrics that do not identify online social influencers.",
+    "D": "Restricting comments to faculty excludes students and other community members who could serve as library ambassadors."
+  },
+  "c6_a21": {
+    "A": "Enhancing User Engagement focuses on boosting likes, shares, and comments on collection posts rather than dispelling urgent closure rumors.",
+    "C": "Promoting Library Programs and Events uses engagement data to plan activities like reading hours rather than correcting holiday hour rumors.",
+    "D": "Inventory and Access Management is a traditional analytics component addressing missing or damaged items rather than online rumor control."
+  },
+  "c6_a22": {
+    "A": "Social media analytics expands reach to off-campus and remote communities rather than isolating the library.",
+    "B": "Passive retrospective reporting is a limitation of traditional analytics, whereas social media analytics enables real-time responsiveness.",
+    "D": "Social media analytics supports librarians in delivering better virtual reference rather than eliminating the need for them."
+  },
+  "c6_a23": {
+    "A": "Real-time sentiment extraction from emojis and hashtags on Instagram and TikTok describes Social Media Analytics, not Traditional Library Analytics.",
+    "C": "Filtering bots and spam from social media feeds relates to the Veracity dimension of Social Media Analytics rather than traditional library data.",
+    "D": "Analyzing external student influencers across social networks is a Social Media Analytics application outside internal traditional metrics."
+  },
+  "c6_a24": {
+    "A": "Reference Desk Tally Sheets track reference questions answered by staff rather than overall building foot traffic.",
+    "C": "In-house Resource Usage counts books left on reading tables to measure unborrowed local material consultation, not doorway entries.",
+    "D": "Web Server Log Files measure online website visits, page views, and server hits rather than physical entrances."
+  },
+  "c6_a25": {
+    "A": "Circulation & Checkouts only records materials formally borrowed via the OPAC/ILS, missing books consulted solely inside the library.",
+    "C": "Turnstile / Gate Counts record how many people enter the building without tracking which books they read at tables.",
+    "D": "Web Server Log Files capture digital website traffic rather than physical print books left on reading tables."
+  },
+  "c6_a26": {
+    "A": "Reference Desk Tally Sheets manually record patron questions at service desks rather than automated website server traffic.",
+    "B": "Circulation & Checkouts track physical and digital item loans in the ILS rather than web page views and hits.",
+    "D": "Turnstile / Gate Counts measure physical foot traffic entering the library building rather than website sessions."
+  },
+  "c6_a27": {
+    "A": "Stopping digital acquisitions would contradict the observed increase in digital media usage among patrons.",
+    "C": "Declining print loans and rising digital use relate to collection budgeting rather than discontinuing user satisfaction surveys.",
+    "D": "Evening operating hours are informed by Patron Usage Patterns such as entrance counts, not by declining print circulation."
+  },
+  "c6_a28": {
+    "A": "Locking doors at 5:00 PM directly contradicts the finding of high patron demand during evening hours.",
+    "C": "Replacing computers with paper card catalogs ignores the high computer usage observed during evening periods.",
+    "D": "Stopping social media announcements reduces patron communication and does not address evening facility demand."
+  },
+  "c6_a29": {
+    "A": "Circulation Statistics analyzes borrowing trends between print and digital items rather than tracking damaged or missing stock.",
+    "C": "User Satisfaction Surveys gather patron opinions on service quality rather than auditing missing or outdated catalog items.",
+    "D": "Reference Services Analysis examines the types of inquiries handled at the reference desk rather than physical stock condition."
+  },
+  "c6_a30": {
+    "A": "A children's reading hour is a public engagement event cited under Promoting Library Programs and Events, not a response to citation queries.",
+    "C": "A quiet-area layout redesign addresses study space complaints rather than frequent patron questions about citations.",
+    "D": "A turnstile hardware upgrade improves physical entrance counting and does not help students with citation skills."
+  },
+  "c6_a31": {
+    "A": "Capturing live TikTok reactions in real time is a strength of Social Media Analytics, the opposite of passive retrospective reporting.",
+    "C": "Focusing on emojis and multimedia links characterizes unstructured social media data rather than traditional historical tallies.",
+    "D": "Two-way engagement with remote influencers is an interactive feature of Social Media Analytics rather than traditional reporting."
+  },
+  "c6_a32": {
+    "A": "Invisibility of Off-Campus Users refers to remote students missed by physical metrics, whereas this scenario involves on-campus students entering through turnstiles.",
+    "C": "Underestimates Digital Reference Inquiries refers to unrecorded DMs or WhatsApp questions rather than unexplained turnstile counts.",
+    "D": "Veracity filtering cost applies to cleaning bots and spam in social media data rather than interpreting physical gate counts."
+  },
+  "c6_a33": {
+    "A": "Passive & Retrospective describes the time lag of historical reporting rather than the geographic exclusion of remote users.",
+    "B": "Lacks Qualitative Context refers to missing the reasons or feelings behind physical visits rather than failing to count off-campus logins.",
+    "D": "Sentiment Tracking Bias is not the limitation illustrated here, because turnstiles fail to detect remote users altogether."
+  },
+  "c6_a34": {
+    "B": "High Feedback Latency refers to delayed monthly or annual reporting cycles rather than missing virtual reference channels on tally sheets.",
+    "C": "One-way Reporting describes management-focused communication flow rather than undercounting questions sent via DMs and WhatsApp.",
+    "D": "Excessive Volume is a Big Data characteristic of social media streams rather than a limitation of manual clipboard hash marks."
+  },
+  "c6_a35": {
+    "A": "This reverses the comparison matrix because Traditional Analytics is one-way reporting while Social Media Analytics is multi-directional and communal.",
+    "C": "Social Media Analytics enables two-way and communal interactions rather than strictly one-way upward reporting.",
+    "D": "Social Media Analytics directly supports conversational user feedback, and traditional surveys also gather periodic feedback."
+  },
+  "c6_a36": {
+    "A": "This inverts the matrix because Traditional Analytics lacks sentiment tracking while Social Media Analytics offers high sentiment polarity tracking.",
+    "C": "Traditional numerical metrics such as gate counts and checkouts cannot measure emotional sentiment the way social media text analysis does.",
+    "D": "Sentiment tracking is a core feature of Social Media Analytics rather than a tool restricted to Inventory and Access Management."
+  },
+  "c6_a37": {
+    "A": "Confinement to physical campus premises is a limitation of Traditional Library Analytics, whereas Social Media Analytics has borderless reach.",
+    "B": "Multi-month feedback latency characterizes Traditional Library Analytics, whereas Social Media Analytics operates in real time.",
+    "D": "Capturing online conversations and sentiment is a primary strength of Social Media Analytics rather than its limitation."
+  },
+  "c6_a38": {
+    "A": "Achieving a more complete understanding of users is one of the five stated benefits of integrating both analytics approaches.",
+    "B": "Balancing long-term trends with real-time reactions is explicitly listed as a key integration benefit on Slide 6.",
+    "C": "Revealing patterns and discrepancies across data sources is another core benefit of combining both analytics methods."
+  },
+  "c6_a39": {
+    "B": "Traditional data does not capture what users say online, and social media data does not measure physical book damage.",
+    "C": "Traditional data tracks physical metrics like turnstiles and loans, whereas social media data captures online reactions and discourse.",
+    "D": "Crisis management is an application of Social Media Analytics, while physical binding relates to traditional collection maintenance."
+  },
+  "c6_a40": {
+    "A": "MPL actually observed the opposite trend: declining physical book checkouts alongside growing e-book and digital resource usage.",
+    "C": "MPL's User Satisfaction Surveys showed that elderly patrons actively visited and requested accessible technology training sessions.",
+    "D": "Study space complaints and author event attendance were revealed through social media feedback and event analytics rather than circulation statistics."
+  },
+  "c6_a41": {
+    "A": "MPL's peak foot traffic occurred during weekday evenings and weekends rather than weekday mornings, and surveys highlighted elderly tech training needs.",
+    "C": "MPL saw high weekend foot traffic and identified elderly technology training needs rather than parking fee complaints.",
+    "D": "MPL's usage patterns and surveys did not report high microfilm use or requests to eliminate e-books."
+  },
+  "c6_a42": {
+    "A": "High engagement on local history posts guided event theme marketing rather than prompting a physical layout redesign.",
+    "C": "Declining print circulation statistics guided digital collection investment rather than physical quiet-area layout changes.",
+    "D": "Elderly survey requests led to accessible technology training sessions rather than redesigning quiet study spaces."
+  },
+  "c6_a43": {
+    "A": "Long text-only financial reports do not generate interactive social engagement or boost library event attendance.",
+    "C": "Automated overdue fine reminders are transactional account notices rather than engaging promotional social media content.",
+    "D": "Scanned PDF copies of shelving policies are static administrative documents rather than interactive audience-building activities."
+  },
+  "c6_a44": {
+    "B": "Rising e-book usage encouraged expanding and promoting digital resources rather than cancelling subscriptions.",
+    "C": "Traditional analytics showed increasing e-book loans rather than hatred of e-books, and social media actively surfaced patron feedback.",
+    "D": "Social media feedback specifically exposed a lack of awareness about available digital resources rather than universal patron mastery."
+  },
+  "c6_a45": {
+    "B": "Traditional patron usage patterns (not social media) identified peak hours, and social media revealed popular event themes rather than circulation dictating quizzes.",
+    "C": "MPL tailored themes like technology and local history from broad social media engagement rather than relying solely on elderly survey respondents.",
+    "D": "High weekend foot traffic led MPL to extend operating hours and boost attendance rather than eliminate weekend programming."
+  }
+}

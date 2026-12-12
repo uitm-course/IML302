@@ -1,0 +1,302 @@
+{
+  "c4_a1": {
+    "A": "Libraries continue to expand online database subscriptions rather than dropping them, as digital platforms power modern ready reference delivery.",
+    "C": "Ready reference sources support rapid fact-checking but do not eliminate the librarian's duty to verify bibliographic authority and accuracy.",
+    "D": "Print encyclopedias remain protected by standard copyright law, which has no bearing on the digital-era rise of ready reference tools."
+  },
+  "c4_a2": {
+    "A": "Acquisitions, cataloging, and physical binding are back-office technical services workflows rather than public-facing ready reference functions.",
+    "C": "Interlibrary loan, fee-based brokering, and bibliotherapy represent specialized document delivery or reader advisory services, not core ready reference uses.",
+    "D": "Shelf labeling, RFID tagging, and archival conservation are physical collection management tasks rather than information retrieval purposes."
+  },
+  "c4_a3": {
+    "A": "Dictionaries and encyclopedias are general ready reference tools covered elsewhere in the syllabus rather than the core pair examined in Chapter 4.",
+    "B": "Almanacs and yearbooks focus on annual statistics and chronological events, whereas Chapter 4 centers on handbooks, manuals, and directories.",
+    "D": "Biographical sources and geographical atlases belong to separate reference categories outside Chapter 4's focus on practical guides and contact rosters."
+  },
+  "c4_a4": {
+    "A": "*Clinical Practice Guidelines (CPG)* is a Malaysian Ministry of Health medical protocol handbook, not an engineering or manufacturing standards resource.",
+    "C": "*Malaysian Business Directory* compiles corporate contact and sector profiles rather than statutory engineering or quality standards.",
+    "D": "*Malaysian Medication Handbook* supplies pharmaceutical dosages, side effects, and drug interactions for healthcare rather than industrial engineering."
+  },
+  "c4_a5": {
+    "A": "*The Physicians' Desk Reference* is a classic American prescription drug monograph handbook, not a Ministry of Health Malaysia publication.",
+    "C": "*The Oxford Companion to Medicine* provides encyclopedic historical and cultural background on medicine rather than official Malaysian MOH clinical protocols.",
+    "D": "*Malaysian Business Directory* lists commercial companies and contacts rather than medical diagnostic guidelines or pharmacotherapy standards."
+  },
+  "c4_a6": {
+    "A": "Digital ready reference platforms enable remote web and mobile access rather than confining users to physical on-campus library terminals.",
+    "C": "Digital formats require even stricter indexing and authority evaluation rather than removing the need for information verification.",
+    "D": "Transitioning to digital formats enhances handbooks with interactive search and hyperlinks without converting them into telephone directories."
+  },
+  "c4_a7": {
+    "A": "Handbooks and manuals are authoritative technical and subject-specific reference tools, never leisure fiction reading lists.",
+    "C": "Telephone numbers and mailing addresses are the core content of directories, not handbooks and manuals.",
+    "D": "Handbooks and manuals are typically compact, single-volume quick-reference works rather than multi-volume historical treatises."
+  },
+  "c4_a8": {
+    "A": "Multi-volume chronological histories of world civilizations describe historical encyclopedias or chronicles rather than compact subject handbooks.",
+    "C": "Alphabetical or classified listings of local tradespeople and retail stores describe Yellow Pages local directories, not handbooks.",
+    "D": "Handbooks serve diverse academic, medical, legal, and technical practitioners rather than existing solely as restricted patent-attorney databases."
+  },
+  "c4_a9": {
+    "A": "Slide 5 specifically attributes the quoted definition to The Free Dictionary rather than Merriam-Webster's online entry.",
+    "C": "Oxford Dictionaries is not the source cited on Slide 5 for that exact wording of the handbook definition.",
+    "D": "Encyclopedia.com is not the dictionary reference cited on Slide 5 for defining a handbook."
+  },
+  "c4_a10": {
+    "A": "Both handbooks and manuals exist in print and digital formats, so medium does not distinguish them.",
+    "C": "Both handbooks and manuals span government, academic, medical, and industrial domains rather than splitting by sector.",
+    "D": "Handbooks target users with foundational subject knowledge rather than casual readers, and manuals serve broad technical operators beyond museum curators."
+  },
+  "c4_a11": {
+    "A": "Residential addresses and email contacts belong in local or personal directories rather than chemistry or physics handbooks.",
+    "C": "Corporate balance sheets and political campaign ratings appear in business directories like *The Blue Pages*, not science subject handbooks.",
+    "D": "Fiction book reviews and leisure reading lists belong to readers' advisory tools rather than technical subject handbooks."
+  },
+  "c4_a12": {
+    "A": "Specialized handbooks assume foundational subject familiarity and use technical terminology that can challenge casual readers, not primary-school prose.",
+    "C": "Handbooks frequently supply bibliographic references and cross-references to guide users toward deeper information.",
+    "D": "Handbooks require frequent updates—especially in dynamic fields like medicine and technology—rather than fifty-year revision cycles."
+  },
+  "c4_a13": {
+    "A": "Architectural permits and hospital construction blueprints belong to civil engineering records rather than a clinical medication handbook.",
+    "C": "Vice-chancellor contact details are found in educational directories like *The Europa World of Learning*, not pharmaceutical handbooks.",
+    "D": "Academic citation and bibliography rules are covered by style manuals like *The Chicago Manual of Style*, not medication references."
+  },
+  "c4_a14": {
+    "A": "Staff residential addresses are private personnel records or directory data, not operational instrument guidance.",
+    "C": "Corporate environmental sustainability ratings belong in ethical business directories like *The Blue Pages*, not lab equipment manuals.",
+    "D": "Historical overviews of ancient medicine belong in encyclopedic medical companions rather than step-by-step instrument manuals."
+  },
+  "c4_a15": {
+    "A": "*Concise Information* is explicitly one of the three core characteristics of handbooks and manuals in Section 4.2.2.",
+    "B": "*Field-Specific Utility* is explicitly one of the three core characteristics because handbooks serve specialized disciplines.",
+    "C": "*Dynamic Content* is explicitly one of the three core characteristics reflecting the need for continuous updates."
+  },
+  "c4_a16": {
+    "A": "Bullet points, tables, and diagrams eliminate lengthy narrative prose so users can locate exact figures immediately.",
+    "C": "Compact visual formatting makes essential formulas transparent and scannable for practitioners rather than concealing them.",
+    "D": "Single-volume compact design reduces physical shelf footprint rather than increasing library storage requirements."
+  },
+  "c4_a17": {
+    "B": "A Yellow Pages listing of restaurants is a local commercial directory rather than a field-specific educational handbook.",
+    "C": "A global diplomatic embassy listing belongs to governmental directories rather than a subject-specific teaching handbook.",
+    "D": "An Olympic medalist compendium illustrates a sports handbook rather than a Malaysian education-sector teaching standards example."
+  },
+  "c4_a18": {
+    "A": "Past Olympic records are fixed historical facts and do not drive weekly revisions in software development manuals.",
+    "C": "Software manuals face no legal ban on printing; they simply favor dynamic digital updates because technology evolves rapidly.",
+    "D": "Programming manuals are organized topically by syntax, functions, or tasks rather than alphabetically by street address."
+  },
+  "c4_a19": {
+    "A": "*The Chicago Manual of Style* governs publishing style, grammar, and citations rather than clinical drug prescribing.",
+    "C": "*The Complete Book of the Olympics* compiles Olympic sports records and medalists rather than pharmaceutical monographs.",
+    "D": "*The Official Museum Directory* is a specialized directory of museum institutions and curators rather than a medical drug guide."
+  },
+  "c4_a20": {
+    "A": "*The Merck Manual of Diagnosis and Therapy* is a clinical reference for diagnosing and treating diseases, not a writing style manual.",
+    "C": "*ETRTO Standards Manual* specifies engineering tolerances for tyres and rims rather than bibliographic or punctuation rules.",
+    "D": "*The Legal Researcher's Desk Reference* covers court directories and statutory codes rather than general editorial grammar and copyediting."
+  },
+  "c4_a21": {
+    "A": "Both titles are authoritative medical handbooks/companions rather than telephone directories for local clinics.",
+    "C": "Tyre engineering standards belong to *ETRTO*, and citation style belongs to *CMOS*, whereas both of these titles are medical references.",
+    "D": "*The Merck Manual* is freely available on the Web, and *The Oxford Companion to Medicine* is an encyclopedic reference, not a business directory."
+  },
+  "c4_a22": {
+    "A": "*Publishers Directory* and *World Guide to Libraries* are directory titles featured in the Directories section, not subject handbooks on Slide 9.",
+    "C": "*The Blue Pages* is a business directory and *General Education Online* is an educational directory, not Slide 9 subject handbooks.",
+    "D": "*Encyclopedia of Associations* and *The International Foundation Directory* are organizational directories featured later, not non-medical handbooks on Slide 9."
+  },
+  "c4_a23": {
+    "A": "*The Biomedical Engineering Handbook* covers bioinstrumentation and medical imaging rather than E. Scott Geller's behavioral safety triad.",
+    "C": "*ETRTO Standards Manual 2004* specifies automotive tyre and rim dimensions rather than workplace safety psychology.",
+    "D": "*The Physicians' Desk Reference* compiles prescription drug monographs rather than Geller's *Behavior–Person–Environment* safety model."
+  },
+  "c4_a24": {
+    "A": "*The Chicago Manual of Style* is a publishing guide and *The Merck Manual* is a medical text, neither being an engineering work on Slide 3.",
+    "C": "*The Oxford Companion to Medicine* and *The Complete Book of the Olympics* are medical and sports references rather than engineering titles.",
+    "D": "*Directory of Malaysia 1000 Companies* and *The European Foundations Directory* are corporate and philanthropic directories, not engineering handbooks."
+  },
+  "c4_a25": {
+    "A": "Arrangement and Scope belong to the evaluation criteria for directories rather than the six handbook and manual criteria.",
+    "C": "Cost, circulation, binding, color, and shelf height are physical or administrative metrics rather than Slide 10–11 handbook criteria.",
+    "D": "Profiling, matching, notification, delivery, referrals, and fees describe selective dissemination or reference workflows rather than handbook evaluation."
+  },
+  "c4_a26": {
+    "A": "Outdated scientific or medical facts pose serious reliability and safety risks rather than turning into humor.",
+    "C": "Reputable publishers rely on peer reviews and comparative checks, yet ongoing scientific advances still require continual reevaluation.",
+    "D": "Accuracy is especially vital in medicine, law, and engineering where faulty data can cause catastrophic failures."
+  },
+  "c4_a27": {
+    "A": "Omitting cross-references weakens a handbook's usability because users need *see* and *see also* links to locate related data quickly.",
+    "C": "Inconsistent or random index terminology confuses users instead of matching the main text's vocabulary and structure.",
+    "D": "Listing publisher sales offices provides commercial contact details rather than serving as a subject and formula retrieval index."
+  },
+  "c4_a28": {
+    "B": "Bright neon cover colors have no impact on internal structural clarity, logical headings, or typographic legibility.",
+    "C": "Burying formulas inside unstructured prose defeats rapid ready-reference scanning and indicates poor format design.",
+    "D": "Limiting a handbook strictly to microform reduces everyday usability rather than defining high-quality format organization."
+  },
+  "c4_a29": {
+    "A": "Incompleteness lowers a handbook's reference value rather than transforming its genre into a directory.",
+    "C": "Omissions make a handbook unreliable as a comprehensive tool rather than qualifying it as an introductory dictionary.",
+    "D": "Failing comprehensiveness reduces overall utility and reliability rather than boosting uniqueness scores."
+  },
+  "c4_a30": {
+    "A": "Currency assesses publication dates and update frequency to ensure data is not obsolete, not exclusive presentation features.",
+    "B": "Indexing evaluates how consistently and accurately entries and cross-references help users retrieve data within the volume.",
+    "D": "Arrangement is a directory evaluation criterion concerning alphabetical or classified order, not a handbook uniqueness check."
+  },
+  "c4_a31": {
+    "A": "Step-by-step equipment troubleshooting instructions define a procedural manual rather than a directory.",
+    "C": "Peer-reviewed clinical trials and pharmacokinetics belong to medical handbooks like *The Merck Manual* or *PDR*, not directories.",
+    "D": "Historical surveys of medical ethics and terminology describe encyclopedic companions like *The Oxford Companion to Medicine*."
+  },
+  "c4_a32": {
+    "A": "Academic footnote formatting and copyediting are governed by style manuals such as *CMOS*, not directories.",
+    "C": "Manufacturing tolerances are found in technical standards manuals like *ETRTO*, not contact directories.",
+    "D": "Boolean search logic belongs to Chapter 5 database search strategy instruction rather than directory usage."
+  },
+  "c4_a33": {
+    "B": "Chemical thermodynamics and clinical drug dosages are retrieved from scientific or medical handbooks, not directories.",
+    "C": "Historical Olympic biographies and medal records belong in sports handbooks like *The Complete Book of the Olympics*.",
+    "D": "Tyre rim calibration rules come from technical standards manuals like *ETRTO*, not organizational directories."
+  },
+  "c4_a34": {
+    "A": "Clay tablets, papyrus, and parchment are ancient writing media rather than the formats used in modern libraries.",
+    "C": "Cassette tapes, vinyl, and VHS are analog audio-visual carriers rather than standard library directory formats.",
+    "D": "Posters, flyers, and bookmarks are promotional ephemera rather than the three formal library directory formats."
+  },
+  "c4_a35": {
+    "A": "Step-by-step surgical procedures belong in clinical manuals and textbooks rather than contact-oriented medical directories.",
+    "C": "Directories locate verified providers and helplines for referrals rather than replacing *The Merck Manual* for clinical diagnosis.",
+    "D": "Historical 19th-century drug patents belong to patent archives rather than active emergency and healthcare directories."
+  },
+  "c4_a36": {
+    "A": "Digital directories preserve alphabetical, geographical, and categorical indexing while adding dynamic filtering and keyword search.",
+    "C": "Contact accuracy remains critical in digital directories because turnover and relocations still require verification.",
+    "D": "Digital directories expand geographic coverage nationwide or globally rather than restricting listings to a single city."
+  },
+  "c4_a37": {
+    "A": "Governmental directories cover ministries, civil services, and international agencies rather than local household and neighborhood businesses.",
+    "C": "Educational directories profile schools, colleges, and universities rather than serving as general local telephone listings.",
+    "D": "Specialized directories focus on niche demographics or organizations like museums rather than general local area residents."
+  },
+  "c4_a38": {
+    "A": "Universities worldwide belong in educational directories and government ministries in governmental directories, not White or Yellow Pages.",
+    "C": "Both White Pages and Yellow Pages have long existed in print and online formats rather than splitting into electronic-only versus microform.",
+    "D": "Medical drugs are covered in pharmacological handbooks and citations in style manuals, not local telephone directories."
+  },
+  "c4_a39": {
+    "A": "`pdr.my` and `merck.my` reference medical handbooks rather than Malaysian local telephone directory portals.",
+    "C": "`europa.my` and `bluepages.my` allude to international educational or corporate ethics directories rather than Slide 18's local portals.",
+    "D": "`malaysia1000.my` and `sirim.my` evoke corporate rankings and industrial standards rather than the local phone portals shown on Slide 18."
+  },
+  "c4_a40": {
+    "A": "Local directories list general residents and commercial businesses within a geographic area rather than niche demographic or museum groups.",
+    "C": "Trade and business directories profile commercial industries, manufacturers, and B2B markets rather than cultural or demographic segments.",
+    "D": "Governmental directories document state ministries, officials, and intergovernmental agencies rather than specialized community populations."
+  },
+  "c4_a41": {
+    "B": "*Publishers Directory* profiles commercial and specialty book publishers rather than disability rehabilitation and advocacy services.",
+    "C": "*Worldwide Government Directory* lists national leaders and diplomatic missions rather than assistive products for people with disabilities.",
+    "D": "*The World of Learning* is an educational directory covering universities and academies rather than disability support organizations."
+  },
+  "c4_a42": {
+    "A": "*The Blue Pages* rates companies by politics and *ETRTO Standards Manual* covers tyre specs, neither profiling accredited universities.",
+    "C": "*Directory of Native American Women* and *The Official Museum Directory* are specialized demographic and cultural directories, not higher education portals.",
+    "D": "*The Physicians' Desk Reference* and *The Chicago Manual of Style* are medical and publishing handbooks rather than university directories."
+  },
+  "c4_a43": {
+    "A": "Local directories list general neighborhood residents and businesses without deep B2B industry rankings or market-strength profiles.",
+    "B": "Educational directories catalog schools, faculties, and university accreditations rather than commercial industry competitors.",
+    "D": "Governmental directories cover civil service agencies and state leadership rather than private-sector market research and B2B sourcing."
+  },
+  "c4_a44": {
+    "A": "*The European Foundations Directory* profiles philanthropic foundations across Europe rather than rating companies on politics and practices.",
+    "C": "*Direktori Syarikat-Syarikat Malaysia 1000* profiles top Malaysian corporations by financial performance without that political-rating tagline.",
+    "D": "*Responsible Business Directory Ukraine* highlights corporate responsibility in Ukraine rather than carrying the 4,000-listing *Blue Pages* subtitle."
+  },
+  "c4_a45": {
+    "A": "*Malaysian Standards Handbook* is an engineering standards handbook rather than a corporate directory cover on Slide 12.",
+    "C": "*Yellow Pages Malaysia* is a local commercial directory portal featured on Slide 18 rather than the corporate top-1000 cover on Slide 12.",
+    "D": "*Whitepages.my Malaysia* is a local residential lookup portal on Slide 18 rather than Slide 12's corporate directory."
+  },
+  "c4_a46": {
+    "B": "*The Oxford Companion to Medicine*, *The Merck Manual*, and *CMOS* are handbooks and manuals from Slide 9, not Slide 12 or 22 directories.",
+    "C": "*The Psychology of Safety Handbook* and *The Biomedical Engineering Handbook* are technical handbooks showcased on Slide 3.",
+    "D": "*Dialog ORBIT Directory* and *WorldCat Index* are bibliographic database references outside Chapter 4's directory examples."
+  },
+  "c4_a47": {
+    "A": "Local retail businesses do not exclusively publish governmental directories, and *Yellow Pages* is a local commercial directory.",
+    "C": "University presses are not the sole publishers of governmental directories, and *General Education Online* is an educational directory.",
+    "D": "Pharmaceutical firms do not publish governmental directories, and *Physicians' Desk Reference* is a medical drug handbook."
+  },
+  "c4_a48": {
+    "A": "The Module lists six criteria rather than four, and Uniqueness belongs to handbooks rather than Slide 26's directory criteria.",
+    "C": "The Module lists six directory criteria rather than five, and Cost Recovery is not the 7th criterion added on Slide 26.",
+    "D": "The Module lists six criteria rather than seven, and Bibliotherapy is a reader-advisory concept rather than a directory evaluation criterion."
+  },
+  "c4_a49": {
+    "A": "Paper gloss and weight relate to physical Format and durability rather than how entries are ordered under Arrangement.",
+    "C": "Drug pharmacokinetics belong to medical handbooks like *PDR*, not the organizational arrangement of directory entries.",
+    "D": "Cover ink color is a superficial aesthetic choice with no bearing on alphabetical, classified, or geographical entry arrangement."
+  },
+  "c4_a50": {
+    "A": "Outdated directories lose practical referral reliability rather than becoming valuable antiques upon expiration.",
+    "C": "Directories are typically updated annually or continuously online rather than once every century.",
+    "D": "Digital directories enable real-time updates, which is a key advantage over static print editions."
+  },
+  "c4_a51": {
+    "A": "Directory scope asks *Who, What, and Where* in the prefatory material rather than *Why, When, How* on the back cover.",
+    "C": "Price, weight, and size describe physical bibliographic attributes on spine or catalog records, not directory scope boundaries.",
+    "D": "Author, editor, and printer identify publication credits near the ISBN rather than defining inclusion scope."
+  },
+  "c4_a52": {
+    "A": "A local directory is not expected to cover every country worldwide; comprehensiveness is judged strictly within its stated geographic scope.",
+    "C": "Software troubleshooting steps belong in procedural manuals rather than measuring a directory's listing completeness.",
+    "D": "Typography belongs under Format and legibility rather than determining whether all qualifying entities within scope are listed."
+  },
+  "c4_a53": {
+    "A": "Directory prefaces explain editorial data-collection practices rather than disclosing personal hobbies of the compiler.",
+    "C": "Even rigorous verification in a preface cannot guarantee permanently active phone numbers amid ongoing turnover.",
+    "D": "Directories arrange entries alphabetically, geographically, or by class rather than in reverse chronological order."
+  },
+  "c4_a54": {
+    "B": "Clinical diagnostic algorithms belong in medical handbooks like *The Merck Manual* rather than directory format checklists.",
+    "C": "Page count is irrelevant to Format evaluation, which assesses layout consistency, durability, legibility, and digital navigation.",
+    "D": "Excluding alphabetical headings would harm usability rather than satisfying directory format standards."
+  },
+  "c4_a55": {
+    "A": "Formula, chemical structure, patent, and ISBN indexes belong to scientific handbooks or bibliographic catalogs rather than general directories.",
+    "C": "Author biography, price, weather, and citation indexes do not match the four access points checked in directory evaluation.",
+    "D": "Chronological, birth-year, medal, and font indexes apply to almanacs, sports compendia, or typography rather than Slide 26's directory indexes."
+  },
+  "c4_a56": {
+    "A": "Directories and handbooks support diverse research, clinical, technical, and B2B needs far beyond emergency dialing.",
+    "C": "Handbooks and directories serve complementary purposes (guidance versus connections) rather than one replacing the other.",
+    "D": "Digital formats increase the need for rigorous accuracy, currency, and usability evaluation rather than making criteria optional."
+  },
+  "c4_a57": {
+    "A": "Accuracy appears as an evaluation criterion under both Handbooks and Manuals and Directories on the Mind Map.",
+    "B": "Currency appears under both source families because scientific facts and contact listings both degrade over time.",
+    "D": "Format appears under both Handbooks and Manuals and Directories to assess logical organization and usability."
+  },
+  "c4_a58": {
+    "A": "A Local Directory supplies residential and commercial phone numbers rather than physical constants or reactor safety formulas.",
+    "C": "A Governmental Directory lists state officials and agencies rather than thermodynamic tables or engineering tolerances.",
+    "D": "A Specialized Museum Directory profiles museum collections and curators rather than chemical engineering constants."
+  },
+  "c4_a59": {
+    "A": "*The Merck Manual of Diagnosis and Therapy* is a clinical medical handbook rather than a Malaysian corporate B2B directory.",
+    "C": "*The Complete Book of the Olympics* compiles historical sports medalists and records rather than Malaysian companies.",
+    "D": "*The Chicago Manual of Style* provides editorial and citation rules rather than corporate director rosters or financial classifications."
+  },
+  "c4_a60": {
+    "A": "Ancient clay catalogs are archaeological artifacts that do not exemplify modern print-and-electronic library directories.",
+    "C": "*The Merck Manual* and *The Chicago Manual of Style* are medical and style handbooks/manuals rather than directories.",
+    "D": "Handwritten desk sticky notes are informal personal reminders rather than published print and electronic directories."
+  }
+}

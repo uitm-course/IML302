@@ -617,7 +617,14 @@ html, body {
 
 .feedback-verdict {
   font-weight: 800;
-  margin-bottom: 4px;
+  margin-bottom: 6px;
+}
+
+.feedback-wrong-reason {
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed rgba(185, 28, 28, 0.35);
+  line-height: 1.5;
 }
 
 .feedback-correct-line {

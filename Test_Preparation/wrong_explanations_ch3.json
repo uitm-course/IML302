@@ -1,0 +1,252 @@
+{
+  "c3_a1": {
+    "A": "Reference evaluation guides service improvement and technology adaptation rather than replacing librarians with chatbots or eliminating print collections.",
+    "C": "Libraries evaluate reference services to expand equitable access and demonstrate value, not to restrict users or charge brokering fees.",
+    "D": "Automated book shelving and seating reduction are facility logistics unrelated to the core evaluation goals of establishing service value and quality."
+  },
+  "c3_a2": {
+    "A": "Acquisitions, cataloging, and circulation are core library technical and lending functions rather than the three evaluation dimensions.",
+    "C": "Reference evaluation focuses on service quality and community alignment rather than commercial profitability or speed alone.",
+    "D": "Obtrusive, unobtrusive, and statistical describe specific Level 2 transaction evaluation techniques rather than the three overarching evaluation dimensions."
+  },
+  "c3_a3": {
+    "A": "Efficiency focuses on cost-effectiveness, resource utilization, and response workflows rather than alignment with emerging community needs.",
+    "B": "Effectiveness measures how successfully a reference service achieves its stated informational and instructional goals, not community alignment.",
+    "D": "Reliability refers to consistent system uptime or dependable performance rather than one of the three overarching evaluation dimensions."
+  },
+  "c3_a4": {
+    "A": "Checking whether users receive accurate answers evaluates transaction output quality rather than strategic expansion decision-making.",
+    "C": "Reporting monthly patron volume to university management exemplifies justifying funding and stakeholder support, not deciding on service expansion.",
+    "D": "Handling complaints about slow online responses addresses immediate service quality improvement rather than deciding whether to expand a service."
+  },
+  "c3_a5": {
+    "A": "Improvement of service quality is one of the five core reasons libraries evaluate reference services to fix bottlenecks and errors.",
+    "B": "Efficient use of human and physical resources is a core evaluation goal for optimizing staffing and subscription budgets.",
+    "C": "Justification for funding is a primary evaluation objective used to prove tangible value to administrators and stakeholders."
+  },
+  "c3_a6": {
+    "A": "Reducing queue times and correcting citation errors directly improve service delivery rather than adapting to AI chatbots.",
+    "C": "Fixing desk wait times and citation advice targets service quality improvement rather than justifying funding for new library buildings.",
+    "D": "Resolving patron wait times and inaccurate advice concerns reference service quality rather than canceling underused database subscriptions."
+  },
+  "c3_a7": {
+    "B": "Keeping staffing fixed regardless of seasonal demand wastes human resources during quiet weeks and leaves peak hours understaffed.",
+    "C": "Refusing to adopt virtual reference platforms ignores changing user needs rather than optimizing physical or human resource allocation.",
+    "D": "Concealing usage statistics undermines accountability and prevents evidence-based staffing or subscription decisions."
+  },
+  "c3_a8": {
+    "A": "Answered factual questions are Outputs and improved library skills are Outcomes, not resource Inputs invested upfront.",
+    "C": "User satisfaction surveys and follow-up rates measure patron Outcomes and immediate reactions rather than foundational Inputs.",
+    "D": "Workshops delivered and reference desk tallies represent quantitative service Outputs rather than resource Inputs."
+  },
+  "c3_a9": {
+    "A": "Material Resources cover print books and electronic databases, whereas staff training and capabilities belong to Human Resources.",
+    "C": "User Satisfaction measures patron perceptions as an Outcome, whereas post-training staff speed and accuracy evaluate staff Inputs.",
+    "D": "Level 3 community engagement assesses holistic department impact across users and non-users rather than individual staff training gains."
+  },
+  "c3_a10": {
+    "A": "Subscribing to databases like JSTOR, Scopus, and ProQuest represents Material Resource Inputs rather than delivered Outputs.",
+    "C": "Long-term growth in students' independent research skills is an Outcome reflecting enduring user impact, not a direct Output.",
+    "D": "Hiring qualified reference assistants is a Human Resource Input invested before any reference transaction occurs."
+  },
+  "c3_a11": {
+    "A": "Inputs represent resources invested beforehand, such as staff qualifications and databases, rather than measured learning gains.",
+    "B": "Outputs count immediate deliverables like the number of workshops held, not pre- and post-test skill improvements.",
+    "D": "Collection Size evaluates the breadth of print and electronic holdings at Level 1 rather than patron skill transformation."
+  },
+  "c3_a12": {
+    "A": "Reference Collections are Level 1 Material Inputs rather than long-term student research skill Outcomes.",
+    "B": "Referral services are operational Outputs during transactions, whereas independent searching and stronger assignments reflect Outcomes.",
+    "D": "Unobtrusive testing is a Level 2 secret-shopper technique measuring staff factual accuracy, not student skill Outcomes."
+  },
+  "c3_a13": {
+    "A": "Physical traits like price, binding color, and shelf height do not measure informational currency, usage, or scholarly reputation.",
+    "C": "Author nationality, page count, and publication frequency are bibliographic details rather than the three collection evaluation criteria.",
+    "D": "Audio tours, kiosks, and billboards are library outreach or facility features unrelated to evaluating reference tools."
+  },
+  "c3_a14": {
+    "A": "Maximizing collection size regardless of staff familiarity defeats the dilemma because librarians cannot effectively use unfamiliar tools.",
+    "C": "Imposing an arbitrary cap of 100 print volumes ignores the need to resolve a reasonable proportion of diverse inquiries quickly.",
+    "D": "Replacing all staff interactions with electronic collections ignores the human mediation central to reference work and the size dilemma."
+  },
+  "c3_a15": {
+    "A": "Reputation assesses inclusion in standard bibliographic lists and peer reviews rather than keeping engineering sources technologically current.",
+    "C": "Technical Downtime evaluates electronic platform stability and uptime rather than the subject-matter currency of engineering texts.",
+    "D": "Response Bias is a survey distortion where patrons give expected answers, unrelated to updating engineering reference collections."
+  },
+  "c3_a16": {
+    "A": "Cost is an essential criterion weighed when comparing electronic subscription fees against maintaining print editions.",
+    "B": "Completeness of records determines whether an electronic version retains all charts, indexes, and content found in print.",
+    "C": "Ease of use and back-file availability are explicitly checked to confirm patrons can search historical issues effectively online."
+  },
+  "c3_a17": {
+    "A": "Mystery shopper telephone calls evaluate live staff factual accuracy at Level 2 rather than automated OPAC search behavior.",
+    "C": "Videotaping peer judges applies to observing interpersonal reference interviews, not analyzing OPAC catalog search logs.",
+    "D": "Pre- and post-workshop quizzes measure patron information literacy Outcomes rather than OPAC catalog performance."
+  },
+  "c3_a18": {
+    "A": "Technical Reliability tracks server uptime, loading speed, and authentication stability rather than user interface navigation friction.",
+    "C": "Reputation in Standard Lists evaluates authoritative collection selection rather than observing users interacting with database search filters.",
+    "D": "Staff Approachability measures librarian interpersonal demeanor at the desk rather than electronic database interface design."
+  },
+  "c3_a19": {
+    "B": "Currency and Authority evaluate content freshness and publisher credibility rather than remote authentication errors or system crashes.",
+    "C": "Response bias and Observer effect are methodological hurdles in surveys and recordings, not technical database failures.",
+    "D": "Adequacy and Print replacement assess collection breadth and format migration decisions rather than login barriers and uptime."
+  },
+  "c3_a20": {
+    "A": "Seniority and salary grade are administrative HR classifications rather than the two staff evaluation criteria of characteristics and job performance.",
+    "C": "Cataloging volume and shelf-reading speed measure technical services tasks rather than reference librarian characteristics and service delivery.",
+    "D": "Survey response rate and OPAC uptime evaluate user surveys and catalog reliability rather than reference personnel."
+  },
+  "c3_a21": {
+    "A": "Typing speed, graphic design, and accounting are general office skills rather than the reference characteristics highlighted in the slides.",
+    "C": "Physical strength, binding, and barcode scanning relate to circulation and shelving operations rather than reference inquiry work.",
+    "D": "Marketing, fundraising, and software coding are administrative or IT roles rather than core reference librarian evaluation traits."
+  },
+  "c3_a22": {
+    "A": "Reference librarians staff physical desks as well as virtual channels, so remote-only work is not why observation is difficult.",
+    "C": "Supervisors are permitted in the library; the barrier is preserving natural patron privacy and rapport during live consultations.",
+    "D": "Reference transactions require substantive dialogue and search steps that take minutes, not less than one second."
+  },
+  "c3_a23": {
+    "A": "Co-workers and patrons do not need special internet infrastructure to complete peer or user feedback forms.",
+    "C": "Librarians and library users can readily evaluate service delivery without issues reading print reference dictionaries.",
+    "D": "Magnetic tapes are obsolete storage media unrelated to modern peer or patron evaluation of reference staff."
+  },
+  "c3_a24": {
+    "A": "Secret shoppers observe only brief, scripted factual queries rather than the full context of a librarian's daily practice.",
+    "C": "Library vendors supply databases and software but do not observe internal reference desk interactions.",
+    "D": "Non-users do not interact with reference staff and therefore cannot directly observe reference service quality."
+  },
+  "c3_a25": {
+    "A": "Transaction Log Analysis inspects automated OPAC search logs rather than combining self, peer, and supervisor staff reviews.",
+    "C": "Unobtrusive Proxy Testing evaluates staff covertly without their knowledge, unlike collaborative goal-setting across staff and supervisors.",
+    "D": "Non-Response Sampling refers to survey sampling challenges rather than a multi-rater personnel evaluation framework."
+  },
+  "c3_a26": {
+    "A": "Samuel Swett Green pioneered early American reference service advocacy in 1876 but did not author this formal transaction definition.",
+    "C": "James Wyer authored a classic 1930 reference textbook outlining conservative, moderate, and liberal theories rather than this definition.",
+    "D": "Thomas Childers is known for pioneering unobtrusive reference testing studies rather than formulating Emerson's transaction definition."
+  },
+  "c3_a27": {
+    "A": "Budget, staffing, and collection size represent Level 1 Resource Inputs rather than Level 2 transaction interaction quality.",
+    "C": "Currency, reputation, and back-file availability are Level 1 criteria for evaluating print and electronic reference collections.",
+    "D": "Community engagement, sustainability, and innovation relate to holistic Level 3 impact rather than individual transaction metrics."
+  },
+  "c3_a28": {
+    "A": "Obtrusive user surveys are transparent questionnaires where both staff and patrons know an evaluation is taking place.",
+    "C": "Compilation of reference statistics merely tallies question counts without deploying secret proxies to test factual accuracy.",
+    "D": "Management by Objectives is a collaborative staff goal-setting framework rather than covert mystery-shopper testing."
+  },
+  "c3_a29": {
+    "A": "Unobtrusive studies require recruiting, training, and paying proxy shoppers, so they are neither free nor zero-cost.",
+    "C": "Unobtrusive testing is hidden from staff, so staff do not alter behavior from seeing a camera, which is the obtrusive observer effect.",
+    "D": "Measuring factual accuracy against pre-set answers is objective testing, whereas collecting user opinions occurs in obtrusive surveys."
+  },
+  "c3_a30": {
+    "A": "Achieving 95% to 98% accuracy far exceeds actual empirical results, which averaged nearly half that rate in Hernon and McClure's studies.",
+    "B": "An 80% to 85% accuracy rate overstates real-world unobtrusive performance by roughly 30 percentage points.",
+    "D": "A 15% to 20% score is far below the 50% to 55% accuracy benchmark established by Hernon and McClure (1986)."
+  },
+  "c3_a31": {
+    "A": "Incomplete or skipped reference interviews were explicitly identified as a primary cause of misunderstood queries in the 55% Rule studies.",
+    "B": "Premature search termination after checking just one source frequently caused librarians to miss correct or complete answers.",
+    "C": "Guessing and failing to refer patrons to subject specialists were documented contributors to the 45% error rate."
+  },
+  "c3_a32": {
+    "A": "Keeping staff and users unaware of an evaluation defines unobtrusive testing, the exact opposite of obtrusive user surveys.",
+    "C": "Secret-proxy factual testing describes unobtrusive methodology, whereas obtrusive surveys openly gather patron perceptions.",
+    "D": "Tracking catalog zero-hit searches is performed via Transaction Log Analysis on OPACs rather than user surveys."
+  },
+  "c3_a33": {
+    "A": "Ethical deception and lack of staff consent are weaknesses of unobtrusive secret-shopper testing, not transparent user surveys.",
+    "C": "Surveys can be distributed quickly online via QR codes or popups and specifically focus on capturing user feelings and opinions.",
+    "D": "Back-file availability, uptime, and subscription price are Level 1 electronic resource metrics rather than survey weaknesses."
+  },
+  "c3_a34": {
+    "A": "Patrons refusing to complete a questionnaire describes non-response or low response rates, not response bias.",
+    "C": "Answering factual questions with a single encyclopedia reflects premature search termination in reference transactions, not survey bias.",
+    "D": "Skipping the reference interview during peak periods is a transaction error highlighted by Hernon and McClure rather than survey bias."
+  },
+  "c3_a35": {
+    "A": "Database subscription costs are financial Input metrics that cannot be measured by recording reference desk audio.",
+    "C": "Remote EZproxy login speeds measure Level 1 electronic technical reliability rather than interpersonal interview technique.",
+    "D": "Counting reshelved print books tracks in-house collection usage rather than audio analysis of reference questioning."
+  },
+  "c3_a36": {
+    "A": "Secret mystery shoppers conduct covert unobtrusive tests rather than scoring recorded obtrusive video interactions.",
+    "C": "Automated OPAC transaction logs record catalog search strings and cannot evaluate interpersonal video recordings.",
+    "D": "Commercial document suppliers fulfill interlibrary articles and have no role in reviewing library video recordings."
+  },
+  "c3_a37": {
+    "A": "Tallying reference questions is the oldest, simplest manual tracking practice in libraries rather than a 2024 AI invention.",
+    "C": "Reference tallies only count transaction volume and cannot verify answer accuracy or communication clarity.",
+    "D": "Because statistics lack qualitative depth and patron context, they cannot replace user surveys or focus groups."
+  },
+  "c3_a38": {
+    "A": "Reference statistics count question volume and do not detect survey response bias or eliminate ethical consent requirements.",
+    "C": "Raw desk tallies do not determine print-to-electronic replacement criteria or monitor database server uptime.",
+    "D": "Reference question counts track service demand at desks rather than grading student coursework or publishing bibliographies."
+  },
+  "c3_a39": {
+    "A": "Libraries routinely log reference tallies during peak exam weeks specifically to document high demand.",
+    "C": "Staff themselves record desk tallies openly, so reference statistics do not rely on covert surveillance of staff.",
+    "D": "Reference statistics record purely quantitative counts of transactions rather than qualitative emotional satisfaction."
+  },
+  "c3_a40": {
+    "A": "Secret shopping tests factual accuracy covertly and database cancellation manages budgets, neither of which trains staff communication.",
+    "C": "Deleting OPAC transaction logs removes valuable search diagnostics rather than practicing active listening or questioning skills.",
+    "D": "Unsupervised budget audits review financial records and do not develop interpersonal reference interview techniques."
+  },
+  "c3_a41": {
+    "A": "Installing desk video cameras is an obtrusive Level 2 recording technique, not a prerequisite for holistic Level 3 evaluation.",
+    "C": "Hiring 100 mystery shoppers relates to Level 2 unobtrusive testing rather than defining department-wide Level 3 goals.",
+    "D": "Eliminating print reference tools is neither required nor advisable before conducting Level 3 departmental evaluation."
+  },
+  "c3_a42": {
+    "A": "Sampling only recent PhD visitors excludes undergraduates, faculty, and non-users, failing to represent the wider community.",
+    "C": "Surveying only internal staff captures provider perspectives rather than community awareness and unmet public needs.",
+    "D": "Commercial database vendors are external suppliers rather than members of the library's served community."
+  },
+  "c3_a43": {
+    "A": "Secret shoppers are anonymous test proxies used in Level 2 evaluations rather than institutional key informants.",
+    "C": "Limiting interviews solely to server administrators overlooks academic stakeholders who understand student and faculty information needs.",
+    "D": "Non-responsive first-time visitors cannot provide the broad, informed institutional insights expected of key informants."
+  },
+  "c3_a44": {
+    "A": "Visual handout details like font size and paint color do not dictate which evaluation methodology fits an institution.",
+    "C": "Computer counts and parking spaces reflect physical capacity rather than structural or community factors shaping evaluation choice.",
+    "D": "Weather conditions and holidays cause short-term attendance shifts rather than fundamental methodological constraints across library types."
+  },
+  "c3_a45": {
+    "A": "ISO develops international technical and quality management standards rather than specific American library reference guidelines.",
+    "C": "IEEE publishes engineering and computing standards rather than library reference service evaluation guidelines.",
+    "D": "UNESCO promotes global education, culture, and heritage initiatives rather than authoring the cited ALA reference evaluation guide."
+  },
+  "c3_a46": {
+    "A": "Non-Response Bias occurs when non-participants differ from respondents, whereas here present participants inflated ratings due to social pressure.",
+    "C": "The Hawthorne Effect alters live work behavior under observation, whereas skewed answers to please standing facilitators reflect Response Bias.",
+    "D": "Premature Search Termination occurs when librarians stop searching after one source, unrelated to post-workshop survey bias."
+  },
+  "c3_a47": {
+    "A": "Non-Response Bias affects unreturned survey samples rather than live behavioral changes triggered by visible video cameras.",
+    "C": "The Collection Size Dilemma concerns balancing reference collection breadth against staff familiarity, not video recording behavior.",
+    "D": "An Incomplete Reference Interview occurs when staff skip clarifying questions, not when cameras make participants self-conscious."
+  },
+  "c3_a48": {
+    "B": "Technical Reliability Failure describes server downtime or broken login links rather than unrepresentative survey respondent pools.",
+    "C": "Privacy Breach involves unauthorized disclosure of patron data rather than skewed participation in feedback surveys.",
+    "D": "Predictive Analytics Error refers to inaccurate demand forecasting rather than sampling bias from unreturned surveys."
+  },
+  "c3_a49": {
+    "A": "Unobtrusive Deception refers to ethical concerns with secret-shopper testing rather than combining quantitative and qualitative methods.",
+    "C": "Single-Source Termination is a reference search error identified by Hernon and McClure, not a multi-method evaluation strategy.",
+    "D": "Print-Only Replacement is not an evaluation strategy and contradicts modern digital reference integration."
+  },
+  "c3_a50": {
+    "A": "Reverting to card catalogs and canceling digital resources directly contradicts technology integration and mobile access trends.",
+    "C": "Banning smartphones ignores user behavior instead of adapting library interfaces to support mobile patrons.",
+    "D": "Conducting secret-shopper tests on lecturers evaluates neither mobile interface adoption nor technology integration."
+  }
+}

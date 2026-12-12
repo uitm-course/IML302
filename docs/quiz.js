@@ -320,11 +320,15 @@
                 <div class="feedback-expl"><strong>Explanation:</strong> ${explText}</div>
               </div>`;
           } else {
+            const wrongReason = q.wrongExplanations && q.wrongExplanations[userAns]
+              ? `<div class="feedback-wrong-reason"><strong>Why ${userAns} is wrong:</strong> ${formatInlineMarkdown(q.wrongExplanations[userAns])}</div>`
+              : "";
             feedbackHtml = `
               <div class="feedback-banner wrong">
                 <div class="feedback-verdict">✗ Not Correct — You selected ${userAns}.</div>
+                ${wrongReason}
                 <div class="feedback-correct-line">Correct Answer: <strong>${q.answer})</strong> ${formatInlineMarkdown(q.options[q.answer])}</div>
-                <div class="feedback-expl"><strong>Explanation:</strong> ${explText}</div>
+                <div class="feedback-expl"><strong>Why ${q.answer} is correct:</strong> ${explText}</div>
               </div>`;
           }
         }
