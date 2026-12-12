@@ -3,290 +3,155 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IML302 Exhaustive Exam Bank (Chapters 1–7)</title>
+  <title>IML302 Interactive MCQ Quizzes — Chapters 1 to 7</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="app-shell">
-    <!-- Mobile top bar -->
-    <header class="mobile-bar">
-      <button id="menuToggleBtn" class="icon-btn" aria-label="Toggle menu" title="Chapters & Settings">
-        ☰
-      </button>
-      <div class="mobile-title">
-        <strong>IML302 Exam Bank</strong>
-        <span id="mobileSubtitle">Chapters 1–7</span>
+  <div class="hub-page">
+    <header class="hub-header">
+      <div>
+        <div class="brand-badge">UiTM Cawangan Kedah · IML302</div>
+        <h1>Interactive MCQ Quizzes by Chapter</h1>
+        <p class="subtitle">All 385 Section A questions separated by chapter (Chapters 1–7). Immediate feedback, correct answer reveal, and explanations after every question.</p>
       </div>
-      <button id="themeToggleMobile" class="icon-btn" aria-label="Toggle theme" title="Toggle Dark/Light Theme">
-        ◐
-      </button>
+      <div class="hub-header-actions">
+        <a class="btn btn-secondary" href="study-bank.html">Section B &amp; Mock Mixer →</a>
+        <button id="hubThemeBtn" class="btn btn-ghost" type="button">◐ Theme</button>
+      </div>
     </header>
 
-    <!-- Sidebar -->
-    <aside id="sidebar" class="sidebar" aria-label="Course Navigation">
-      <div class="sidebar-header">
-        <div class="brand-badge">UiTM · IML302</div>
-        <h1>Exhaustive Exam Bank</h1>
-        <p class="subtitle">Chapters 1–7 · 385 MCQs · 92 Structured · 1,305 Marks</p>
+    <section class="hub-summary">
+      <div class="overall-card hub-overall">
+        <div class="overall-row">
+          <strong>Total Quiz Progress (All 7 Chapters)</strong>
+          <strong id="hubOverallPct">0%</strong>
+        </div>
+        <div class="progress-track">
+          <div id="hubOverallBar" class="progress-fill" style="width: 0%"></div>
+        </div>
+        <div class="overall-meta" id="hubOverallMeta">0 / 385 MCQs correct · 0 answered</div>
       </div>
+      <button id="hubResetBtn" class="btn btn-danger-ghost" type="button">↺ Reset All Quiz Progress</button>
+    </section>
 
-      <div class="mode-switch" role="tablist" aria-label="Study Mode">
-        <button class="mode-btn active" data-mode="chapter" role="tab" aria-selected="true">
-          By Chapter
-        </button>
-        <button class="mode-btn" data-mode="all" role="tab" aria-selected="false">
-          All 385 MCQs
-        </button>
-        <button class="mode-btn" data-mode="mixer" role="tab" aria-selected="false">
-          Mock Mixer
-        </button>
-      </div>
-
-      <div class="sidebar-section">
-        <div class="section-label">Chapters (1–7)</div>
-        <nav id="chapterNav" class="chapter-nav"></nav>
-      </div>
-
-      <div class="sidebar-footer">
-        <div class="overall-card">
-          <div class="overall-row">
-            <span>Overall Progress</span>
-            <strong id="overallPercent">0%</strong>
-          </div>
-          <div class="progress-track">
-            <div id="overallBar" class="progress-fill" style="width: 0%"></div>
-          </div>
-          <div class="overall-meta" id="overallMeta">0 / 1,305 marks practiced</div>
-        </div>
-
-        <div class="footer-actions">
-          <button id="themeToggleBtn" class="btn btn-ghost btn-sm" type="button">
-            ◐ Theme
-          </button>
-          <button id="printBtn" class="btn btn-ghost btn-sm" type="button">
-            ⎙ Print
-          </button>
-          <button id="resetProgressBtn" class="btn btn-danger-ghost btn-sm" type="button">
-            ↺ Reset
-          </button>
-        </div>
-      </div>
-    </aside>
-
-    <div id="sidebarBackdrop" class="backdrop hidden"></div>
-
-    <!-- Main Content -->
-    <main class="main-content">
-      <!-- Sticky Top Dashboard -->
-      <section class="chapter-hero">
-        <div class="hero-top">
-          <div>
-            <div class="hero-pills">
-              <span id="heroChapterPill" class="pill pill-primary">Chapter 1</span>
-              <span id="heroCloPill" class="pill pill-neutral">CLO1</span>
-              <span id="heroMarksPill" class="pill pill-accent">200 Marks</span>
-            </div>
-            <h2 id="heroTitle">Introduction to Reference and Information Services</h2>
-          </div>
-
-          <div class="timer-box" aria-label="Study Timer">
-            <span id="timerDisplay" class="timer-display">00:00</span>
-            <div class="timer-controls">
-              <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button">Start</button>
-              <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button">Reset</button>
-            </div>
-          </div>
-        </div>
-
-        <div class="scoreboard">
-          <div class="stat-box">
-            <span class="stat-label">Section A (MCQ)</span>
-            <strong id="statSecA" class="stat-value">0 / 50</strong>
-            <span id="statSecASub" class="stat-sub">0 answered</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-label">Section B (Structured)</span>
-            <strong id="statSecB" class="stat-value">0 / 150</strong>
-            <span id="statSecBSub" class="stat-sub">0 / 15 graded</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-label">Total Score</span>
-            <strong id="statTotal" class="stat-value">0 / 200</strong>
-            <span id="statTotalPct" class="stat-sub">0% mastery</span>
-          </div>
-          <div class="stat-box">
-            <span class="stat-label">Flagged Items</span>
-            <strong id="statFlagged" class="stat-value">0</strong>
-            <span class="stat-sub">Marked for review</span>
-          </div>
-        </div>
-
-        <!-- Tabs -->
-        <div class="view-tabs" role="tablist">
-          <button class="tab-btn active" data-tab="secA" role="tab" aria-selected="true">
-            Section A: MCQs <span id="tabCountA" class="tab-badge">50</span>
-          </button>
-          <button class="tab-btn" data-tab="secB" role="tab" aria-selected="false">
-            Section B: Structured <span id="tabCountB" class="tab-badge">15</span>
-          </button>
-          <button class="tab-btn" data-tab="summary" role="tab" aria-selected="false">
-            Topic Breakdown &amp; Weak Spots
-          </button>
-        </div>
-      </section>
-
-      <!-- Mock Mixer Panel (shown when mode === 'mixer') -->
-      <section id="mixerPanel" class="mixer-panel hidden">
-        <div class="mixer-card">
-          <div class="mixer-header">
-            <div>
-              <h3>Custom Mock Exam Generator</h3>
-              <p>Build a timed simulation (e.g., Monday's 20 MCQ + 4 Structured format) or drill all missed/flagged questions across chapters.</p>
-            </div>
-            <button id="generateMockBtn" class="btn btn-primary" type="button">
-              Generate Mock Paper
-            </button>
-          </div>
-          <div class="mixer-grid">
-            <div class="mixer-field">
-              <label>Include Chapters</label>
-              <div id="mixerChapters" class="mixer-chapters"></div>
-            </div>
-            <div class="mixer-field">
-              <label for="mixerMcqCount">Section A MCQs</label>
-              <select id="mixerMcqCount" class="input">
-                <option value="20" selected>20 MCQs (20 Marks — Exam Standard)</option>
-                <option value="30">30 MCQs (30 Marks)</option>
-                <option value="50">50 MCQs (50 Marks)</option>
-                <option value="999">All Matching MCQs</option>
-              </select>
-            </div>
-            <div class="mixer-field">
-              <label for="mixerSecBCount">Section B Structured</label>
-              <select id="mixerSecBCount" class="input">
-                <option value="4" selected>4 Questions (40 Marks — Exam Standard)</option>
-                <option value="6">6 Questions (60 Marks)</option>
-                <option value="10">10 Questions (100 Marks)</option>
-                <option value="0">0 Questions (MCQ Only)</option>
-              </select>
-            </div>
-            <div class="mixer-field">
-              <label for="mixerSourceFilter">Question Pool</label>
-              <select id="mixerSourceFilter" class="input">
-                <option value="all" selected>All Questions (Random Sample)</option>
-                <option value="unanswered">Unanswered Questions Only</option>
-                <option value="missed">Wrong / Missed MCQs Only</option>
-                <option value="flagged">Flagged Items Only</option>
-              </select>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- SECTION A PANEL -->
-      <section id="panelSecA" class="panel">
-        <div class="toolbar">
-          <div class="toolbar-group">
-            <select id="topicFilterA" class="input input-sm" aria-label="Filter by topic">
-              <option value="all">All Topics</option>
-            </select>
-            <select id="statusFilterA" class="input input-sm" aria-label="Filter by status">
-              <option value="all">All Status</option>
-              <option value="unanswered">Unanswered</option>
-              <option value="correct">Correct</option>
-              <option value="wrong">Wrong / Missed</option>
-              <option value="flagged">Flagged</option>
-            </select>
-            <input id="searchA" class="input input-sm" type="search" placeholder="Search MCQs..." aria-label="Search MCQs" />
-          </div>
-
-          <div class="toolbar-group">
-            <label class="toggle-chip" title="Immediate feedback on click vs submit all at end">
-              <input id="instantModeChk" type="checkbox" checked />
-              <span>Instant Feedback</span>
-            </label>
-            <label class="toggle-chip" title="Interactive one-by-one quiz mode vs full list">
-              <input id="focusModeChk" type="checkbox" checked />
-              <span>Quiz Mode (1-by-1)</span>
-            </label>
-            <button id="shuffleABtn" class="btn btn-sm btn-secondary" type="button">⇄ Shuffle</button>
-            <button id="submitAllABtn" class="btn btn-sm btn-primary hidden" type="button">Grade Quiz</button>
-            <button id="resetChapterABtn" class="btn btn-sm btn-ghost" type="button">Reset Quiz</button>
-          </div>
-        </div>
-
-        <div id="focusNavA" class="focus-nav hidden">
-          <div class="focus-nav-row">
-            <button id="prevMcqBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
-            <span id="focusCounterA" class="focus-counter">Question 1 of 50</span>
-            <button id="nextMcqBtn" class="btn btn-sm btn-primary" type="button">Next Question →</button>
-          </div>
-          <div class="progress-track quiz-progress-track">
-            <div id="quizProgressBar" class="progress-fill" style="width: 0%"></div>
-          </div>
-        </div>
-
-        <div id="mcqList" class="question-list"></div>
-        <div id="quizCompleteCard" class="quiz-complete hidden"></div>
-      </section>
-
-      <!-- SECTION B PANEL -->
-      <section id="panelSecB" class="panel hidden">
-        <div class="toolbar">
-          <div class="toolbar-group">
-            <select id="statusFilterB" class="input input-sm" aria-label="Filter Section B">
-              <option value="all">All Questions</option>
-              <option value="ungraded">Ungraded</option>
-              <option value="graded">Self-Graded</option>
-              <option value="flagged">Flagged</option>
-            </select>
-            <input id="searchB" class="input input-sm" type="search" placeholder="Search Structured Qs..." aria-label="Search Structured Questions" />
-          </div>
-
-          <div class="toolbar-group">
-            <button id="revealAllBBtn" class="btn btn-sm btn-secondary" type="button">Reveal All Answers</button>
-            <button id="hideAllBBtn" class="btn btn-sm btn-ghost" type="button">Hide All Answers</button>
-            <button id="resetChapterBBtn" class="btn btn-sm btn-ghost" type="button">Clear B</button>
-          </div>
-        </div>
-
-        <div id="secBList" class="question-list"></div>
-      </section>
-
-      <!-- SUMMARY PANEL -->
-      <section id="panelSummary" class="panel hidden">
-        <div class="summary-grid">
-          <div class="card">
-            <h3>Topic-by-Topic Accuracy (Section A)</h3>
-            <p class="muted">Spot which subtopics inside this chapter need another pass before Monday.</p>
-            <div id="topicBreakdownList" class="topic-breakdown"></div>
-          </div>
-
-          <div class="card">
-            <h3>Quick Revision Actions</h3>
-            <p class="muted">Target only what you haven't mastered yet.</p>
-            <div class="action-stack">
-              <button id="drillWrongBtn" class="btn btn-primary" type="button">
-                Drill Wrong / Missed MCQs
-              </button>
-              <button id="drillFlaggedBtn" class="btn btn-secondary" type="button">
-                Review Flagged MCQs
-              </button>
-              <button id="jumpUngradedBBtn" class="btn btn-secondary" type="button">
-                Jump to Ungraded Section B Questions
-              </button>
-            </div>
-            <div class="source-note">
-              <strong>Source Paper:</strong> <span id="sourceFileName"></span>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
+    <section id="chapterCardsGrid" class="hub-grid"></section>
   </div>
 
-  <!-- Embedded offline-compatible dataset + JSON fallback -->
   <script src="data/exams.js"></script>
-  <script src="app.js"></script>
+  <script>
+    (() => {
+      const STORAGE_KEY = "iml302_exam_bank_v1";
+
+      function loadProgress() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const p = JSON.parse(raw);
+            return {
+              mcqAnswers: p.mcqAnswers || {},
+              mcqFlags: p.mcqFlags || {},
+              secBNotes: p.secBNotes || {},
+              secBScores: p.secBScores || {},
+              secBFlags: p.secBFlags || {},
+              theme: p.theme || "light",
+            };
+          }
+        } catch (_) {}
+        return { mcqAnswers: {}, mcqFlags: {}, secBNotes: {}, secBScores: {}, secBFlags: {}, theme: "light" };
+      }
+
+      let progress = loadProgress();
+
+      function saveProgress() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
+        } catch (_) {}
+      }
+
+      function applyTheme(theme) {
+        progress.theme = theme;
+        document.documentElement.setAttribute("data-theme", theme);
+        saveProgress();
+      }
+
+      function render(data) {
+        applyTheme(progress.theme || "light");
+        let totalCorrect = 0;
+        let totalAnswered = 0;
+        let totalMcqs = 0;
+
+        const grid = document.getElementById("chapterCardsGrid");
+        grid.innerHTML = data.chapters.map((ch) => {
+          let correct = 0;
+          let answered = 0;
+          let wrong = 0;
+          for (const q of ch.sectionA) {
+            const ans = progress.mcqAnswers[`c${ch.chapter}_a${q.number}`];
+            if (ans) {
+              answered += 1;
+              if (ans === q.answer) correct += 1;
+              else wrong += 1;
+            }
+          }
+          const count = ch.sectionA.length;
+          totalMcqs += count;
+          totalCorrect += correct;
+          totalAnswered += answered;
+          const pct = count ? Math.round((correct / count) * 100) : 0;
+
+          return `
+            <article class="hub-card">
+              <div class="hub-card-top">
+                <span class="pill pill-primary">Chapter ${ch.chapter}</span>
+                <span class="pill pill-neutral">${ch.clo}</span>
+                <span class="pill pill-accent">${count} MCQs</span>
+              </div>
+              <h3>${ch.title}</h3>
+              <p class="hub-card-topics">${ch.topics.length} topics · ${ch.topics.slice(0, 3).join(" · ")}${ch.topics.length > 3 ? " …" : ""}</p>
+              <div class="hub-card-progress">
+                <div class="overall-row">
+                  <span>Score: <strong>${correct} / ${count}</strong> (${pct}%)</span>
+                  <span class="muted">${answered} answered${wrong ? ` · ${wrong} wrong` : ""}</span>
+                </div>
+                <div class="mini-track">
+                  <div class="mini-fill" style="width: ${pct}%"></div>
+                </div>
+              </div>
+              <div class="hub-card-actions">
+                <a class="btn btn-primary" href="chapter-${ch.chapter}.html">
+                  ${answered > 0 ? `Continue Chapter ${ch.chapter} Quiz →` : `Start Chapter ${ch.chapter} Quiz →`}
+                </a>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        const overallPct = totalMcqs ? Math.round((totalCorrect / totalMcqs) * 100) : 0;
+        document.getElementById("hubOverallPct").textContent = `${overallPct}%`;
+        document.getElementById("hubOverallBar").style.width = `${overallPct}%`;
+        document.getElementById("hubOverallMeta").textContent = `${totalCorrect} / ${totalMcqs} MCQs correct · ${totalAnswered} answered`;
+      }
+
+      document.getElementById("hubThemeBtn").addEventListener("click", () => {
+        applyTheme(progress.theme === "dark" ? "light" : "dark");
+      });
+
+      document.getElementById("hubResetBtn").addEventListener("click", () => {
+        if (!confirm("Reset all MCQ quiz progress across Chapters 1–7?")) return;
+        progress.mcqAnswers = {};
+        progress.mcqFlags = {};
+        saveProgress();
+        if (window.IML302_EXAMS) render(window.IML302_EXAMS);
+      });
+
+      if (window.IML302_EXAMS) {
+        render(window.IML302_EXAMS);
+      } else {
+        fetch("data/exams.json")
+          .then((r) => r.json())
+          .then(render);
+      }
+    })();
+  </script>
 </body>
 </html>

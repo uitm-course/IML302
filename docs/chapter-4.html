@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IML302 Chapter 4 MCQ Quiz — Ready Reference Sources: Handbooks, Manuals & Directories</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-chapter="4">
+  <div class="quiz-page">
+    <header class="quiz-topbar">
+      <div class="topbar-left">
+        <a class="btn btn-sm btn-secondary" href="index.html">← All Chapters</a>
+        <a class="btn btn-sm btn-ghost" href="chapter-3.html">← Ch 3</a>
+        <a class="btn btn-sm btn-ghost" href="chapter-5.html">Ch 5 →</a>
+      </div>
+      <div class="topbar-right">
+        <a class="btn btn-sm btn-ghost" href="study-bank.html">Section B &amp; Mixer</a>
+        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
+      </div>
+    </header>
+
+    <section class="chapter-hero">
+      <div class="hero-top">
+        <div>
+          <div class="hero-pills">
+            <span class="pill pill-primary">Chapter 4 MCQ Quiz</span>
+            <span class="pill pill-neutral">CLO1</span>
+            <span class="pill pill-accent">60 Questions</span>
+          </div>
+          <h2>Ready Reference Sources: Handbooks, Manuals & Directories</h2>
+        </div>
+
+        <div class="timer-box" aria-label="Quiz Timer">
+          <span id="timerDisplay" class="timer-display">00:00</span>
+          <div class="timer-controls">
+            <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button">Start</button>
+            <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scoreboard quiz-scoreboard">
+        <div class="stat-box">
+          <span class="stat-label">Score</span>
+          <strong id="statScore" class="stat-value">0 / 60</strong>
+          <span id="statAnswered" class="stat-sub">0 / 60 answered</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Accuracy</span>
+          <strong id="statAccuracy" class="stat-value">0%</strong>
+          <span class="stat-sub">Of answered</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Not Correct</span>
+          <strong id="statWrong" class="stat-value">0</strong>
+          <span class="stat-sub">To review</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Mastery / Flagged</span>
+          <strong id="statMastery" class="stat-value">0%</strong>
+          <span class="stat-sub"><span id="statFlagged">0</span> flagged</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <select id="topicFilter" class="input input-sm" aria-label="Filter by topic">
+          <option value="all">All Topics</option>
+        </select>
+        <select id="statusFilter" class="input input-sm" aria-label="Filter by status">
+          <option value="all">All Status</option>
+          <option value="unanswered">Unanswered</option>
+          <option value="correct">Correct</option>
+          <option value="wrong">Not Correct</option>
+          <option value="flagged">Flagged</option>
+        </select>
+        <input id="searchInput" class="input input-sm" type="search" placeholder="Search Chapter 4 MCQs..." aria-label="Search MCQs" />
+      </div>
+
+      <div class="toolbar-group">
+        <label class="toggle-chip" title="Show all questions as a scrollable list">
+          <input id="listModeChk" type="checkbox" />
+          <span>List View</span>
+        </label>
+        <button id="shuffleBtn" class="btn btn-sm btn-secondary" type="button">⇄ Shuffle</button>
+        <button id="resetBtn" class="btn btn-sm btn-ghost" type="button">Reset Quiz</button>
+      </div>
+    </div>
+
+    <div id="focusNav" class="focus-nav">
+      <div class="focus-nav-row">
+        <button id="prevBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
+        <span id="focusCounter" class="focus-counter">Question 1 of 60</span>
+        <button id="nextBtn" class="btn btn-sm btn-primary" type="button">Next Question →</button>
+      </div>
+      <div class="progress-track quiz-progress-track">
+        <div id="quizProgressBar" class="progress-fill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div id="mcqList" class="question-list"></div>
+    <div id="quizCompleteCard" class="quiz-complete hidden"></div>
+  </div>
+
+  <script src="data/chapter-4.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>

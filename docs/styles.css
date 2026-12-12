@@ -1097,6 +1097,147 @@ code {
   z-index: 45;
 }
 
+.hub-back-link {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-decoration: none;
+  margin-bottom: 10px;
+}
+
+.hub-back-link:hover {
+  text-decoration: underline;
+}
+
+/* Chapter Hub & Standalone Chapter Quiz Pages */
+.hub-page,
+.quiz-page {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 24px 20px 56px;
+}
+
+.hub-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.hub-header h1 {
+  margin: 6px 0 6px;
+  font-size: 1.6rem;
+  line-height: 1.25;
+}
+
+.hub-header .subtitle {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.94rem;
+  max-width: 660px;
+}
+
+.hub-header-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hub-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.hub-overall {
+  flex: 1;
+  min-width: 260px;
+  margin-bottom: 0;
+}
+
+.hub-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 16px;
+}
+
+.hub-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px 20px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.hub-card-top {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.hub-card h3 {
+  margin: 0;
+  font-size: 1.06rem;
+  line-height: 1.35;
+}
+
+.hub-card-topics {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  flex: 1;
+}
+
+.hub-card-progress {
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 9px 11px;
+}
+
+.hub-card-actions {
+  display: flex;
+}
+
+.hub-card-actions .btn {
+  width: 100%;
+  text-decoration: none;
+}
+
+.quiz-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.topbar-left,
+.topbar-right {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.quiz-topbar a.btn,
+.quiz-complete-actions a.btn {
+  text-decoration: none;
+}
+
+.quiz-page .chapter-hero {
+  padding-bottom: 4px;
+}
+
 @media (max-width: 960px) {
   .mobile-bar {
     display: flex;

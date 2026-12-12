@@ -260,9 +260,140 @@ def build_all() -> dict:
     }
 
 
+def render_chapter_html(ch: dict) -> str:
+    """Render a standalone interactive MCQ quiz HTML page for one chapter."""
+    num = ch["chapter"]
+    title = ch["title"]
+    clo = ch["clo"]
+    mcq_count = ch["stats"]["mcqCount"]
+    prev_link = (
+        f'<a class="btn btn-sm btn-ghost" href="chapter-{num - 1}.html">← Ch {num - 1}</a>'
+        if num > 1
+        else ""
+    )
+    next_link = (
+        f'<a class="btn btn-sm btn-ghost" href="chapter-{num + 1}.html">Ch {num + 1} →</a>'
+        if num < 7
+        else ""
+    )
+    return f"""<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IML302 Chapter {num} MCQ Quiz — {title}</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-chapter="{num}">
+  <div class="quiz-page">
+    <header class="quiz-topbar">
+      <div class="topbar-left">
+        <a class="btn btn-sm btn-secondary" href="index.html">← All Chapters</a>
+        {prev_link}
+        {next_link}
+      </div>
+      <div class="topbar-right">
+        <a class="btn btn-sm btn-ghost" href="study-bank.html">Section B &amp; Mixer</a>
+        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
+      </div>
+    </header>
+
+    <section class="chapter-hero">
+      <div class="hero-top">
+        <div>
+          <div class="hero-pills">
+            <span class="pill pill-primary">Chapter {num} MCQ Quiz</span>
+            <span class="pill pill-neutral">{clo}</span>
+            <span class="pill pill-accent">{mcq_count} Questions</span>
+          </div>
+          <h2>{title}</h2>
+        </div>
+
+        <div class="timer-box" aria-label="Quiz Timer">
+          <span id="timerDisplay" class="timer-display">00:00</span>
+          <div class="timer-controls">
+            <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button">Start</button>
+            <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scoreboard quiz-scoreboard">
+        <div class="stat-box">
+          <span class="stat-label">Score</span>
+          <strong id="statScore" class="stat-value">0 / {mcq_count}</strong>
+          <span id="statAnswered" class="stat-sub">0 / {mcq_count} answered</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Accuracy</span>
+          <strong id="statAccuracy" class="stat-value">0%</strong>
+          <span class="stat-sub">Of answered</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Not Correct</span>
+          <strong id="statWrong" class="stat-value">0</strong>
+          <span class="stat-sub">To review</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Mastery / Flagged</span>
+          <strong id="statMastery" class="stat-value">0%</strong>
+          <span class="stat-sub"><span id="statFlagged">0</span> flagged</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <select id="topicFilter" class="input input-sm" aria-label="Filter by topic">
+          <option value="all">All Topics</option>
+        </select>
+        <select id="statusFilter" class="input input-sm" aria-label="Filter by status">
+          <option value="all">All Status</option>
+          <option value="unanswered">Unanswered</option>
+          <option value="correct">Correct</option>
+          <option value="wrong">Not Correct</option>
+          <option value="flagged">Flagged</option>
+        </select>
+        <input id="searchInput" class="input input-sm" type="search" placeholder="Search Chapter {num} MCQs..." aria-label="Search MCQs" />
+      </div>
+
+      <div class="toolbar-group">
+        <label class="toggle-chip" title="Show all questions as a scrollable list">
+          <input id="listModeChk" type="checkbox" />
+          <span>List View</span>
+        </label>
+        <button id="shuffleBtn" class="btn btn-sm btn-secondary" type="button">⇄ Shuffle</button>
+        <button id="resetBtn" class="btn btn-sm btn-ghost" type="button">Reset Quiz</button>
+      </div>
+    </div>
+
+    <div id="focusNav" class="focus-nav">
+      <div class="focus-nav-row">
+        <button id="prevBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
+        <span id="focusCounter" class="focus-counter">Question 1 of {mcq_count}</span>
+        <button id="nextBtn" class="btn btn-sm btn-primary" type="button">Next Question →</button>
+      </div>
+      <div class="progress-track quiz-progress-track">
+        <div id="quizProgressBar" class="progress-fill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div id="mcqList" class="question-list"></div>
+    <div id="quizCompleteCard" class="quiz-complete hidden"></div>
+  </div>
+
+  <script src="data/chapter-{num}.js"></script>
+  <script src="quiz.js"></script>
+</body>
+</html>
+"""
+
+
 def main() -> None:
     data = build_all()
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    docs_root = ROOT / "docs"
+
     json_path = OUT_DIR / "exams.json"
     js_path = OUT_DIR / "exams.js"
 
@@ -273,8 +404,32 @@ def main() -> None:
         f"window.IML302_EXAMS = {json_text};\n",
         encoding="utf-8",
     )
+
+    for ch in data["chapters"]:
+        num = ch["chapter"]
+        ch_payload = {
+            "chapter": ch["chapter"],
+            "title": ch["title"],
+            "shortTitle": ch["shortTitle"],
+            "clo": ch["clo"],
+            "stats": {
+                "mcqCount": ch["stats"]["mcqCount"],
+            },
+            "topics": ch["topics"],
+            "sectionA": ch["sectionA"],
+        }
+        ch_json = json.dumps(ch_payload, ensure_ascii=False, indent=2)
+        (OUT_DIR / f"chapter-{num}.json").write_text(ch_json, encoding="utf-8")
+        (OUT_DIR / f"chapter-{num}.js").write_text(
+            f"// Chapter {num} Section A MCQ Quiz Data\nwindow.IML302_CHAPTER = {ch_json};\n",
+            encoding="utf-8",
+        )
+        (docs_root / f"chapter-{num}.html").write_text(
+            render_chapter_html(ch), encoding="utf-8"
+        )
+
     print(
-        f"Generated {json_path} and {js_path}: "
+        f"Generated {json_path}, {js_path}, and 7 per-chapter quiz pages: "
         f"{data['summary']['chapterCount']} chapters, "
         f"{data['summary']['totalMcqs']} MCQs, "
         f"{data['summary']['totalSecB']} Sec B, "
