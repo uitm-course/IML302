@@ -1,13 +1,13 @@
 {
   "c4_a1": {
     "A": "Libraries continue to expand online database subscriptions rather than dropping them, as digital platforms power modern ready reference delivery.",
-    "C": "Ready reference sources support rapid fact-checking but do not eliminate the need for authoritative verification.",
+    "C": "Ready reference sources support rapid fact-checking but require librarians to verify currency and accuracy rather than skipping evaluation.",
     "D": "Print encyclopedias remain subject to standard copyright rules, which does not explain the digital-era rise of ready reference resources."
   },
   "c4_a2": {
-    "A": "Acquisitions, cataloging, and physical binding are behind-the-scenes technical tasks rather than ready reference service purposes.",
-    "C": "Interlibrary loan, fee-based brokering, and bibliotherapy are specialized library services outside the three stated ready reference uses.",
-    "D": "Shelf labeling, RFID tagging, and archival conservation are physical collection management tasks rather than ready reference uses."
+    "A": "Long-form monographs, novels, and personal diaries are narrative works rather than succinct ready reference service purposes.",
+    "C": "Equipment maintenance logs, software coding, and building repairs are technical operations rather than the three stated ready reference uses.",
+    "D": "Unverified blogs, raw census files, and archival binding are neither authoritative ready reference tools nor ready reference purposes."
   },
   "c4_a3": {
     "A": "Dictionaries and encyclopedias are outside the two primary categories focused on in Chapter 4.",
@@ -237,7 +237,7 @@
   "c4_a48": {
     "A": "Section 4.3.3 lists six directory criteria rather than four, and Uniqueness is a handbook criterion rather than the 7th criterion on Slide 26.",
     "C": "Section 4.3.3 lists six directory criteria rather than five, and Cost Recovery is not added on Slide 26.",
-    "D": "Section 4.3.3 lists six directory criteria rather than seven, and Bibliotherapy is unrelated to directory evaluation."
+    "D": "Section 4.3.3 lists six directory criteria rather than seven, and Uniqueness is a handbook criterion rather than the criterion added on Slide 26."
   },
   "c4_a49": {
     "A": "Paper quality and weight relate to physical Format rather than how directory entries are ordered under Arrangement.",

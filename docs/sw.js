@@ -1,4 +1,4 @@
-const CACHE_NAME = "iml302-prep-v6";
+const CACHE_NAME = "iml302-prep-v7";
 const ASSETS = [
   "./",
   "./index.html",

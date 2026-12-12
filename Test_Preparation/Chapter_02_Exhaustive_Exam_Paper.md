@@ -49,7 +49,7 @@ D) Microfilm reels and analog audio cassettes played solely on standalone librar
 A) Physical turnstile gates at library entrances  
 B) Manual circulation date stamps at the lending counter  
 C) Library proxy services that navigate licensing restrictions  
-D) Postal interlibrary loan shipping labels  
+D) Public search engine homepage bookmarks  
 
 **7.** According to Section 2.1, what ongoing role do electronic resources play as libraries respond to technological advancements?  
 A) They restrict library services to local walk-in borrowers only.  

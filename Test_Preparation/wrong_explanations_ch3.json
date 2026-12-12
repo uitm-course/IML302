@@ -157,7 +157,7 @@
   "c3_a32": {
     "A": "Keeping staff unaware of an evaluation characterizes unobtrusive testing, whereas obtrusive surveys have no element of surprise.",
     "C": "Using secret proxies to test factual accuracy describes unobtrusive evaluation rather than obtrusive user surveys.",
-    "D": "Tracking OPAC transaction logs evaluates catalog search behavior rather than conducting obtrusive patron surveys."
+    "D": "Tracking Online Public Access Catalog transaction logs evaluates catalog search behavior rather than conducting obtrusive patron surveys."
   },
   "c3_a33": {
     "A": "Ethical deception and lack of staff awareness are concerns of unobtrusive testing, not obtrusive user surveys.",
@@ -176,8 +176,8 @@
   },
   "c3_a36": {
     "A": "Secret mystery shoppers conduct covert factual inquiries rather than judging obtrusive videotaped interactions.",
-    "C": "Automated OPAC transaction logs record catalog queries and cannot evaluate videotaped interpersonal interactions.",
-    "D": "Commercial document suppliers do not evaluate internal videotaped library reference transactions."
+    "C": "Automated Online Public Access Catalog transaction logs record catalog queries and cannot evaluate videotaped interpersonal interactions.",
+    "D": "Commercial database vendors supply external electronic resources and do not evaluate internal videotaped library reference transactions."
   },
   "c3_a37": {
     "A": "Compiling reference statistics is the oldest and most widespread library tracking practice, not a recently invented digital replacement.",
@@ -196,7 +196,7 @@
   },
   "c3_a40": {
     "A": "Secret shopping tests factual accuracy and database cancellation manages budgets, neither of which trains communication skills.",
-    "C": "Deleting OPAC transaction logs removes diagnostic search data rather than practicing active listening or questioning.",
+    "C": "Deleting Online Public Access Catalog transaction logs removes diagnostic search data rather than practicing active listening or questioning.",
     "D": "Unsupervised budget audits review finances and do not build interpersonal reference communication skills."
   },
   "c3_a41": {

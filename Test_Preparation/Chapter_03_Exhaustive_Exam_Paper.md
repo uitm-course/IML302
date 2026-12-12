@@ -113,7 +113,7 @@ B) Completeness of records
 C) Ease of use and back-file availability  
 D) Number of physical chairs in the reference room  
 
-**17.** What technique is specifically listed on Slide 11 of the Chapter 3 Lecture Slides for evaluating an **Online Public Access Catalog (OPAC)**?  
+**17.** What technique is specifically listed on Slide 11 of the Chapter 3 Lecture Slides for evaluating an **Online Public Access Catalog**?  
 A) Mystery shopper telephone calls  
 B) Transaction log analysis  
 C) Videotaping peer judges  
@@ -208,7 +208,7 @@ D) Whether the catalog uses transaction log analysis, whether print books are bo
 A) Staff and users have no idea an evaluation is happening.  
 B) There is no element of surprise, and in most cases library staff conduct it directly.  
 C) It exclusively measures the accuracy of factual answers using secret proxies.  
-D) It only tracks OPAC transaction logs.  
+D) It only tracks Online Public Access Catalog transaction logs.  
 
 **33.** According to Slide 22 of the Lecture Slides, which **THREE (3)** weaknesses affect **Obtrusive User Surveys**?  
 A) High ethical deception, lack of staff consent, and zero factual scope  
@@ -231,8 +231,8 @@ D) To count physical books reshelved per month
 **36.** In **videotaped reference transactions** (Slide 23), who evaluates the effectiveness of the reference staff?  
 A) Secret mystery shoppers  
 B) Peer judges  
-C) Automated OPAC transaction logs  
-D) Commercial document suppliers  
+C) Automated Online Public Access Catalog transaction logs  
+D) Commercial database vendors  
 
 **37.** Which statement accurately describes **Compilation of Reference Statistics** (Slide 24)?  
 A) It is a recently developed digital technique that replaces all user surveys.  
@@ -255,7 +255,7 @@ D) They measure only qualitative emotional satisfaction.
 **40.** To enhance communication skills in reference transactions, Module Section 3.4.2 highlights staff training in **active listening, clear articulation, and appropriate questioning techniques** practiced through which methods?  
 A) Secret shopping and database cancellation  
 B) Role-playing exercises or peer feedback  
-C) OPAC transaction log deletion  
+C) Online Public Access Catalog transaction log deletion  
 D) Unsupervised budget audits  
 
 ### Level 3: Evaluation of Reference Services (Holistic Impact)
@@ -339,10 +339,10 @@ Explain what can be evaluated in reference services using the three-stage **Inpu
 (a) Compare the evaluation criteria for **Reference Collections (Print & Electronic)** across Module Section 3.4.1 (*Current Relevance, Accessibility, Adequacy*) and Slide 8 of the Lecture Slides (*Up-to-date, Use made of materials, Reputation in standard lists*), providing one grounded example or application for each criterion. *(6 Marks)*  
 (b) Explain the **size balance** required in a reference collection as presented on Slide 9, contrasting why a collection must be both **small enough** and **large enough** for effective reference service. *(4 Marks)*
 
-### Question 4: Level 1 — Evaluating Electronic Resources & OPACs (10 Marks)
+### Question 4: Level 1 — Evaluating Electronic Resources & Online Public Access Catalogs (10 Marks)
 (a) Explain **THREE (3)** core criteria for evaluating **Electronic Resources** from Module Section 3.4.1 (*Usability, Content Quality, and Technical Reliability*), incorporating Slide 10 elements (*content accuracy/scope/authority, database interface, access points, command structures, retrieval approaches, and support services*). *(5 Marks)*  
 (b) Identify the **FOUR (4)** specific factors from Slide 11 of the Lecture Slides that govern the **decision to replace printed sources with electronic sources**. *(2 Marks)*  
-(c) Explain how **transaction log analysis** (Slide 11) is used to evaluate an **Online Public Access Catalog (OPAC)** and what insights it reveals about user retrieval and system performance. *(3 Marks)*
+(c) Explain how **transaction log analysis** (Slide 11) is used to evaluate an **Online Public Access Catalog** and what insights it reveals about user retrieval and system performance. *(3 Marks)*
 
 ### Question 5: Level 1 — Evaluating Reference Staff (10 Marks)
 (a) Contrast the **TWO (2)** major criteria used in **personnel evaluation** of reference staff on Slides 12–14 (*Characteristics of the employee* vs. *Performance of the job itself*), giving **THREE (3)** examples of librarian characteristics from Slide 13 and explaining why they are difficult to measure objectively. *(4 Marks)*  
@@ -508,9 +508,9 @@ Analyze the **FOUR (4)** subsections of **Challenges in Evaluation** presented i
   2. Completeness of records
   3. Ease of use
   4. Back-file availability
-* **(c) OPAC Evaluation via Transaction Log Analysis (3m):**
-  * **Evaluation Approach (1.5m):** Transaction log analysis is the Slide 11 technique applied to evaluate an Online Public Access Catalog (OPAC) by examining recorded user search interactions.
-  * **Diagnostic Insights (1.5m):** Reveals actual search patterns, retrieval behavior, and potential navigation or indexing difficulties so the library can improve OPAC usability and resource discovery.
+* **(c) Online Public Access Catalog Evaluation via Transaction Log Analysis (3m):**
+  * **Evaluation Approach (1.5m):** Transaction log analysis is the Slide 11 technique applied to evaluate an Online Public Access Catalog by examining recorded user search interactions.
+  * **Diagnostic Insights (1.5m):** Reveals actual search patterns, retrieval behavior, and potential navigation or indexing difficulties so the library can improve Online Public Access Catalog usability and resource discovery.
 
 #### Question 5 (10 Marks)
 * **(a) Two Personnel Evaluation Criteria & Characteristics (4m):**

@@ -26,14 +26,14 @@ window.IML302_CHAPTER = {
       "options": {
         "A": "Because libraries have stopped subscribing to online databases",
         "B": "Because users increasingly demand immediate, authoritative, and dependable information",
-        "C": "Because ready reference sources eliminate the need for bibliographic verification",
+        "C": "Because ready reference sources eliminate the need to verify currency and accuracy",
         "D": "Because print encyclopedias are no longer subject to copyright"
       },
       "answer": "B",
       "explanation": "In the modern digital era, the significance of ready reference resources has magnified because users increasingly demand immediate, authoritative, and dependable information.",
       "wrongExplanations": {
         "A": "Libraries continue to expand online database subscriptions rather than dropping them, as digital platforms power modern ready reference delivery.",
-        "C": "Ready reference sources support rapid fact-checking but do not eliminate the need for authoritative verification.",
+        "C": "Ready reference sources support rapid fact-checking but require librarians to verify currency and accuracy rather than skipping evaluation.",
         "D": "Print encyclopedias remain subject to standard copyright rules, which does not explain the digital-era rise of ready reference resources."
       }
     },
@@ -42,17 +42,17 @@ window.IML302_CHAPTER = {
       "topic": "Introduction, Digital Era Transition & Malaysian Context",
       "question": "Ready reference sources are specifically designed to provide succinct, authoritative content primarily utilized for which **THREE (3)** purposes?",
       "options": {
-        "A": "Acquisitions, cataloging, and physical binding",
+        "A": "Long-form historical monographs, fictional novels, and personal diaries",
         "B": "Fact-checking, quick reference, and instructional support",
-        "C": "Interlibrary loan, fee-based brokering, and bibliotherapy",
-        "D": "Shelf labeling, RFID tagging, and archival conservation"
+        "C": "Equipment maintenance logs, software coding, and physical building repairs",
+        "D": "Unverified social blogs, raw census files, and physical archival binding"
       },
       "answer": "B",
       "explanation": "Section 4.1 explains that ready reference sources provide succinct, authoritative content commonly utilized for three core purposes: fact-checking, quick reference, and instructional support.",
       "wrongExplanations": {
-        "A": "Acquisitions, cataloging, and physical binding are behind-the-scenes technical tasks rather than ready reference service purposes.",
-        "C": "Interlibrary loan, fee-based brokering, and bibliotherapy are specialized library services outside the three stated ready reference uses.",
-        "D": "Shelf labeling, RFID tagging, and archival conservation are physical collection management tasks rather than ready reference uses."
+        "A": "Long-form monographs, novels, and personal diaries are narrative works rather than succinct ready reference service purposes.",
+        "C": "Equipment maintenance logs, software coding, and building repairs are technical operations rather than the three stated ready reference uses.",
+        "D": "Unverified blogs, raw census files, and archival binding are neither authoritative ready reference tools nor ready reference purposes."
       }
     },
     {
@@ -873,14 +873,14 @@ window.IML302_CHAPTER = {
         "A": "4 in Module; Uniqueness added on Slide 26",
         "B": "6 in Module (*Arrangement, Currency, Scope, Comprehensiveness, Accuracy, Format*); **Indexes** is added as the 7th criterion on Slide 26",
         "C": "5 in Module; Cost Recovery added on Slide 26",
-        "D": "7 in Module; Bibliotherapy added on Slide 26"
+        "D": "7 in Module; Uniqueness added on Slide 26"
       },
       "answer": "B",
       "explanation": "Section 4.3.3 lists six directory evaluation criteria (Arrangement, Currency, Scope, Comprehensiveness, Accuracy, Format), and Slide 26 adds Indexes as the seventh criterion.",
       "wrongExplanations": {
         "A": "Section 4.3.3 lists six directory criteria rather than four, and Uniqueness is a handbook criterion rather than the 7th criterion on Slide 26.",
         "C": "Section 4.3.3 lists six directory criteria rather than five, and Cost Recovery is not added on Slide 26.",
-        "D": "Section 4.3.3 lists six directory criteria rather than seven, and Bibliotherapy is unrelated to directory evaluation."
+        "D": "Section 4.3.3 lists six directory criteria rather than seven, and Uniqueness is a handbook criterion rather than the criterion added on Slide 26."
       }
     },
     {

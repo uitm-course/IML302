@@ -18,14 +18,14 @@
 **1.** In the modern digital era, why has the significance of ready reference resources magnified?  
 A) Because libraries have stopped subscribing to online databases  
 B) Because users increasingly demand immediate, authoritative, and dependable information  
-C) Because ready reference sources eliminate the need for bibliographic verification  
+C) Because ready reference sources eliminate the need to verify currency and accuracy  
 D) Because print encyclopedias are no longer subject to copyright  
 
 **2.** Ready reference sources are specifically designed to provide succinct, authoritative content primarily utilized for which **THREE (3)** purposes?  
-A) Acquisitions, cataloging, and physical binding  
+A) Long-form historical monographs, fictional novels, and personal diaries  
 B) Fact-checking, quick reference, and instructional support  
-C) Interlibrary loan, fee-based brokering, and bibliotherapy  
-D) Shelf labeling, RFID tagging, and archival conservation  
+C) Equipment maintenance logs, software coding, and physical building repairs  
+D) Unverified social blogs, raw census files, and physical archival binding  
 
 **3.** Which two primary categories of ready reference sources form the core focus of **Chapter 4**?  
 A) Dictionaries and Encyclopedias  
@@ -308,7 +308,7 @@ D) Published exclusively by pharmaceutical firms; *The Physicians' Desk Referenc
 A) 4 in Module; Uniqueness added on Slide 26  
 B) 6 in Module (*Arrangement, Currency, Scope, Comprehensiveness, Accuracy, Format*); **Indexes** is added as the 7th criterion on Slide 26  
 C) 5 in Module; Cost Recovery added on Slide 26  
-D) 7 in Module; Bibliotherapy added on Slide 26  
+D) 7 in Module; Uniqueness added on Slide 26  
 
 **49.** Under **Arrangement** (Slide 23), what should a librarian check to determine whether access to directory information will be simple or difficult?  
 A) Whether the paper is glossy and heavy  

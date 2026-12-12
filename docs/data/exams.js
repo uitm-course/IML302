@@ -762,7 +762,7 @@ window.IML302_EXAMS = {
           "topic": "History of Information Services",
           "question": "Reference service originated in the **second half of the 19th century** partly in response to which major societal development?",
           "options": {
-            "A": "The invention of the World Wide Web",
+            "A": "Online Ask A Librarian email desks",
             "B": "The spread of education",
             "C": "The launch of Facebook and Twitter",
             "D": "Commercial document delivery companies"
@@ -770,7 +770,7 @@ window.IML302_EXAMS = {
           "answer": "B",
           "explanation": "Reference service originated in the second half of the 19th century partly in response to the spread of education.",
           "wrongExplanations": {
-            "A": "The Internet and World Wide Web belong to the present century era of reference transformation rather than the 19th-century origins of reference service.",
+            "A": "Online Ask A Librarian email services began in the late 1980s and 1990s rather than sparking 19th-century reference services.",
             "C": "Social media platforms like Facebook and Twitter emerged in the modern electronic reference era, long after the second half of the 19th century.",
             "D": "Commercial document delivery services supplemented interlibrary loan in modern reference work rather than sparking 19th-century reference services."
           }
@@ -854,14 +854,14 @@ window.IML302_EXAMS = {
           "options": {
             "A": "With social media platforms",
             "B": "With computer-assisted typesetting and printing, where indexing/abstracting publishers created **magnetic tapes** to drive printers",
-            "C": "With smartphone OPAC apps",
+            "C": "With Ask A Librarian web chat apps",
             "D": "With email reference desks in 1960"
           },
           "answer": "B",
           "explanation": "The history of electronic resources for reference services began with computer-assisted typesetting and printing, where indexing and abstracting publishers created magnetic tapes that computers could later read and search.",
           "wrongExplanations": {
             "A": "Social media platforms like Facebook and Twitter are recent channels for serving remote users rather than the origin of electronic reference resources.",
-            "C": "Smartphone OPAC apps are modern mobile interfaces rather than the early computer-assisted typesetting origins of electronic reference.",
+            "C": "Ask A Librarian web services began in the late 1980s and early 1990s rather than the early computer-assisted typesetting origins of electronic reference.",
             "D": "Email reference services began in academic libraries in the late 1980s (dating back to 1986), not in 1960."
           }
         },
@@ -1332,14 +1332,14 @@ window.IML302_EXAMS = {
             "A": "Physical turnstile gates at library entrances",
             "B": "Manual circulation date stamps at the lending counter",
             "C": "Library proxy services that navigate licensing restrictions",
-            "D": "Postal interlibrary loan shipping labels"
+            "D": "Public search engine homepage bookmarks"
           },
           "answer": "C",
           "explanation": "Section 2.1 explains that remote access to electronic resources is underpinned by library proxy services that navigate licensing restrictions for faculty, students, and staff.",
           "wrongExplanations": {
             "A": "Physical turnstile gates control building entry at library doors and cannot authenticate off-campus users through publisher licensing.",
             "B": "Manual circulation date stamps record due dates on physical items rather than providing remote authentication to electronic collections.",
-            "D": "Postal interlibrary loan shipping labels move physical volumes between institutions rather than unlocking licensed digital databases."
+            "D": "Public search engine homepage bookmarks link to open web search tools and cannot authenticate remote users through publisher licensing."
           }
         },
         {
@@ -1483,7 +1483,7 @@ window.IML302_EXAMS = {
           "wrongExplanations": {
             "A": "Save User's Time focuses on advanced search filters locating items quickly rather than hyperlinked bibliographies and multimedia tools.",
             "B": "Less Bulky than Paper pertains to physical storage reduction rather than searchable text, hyperlinks, and integrated social media.",
-            "C": "Online Users Tracking measures patron usage patterns via analytics rather than enriching resources with interactive tools."
+            "C": "Online Users Tracking measures online user behavior data rather than enriching resources with interactive tools."
           }
         },
         {
@@ -2960,7 +2960,7 @@ window.IML302_EXAMS = {
         {
           "number": 17,
           "topic": "Level 1: Evaluation of Resources (Collections, Electronic Sources & Staff)",
-          "question": "What technique is specifically listed on Slide 11 of the Chapter 3 Lecture Slides for evaluating an **Online Public Access Catalog (OPAC)**?",
+          "question": "What technique is specifically listed on Slide 11 of the Chapter 3 Lecture Slides for evaluating an **Online Public Access Catalog**?",
           "options": {
             "A": "Mystery shopper telephone calls",
             "B": "Transaction log analysis",
@@ -2968,7 +2968,7 @@ window.IML302_EXAMS = {
             "D": "Pre- and post-workshop quizzes"
           },
           "answer": "B",
-          "explanation": "Slide 11 explicitly specifies transaction log analysis for evaluating an online public access catalog (OPAC).",
+          "explanation": "Slide 11 explicitly specifies transaction log analysis for evaluating an Online Public Access Catalog.",
           "wrongExplanations": {
             "A": "Mystery shopper telephone calls evaluate live staff factual accuracy at Level 2 rather than catalog search logs.",
             "C": "Videotaping peer judges applies to observing interpersonal reference interactions, not evaluating an online public access catalog.",
@@ -3235,14 +3235,14 @@ window.IML302_EXAMS = {
             "A": "Staff and users have no idea an evaluation is happening.",
             "B": "There is no element of surprise, and in most cases library staff conduct it directly.",
             "C": "It exclusively measures the accuracy of factual answers using secret proxies.",
-            "D": "It only tracks OPAC transaction logs."
+            "D": "It only tracks Online Public Access Catalog transaction logs."
           },
           "answer": "B",
           "explanation": "Slide 21 characterizes obtrusive user surveys as having no element of surprise and being conducted directly by library staff in most cases.",
           "wrongExplanations": {
             "A": "Keeping staff unaware of an evaluation characterizes unobtrusive testing, whereas obtrusive surveys have no element of surprise.",
             "C": "Using secret proxies to test factual accuracy describes unobtrusive evaluation rather than obtrusive user surveys.",
-            "D": "Tracking OPAC transaction logs evaluates catalog search behavior rather than conducting obtrusive patron surveys."
+            "D": "Tracking Online Public Access Catalog transaction logs evaluates catalog search behavior rather than conducting obtrusive patron surveys."
           }
         },
         {
@@ -3306,15 +3306,15 @@ window.IML302_EXAMS = {
           "options": {
             "A": "Secret mystery shoppers",
             "B": "Peer judges",
-            "C": "Automated OPAC transaction logs",
-            "D": "Commercial document suppliers"
+            "C": "Automated Online Public Access Catalog transaction logs",
+            "D": "Commercial database vendors"
           },
           "answer": "B",
           "explanation": "Slide 23 specifies that in videotaped reference transactions, the effectiveness of reference staff is evaluated by peer judges.",
           "wrongExplanations": {
             "A": "Secret mystery shoppers conduct covert factual inquiries rather than judging obtrusive videotaped interactions.",
-            "C": "Automated OPAC transaction logs record catalog queries and cannot evaluate videotaped interpersonal interactions.",
-            "D": "Commercial document suppliers do not evaluate internal videotaped library reference transactions."
+            "C": "Automated Online Public Access Catalog transaction logs record catalog queries and cannot evaluate videotaped interpersonal interactions.",
+            "D": "Commercial database vendors supply external electronic resources and do not evaluate internal videotaped library reference transactions."
           }
         },
         {
@@ -3378,14 +3378,14 @@ window.IML302_EXAMS = {
           "options": {
             "A": "Secret shopping and database cancellation",
             "B": "Role-playing exercises or peer feedback",
-            "C": "OPAC transaction log deletion",
+            "C": "Online Public Access Catalog transaction log deletion",
             "D": "Unsupervised budget audits"
           },
           "answer": "B",
           "explanation": "Section 3.4.2 highlights practicing active listening, clear articulation, and appropriate questioning techniques through role-playing exercises or peer feedback.",
           "wrongExplanations": {
             "A": "Secret shopping tests factual accuracy and database cancellation manages budgets, neither of which trains communication skills.",
-            "C": "Deleting OPAC transaction logs removes diagnostic search data rather than practicing active listening or questioning.",
+            "C": "Deleting Online Public Access Catalog transaction logs removes diagnostic search data rather than practicing active listening or questioning.",
             "D": "Unsupervised budget audits review finances and do not build interpersonal reference communication skills."
           }
         },
@@ -3628,10 +3628,10 @@ window.IML302_EXAMS = {
         },
         {
           "number": 4,
-          "title": "Level 1 — Evaluating Electronic Resources & OPACs",
+          "title": "Level 1 — Evaluating Electronic Resources & Online Public Access Catalogs",
           "marks": 10,
-          "body": "(a) Explain **THREE (3)** core criteria for evaluating **Electronic Resources** from Module Section 3.4.1 (*Usability, Content Quality, and Technical Reliability*), incorporating Slide 10 elements (*content accuracy/scope/authority, database interface, access points, command structures, retrieval approaches, and support services*). *(5 Marks)*  \n(b) Identify the **FOUR (4)** specific factors from Slide 11 of the Lecture Slides that govern the **decision to replace printed sources with electronic sources**. *(2 Marks)*  \n(c) Explain how **transaction log analysis** (Slide 11) is used to evaluate an **Online Public Access Catalog (OPAC)** and what insights it reveals about user retrieval and system performance. *(3 Marks)*",
-          "modelAnswer": "* **(a) Three Criteria for Electronic Resources (5m):**\n  * **Usability (1.75m):** Interface and design should facilitate easy use, evaluated via usability testing sessions observing users navigating resources to spot confusion; incorporates Slide 10 aspects of *interface, access points, command structures, retrieval approaches, and support services*.\n  * **Content Quality (1.75m):** Evaluating *accuracy, scope, authority, and comprehensiveness* of database content by comparing it against recognized benchmarks within relevant academic or professional fields.\n  * **Technical Reliability (1.5m):** Regularly assessing *speed of access, reliability of links, and frequency of downtime*, and working with vendors to resolve technical issues.\n* **(b) Replacing Print with Electronic — Four Factors from Slide 11 (2m — 0.5m each):**\n  1. Cost\n  2. Completeness of records\n  3. Ease of use\n  4. Back-file availability\n* **(c) OPAC Evaluation via Transaction Log Analysis (3m):**\n  * **Evaluation Approach (1.5m):** Transaction log analysis is the Slide 11 technique applied to evaluate an Online Public Access Catalog (OPAC) by examining recorded user search interactions.\n  * **Diagnostic Insights (1.5m):** Reveals actual search patterns, retrieval behavior, and potential navigation or indexing difficulties so the library can improve OPAC usability and resource discovery.",
+          "body": "(a) Explain **THREE (3)** core criteria for evaluating **Electronic Resources** from Module Section 3.4.1 (*Usability, Content Quality, and Technical Reliability*), incorporating Slide 10 elements (*content accuracy/scope/authority, database interface, access points, command structures, retrieval approaches, and support services*). *(5 Marks)*  \n(b) Identify the **FOUR (4)** specific factors from Slide 11 of the Lecture Slides that govern the **decision to replace printed sources with electronic sources**. *(2 Marks)*  \n(c) Explain how **transaction log analysis** (Slide 11) is used to evaluate an **Online Public Access Catalog** and what insights it reveals about user retrieval and system performance. *(3 Marks)*",
+          "modelAnswer": "* **(a) Three Criteria for Electronic Resources (5m):**\n  * **Usability (1.75m):** Interface and design should facilitate easy use, evaluated via usability testing sessions observing users navigating resources to spot confusion; incorporates Slide 10 aspects of *interface, access points, command structures, retrieval approaches, and support services*.\n  * **Content Quality (1.75m):** Evaluating *accuracy, scope, authority, and comprehensiveness* of database content by comparing it against recognized benchmarks within relevant academic or professional fields.\n  * **Technical Reliability (1.5m):** Regularly assessing *speed of access, reliability of links, and frequency of downtime*, and working with vendors to resolve technical issues.\n* **(b) Replacing Print with Electronic — Four Factors from Slide 11 (2m — 0.5m each):**\n  1. Cost\n  2. Completeness of records\n  3. Ease of use\n  4. Back-file availability\n* **(c) Online Public Access Catalog Evaluation via Transaction Log Analysis (3m):**\n  * **Evaluation Approach (1.5m):** Transaction log analysis is the Slide 11 technique applied to evaluate an Online Public Access Catalog by examining recorded user search interactions.\n  * **Diagnostic Insights (1.5m):** Reveals actual search patterns, retrieval behavior, and potential navigation or indexing difficulties so the library can improve Online Public Access Catalog usability and resource discovery.",
           "rubric": [
             {
               "label": "(a) Three Criteria for Electronic Resources (5m)",
@@ -3642,7 +3642,7 @@ window.IML302_EXAMS = {
               "marks": 2.0
             },
             {
-              "label": "(c) OPAC Evaluation via Transaction Log Analysis (3m)",
+              "label": "(c) Online Public Access Catalog Evaluation via Transaction Log Analysis (3m)",
               "marks": 3.0
             }
           ]
@@ -3904,14 +3904,14 @@ window.IML302_EXAMS = {
           "options": {
             "A": "Because libraries have stopped subscribing to online databases",
             "B": "Because users increasingly demand immediate, authoritative, and dependable information",
-            "C": "Because ready reference sources eliminate the need for bibliographic verification",
+            "C": "Because ready reference sources eliminate the need to verify currency and accuracy",
             "D": "Because print encyclopedias are no longer subject to copyright"
           },
           "answer": "B",
           "explanation": "In the modern digital era, the significance of ready reference resources has magnified because users increasingly demand immediate, authoritative, and dependable information.",
           "wrongExplanations": {
             "A": "Libraries continue to expand online database subscriptions rather than dropping them, as digital platforms power modern ready reference delivery.",
-            "C": "Ready reference sources support rapid fact-checking but do not eliminate the need for authoritative verification.",
+            "C": "Ready reference sources support rapid fact-checking but require librarians to verify currency and accuracy rather than skipping evaluation.",
             "D": "Print encyclopedias remain subject to standard copyright rules, which does not explain the digital-era rise of ready reference resources."
           }
         },
@@ -3920,17 +3920,17 @@ window.IML302_EXAMS = {
           "topic": "Introduction, Digital Era Transition & Malaysian Context",
           "question": "Ready reference sources are specifically designed to provide succinct, authoritative content primarily utilized for which **THREE (3)** purposes?",
           "options": {
-            "A": "Acquisitions, cataloging, and physical binding",
+            "A": "Long-form historical monographs, fictional novels, and personal diaries",
             "B": "Fact-checking, quick reference, and instructional support",
-            "C": "Interlibrary loan, fee-based brokering, and bibliotherapy",
-            "D": "Shelf labeling, RFID tagging, and archival conservation"
+            "C": "Equipment maintenance logs, software coding, and physical building repairs",
+            "D": "Unverified social blogs, raw census files, and physical archival binding"
           },
           "answer": "B",
           "explanation": "Section 4.1 explains that ready reference sources provide succinct, authoritative content commonly utilized for three core purposes: fact-checking, quick reference, and instructional support.",
           "wrongExplanations": {
-            "A": "Acquisitions, cataloging, and physical binding are behind-the-scenes technical tasks rather than ready reference service purposes.",
-            "C": "Interlibrary loan, fee-based brokering, and bibliotherapy are specialized library services outside the three stated ready reference uses.",
-            "D": "Shelf labeling, RFID tagging, and archival conservation are physical collection management tasks rather than ready reference uses."
+            "A": "Long-form monographs, novels, and personal diaries are narrative works rather than succinct ready reference service purposes.",
+            "C": "Equipment maintenance logs, software coding, and building repairs are technical operations rather than the three stated ready reference uses.",
+            "D": "Unverified blogs, raw census files, and archival binding are neither authoritative ready reference tools nor ready reference purposes."
           }
         },
         {
@@ -4751,14 +4751,14 @@ window.IML302_EXAMS = {
             "A": "4 in Module; Uniqueness added on Slide 26",
             "B": "6 in Module (*Arrangement, Currency, Scope, Comprehensiveness, Accuracy, Format*); **Indexes** is added as the 7th criterion on Slide 26",
             "C": "5 in Module; Cost Recovery added on Slide 26",
-            "D": "7 in Module; Bibliotherapy added on Slide 26"
+            "D": "7 in Module; Uniqueness added on Slide 26"
           },
           "answer": "B",
           "explanation": "Section 4.3.3 lists six directory evaluation criteria (Arrangement, Currency, Scope, Comprehensiveness, Accuracy, Format), and Slide 26 adds Indexes as the seventh criterion.",
           "wrongExplanations": {
             "A": "Section 4.3.3 lists six directory criteria rather than four, and Uniqueness is a handbook criterion rather than the 7th criterion on Slide 26.",
             "C": "Section 4.3.3 lists six directory criteria rather than five, and Cost Recovery is not added on Slide 26.",
-            "D": "Section 4.3.3 lists six directory criteria rather than seven, and Bibliotherapy is unrelated to directory evaluation."
+            "D": "Section 4.3.3 lists six directory criteria rather than seven, and Uniqueness is a handbook criterion rather than the criterion added on Slide 26."
           }
         },
         {

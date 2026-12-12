@@ -114,14 +114,14 @@ window.IML302_CHAPTER = {
         "A": "Physical turnstile gates at library entrances",
         "B": "Manual circulation date stamps at the lending counter",
         "C": "Library proxy services that navigate licensing restrictions",
-        "D": "Postal interlibrary loan shipping labels"
+        "D": "Public search engine homepage bookmarks"
       },
       "answer": "C",
       "explanation": "Section 2.1 explains that remote access to electronic resources is underpinned by library proxy services that navigate licensing restrictions for faculty, students, and staff.",
       "wrongExplanations": {
         "A": "Physical turnstile gates control building entry at library doors and cannot authenticate off-campus users through publisher licensing.",
         "B": "Manual circulation date stamps record due dates on physical items rather than providing remote authentication to electronic collections.",
-        "D": "Postal interlibrary loan shipping labels move physical volumes between institutions rather than unlocking licensed digital databases."
+        "D": "Public search engine homepage bookmarks link to open web search tools and cannot authenticate remote users through publisher licensing."
       }
     },
     {
@@ -265,7 +265,7 @@ window.IML302_CHAPTER = {
       "wrongExplanations": {
         "A": "Save User's Time focuses on advanced search filters locating items quickly rather than hyperlinked bibliographies and multimedia tools.",
         "B": "Less Bulky than Paper pertains to physical storage reduction rather than searchable text, hyperlinks, and integrated social media.",
-        "C": "Online Users Tracking measures patron usage patterns via analytics rather than enriching resources with interactive tools."
+        "C": "Online Users Tracking measures online user behavior data rather than enriching resources with interactive tools."
       }
     },
     {

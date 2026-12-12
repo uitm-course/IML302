@@ -307,7 +307,7 @@ window.IML302_CHAPTER = {
     {
       "number": 17,
       "topic": "Level 1: Evaluation of Resources (Collections, Electronic Sources & Staff)",
-      "question": "What technique is specifically listed on Slide 11 of the Chapter 3 Lecture Slides for evaluating an **Online Public Access Catalog (OPAC)**?",
+      "question": "What technique is specifically listed on Slide 11 of the Chapter 3 Lecture Slides for evaluating an **Online Public Access Catalog**?",
       "options": {
         "A": "Mystery shopper telephone calls",
         "B": "Transaction log analysis",
@@ -315,7 +315,7 @@ window.IML302_CHAPTER = {
         "D": "Pre- and post-workshop quizzes"
       },
       "answer": "B",
-      "explanation": "Slide 11 explicitly specifies transaction log analysis for evaluating an online public access catalog (OPAC).",
+      "explanation": "Slide 11 explicitly specifies transaction log analysis for evaluating an Online Public Access Catalog.",
       "wrongExplanations": {
         "A": "Mystery shopper telephone calls evaluate live staff factual accuracy at Level 2 rather than catalog search logs.",
         "C": "Videotaping peer judges applies to observing interpersonal reference interactions, not evaluating an online public access catalog.",
@@ -582,14 +582,14 @@ window.IML302_CHAPTER = {
         "A": "Staff and users have no idea an evaluation is happening.",
         "B": "There is no element of surprise, and in most cases library staff conduct it directly.",
         "C": "It exclusively measures the accuracy of factual answers using secret proxies.",
-        "D": "It only tracks OPAC transaction logs."
+        "D": "It only tracks Online Public Access Catalog transaction logs."
       },
       "answer": "B",
       "explanation": "Slide 21 characterizes obtrusive user surveys as having no element of surprise and being conducted directly by library staff in most cases.",
       "wrongExplanations": {
         "A": "Keeping staff unaware of an evaluation characterizes unobtrusive testing, whereas obtrusive surveys have no element of surprise.",
         "C": "Using secret proxies to test factual accuracy describes unobtrusive evaluation rather than obtrusive user surveys.",
-        "D": "Tracking OPAC transaction logs evaluates catalog search behavior rather than conducting obtrusive patron surveys."
+        "D": "Tracking Online Public Access Catalog transaction logs evaluates catalog search behavior rather than conducting obtrusive patron surveys."
       }
     },
     {
@@ -653,15 +653,15 @@ window.IML302_CHAPTER = {
       "options": {
         "A": "Secret mystery shoppers",
         "B": "Peer judges",
-        "C": "Automated OPAC transaction logs",
-        "D": "Commercial document suppliers"
+        "C": "Automated Online Public Access Catalog transaction logs",
+        "D": "Commercial database vendors"
       },
       "answer": "B",
       "explanation": "Slide 23 specifies that in videotaped reference transactions, the effectiveness of reference staff is evaluated by peer judges.",
       "wrongExplanations": {
         "A": "Secret mystery shoppers conduct covert factual inquiries rather than judging obtrusive videotaped interactions.",
-        "C": "Automated OPAC transaction logs record catalog queries and cannot evaluate videotaped interpersonal interactions.",
-        "D": "Commercial document suppliers do not evaluate internal videotaped library reference transactions."
+        "C": "Automated Online Public Access Catalog transaction logs record catalog queries and cannot evaluate videotaped interpersonal interactions.",
+        "D": "Commercial database vendors supply external electronic resources and do not evaluate internal videotaped library reference transactions."
       }
     },
     {
@@ -725,14 +725,14 @@ window.IML302_CHAPTER = {
       "options": {
         "A": "Secret shopping and database cancellation",
         "B": "Role-playing exercises or peer feedback",
-        "C": "OPAC transaction log deletion",
+        "C": "Online Public Access Catalog transaction log deletion",
         "D": "Unsupervised budget audits"
       },
       "answer": "B",
       "explanation": "Section 3.4.2 highlights practicing active listening, clear articulation, and appropriate questioning techniques through role-playing exercises or peer feedback.",
       "wrongExplanations": {
         "A": "Secret shopping tests factual accuracy and database cancellation manages budgets, neither of which trains communication skills.",
-        "C": "Deleting OPAC transaction logs removes diagnostic search data rather than practicing active listening or questioning.",
+        "C": "Deleting Online Public Access Catalog transaction logs removes diagnostic search data rather than practicing active listening or questioning.",
         "D": "Unsupervised budget audits review finances and do not build interpersonal reference communication skills."
       }
     },

@@ -27,7 +27,7 @@
   "c2_a6": {
     "A": "Physical turnstile gates control building entry at library doors and cannot authenticate off-campus users through publisher licensing.",
     "B": "Manual circulation date stamps record due dates on physical items rather than providing remote authentication to electronic collections.",
-    "D": "Postal interlibrary loan shipping labels move physical volumes between institutions rather than unlocking licensed digital databases."
+    "D": "Public search engine homepage bookmarks link to open web search tools and cannot authenticate remote users through publisher licensing."
   },
   "c2_a7": {
     "A": "Electronic resources broaden library access globally rather than restricting services solely to local walk-in borrowers.",
@@ -67,7 +67,7 @@
   "c2_a14": {
     "A": "Save User's Time focuses on advanced search filters locating items quickly rather than hyperlinked bibliographies and multimedia tools.",
     "B": "Less Bulky than Paper pertains to physical storage reduction rather than searchable text, hyperlinks, and integrated social media.",
-    "C": "Online Users Tracking measures patron usage patterns via analytics rather than enriching resources with interactive tools."
+    "C": "Online Users Tracking measures online user behavior data rather than enriching resources with interactive tools."
   },
   "c2_a15": {
     "B": "Buying and Selling on the WWW refers to online acquisition and divestment of collections rather than rapid keyword and subject searching.",

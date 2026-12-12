@@ -742,7 +742,7 @@ window.IML302_CHAPTER = {
       "topic": "History of Information Services",
       "question": "Reference service originated in the **second half of the 19th century** partly in response to which major societal development?",
       "options": {
-        "A": "The invention of the World Wide Web",
+        "A": "Online Ask A Librarian email desks",
         "B": "The spread of education",
         "C": "The launch of Facebook and Twitter",
         "D": "Commercial document delivery companies"
@@ -750,7 +750,7 @@ window.IML302_CHAPTER = {
       "answer": "B",
       "explanation": "Reference service originated in the second half of the 19th century partly in response to the spread of education.",
       "wrongExplanations": {
-        "A": "The Internet and World Wide Web belong to the present century era of reference transformation rather than the 19th-century origins of reference service.",
+        "A": "Online Ask A Librarian email services began in the late 1980s and 1990s rather than sparking 19th-century reference services.",
         "C": "Social media platforms like Facebook and Twitter emerged in the modern electronic reference era, long after the second half of the 19th century.",
         "D": "Commercial document delivery services supplemented interlibrary loan in modern reference work rather than sparking 19th-century reference services."
       }
@@ -834,14 +834,14 @@ window.IML302_CHAPTER = {
       "options": {
         "A": "With social media platforms",
         "B": "With computer-assisted typesetting and printing, where indexing/abstracting publishers created **magnetic tapes** to drive printers",
-        "C": "With smartphone OPAC apps",
+        "C": "With Ask A Librarian web chat apps",
         "D": "With email reference desks in 1960"
       },
       "answer": "B",
       "explanation": "The history of electronic resources for reference services began with computer-assisted typesetting and printing, where indexing and abstracting publishers created magnetic tapes that computers could later read and search.",
       "wrongExplanations": {
         "A": "Social media platforms like Facebook and Twitter are recent channels for serving remote users rather than the origin of electronic reference resources.",
-        "C": "Smartphone OPAC apps are modern mobile interfaces rather than the early computer-assisted typesetting origins of electronic reference.",
+        "C": "Ask A Librarian web services began in the late 1980s and early 1990s rather than the early computer-assisted typesetting origins of electronic reference.",
         "D": "Email reference services began in academic libraries in the late 1980s (dating back to 1986), not in 1960."
       }
     },

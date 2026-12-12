@@ -261,7 +261,7 @@ D) The library purchases an agency directory.
 
 ### History of Information Services
 **41.** Reference service originated in the **second half of the 19th century** partly in response to which major societal development?  
-A) The invention of the World Wide Web  
+A) Online Ask A Librarian email desks  
 B) The spread of education  
 C) The launch of Facebook and Twitter  
 D) Commercial document delivery companies  
@@ -294,7 +294,7 @@ D) They replaced all librarians with print card catalogs.
 **46.** How did the history of electronic resources for reference services originally begin?  
 A) With social media platforms  
 B) With computer-assisted typesetting and printing, where indexing/abstracting publishers created **magnetic tapes** to drive printers  
-C) With smartphone OPAC apps  
+C) With Ask A Librarian web chat apps  
 D) With email reference desks in 1960  
 
 **47.** Which two pioneering corporate search systems of the **1960s** (alongside government agencies like the National Library of Medicine) expanded to serve universities and formed the foundation of the information retrieval industry?  
