@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IML302 Interactive MCQ Quizzes — Chapters 1 to 7</title>
+  <title>IML302 Exam Practice Hub — Section A Quizzes &amp; Section B Structured (Chapters 1–7)</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -11,11 +11,11 @@
     <header class="hub-header">
       <div>
         <div class="brand-badge">UiTM Cawangan Kedah · IML302</div>
-        <h1>Interactive MCQ Quizzes by Chapter</h1>
-        <p class="subtitle">All 385 Section A questions separated by chapter (Chapters 1–7). Immediate feedback, correct answer reveal, and explanations after every question.</p>
+        <h1>Exam Practice Hub (Chapters 1–7)</h1>
+        <p class="subtitle">Separated by chapter for focused study: <strong>385 Section A MCQs</strong> (instant verdict + explanations) and <strong>92 Section B Structured Questions</strong> (interactive rubric checklist + model answers).</p>
       </div>
       <div class="hub-header-actions">
-        <a class="btn btn-secondary" href="study-bank.html">Section B &amp; Mock Mixer →</a>
+        <a class="btn btn-secondary" href="study-bank.html">Mock Exam Mixer →</a>
         <button id="hubThemeBtn" class="btn btn-ghost" type="button">◐ Theme</button>
       </div>
     </header>
@@ -23,15 +23,27 @@
     <section class="hub-summary">
       <div class="overall-card hub-overall">
         <div class="overall-row">
-          <strong>Total Quiz Progress (All 7 Chapters)</strong>
-          <strong id="hubOverallPct">0%</strong>
+          <strong>Section A (MCQs)</strong>
+          <strong id="hubSecAPct">0%</strong>
         </div>
         <div class="progress-track">
-          <div id="hubOverallBar" class="progress-fill" style="width: 0%"></div>
+          <div id="hubSecABar" class="progress-fill" style="width: 0%"></div>
         </div>
-        <div class="overall-meta" id="hubOverallMeta">0 / 385 MCQs correct · 0 answered</div>
+        <div class="overall-meta" id="hubSecAMeta">0 / 385 MCQs correct · 0 answered</div>
       </div>
-      <button id="hubResetBtn" class="btn btn-danger-ghost" type="button">↺ Reset All Quiz Progress</button>
+
+      <div class="overall-card hub-overall">
+        <div class="overall-row">
+          <strong>Section B (Structured)</strong>
+          <strong id="hubSecBPct">0%</strong>
+        </div>
+        <div class="progress-track">
+          <div id="hubSecBBar" class="progress-fill" style="width: 0%"></div>
+        </div>
+        <div class="overall-meta" id="hubSecBMeta">0 / 920 marks self-scored · 0 / 92 graded</div>
+      </div>
+
+      <button id="hubResetBtn" class="btn btn-danger-ghost" type="button">↺ Reset All</button>
     </section>
 
     <section id="chapterCardsGrid" class="hub-grid"></section>
@@ -53,11 +65,12 @@
               secBNotes: p.secBNotes || {},
               secBScores: p.secBScores || {},
               secBFlags: p.secBFlags || {},
+              secBRubric: p.secBRubric || {},
               theme: p.theme || "light",
             };
           }
         } catch (_) {}
-        return { mcqAnswers: {}, mcqFlags: {}, secBNotes: {}, secBScores: {}, secBFlags: {}, theme: "light" };
+        return { mcqAnswers: {}, mcqFlags: {}, secBNotes: {}, secBScores: {}, secBFlags: {}, secBRubric: {}, theme: "light" };
       }
 
       let progress = loadProgress();
@@ -76,60 +89,92 @@
 
       function render(data) {
         applyTheme(progress.theme || "light");
-        let totalCorrect = 0;
-        let totalAnswered = 0;
+        let totalCorrectA = 0;
+        let totalAnsweredA = 0;
         let totalMcqs = 0;
+
+        let totalScoreB = 0;
+        let totalGradedB = 0;
+        let totalSecBMarks = 0;
+        let totalSecBCount = 0;
 
         const grid = document.getElementById("chapterCardsGrid");
         grid.innerHTML = data.chapters.map((ch) => {
-          let correct = 0;
-          let answered = 0;
-          let wrong = 0;
+          let correctA = 0;
+          let answeredA = 0;
           for (const q of ch.sectionA) {
             const ans = progress.mcqAnswers[`c${ch.chapter}_a${q.number}`];
             if (ans) {
-              answered += 1;
-              if (ans === q.answer) correct += 1;
-              else wrong += 1;
+              answeredA += 1;
+              if (ans === q.answer) correctA += 1;
             }
           }
-          const count = ch.sectionA.length;
-          totalMcqs += count;
-          totalCorrect += correct;
-          totalAnswered += answered;
-          const pct = count ? Math.round((correct / count) * 100) : 0;
+
+          let scoreB = 0;
+          let gradedB = 0;
+          for (const q of ch.sectionB) {
+            const sc = progress.secBScores[`c${ch.chapter}_b${q.number}`];
+            if (typeof sc === "number") {
+              gradedB += 1;
+              scoreB += sc;
+            }
+          }
+
+          const countA = ch.sectionA.length;
+          const countB = ch.sectionB.length;
+          const marksB = ch.stats.secBMarks;
+          totalMcqs += countA;
+          totalCorrectA += correctA;
+          totalAnsweredA += answeredA;
+          totalSecBCount += countB;
+          totalSecBMarks += marksB;
+          totalScoreB += scoreB;
+          totalGradedB += gradedB;
+
+          const pctA = countA ? Math.round((correctA / countA) * 100) : 0;
+          const pctB = marksB ? Math.round((scoreB / marksB) * 100) : 0;
 
           return `
             <article class="hub-card">
               <div class="hub-card-top">
                 <span class="pill pill-primary">Chapter ${ch.chapter}</span>
                 <span class="pill pill-neutral">${ch.clo}</span>
-                <span class="pill pill-accent">${count} MCQs</span>
+                <span class="pill pill-accent">${ch.stats.totalMarks} Marks</span>
               </div>
               <h3>${ch.title}</h3>
-              <p class="hub-card-topics">${ch.topics.length} topics · ${ch.topics.slice(0, 3).join(" · ")}${ch.topics.length > 3 ? " …" : ""}</p>
+              <p class="hub-card-topics">${ch.topics.length} topics · ${countA} MCQs · ${countB} Structured</p>
+
               <div class="hub-card-progress">
                 <div class="overall-row">
-                  <span>Score: <strong>${correct} / ${count}</strong> (${pct}%)</span>
-                  <span class="muted">${answered} answered${wrong ? ` · ${wrong} wrong` : ""}</span>
+                  <span>Sec A: <strong>${correctA}/${countA}</strong> (${pctA}%)</span>
+                  <span class="muted">Sec B: <strong>${scoreB}/${marksB}m</strong> (${pctB}%)</span>
                 </div>
                 <div class="mini-track">
-                  <div class="mini-fill" style="width: ${pct}%"></div>
+                  <div class="mini-fill" style="width: ${Math.round(((correctA + scoreB) / ch.stats.totalMarks) * 100)}%"></div>
                 </div>
               </div>
-              <div class="hub-card-actions">
-                <a class="btn btn-primary" href="chapter-${ch.chapter}.html">
-                  ${answered > 0 ? `Continue Chapter ${ch.chapter} Quiz →` : `Start Chapter ${ch.chapter} Quiz →`}
+
+              <div class="hub-card-dual-actions">
+                <a class="btn btn-primary btn-sm" href="chapter-${ch.chapter}.html">
+                  Section A Quiz (${countA})
+                </a>
+                <a class="btn btn-secondary btn-sm" href="section-b-${ch.chapter}.html">
+                  Section B (${countB} · ${marksB}m)
                 </a>
               </div>
             </article>
           `;
         }).join("");
 
-        const overallPct = totalMcqs ? Math.round((totalCorrect / totalMcqs) * 100) : 0;
-        document.getElementById("hubOverallPct").textContent = `${overallPct}%`;
-        document.getElementById("hubOverallBar").style.width = `${overallPct}%`;
-        document.getElementById("hubOverallMeta").textContent = `${totalCorrect} / ${totalMcqs} MCQs correct · ${totalAnswered} answered`;
+        const pctA = totalMcqs ? Math.round((totalCorrectA / totalMcqs) * 100) : 0;
+        document.getElementById("hubSecAPct").textContent = `${pctA}%`;
+        document.getElementById("hubSecABar").style.width = `${pctA}%`;
+        document.getElementById("hubSecAMeta").textContent = `${totalCorrectA} / ${totalMcqs} MCQs correct · ${totalAnsweredA} answered`;
+
+        const pctB = totalSecBMarks ? Math.round((totalScoreB / totalSecBMarks) * 100) : 0;
+        document.getElementById("hubSecBPct").textContent = `${pctB}%`;
+        document.getElementById("hubSecBBar").style.width = `${pctB}%`;
+        document.getElementById("hubSecBMeta").textContent = `${totalScoreB} / ${totalSecBMarks} marks self-scored · ${totalGradedB} / ${totalSecBCount} graded`;
       }
 
       document.getElementById("hubThemeBtn").addEventListener("click", () => {
@@ -137,9 +182,8 @@
       });
 
       document.getElementById("hubResetBtn").addEventListener("click", () => {
-        if (!confirm("Reset all MCQ quiz progress across Chapters 1–7?")) return;
-        progress.mcqAnswers = {};
-        progress.mcqFlags = {};
+        if (!confirm("Reset ALL Section A and Section B progress across Chapters 1–7?")) return;
+        progress = { mcqAnswers: {}, mcqFlags: {}, secBNotes: {}, secBScores: {}, secBFlags: {}, secBRubric: {}, theme: progress.theme };
         saveProgress();
         if (window.IML302_EXAMS) render(window.IML302_EXAMS);
       });

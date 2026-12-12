@@ -260,6 +260,164 @@ def build_all() -> dict:
     }
 
 
+def parse_rubric_parts(model_answer: str, total_marks: int) -> list[dict]:
+    """Extract top-level sub-part rubric items like (a) ... (4m) from a Section B model answer."""
+    parts: list[dict] = []
+    # Match top-level bullets like "* **(a) Label (4m):**" or "* **(b) Label (2m)**"
+    pat = re.compile(
+        r"^(?:\*|-)\s+\*\*(\([a-z0-9]+\)\s+[^\n]+?)(?::\*\*|\*\*(?:\s|$))",
+        flags=re.M | re.I,
+    )
+    for m in pat.finditer(model_answer):
+        raw_label = m.group(1).strip().rstrip(":")
+        # Extract mark weight e.g. (4m), (1.5m), (4 Marks), (4m — ...)
+        mm = re.search(r"\((\d+(?:\.\d+)?)\s*(?:m|marks?)\b", raw_label, flags=re.I)
+        marks = float(mm.group(1)) if mm else None
+        parts.append({"label": raw_label, "marks": marks})
+
+    if not parts:
+        return [{"label": f"Full Answer ({total_marks}m)", "marks": float(total_marks)}]
+
+    # If some parts lacked explicit marks, distribute remaining evenly
+    known = sum(p["marks"] for p in parts if p["marks"] is not None)
+    missing = [p for p in parts if p["marks"] is None]
+    if missing:
+        rem = max(0.0, float(total_marks) - known)
+        each = round(rem / len(missing), 2) if rem > 0 else round(total_marks / len(parts), 2)
+        for p in missing:
+            p["marks"] = each
+    return parts
+
+
+def render_section_b_html(ch: dict) -> str:
+    """Render a standalone interactive Section B Structured practice page for one chapter."""
+    num = ch["chapter"]
+    title = ch["title"]
+    clo = ch["clo"]
+    q_count = ch["stats"]["secBCount"]
+    total_marks = ch["stats"]["secBMarks"]
+    prev_link = (
+        f'<a class="btn btn-sm btn-ghost" href="section-b-{num - 1}.html">← Ch {num - 1}</a>'
+        if num > 1
+        else ""
+    )
+    next_link = (
+        f'<a class="btn btn-sm btn-ghost" href="section-b-{num + 1}.html">Ch {num + 1} →</a>'
+        if num < 7
+        else ""
+    )
+    return f"""<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IML302 Chapter {num} Section B Structured — {title}</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-chapter="{num}">
+  <div class="quiz-page">
+    <header class="quiz-topbar">
+      <div class="topbar-left">
+        <a class="btn btn-sm btn-secondary" href="index.html">← All Chapters</a>
+        {prev_link}
+        {next_link}
+      </div>
+      <div class="topbar-right">
+        <a class="btn btn-sm btn-secondary" href="chapter-{num}.html">Ch {num} MCQ Quiz</a>
+        <a class="btn btn-sm btn-ghost" href="study-bank.html">Mock Mixer</a>
+        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
+      </div>
+    </header>
+
+    <section class="chapter-hero">
+      <div class="hero-top">
+        <div>
+          <div class="hero-pills">
+            <span class="pill pill-accent">Chapter {num} · Section B Structured</span>
+            <span class="pill pill-neutral">{clo}</span>
+            <span class="pill pill-primary">{q_count} Questions · {total_marks} Marks</span>
+          </div>
+          <h2>{title}</h2>
+        </div>
+
+        <div class="timer-box" aria-label="Study Timer">
+          <span id="timerDisplay" class="timer-display">00:00</span>
+          <div class="timer-controls">
+            <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button">Start</button>
+            <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scoreboard quiz-scoreboard">
+        <div class="stat-box">
+          <span class="stat-label">Self-Score</span>
+          <strong id="statScore" class="stat-value">0 / {total_marks}</strong>
+          <span id="statGraded" class="stat-sub">0 / {q_count} graded</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Mastered (≥7/10)</span>
+          <strong id="statMastered" class="stat-value">0 / {q_count}</strong>
+          <span class="stat-sub">Target threshold</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Needs Review (&lt;7)</span>
+          <strong id="statWeak" class="stat-value">0</strong>
+          <span class="stat-sub">Re-practice list</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Mastery / Flagged</span>
+          <strong id="statPct" class="stat-value">0%</strong>
+          <span class="stat-sub"><span id="statFlagged">0</span> flagged</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <select id="statusFilter" class="input input-sm" aria-label="Filter Section B">
+          <option value="all">All Questions ({q_count})</option>
+          <option value="ungraded">Ungraded Only</option>
+          <option value="weak">Needs Review (&lt;7/10)</option>
+          <option value="mastered">Mastered (≥7/10)</option>
+          <option value="flagged">Flagged Only</option>
+        </select>
+        <input id="searchInput" class="input input-sm" type="search" placeholder="Search Chapter {num} Section B..." aria-label="Search Structured Questions" />
+      </div>
+
+      <div class="toolbar-group">
+        <label class="toggle-chip" title="Show all questions as a scrollable list">
+          <input id="listModeChk" type="checkbox" />
+          <span>List View</span>
+        </label>
+        <button id="revealAllBtn" class="btn btn-sm btn-secondary hidden" type="button">Reveal All</button>
+        <button id="hideAllBtn" class="btn btn-sm btn-ghost hidden" type="button">Hide All</button>
+        <button id="resetBtn" class="btn btn-sm btn-ghost" type="button">Reset B</button>
+      </div>
+    </div>
+
+    <div id="focusNav" class="focus-nav">
+      <div class="focus-nav-row">
+        <button id="prevBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
+        <span id="focusCounter" class="focus-counter">Question 1 of {q_count}</span>
+        <button id="nextBtn" class="btn btn-sm btn-primary" type="button">Next Question →</button>
+      </div>
+      <div class="progress-track quiz-progress-track">
+        <div id="quizProgressBar" class="progress-fill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div id="secBList" class="question-list"></div>
+    <div id="secBCompleteCard" class="quiz-complete hidden"></div>
+  </div>
+
+  <script src="data/section-b-{num}.js"></script>
+  <script src="section-b.js"></script>
+</body>
+</html>
+"""
+
+
 def render_chapter_html(ch: dict) -> str:
     """Render a standalone interactive MCQ quiz HTML page for one chapter."""
     num = ch["chapter"]
@@ -293,7 +451,8 @@ def render_chapter_html(ch: dict) -> str:
         {next_link}
       </div>
       <div class="topbar-right">
-        <a class="btn btn-sm btn-ghost" href="study-bank.html">Section B &amp; Mixer</a>
+        <a class="btn btn-sm btn-secondary" href="section-b-{num}.html">Ch {num} Section B</a>
+        <a class="btn btn-sm btn-ghost" href="study-bank.html">Mock Mixer</a>
         <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
       </div>
     </header>
@@ -428,8 +587,37 @@ def main() -> None:
             render_chapter_html(ch), encoding="utf-8"
         )
 
+        sec_b_items = []
+        for q in ch["sectionB"]:
+            sec_b_items.append(
+                {
+                    **q,
+                    "rubric": parse_rubric_parts(q["modelAnswer"], q["marks"]),
+                }
+            )
+        sb_payload = {
+            "chapter": ch["chapter"],
+            "title": ch["title"],
+            "shortTitle": ch["shortTitle"],
+            "clo": ch["clo"],
+            "stats": {
+                "secBCount": ch["stats"]["secBCount"],
+                "secBMarks": ch["stats"]["secBMarks"],
+            },
+            "sectionB": sec_b_items,
+        }
+        sb_json = json.dumps(sb_payload, ensure_ascii=False, indent=2)
+        (OUT_DIR / f"section-b-{num}.json").write_text(sb_json, encoding="utf-8")
+        (OUT_DIR / f"section-b-{num}.js").write_text(
+            f"// Chapter {num} Section B Structured Practice Data\nwindow.IML302_SECTION_B = {sb_json};\n",
+            encoding="utf-8",
+        )
+        (docs_root / f"section-b-{num}.html").write_text(
+            render_section_b_html(ch), encoding="utf-8"
+        )
+
     print(
-        f"Generated {json_path}, {js_path}, and 7 per-chapter quiz pages: "
+        f"Generated {json_path}, {js_path}, 7 Section A quiz pages, and 7 Section B practice pages: "
         f"{data['summary']['chapterCount']} chapters, "
         f"{data['summary']['totalMcqs']} MCQs, "
         f"{data['summary']['totalSecB']} Sec B, "

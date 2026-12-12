@@ -1213,6 +1213,60 @@ code {
   text-decoration: none;
 }
 
+.hub-card-dual-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.hub-card-dual-actions .btn {
+  text-decoration: none;
+  text-align: center;
+}
+
+.scratchpad-wrap {
+  margin-bottom: 10px;
+}
+
+.scratchpad-wrap .scratchpad {
+  margin-bottom: 4px;
+}
+
+.scratchpad-meta {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  text-align: right;
+}
+
+.rubric-box {
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--accent);
+}
+
+.rubric-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rubric-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding: 6px 9px;
+  border-radius: 8px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.rubric-check.checked {
+  border-color: var(--success);
+  background: var(--success-soft);
+}
+
 .quiz-topbar {
   display: flex;
   justify-content: space-between;

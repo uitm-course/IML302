@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IML302 Chapter 4 Section B Structured — Ready Reference Sources: Handbooks, Manuals & Directories</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-chapter="4">
+  <div class="quiz-page">
+    <header class="quiz-topbar">
+      <div class="topbar-left">
+        <a class="btn btn-sm btn-secondary" href="index.html">← All Chapters</a>
+        <a class="btn btn-sm btn-ghost" href="section-b-3.html">← Ch 3</a>
+        <a class="btn btn-sm btn-ghost" href="section-b-5.html">Ch 5 →</a>
+      </div>
+      <div class="topbar-right">
+        <a class="btn btn-sm btn-secondary" href="chapter-4.html">Ch 4 MCQ Quiz</a>
+        <a class="btn btn-sm btn-ghost" href="study-bank.html">Mock Mixer</a>
+        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
+      </div>
+    </header>
+
+    <section class="chapter-hero">
+      <div class="hero-top">
+        <div>
+          <div class="hero-pills">
+            <span class="pill pill-accent">Chapter 4 · Section B Structured</span>
+            <span class="pill pill-neutral">CLO1</span>
+            <span class="pill pill-primary">12 Questions · 120 Marks</span>
+          </div>
+          <h2>Ready Reference Sources: Handbooks, Manuals & Directories</h2>
+        </div>
+
+        <div class="timer-box" aria-label="Study Timer">
+          <span id="timerDisplay" class="timer-display">00:00</span>
+          <div class="timer-controls">
+            <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button">Start</button>
+            <button id="timerResetBtn" class="btn btn-sm btn-ghost" type="button">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="scoreboard quiz-scoreboard">
+        <div class="stat-box">
+          <span class="stat-label">Self-Score</span>
+          <strong id="statScore" class="stat-value">0 / 120</strong>
+          <span id="statGraded" class="stat-sub">0 / 12 graded</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Mastered (≥7/10)</span>
+          <strong id="statMastered" class="stat-value">0 / 12</strong>
+          <span class="stat-sub">Target threshold</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Needs Review (&lt;7)</span>
+          <strong id="statWeak" class="stat-value">0</strong>
+          <span class="stat-sub">Re-practice list</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Mastery / Flagged</span>
+          <strong id="statPct" class="stat-value">0%</strong>
+          <span class="stat-sub"><span id="statFlagged">0</span> flagged</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <select id="statusFilter" class="input input-sm" aria-label="Filter Section B">
+          <option value="all">All Questions (12)</option>
+          <option value="ungraded">Ungraded Only</option>
+          <option value="weak">Needs Review (&lt;7/10)</option>
+          <option value="mastered">Mastered (≥7/10)</option>
+          <option value="flagged">Flagged Only</option>
+        </select>
+        <input id="searchInput" class="input input-sm" type="search" placeholder="Search Chapter 4 Section B..." aria-label="Search Structured Questions" />
+      </div>
+
+      <div class="toolbar-group">
+        <label class="toggle-chip" title="Show all questions as a scrollable list">
+          <input id="listModeChk" type="checkbox" />
+          <span>List View</span>
+        </label>
+        <button id="revealAllBtn" class="btn btn-sm btn-secondary hidden" type="button">Reveal All</button>
+        <button id="hideAllBtn" class="btn btn-sm btn-ghost hidden" type="button">Hide All</button>
+        <button id="resetBtn" class="btn btn-sm btn-ghost" type="button">Reset B</button>
+      </div>
+    </div>
+
+    <div id="focusNav" class="focus-nav">
+      <div class="focus-nav-row">
+        <button id="prevBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
+        <span id="focusCounter" class="focus-counter">Question 1 of 12</span>
+        <button id="nextBtn" class="btn btn-sm btn-primary" type="button">Next Question →</button>
+      </div>
+      <div class="progress-track quiz-progress-track">
+        <div id="quizProgressBar" class="progress-fill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div id="secBList" class="question-list"></div>
+    <div id="secBCompleteCard" class="quiz-complete hidden"></div>
+  </div>
+
+  <script src="data/section-b-4.js"></script>
+  <script src="section-b.js"></script>
+</body>
+</html>
