@@ -15,6 +15,9 @@
 
 ## TABLE OF CONTENTS
 
+- EXECUTIVE SUMMARY
+- TABLE OF FIGURES
+- LIST OF ABBREVIATIONS
 - 1.0 INTRODUCTION
   - 1.1 Overview of PTAR Kampus Bertam
   - 1.2 The Reference Department and Its Importance
@@ -36,15 +39,42 @@
 
 ---
 
+## EXECUTIVE SUMMARY
+
+This report presents an evaluation of the Reference Department at Perpustakaan Tun Abdul Razak (PTAR) Kampus Bertam, Universiti Teknologi MARA Cawangan Pulau Pinang. Established in 2011, this branch library serves diploma students from the Faculty of Pharmacy and the Faculty of Health Sciences. The main objective of this study is to examine how the reference department supports academic learning across three core areas: information reference services, reference sources and reference systems.
+
+For reference services, PTAR Bertam provides face-to-face assistance at the traditional reference desk, virtual reference via the Chat with Librarian portal and email helpdesk, and Kemahiran Maklumat (KKM) classes that teach Boolean logic to new students. Regarding reference sources, the library maintains a physical printed reference collection of medical dictionaries and drug handbooks, provides remote access to major online databases such as ScienceDirect and ClinicalKey via EzAccess, and preserves university examination papers and dissertations through the UiTM Institutional Repository. For reference systems, the library utilizes Permata Search as its discovery engine, the Mobile PTAR web application for smartphone catalog access and loan renewals, and the Inter-Library Loan and Document Delivery System for nationwide resource sharing.
+
+The evaluation demonstrates that the Reference Department plays a vital role in supporting student research and coursework. To further improve service delivery, three practical recommendations are proposed: extending virtual reference hours during examination periods, organizing practical database search and citation clinics for junior cohorts and promoting the Mobile PTAR application during student orientation.
+
+---
+
+## LIST OF ABBREVIATIONS
+
+- **ALA**: American Library Association
+- **DDS**: Document Delivery System
+- **EzAccess**: Electronic Access (UiTM Remote Access Authentication System)
+- **ILL**: Inter-Library Loan
+- **IR**: Institutional Repository
+- **KKM**: Kursus Kemahiran Maklumat (Information Literacy Skills Class)
+- **OPAC**: Online Public Access Catalog
+- **PTAR**: Perpustakaan Tun Abdul Razak
+- **RUSA**: Reference and User Services Association
+- **UiTM**: Universiti Teknologi MARA
+- **UiTM IR**: Universiti Teknologi MARA Institutional Repository
+- **WebOPAC**: Web-based Online Public Access Catalog
+
+---
+
 ## 1.0 INTRODUCTION
 
 <div align="center">
-  <img src="figures_ptar_bertam/fig1_ptar_bertam_building.jpg" alt="Figure 1.0: Perpustakaan Tun Abdul Razak Kampus Bertam Building and Entrance" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
-  <p><strong>Figure 1.0: Perpustakaan Tun Abdul Razak Kampus Bertam Building and Entrance</strong></p>
+  <img src="figures_ptar_bertam/fig1_ptar_bertam_building.jpg" alt="Figure 1.1: Perpustakaan Tun Abdul Razak Kampus Bertam Building and Entrance" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
+  <p><strong>Figure 1.1: Perpustakaan Tun Abdul Razak Kampus Bertam Building and Entrance</strong></p>
 </div>
 
 ### 1.1 Overview of PTAR Kampus Bertam
-Perpustakaan Tun Abdul Razak (PTAR) Kampus Bertam is a branch library under Universiti Teknologi MARA located in Kepala Batas, Pulau Pinang (Figure 1.0). The branch started operating in 2011 to support diploma students from the Faculty of Pharmacy and the Faculty of Health Sciences (Universiti Teknologi MARA Cawangan Pulau Pinang, 2026). It runs under the central university library system to provide learning spaces and reading materials (Perpustakaan Tun Abdul Razak, 2026b). Students come here daily to borrow books, use discussion rooms and study quietly between classes. The building stays quiet during the day.
+Perpustakaan Tun Abdul Razak (PTAR) Kampus Bertam is a branch library under Universiti Teknologi MARA located in Kepala Batas, Pulau Pinang (Figure 1.1). The branch started operating in 2011 to support diploma students from the Faculty of Pharmacy and the Faculty of Health Sciences (Universiti Teknologi MARA Cawangan Pulau Pinang, 2026). It runs under the central university library system to provide learning spaces and reading materials (Perpustakaan Tun Abdul Razak, 2026b). Students come here daily to borrow books, use discussion rooms and study quietly between classes. The building stays quiet during the day.
 
 ### 1.2 The Reference Department and Its Importance
 The Reference Department helps students find trusted facts for their coursework and class projects. Reference staff guide students when searching for shelf books or using online search tools. Many new diploma students do not know where to search when doing assignments. Because of that, the department saves their time and stops them from using unverified internet sources.
@@ -57,8 +87,8 @@ This report reviews how the Reference Department at PTAR Kampus Bertam serves st
 ## 2.0 INFORMATION REFERENCE SERVICES
 
 <div align="center">
-  <img src="figures_ptar_bertam/fig5_reference_counter_desk.jpg" alt="Figure 2.0: Reference Counter and Customer Care Desk at PTAR Bertam" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
-  <p><strong>Figure 2.0: Reference Counter and Customer Care Desk at PTAR Bertam</strong></p>
+  <img src="figures_ptar_bertam/fig5_reference_counter_desk.jpg" alt="Figure 2.1: Reference Counter and Customer Care Desk at PTAR Bertam" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
+  <p><strong>Figure 2.1: Reference Counter and Customer Care Desk at PTAR Bertam</strong></p>
 </div>
 
 Reference services cover the direct help that librarians give to students who need study materials. Three main services support learning at the Bertam campus.
@@ -77,29 +107,29 @@ The library runs user education sessions named Kemahiran Maklumat (KKM) in the c
 ## 3.0 INFORMATION REFERENCE SOURCES
 
 <div align="center">
-  <img src="figures_ptar_bertam/fig14_reference_stacks_signboard.jpg" alt="Figure 3.0: Reference Books Stacks Signboard at PTAR Bertam" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
-  <p><strong>Figure 3.0: Reference Books Stacks Signboard at PTAR Bertam</strong></p>
+  <img src="figures_ptar_bertam/fig14_reference_stacks_signboard.jpg" alt="Figure 3.1.1: Reference Books Stacks Signboard at PTAR Bertam" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
+  <p><strong>Figure 3.1.1: Reference Books Stacks Signboard at PTAR Bertam</strong></p>
 </div>
 
 Reference sources include physical books and digital collections that provide verified facts for academic tasks. Three main reference sources support student coursework at the Bertam campus.
 
 ### 3.1 Printed Reference Collection
-The printed reference section holds physical books placed on open shelves marked Reference Collection and Red Spot (Figure 3.0). This collection includes medical dictionaries, science handbooks and drug encyclopedias needed for laboratory classes. Students read these reference books inside the library to check chemical formulas and medical definitions before writing lab reports. Librarians also use them to answer quick factual inquiries at the counter. These books cannot be borrowed home, which means they remain available on the shelf whenever students need them urgently.
+The printed reference section holds physical books placed on open shelves marked Reference Collection and Red Spot (Figure 3.1.1). This collection includes medical dictionaries, science handbooks and drug encyclopedias needed for laboratory classes. Students read these reference books inside the library to check chemical formulas and medical definitions before writing lab reports. Librarians also use them to answer quick factual inquiries at the counter. These books cannot be borrowed home, which means they remain available on the shelf whenever students need them urgently.
 
 ### 3.2 Online Journal Databases (ScienceDirect, ClinicalKey and Emerald)
-Online databases give students digital access to thousands of published research articles, clinical trials and electronic book chapters. PTAR subscribes to major international platforms like ScienceDirect, ClinicalKey and Emerald Insight, which students open through the EzAccess portal (Figure 3.1). As noted by Tenopir et al. (2015), online databases have become the main tool for university students and science lecturers to find scholarly reading, with most journal reading now done on web platforms. Students use these articles for coursework, while lecturers use them to prepare class slides. The biggest advantage is that students can read peer-reviewed papers anytime from their own laptops.
+Online databases give students digital access to thousands of published research articles, clinical trials and electronic book chapters. PTAR subscribes to major international platforms like ScienceDirect, ClinicalKey and Emerald Insight, which students open through the EzAccess portal (Figure 3.2.1). As noted by Tenopir et al. (2015), online databases have become the main tool for university students and science lecturers to find scholarly reading, with most journal reading now done on web platforms. Students use these articles for coursework, while lecturers use them to prepare class slides. The biggest advantage is that students can read peer-reviewed papers anytime from their own laptops.
 
 <div align="center">
-  <img src="figures_ptar_bertam/fig_ezaccess_portal.jpg" alt="Figure 3.1: UiTM EzAccess Portal for Online Databases" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
-  <p><strong>Figure 3.1: UiTM EzAccess Portal for Online Databases</strong></p>
+  <img src="figures_ptar_bertam/fig_ezaccess_portal.jpg" alt="Figure 3.2.1: UiTM EzAccess Portal for Online Databases" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
+  <p><strong>Figure 3.2.1: UiTM EzAccess Portal for Online Databases</strong></p>
 </div>
 
 ### 3.3 UiTM Institutional Repository (UiTM IR)
-The UiTM Institutional Repository (UiTM IR) is a free digital archive that stores academic research written by university members (Figure 3.2). Accessible on the web at ir.uitm.edu.my (Perpustakaan Tun Abdul Razak, 2026c), this platform contains past exam papers, conference papers, master theses and staff dissertations. Diploma students visit this site to look at past year exam questions and read previous final year project samples. Lecturers also deposit their research papers here to keep an official record of their publications. This open repository protects local university knowledge and allows anyone to read Malaysian academic studies without paying fees.
+The UiTM Institutional Repository (UiTM IR) is a free digital archive that stores academic research written by university members (Figure 3.3.1). Accessible on the web at ir.uitm.edu.my (Perpustakaan Tun Abdul Razak, 2026c), this platform contains past exam papers, conference papers, master theses and staff dissertations. Diploma students visit this site to look at past year exam questions and read previous final year project samples. Lecturers also deposit their research papers here to keep an official record of their publications. This open repository protects local university knowledge and allows anyone to read Malaysian academic studies without paying fees.
 
 <div align="center">
-  <img src="figures_ptar_bertam/fig_uitm_ir_portal.jpg" alt="Figure 3.2: UiTM Institutional Repository Portal Interface" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
-  <p><strong>Figure 3.2: UiTM Institutional Repository Portal Interface</strong></p>
+  <img src="figures_ptar_bertam/fig_uitm_ir_portal.jpg" alt="Figure 3.3.1: UiTM Institutional Repository Portal Interface" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
+  <p><strong>Figure 3.3.1: UiTM Institutional Repository Portal Interface</strong></p>
 </div>
 
 ---
@@ -107,43 +137,45 @@ The UiTM Institutional Repository (UiTM IR) is a free digital archive that store
 ## 4.0 INFORMATION REFERENCE SYSTEMS
 
 <div align="center">
-  <img src="figures_ptar_bertam/fig6_computer_lab_workstations.jpg" alt="Figure 4.0: Computer Workstations and Search Terminals at PTAR Bertam" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
-  <p><strong>Figure 4.0: Computer Workstations and Search Terminals at PTAR Bertam</strong></p>
+  <img src="figures_ptar_bertam/fig6_computer_lab_workstations.jpg" alt="Figure 4.1: Computer Workstations and Search Terminals at PTAR Bertam" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
+  <p><strong>Figure 4.1: Computer Workstations and Search Terminals at PTAR Bertam</strong></p>
 </div>
 
 Reference systems are digital catalogs and computer networks that help staff organize library materials and assist students with finding resources. Three key systems are used at PTAR Bertam.
 
 ### 4.1 Permata Search (WebOPAC for UiTM Libraries)
-Permata Search is the online public access catalog and discovery engine for all UiTM branch libraries (Perpustakaan Tun Abdul Razak, 2026a) (Figure 4.1). Students use computer terminals near the front entrance to search for books by title, author or subject (Figure 4.0). A study by Asher et al. (2013) explains that discovery tools help students locate items quickly, although many students still rely on simple search boxes and need library guidance to pick the best sources. The system shows whether a book is available on the shelf and lists its Call Number clearly. Anyone can open this catalog online at permata.uitm.edu.my without logging into a special account.
+Permata Search is the official WebOPAC and discovery engine for UiTM Libraries (Perpustakaan Tun Abdul Razak, 2026a) (Figure 4.1.1). Students use computer terminals near the front entrance to search for books by title, author or subject (Figure 4.1). A study by Asher et al. (2013) explains that discovery tools help students locate items quickly, although many students still rely on simple search boxes and need library guidance to pick the best sources. The system shows whether a book is available on the shelf and lists its Call Number clearly. Anyone can open this catalog online at permata.uitm.edu.my without logging into a special account.
 
 <div align="center">
-  <img src="figures_ptar_bertam/fig_permata_search.jpg" alt="Figure 4.1: Permata Search Interface" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
-  <p><strong>Figure 4.1: Permata Search Interface</strong></p>
+  <img src="figures_ptar_bertam/fig_permata_search.jpg" alt="Figure 4.1.1: Permata Search Interface" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
+  <p><strong>Figure 4.1.1: Permata Search Interface</strong></p>
 </div>
 
 ### 4.2 Mobile PTAR Application System
-The Mobile PTAR application gives students a quick way to handle library tasks on their smartphones (Figure 4.2). Running as a responsive mobile site at mobileptar.uitm.edu.my/mobile/, the application lets students search the catalog, check their active book loans, renew borrowed items and read library announcements. Students do not need to walk to the physical counter just to extend a book borrowing period. That convenience fits the busy daily schedule of diploma students who move between labs and lecture rooms.
+The Mobile PTAR application gives students a quick way to handle library tasks on their smartphones (Figure 4.2.1). Running as a responsive mobile site at mobileptar.uitm.edu.my/mobile/, the application lets students search the catalog, check their active book loans, renew borrowed items and read library announcements. Students do not need to walk to the physical counter just to extend a book borrowing period. That convenience fits the busy daily schedule of diploma students who move between labs and lecture rooms.
 
 <div align="center">
-  <img src="figures_ptar_bertam/fig_mobile_ptar_app.jpg" alt="Figure 4.2: Mobile PTAR Application Interface" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
-  <p><strong>Figure 4.2: Mobile PTAR Application Interface</strong></p>
+  <img src="figures_ptar_bertam/fig_mobile_ptar_app.jpg" alt="Figure 4.2.1: Mobile PTAR Application Interface" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
+  <p><strong>Figure 4.2.1: Mobile PTAR Application Interface</strong></p>
 </div>
 
 ### 4.3 Inter-Library Loan and Document Delivery System (ILL / DDS)
-The Inter-Library Loan and Document Delivery System (ILL / DDS) connects PTAR Bertam with other UiTM libraries and Malaysian academic institutions (Figure 4.3). When a needed book or journal article is missing from the Bertam collection, library staff place an inter-library loan request to get a copy from another branch. Physical books travel between campuses through university logistics, while journal articles arrive through secure digital document delivery. This resource sharing arrangement expands what local students can read without forcing them to travel to larger campuses.
+The Inter-Library Loan and Document Delivery System (ILL / DDS) connects PTAR Bertam with other UiTM libraries and Malaysian academic institutions (Figure 4.3.1). When a needed book or journal article is missing from the Bertam collection, library staff place an inter-library loan request to get a copy from another branch. Physical books travel between campuses through university logistics, while journal articles arrive through secure digital document delivery. This resource sharing arrangement expands what local students can read without forcing them to travel to larger campuses.
 
 <div align="center">
-  <img src="figures_ptar_bertam/fig4_ptar_ill_charter.jpg" alt="Figure 4.3: PTAR Inter-Library Loan and Document Delivery Client Charter" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
-  <p><strong>Figure 4.3: PTAR Inter-Library Loan and Document Delivery Client Charter</strong></p>
+  <img src="figures_ptar_bertam/fig4_ptar_ill_charter.jpg" alt="Figure 4.3.1: PTAR Inter-Library Loan and Document Delivery Client Charter" style="max-width:85%; border:1px solid #cbd5e1; border-radius:6px; margin:1rem 0;">
+  <p><strong>Figure 4.3.1: PTAR Inter-Library Loan and Document Delivery Client Charter</strong></p>
 </div>
 
 ---
 
 ## 5.0 CONCLUSION
 
-The Reference Department at PTAR Kampus Bertam provides useful services, reliable sources and practical search systems that support pharmacy and health science students every semester. Friendly counter assistance and user education classes give students direct guidance, while online databases and virtual chat allow flexible study after library hours. Systems such as Permata Search and the Mobile PTAR app make checking books and renewing loans simple for busy learners.
+The evaluation is revealing that the Reference Department of Perpustakaan Tun Abdul Razak Kampus Bertam is providing structured reference services, trustworthy information sources and modern searching systems for the health science and pharmacy diploma students.
 
-To improve library operations, staff could offer extended chat hours during final exams and arrange short workshops on database searching for junior students. Promoting the mobile application during new student orientation would also help more diploma students manage their borrowings easily. PTAR Bertam successfully supports daily learning and gives students the resources they need to complete their studies.
+The physical reference desk is offering personalised assistance and information literacy classes, which are developing the necessary research skills, whilst the virtual reference channels and online journal databases are enabling flexible studying from off-campus. Systems such as Permata Search and the Mobile PTAR app are facilitating the discovery of books and renewals of accounts, whereby inter library loan is expanding the access of the collection in the university library network.
+
+It is recommended to expand the virtual reference hours in the examination periods, to be holding special citation workshops for the diploma students and to be promoting the mobile application during the orientation, whereby the overall purpose of the Reference Department is to be fulfilling its academic mission of empowering the students in finding the authoritative information, finishing the coursework and developing the habit of independent inquiry.
 
 ---
 

@@ -20,18 +20,18 @@
 
 ## 📋 Semester Task Breakdown (Weeks 1 – 14)
 
-### Phase 1: Orientation & Individual Assignment (A1: 30% — Due Week 6: 1–5 Nov 2026)
-- [ ] Complete UiTM Course Entrance Survey on uFuture (Deadline: Weeks 2–3)
-- [ ] Attend **First Class Meeting (12 Oct @ TEC1)**: Course Orientation & review Scheme of Work with **Dr. Sharunizam Shari**
-- [ ] Chapter 1 Kickoff: Introduction to Reference and Information Services (Week 3: 11–15 Oct 2026)
-- [ ] Attend Individual Assignment Briefing (Week 3: 11–15 Oct 2026)
-- [ ] Select two electronic databases (e.g. via PTAR e-Resources) for evaluation (Week 3: 11–15 Oct 2026)
-- [ ] Independent Learning: Literature search and source evaluation drafting (Week 4: 18–22 Oct 2026, 2h)
-- [ ] Construct Ready Reference comparative matrix across 3 source categories (Week 5: 25–29 Oct 2026)
-- [ ] Formulate and execute advanced Boolean search queries (with screenshots) (Week 5: 25–29 Oct 2026)
-- [ ] Calculate precision and recall metrics and draft analytical reflections (Week 5: 25–29 Oct 2026)
-- [ ] Finalize, proofread, format, and compile full **Individual Assignment Report** (Week 6: 1–5 Nov 2026)
-- [ ] ⏰ **Submit Individual Assignment (30%) online by Week 6 (1–5 Nov 2026)** *(or per lecturer's announced extension)*
+### Phase 1: Orientation & Individual Assignment (A1: 30% — Due Week 6 / Extended Window to 26 Nov 2026)
+- [x] Complete UiTM Course Entrance Survey on uFuture (Deadline: Weeks 2–3)
+- [x] Attend **First Class Meeting (12 Oct @ TEC1)**: Course Orientation & review Scheme of Work with **Dr. Sharunizam Shari**
+- [x] Chapter 1 Kickoff: Introduction to Reference and Information Services (Week 3: 11–15 Oct 2026)
+- [x] Attend Individual Assignment Briefing (Week 3: 11–15 Oct 2026)
+- [x] Select two electronic databases (e.g. via PTAR e-Resources) for evaluation (Week 3: 11–15 Oct 2026)
+- [x] Independent Learning: Literature search and source evaluation drafting (Week 4: 18–22 Oct 2026, 2h)
+- [x] Construct Ready Reference comparative matrix across 3 source categories (Week 5: 25–29 Oct 2026)
+- [x] Formulate and execute advanced Boolean search queries (with screenshots) (Week 5: 25–29 Oct 2026)
+- [x] Calculate precision and recall metrics and draft analytical reflections (Week 5: 25–29 Oct 2026)
+- [x] Finalize, proofread, format, and compile full **Individual Assignment Report** (Week 6: 1–5 Nov 2026)
+- [x] ⏰ **Submit Individual Assignment (30%) online on UiTM uFuture (Completed 26 Nov 2026)** — Archived in [`Submission_Evidence`](../Assignment_1_Individual/Submission_Evidence/SUBMISSION_RECORD.md)
 
 ### Phase 2: Group Project Setup & Seven Layers Analytics (Due Week 14: 3–7 Jan 2027)
 - [ ] Attend Group Project Briefing (Week 7: 8–12 Nov 2026)
@@ -73,7 +73,7 @@
 
 | Code | Assessment Description | Weight | Due Week | Status |
 |:---:|------------------------|:------:|:--------:|:------:|
-| **A1** | **Individual Assignment** (CLO1) | **30%** | **Week 6** | 🟡 In Progress *(Briefing & Templates ready)* |
+| **A1** | **Individual Assignment** (CLO1) | **30%** | **Week 6 (Submitted 26 Nov 2026)** | ✅ Completed *(Submitted on uFuture)* |
 | **A2** | **Final Test** (CLO1 & CLO2) | **30%** | **Week 12** | ⬜ Scheduled *(Study notes & mock exam ready)* |
 | **A3** | **Group Project Report** (CLO3) | **30%** | **Week 14** | ⬜ Scheduled *(Outline & case profile drafted)* |
 | **A4** | **Group Presentation** (CLO3) | **10%** | **Week 14** | ⬜ Scheduled *(Deck outline & roles set)* |

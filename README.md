@@ -45,6 +45,8 @@ IML302/
 ├── IML302-course-summary.md                  ← Quick course summary & uFuture metadata
 ├── .gitignore
 ├── Project_Assignments/
+│   ├── Assignment_1_Individual/              ← Individual Assignment workspace & deliverables
+│   │   └── Submission_Evidence/              ← Official submitted PDF (immutable) & uFuture proof
 │   ├── Individual_Assignment_Template.md     ← Individual Assignment scaffold (30%, W6)
 │   ├── Group_Project_Report_Template.md      ← Group Project report scaffold (30%, W14)
 │   ├── Group_Presentation_Deck_Outline.md    ← Presentation slides outline (10%, W14)
@@ -149,6 +151,7 @@ cd IML302
 - [UiTM Academic Calendar System Repo](file:///D:/RepoTools/GitHub/uitm-systems/uitm-academic-calendar)
 - [UiTM Timetable System Repo](file:///D:/RepoTools/GitHub/uitm-systems/uitm-timetable)
 - [Course Assessment Guidelines & Rubrics](References/COURSE_GUIDELINES.md)
+- [**Individual Assignment 1 Submission Evidence & Record (30%)**](Project_Assignments/Assignment_1_Individual/Submission_Evidence/SUBMISSION_RECORD.md)
 - [Individual Assignment Template (30%)](Project_Assignments/Individual_Assignment_Template.md)
 - [Group Project Report Template (30%)](Project_Assignments/Group_Project_Report_Template.md)
 - [Group Presentation Deck Outline (10%)](Project_Assignments/Group_Presentation_Deck_Outline.md)
