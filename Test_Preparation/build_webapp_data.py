@@ -1,13 +1,16 @@
-"""Parse all Chapter 1-7 exhaustive exam markdown papers into JSON/JS for the web app."""
+"""Parse all Chapter 1-7 exhaustive exam markdown papers, flashcards, and study notes into JS bundles for the web app."""
 
 from __future__ import annotations
 
+import csv
 import json
 import re
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 EXAM_DIR = ROOT / "Test_Preparation"
+NOTES_DIR = EXAM_DIR / "Study_Notes"
 OUT_DIR = ROOT / "docs" / "data"
 
 CHAPTER_META = {
@@ -48,6 +51,15 @@ CHAPTER_META = {
     },
 }
 
+HEAD_THEME_SNIPPET = """  <script>
+    (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
+  </script>"""
+
+HEAD_PWA_META = """  <meta name="description" content="Interactive IML302 exam practice bank: MCQs with explanations, Section B rubric self-grading, timed exam simulation, flashcards, and study notes." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />"""
+
 
 def parse_section_a_questions(sec_a_text: str) -> list[dict]:
     """Extract all Section A MCQs, preserving topic subheadings."""
@@ -70,7 +82,6 @@ def parse_section_a_questions(sec_a_text: str) -> list[dict]:
             q_num = int(m.group(1))
             q_lines = [m.group(2).strip()] if m.group(2).strip() else []
             i += 1
-            # Collect question stem lines until option A)
             while i < len(lines) and not opt_re.match(lines[i].rstrip()):
                 s = lines[i].rstrip()
                 if s:
@@ -131,12 +142,10 @@ def parse_section_b_questions(sec_b_text: str) -> list[dict]:
     """Extract all Section B structured questions."""
     parts = re.split(r"^###\s+Question\s+(\d+):\s*(.+?)\s*$", sec_b_text, flags=re.M)
     questions: list[dict] = []
-    # parts[0] is intro before Question 1; then triples (num, title, body)
     for idx in range(1, len(parts), 3):
         num = int(parts[idx])
         raw_title = parts[idx + 1].strip()
         body = parts[idx + 2].strip()
-        # Strip trailing (10 Marks) from title for clean card display
         title_clean = re.sub(r"\s*\(\d+\s*Marks?\)\s*$", "", raw_title, flags=re.I)
         marks_match = re.search(r"\((\d+)\s*Marks?\)", raw_title, flags=re.I)
         marks = int(marks_match.group(1)) if marks_match else 10
@@ -161,6 +170,32 @@ def parse_section_b_answers(ans_b_text: str) -> dict[int, str]:
         body = re.sub(r"\n?---+\s*$", "", parts[idx + 1]).strip()
         answers[num] = body
     return answers
+
+
+def parse_rubric_parts(model_answer: str, total_marks: int) -> list[dict]:
+    """Extract top-level sub-part rubric items like (a) ... (4m) from a Section B model answer."""
+    parts: list[dict] = []
+    pat = re.compile(
+        r"^(?:\*|-)\s+\*\*(\([a-z0-9]+\)\s+[^\n]+?)(?::\*\*|\*\*(?:\s|$))",
+        flags=re.M | re.I,
+    )
+    for m in pat.finditer(model_answer):
+        raw_label = m.group(1).strip().rstrip(":")
+        mm = re.search(r"\((\d+(?:\.\d+)?)\s*(?:m|marks?)\b", raw_label, flags=re.I)
+        marks = float(mm.group(1)) if mm else None
+        parts.append({"label": raw_label, "marks": marks})
+
+    if not parts:
+        return [{"label": f"Full Answer ({total_marks}m)", "marks": float(total_marks)}]
+
+    known = sum(p["marks"] for p in parts if p["marks"] is not None)
+    missing = [p for p in parts if p["marks"] is None]
+    if missing:
+        rem = max(0.0, float(total_marks) - known)
+        each = round(rem / len(missing), 2) if rem > 0 else round(total_marks / len(parts), 2)
+        for p in missing:
+            p["marks"] = each
+    return parts
 
 
 def build_all() -> dict:
@@ -223,6 +258,11 @@ def build_all() -> dict:
                 f"Ch {ch_num}: missing Sec B answer for Q{num}"
             )
             q["modelAnswer"] = sec_b_ans[num]
+            q["rubric"] = parse_rubric_parts(q["modelAnswer"], q["marks"])
+            rubric_sum = sum(float(item["marks"] or 0) for item in q["rubric"])
+            assert abs(rubric_sum - q["marks"]) <= 0.01, (
+                f"Ch {ch_num} Sec B Q{num}: rubric sum {rubric_sum} != {q['marks']}"
+            )
 
         sec_a_marks = len(mcqs)
         sec_b_marks = sum(q["marks"] for q in sec_b_qs)
@@ -275,33 +315,136 @@ def build_all() -> dict:
     }
 
 
-def parse_rubric_parts(model_answer: str, total_marks: int) -> list[dict]:
-    """Extract top-level sub-part rubric items like (a) ... (4m) from a Section B model answer."""
-    parts: list[dict] = []
-    # Match top-level bullets like "* **(a) Label (4m):**" or "* **(b) Label (2m)**"
-    pat = re.compile(
-        r"^(?:\*|-)\s+\*\*(\([a-z0-9]+\)\s+[^\n]+?)(?::\*\*|\*\*(?:\s|$))",
-        flags=re.M | re.I,
+def build_hub_summary(data: dict) -> dict:
+    """Create a lightweight summary payload for the hub page (avoids loading 740 KB exams.js)."""
+    chapters = []
+    for ch in data["chapters"]:
+        chapters.append(
+            {
+                "chapter": ch["chapter"],
+                "title": ch["title"],
+                "shortTitle": ch["shortTitle"],
+                "clo": ch["clo"],
+                "stats": ch["stats"],
+                "topics": ch["topics"],
+                "mcqs": [
+                    {"n": q["number"], "t": q["topic"], "a": q["answer"]}
+                    for q in ch["sectionA"]
+                ],
+                "secB": [
+                    {"n": q["number"], "m": q["marks"]}
+                    for q in ch["sectionB"]
+                ],
+            }
+        )
+    return {
+        "course": data["course"],
+        "summary": data["summary"],
+        "chapters": chapters,
+    }
+
+
+def build_flashcards() -> dict:
+    """Parse Test_Preparation/Flashcards.csv into structured flashcard items."""
+    csv_path = EXAM_DIR / "Flashcards.csv"
+    cards = []
+    if csv_path.exists():
+        with csv_path.open("r", encoding="utf-8-sig", newline="") as f:
+            reader = csv.DictReader(f)
+            for idx, row in enumerate(reader, start=1):
+                cards.append(
+                    {
+                        "id": f"fc_{idx}",
+                        "term": (row.get("Term") or "").strip(),
+                        "definition": (row.get("Definition") or "").strip(),
+                        "chapter": int((row.get("Chapter") or "1").strip()),
+                        "difficulty": (row.get("Difficulty") or "Medium").strip(),
+                    }
+                )
+    return {"total": len(cards), "cards": cards}
+
+
+def build_study_notes() -> dict:
+    """Bundle Test_Preparation/Study_Notes/01..08_*.md for in-app study notes reader."""
+    notes = []
+    if NOTES_DIR.exists():
+        for md_path in sorted(NOTES_DIR.glob("[0-9][0-9]_*.md")):
+            m = re.match(r"^(\d+)_", md_path.name)
+            ch_num = int(m.group(1)) if m else len(notes) + 1
+            raw = md_path.read_text(encoding="utf-8")
+            first_h1 = next(
+                (line[2:].strip() for line in raw.splitlines() if line.startswith("# ")),
+                md_path.stem,
+            )
+            # Strip top H1 & relative asset links block to keep article clean
+            body_lines = []
+            for line in raw.splitlines():
+                if line.startswith("# ") and line[2:].strip() == first_h1:
+                    continue
+                if "**Media Assets:**" in line:
+                    continue
+                body_lines.append(line)
+            notes.append(
+                {
+                    "chapter": ch_num,
+                    "title": first_h1,
+                    "file": f"Test_Preparation/Study_Notes/{md_path.name}",
+                    "markdown": "\n".join(body_lines).strip(),
+                }
+            )
+    return {"total": len(notes), "notes": notes}
+
+
+def run_qa_checks(data: dict) -> None:
+    """Verify option-shuffle safety and report canonical key/length bias warnings."""
+    letter_ref_re = re.compile(r"\b(?:option|answer|choice)\s*\(?[ABCD]\b|\([ABCD]\)", re.I)
+    pos_opt_re = re.compile(
+        r"\b(?:all|none|both)\s+of\s+the\s+(?:above|following|options)\b|\b[A-D]\s+and\s+[A-D]\b|\boption\s+[A-D]\b",
+        re.I,
     )
-    for m in pat.finditer(model_answer):
-        raw_label = m.group(1).strip().rstrip(":")
-        # Extract mark weight e.g. (4m), (1.5m), (4 Marks), (4m — ...)
-        mm = re.search(r"\((\d+(?:\.\d+)?)\s*(?:m|marks?)\b", raw_label, flags=re.I)
-        marks = float(mm.group(1)) if mm else None
-        parts.append({"label": raw_label, "marks": marks})
+    overall_keys = Counter()
+    overall_longest = 0
+    overall_count = 0
 
-    if not parts:
-        return [{"label": f"Full Answer ({total_marks}m)", "marks": float(total_marks)}]
+    for ch in data["chapters"]:
+        ch_num = ch["chapter"]
+        ch_keys = Counter()
+        longest_hits = 0
+        for q in ch["sectionA"]:
+            ch_keys[q["answer"]] += 1
+            overall_keys[q["answer"]] += 1
+            overall_count += 1
+            longest_key = max(q["options"], key=lambda k: len(q["options"][k]))
+            if longest_key == q["answer"]:
+                longest_hits += 1
+                overall_longest += 1
 
-    # If some parts lacked explicit marks, distribute remaining evenly
-    known = sum(p["marks"] for p in parts if p["marks"] is not None)
-    missing = [p for p in parts if p["marks"] is None]
-    if missing:
-        rem = max(0.0, float(total_marks) - known)
-        each = round(rem / len(missing), 2) if rem > 0 else round(total_marks / len(parts), 2)
-        for p in missing:
-            p["marks"] = each
-    return parts
+            assert not letter_ref_re.search(q["explanation"]), (
+                f"Ch {ch_num} Q{q['number']}: explanation contains hardcoded letter ref"
+            )
+            for k, v in q["wrongExplanations"].items():
+                assert not letter_ref_re.search(v), (
+                    f"Ch {ch_num} Q{q['number']} wrongExplanation[{k}] contains hardcoded letter ref"
+                )
+            for k, v in q["options"].items():
+                assert not pos_opt_re.search(v), (
+                    f"Ch {ch_num} Q{q['number']} option {k} uses positional wording: {v}"
+                )
+
+        max_share = max(ch_keys.values()) / len(ch["sectionA"])
+        long_share = longest_hits / len(ch["sectionA"])
+        if max_share > 0.40 or long_share > 0.50:
+            print(
+                f"[QA Notice] Ch {ch_num}: canonical key dist={dict(sorted(ch_keys.items()))} "
+                f"(max={max_share:.0%}), longest-is-answer={long_share:.0%} "
+                "-> mitigated at runtime via deterministic A-D option shuffle."
+            )
+
+    print(
+        f"[QA Summary] {overall_count} MCQs verified safe for option shuffling. "
+        f"Canonical key dist={dict(sorted(overall_keys.items()))}, "
+        f"longest-is-answer={overall_longest}/{overall_count} ({overall_longest / overall_count:.0%})."
+    )
 
 
 def render_section_b_html(ch: dict) -> str:
@@ -327,6 +470,8 @@ def render_section_b_html(ch: dict) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>IML302 Chapter {num} Section B Structured — {title}</title>
+{HEAD_PWA_META}
+{HEAD_THEME_SNIPPET}
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-chapter="{num}">
@@ -339,6 +484,7 @@ def render_section_b_html(ch: dict) -> str:
       </div>
       <div class="topbar-right">
         <a class="btn btn-sm btn-secondary" href="chapter-{num}.html">Ch {num} MCQ Quiz</a>
+        <a class="btn btn-sm btn-ghost" href="notes.html#ch-{num}">Study Notes</a>
         <a class="btn btn-sm btn-ghost" href="study-bank.html">Mock Mixer</a>
         <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
       </div>
@@ -371,12 +517,12 @@ def render_section_b_html(ch: dict) -> str:
           <span id="statGraded" class="stat-sub">0 / {q_count} graded</span>
         </div>
         <div class="stat-box">
-          <span class="stat-label">Mastered (≥7/10)</span>
+          <span class="stat-label">Mastered (≥70%)</span>
           <strong id="statMastered" class="stat-value">0 / {q_count}</strong>
           <span class="stat-sub">Target threshold</span>
         </div>
         <div class="stat-box">
-          <span class="stat-label">Needs Review (&lt;7)</span>
+          <span class="stat-label">Needs Review (&lt;70%)</span>
           <strong id="statWeak" class="stat-value">0</strong>
           <span class="stat-sub">Re-practice list</span>
         </div>
@@ -393,8 +539,8 @@ def render_section_b_html(ch: dict) -> str:
         <select id="statusFilter" class="input input-sm" aria-label="Filter Section B">
           <option value="all">All Questions ({q_count})</option>
           <option value="ungraded">Ungraded Only</option>
-          <option value="weak">Needs Review (&lt;7/10)</option>
-          <option value="mastered">Mastered (≥7/10)</option>
+          <option value="weak">Needs Review (&lt;70%)</option>
+          <option value="mastered">Mastered (≥70%)</option>
           <option value="flagged">Flagged Only</option>
         </select>
         <input id="searchInput" class="input input-sm" type="search" placeholder="Search Chapter {num} Section B..." aria-label="Search Structured Questions" />
@@ -426,6 +572,7 @@ def render_section_b_html(ch: dict) -> str:
     <div id="secBCompleteCard" class="quiz-complete hidden"></div>
   </div>
 
+  <script src="core.js"></script>
   <script src="data/section-b-{num}.js"></script>
   <script src="section-b.js"></script>
 </body>
@@ -455,6 +602,8 @@ def render_chapter_html(ch: dict) -> str:
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>IML302 Chapter {num} MCQ Quiz — {title}</title>
+{HEAD_PWA_META}
+{HEAD_THEME_SNIPPET}
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-chapter="{num}">
@@ -467,6 +616,7 @@ def render_chapter_html(ch: dict) -> str:
       </div>
       <div class="topbar-right">
         <a class="btn btn-sm btn-secondary" href="section-b-{num}.html">Ch {num} Section B</a>
+        <a class="btn btn-sm btn-ghost" href="notes.html#ch-{num}">Study Notes</a>
         <a class="btn btn-sm btn-ghost" href="study-bank.html">Mock Mixer</a>
         <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
       </div>
@@ -516,6 +666,8 @@ def render_chapter_html(ch: dict) -> str:
       </div>
     </section>
 
+    <div id="drillBanner" class="session-banner hidden"></div>
+
     <div class="toolbar">
       <div class="toolbar-group">
         <select id="topicFilter" class="input input-sm" aria-label="Filter by topic">
@@ -556,6 +708,7 @@ def render_chapter_html(ch: dict) -> str:
     <div id="quizCompleteCard" class="quiz-complete hidden"></div>
   </div>
 
+  <script src="core.js"></script>
   <script src="data/chapter-{num}.js"></script>
   <script src="quiz.js"></script>
 </body>
@@ -565,17 +718,40 @@ def render_chapter_html(ch: dict) -> str:
 
 def main() -> None:
     data = build_all()
+    run_qa_checks(data)
+
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     docs_root = ROOT / "docs"
 
-    json_path = OUT_DIR / "exams.json"
-    js_path = OUT_DIR / "exams.js"
+    # Remove stale duplicate .json files in docs/data/ (all pages load .js synchronously offline/online)
+    for old_json in OUT_DIR.glob("*.json"):
+        old_json.unlink()
 
-    json_text = json.dumps(data, ensure_ascii=False, indent=2)
-    json_path.write_text(json_text, encoding="utf-8")
-    js_path.write_text(
+    exams_json = json.dumps(data, ensure_ascii=False, indent=2)
+    (OUT_DIR / "exams.js").write_text(
         "// Auto-generated from Test_Preparation/Chapter_01..07_Exhaustive_Exam_Paper.md\n"
-        f"window.IML302_EXAMS = {json_text};\n",
+        f"window.IML302_EXAMS = {exams_json};\n",
+        encoding="utf-8",
+    )
+
+    hub_summary = build_hub_summary(data)
+    (OUT_DIR / "hub-summary.js").write_text(
+        "// Lightweight hub summary payload (auto-generated)\n"
+        f"window.IML302_HUB = {json.dumps(hub_summary, ensure_ascii=False)};\n",
+        encoding="utf-8",
+    )
+
+    flashcards = build_flashcards()
+    (OUT_DIR / "flashcards.js").write_text(
+        "// Auto-generated from Test_Preparation/Flashcards.csv\n"
+        f"window.IML302_FLASHCARDS = {json.dumps(flashcards, ensure_ascii=False, indent=2)};\n",
+        encoding="utf-8",
+    )
+
+    notes = build_study_notes()
+    (OUT_DIR / "notes.js").write_text(
+        "// Auto-generated from Test_Preparation/Study_Notes/01..08_*.md\n"
+        f"window.IML302_NOTES = {json.dumps(notes, ensure_ascii=False)};\n",
         encoding="utf-8",
     )
 
@@ -586,30 +762,19 @@ def main() -> None:
             "title": ch["title"],
             "shortTitle": ch["shortTitle"],
             "clo": ch["clo"],
-            "stats": {
-                "mcqCount": ch["stats"]["mcqCount"],
-            },
+            "stats": {"mcqCount": ch["stats"]["mcqCount"]},
             "topics": ch["topics"],
             "sectionA": ch["sectionA"],
         }
-        ch_json = json.dumps(ch_payload, ensure_ascii=False, indent=2)
-        (OUT_DIR / f"chapter-{num}.json").write_text(ch_json, encoding="utf-8")
         (OUT_DIR / f"chapter-{num}.js").write_text(
-            f"// Chapter {num} Section A MCQ Quiz Data\nwindow.IML302_CHAPTER = {ch_json};\n",
+            f"// Chapter {num} Section A MCQ Quiz Data\n"
+            f"window.IML302_CHAPTER = {json.dumps(ch_payload, ensure_ascii=False, indent=2)};\n",
             encoding="utf-8",
         )
         (docs_root / f"chapter-{num}.html").write_text(
             render_chapter_html(ch), encoding="utf-8"
         )
 
-        sec_b_items = []
-        for q in ch["sectionB"]:
-            sec_b_items.append(
-                {
-                    **q,
-                    "rubric": parse_rubric_parts(q["modelAnswer"], q["marks"]),
-                }
-            )
         sb_payload = {
             "chapter": ch["chapter"],
             "title": ch["title"],
@@ -619,12 +784,11 @@ def main() -> None:
                 "secBCount": ch["stats"]["secBCount"],
                 "secBMarks": ch["stats"]["secBMarks"],
             },
-            "sectionB": sec_b_items,
+            "sectionB": ch["sectionB"],
         }
-        sb_json = json.dumps(sb_payload, ensure_ascii=False, indent=2)
-        (OUT_DIR / f"section-b-{num}.json").write_text(sb_json, encoding="utf-8")
         (OUT_DIR / f"section-b-{num}.js").write_text(
-            f"// Chapter {num} Section B Structured Practice Data\nwindow.IML302_SECTION_B = {sb_json};\n",
+            f"// Chapter {num} Section B Structured Practice Data\n"
+            f"window.IML302_SECTION_B = {json.dumps(sb_payload, ensure_ascii=False, indent=2)};\n",
             encoding="utf-8",
         )
         (docs_root / f"section-b-{num}.html").write_text(
@@ -632,7 +796,8 @@ def main() -> None:
         )
 
     print(
-        f"Generated {json_path}, {js_path}, 7 Section A quiz pages, and 7 Section B practice pages: "
+        f"Generated exams.js, hub-summary.js, flashcards.js ({flashcards['total']} cards), "
+        f"notes.js ({notes['total']} notes), 7 MCQ pages, and 7 Section B pages: "
         f"{data['summary']['chapterCount']} chapters, "
         f"{data['summary']['totalMcqs']} MCQs, "
         f"{data['summary']['totalSecB']} Sec B, "

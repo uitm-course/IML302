@@ -3,7 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IML302 Exam Practice Hub — Section A Quizzes &amp; Section B Structured (Chapters 1–7)</title>
+  <title>IML302 Exam Practice Hub — Quizzes, Section B, Exam Sim, Flashcards &amp; Notes</title>
+  <meta name="description" content="IML302 Digital Reference and Information Analytics exam preparation hub for UiTM diploma students." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <script>
+    (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -12,10 +19,13 @@
       <div>
         <div class="brand-badge">UiTM Cawangan Kedah · IML302</div>
         <h1>Exam Practice Hub (Chapters 1–7)</h1>
-        <p class="subtitle">Separated by chapter for focused study: <strong>385 Section A MCQs</strong> (instant verdict + explanations) and <strong>92 Section B Structured Questions</strong> (interactive rubric checklist + model answers).</p>
+        <p class="subtitle">Focused chapter study: <strong>385 Section A MCQs</strong> (shuffled options + explanations), <strong>92 Section B Structured Questions</strong> (interactive rubric + keyword check), <strong>Timed Exam Sim</strong>, <strong>Flashcards</strong>, and <strong>Study Notes</strong>.</p>
       </div>
       <div class="hub-header-actions">
-        <a class="btn btn-secondary" href="study-bank.html">Mock Exam Mixer →</a>
+        <a class="btn btn-primary" href="study-bank.html?mode=sim">⏱ Exam Simulation</a>
+        <a class="btn btn-secondary" href="flashcards.html">Flashcards</a>
+        <a class="btn btn-secondary" href="notes.html">Study Notes</a>
+        <a class="btn btn-secondary" href="study-bank.html?mode=mixer">Mock Mixer →</a>
         <button id="hubThemeBtn" class="btn btn-ghost" type="button">◐ Theme</button>
       </div>
     </header>
@@ -43,85 +53,107 @@
         <div class="overall-meta" id="hubSecBMeta">0 / 920 marks self-scored · 0 / 92 graded</div>
       </div>
 
-      <button id="hubResetBtn" class="btn btn-danger-ghost" type="button">↺ Reset All</button>
+      <div class="toolbar-group">
+        <button id="hubExportBtn" class="btn btn-secondary btn-sm" type="button">↓ Export</button>
+        <button id="hubImportBtn" class="btn btn-secondary btn-sm" type="button">↑ Import</button>
+        <input id="hubImportInput" type="file" accept="application/json,.json" class="hidden" />
+        <button id="hubResetBtn" class="btn btn-danger-ghost btn-sm" type="button">↺ Reset All</button>
+      </div>
+    </section>
+
+    <section class="hub-insights">
+      <div class="card">
+        <div class="mixer-header" style="margin-bottom:6px;">
+          <div>
+            <h3>Weakest Topics Across Chapters 1–7</h3>
+            <p class="muted" style="margin:0;">Lowest-accuracy or untried subtopics based on your saved MCQ attempts.</p>
+          </div>
+          <a class="btn btn-primary btn-sm" href="study-bank.html?mode=weak-topics" style="text-decoration:none;">Drill 3 Weakest →</a>
+        </div>
+        <div id="hubWeakTopics" class="weak-topic-list"></div>
+      </div>
+
+      <div class="card">
+        <h3>Spaced Repetition &amp; Recent Sim</h3>
+        <p class="muted">Missed MCQs resurface after 1 day; mastered ones extend to 3, 7, 14, and 30 days.</p>
+        <div class="action-stack" style="margin-bottom:10px;">
+          <a id="hubSrsBtn" class="btn btn-secondary" href="study-bank.html?mode=srs" style="text-decoration:none;">
+            Review Due MCQs (0)
+          </a>
+          <a class="btn btn-ghost" href="flashcards.html" style="text-decoration:none;">
+            <span id="hubFlashcardsLabel">Practice Key-Term Flashcards</span>
+          </a>
+        </div>
+        <div id="hubRecentSim" class="source-note">No timed exam simulation recorded yet.</div>
+      </div>
     </section>
 
     <section id="chapterCardsGrid" class="hub-grid"></section>
   </div>
 
-  <script src="data/exams.js"></script>
+  <script src="core.js"></script>
+  <script src="data/hub-summary.js"></script>
   <script>
     (() => {
-      const STORAGE_KEY = "iml302_exam_bank_v1";
-
-      function loadProgress() {
-        try {
-          const raw = localStorage.getItem(STORAGE_KEY);
-          if (raw) {
-            const p = JSON.parse(raw);
-            return {
-              mcqAnswers: p.mcqAnswers || {},
-              mcqFlags: p.mcqFlags || {},
-              secBNotes: p.secBNotes || {},
-              secBScores: p.secBScores || {},
-              secBFlags: p.secBFlags || {},
-              secBRubric: p.secBRubric || {},
-              theme: p.theme || "light",
-            };
-          }
-        } catch (_) {}
-        return { mcqAnswers: {}, mcqFlags: {}, secBNotes: {}, secBScores: {}, secBFlags: {}, secBRubric: {}, theme: "light" };
-      }
-
-      let progress = loadProgress();
-
-      function saveProgress() {
-        try {
-          localStorage.setItem(STORAGE_KEY, JSON.stringify(progress));
-        } catch (_) {}
-      }
-
-      function applyTheme(theme) {
-        progress.theme = theme;
-        document.documentElement.setAttribute("data-theme", theme);
-        saveProgress();
-      }
+      const Core = window.IML302Core;
+      let progress = Core.loadProgress();
+      let hubData = null;
 
       function render(data) {
-        applyTheme(progress.theme || "light");
+        hubData = data;
+        Core.applyTheme(progress, progress.theme || "light");
+        Core.registerServiceWorker();
+
         let totalCorrectA = 0;
         let totalAnsweredA = 0;
         let totalMcqs = 0;
-
         let totalScoreB = 0;
         let totalGradedB = 0;
         let totalSecBMarks = 0;
         let totalSecBCount = 0;
+        let srsDueCount = 0;
+        const nowMs = Date.now();
+        const topicMap = new Map();
 
         const grid = document.getElementById("chapterCardsGrid");
         grid.innerHTML = data.chapters.map((ch) => {
           let correctA = 0;
           let answeredA = 0;
-          for (const q of ch.sectionA) {
-            const ans = progress.mcqAnswers[`c${ch.chapter}_a${q.number}`];
+          for (const q of ch.mcqs) {
+            const k = Core.mcqKey(ch.chapter, q.n);
+            const ans = progress.mcqAnswers[k];
+            const tKey = `Ch ${ch.chapter}: ${q.t}`;
+            if (!topicMap.has(tKey)) {
+              topicMap.set(tKey, { ch: ch.chapter, label: tKey, total: 0, answered: 0, correct: 0 });
+            }
+            const tStats = topicMap.get(tKey);
+            tStats.total += 1;
+
             if (ans) {
               answeredA += 1;
-              if (ans === q.answer) correctA += 1;
+              tStats.answered += 1;
+              if (ans === q.a) {
+                correctA += 1;
+                tStats.correct += 1;
+              }
+            }
+            if (Core.isSrsDue(progress, k, q.a, nowMs)) {
+              srsDueCount += 1;
             }
           }
 
           let scoreB = 0;
           let gradedB = 0;
-          for (const q of ch.sectionB) {
-            const sc = progress.secBScores[`c${ch.chapter}_b${q.number}`];
+          for (const q of ch.secB) {
+            const sc = progress.secBScores[Core.secBKey(ch.chapter, q.n)];
             if (typeof sc === "number") {
               gradedB += 1;
               scoreB += sc;
             }
           }
 
-          const countA = ch.sectionA.length;
-          const countB = ch.sectionB.length;
+          const countA = ch.stats.mcqCount;
+          const countB = ch.stats.secBCount;
           const marksB = ch.stats.secBMarks;
           totalMcqs += countA;
           totalCorrectA += correctA;
@@ -138,11 +170,11 @@
             <article class="hub-card">
               <div class="hub-card-top">
                 <span class="pill pill-primary">Chapter ${ch.chapter}</span>
-                <span class="pill pill-neutral">${ch.clo}</span>
+                <span class="pill pill-neutral">${Core.escapeHtml(ch.clo)}</span>
                 <span class="pill pill-accent">${ch.stats.totalMarks} Marks</span>
               </div>
-              <h3>${ch.title}</h3>
-              <p class="hub-card-topics">${ch.topics.length} topics · ${countA} MCQs · ${countB} Structured</p>
+              <h3>${Core.escapeHtml(ch.title)}</h3>
+              <p class="hub-card-topics">${ch.topics.length} topics · ${countA} MCQs · ${countB} Structured · <a href="notes.html#ch-${ch.chapter}">Study Notes</a></p>
 
               <div class="hub-card-progress">
                 <div class="overall-row">
@@ -175,25 +207,98 @@
         document.getElementById("hubSecBPct").textContent = `${pctB}%`;
         document.getElementById("hubSecBBar").style.width = `${pctB}%`;
         document.getElementById("hubSecBMeta").textContent = `${totalScoreB} / ${totalSecBMarks} marks self-scored · ${totalGradedB} / ${totalSecBCount} graded`;
+
+        // Weakest topics (prioritize attempted topics with errors, then untried)
+        const weakList = Array.from(topicMap.values())
+          .sort((a, b) => {
+            const accA = a.correct / a.total;
+            const accB = b.correct / b.total;
+            if (accA !== accB) return accA - accB;
+            return b.answered - a.answered;
+          })
+          .slice(0, 4);
+
+        document.getElementById("hubWeakTopics").innerHTML = weakList
+          .map((t) => {
+            const pct = Math.round((t.correct / t.total) * 100);
+            return `
+              <div class="weak-topic-item">
+                <span>${Core.escapeHtml(t.label)}</span>
+                <span><strong>${t.correct}/${t.total}</strong> (${pct}%) · <a href="chapter-${t.ch}.html">Quiz</a></span>
+              </div>`;
+          })
+          .join("");
+
+        const srsBtn = document.getElementById("hubSrsBtn");
+        srsBtn.textContent = srsDueCount > 0 ? `Review ${srsDueCount} Due MCQ${srsDueCount === 1 ? "" : "s"} →` : "No MCQs Due Yet (Practice Missed in Mixer)";
+
+        const knownCards = Object.values(progress.flashcards || {}).filter((v) => v === "known").length;
+        if (knownCards > 0) {
+          document.getElementById("hubFlashcardsLabel").textContent = `Flashcards (${knownCards} mastered)`;
+        }
+
+        const hist = progress.examHistory || [];
+        const simEl = document.getElementById("hubRecentSim");
+        if (hist.length > 0) {
+          const latest = hist[0];
+          const tot = latest.scoreA + latest.scoreB;
+          const max = latest.totalA + latest.totalB;
+          const pct = max ? Math.round((tot / max) * 100) : 0;
+          simEl.innerHTML = `<strong>Last Exam Sim:</strong> ${Core.escapeHtml(latest.format)} — <strong>${tot}/${max} (${pct}%)</strong> in ${Core.formatSeconds(latest.elapsedSec)}`;
+        } else {
+          simEl.textContent = "No timed exam simulation recorded yet.";
+        }
       }
 
       document.getElementById("hubThemeBtn").addEventListener("click", () => {
-        applyTheme(progress.theme === "dark" ? "light" : "dark");
+        Core.applyTheme(progress, progress.theme === "dark" ? "light" : "dark");
+      });
+
+      document.getElementById("hubExportBtn").addEventListener("click", () => {
+        Core.exportProgress(progress);
+      });
+
+      document.getElementById("hubImportBtn").addEventListener("click", () => {
+        document.getElementById("hubImportInput").click();
+      });
+
+      document.getElementById("hubImportInput").addEventListener("change", (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        Core.importProgressFile(file, progress, (err, imported) => {
+          if (err) {
+            alert(`Could not import progress: ${err.message}`);
+            return;
+          }
+          progress = imported;
+          if (hubData) render(hubData);
+        });
+        e.target.value = "";
       });
 
       document.getElementById("hubResetBtn").addEventListener("click", () => {
-        if (!confirm("Reset ALL Section A and Section B progress across Chapters 1–7?")) return;
-        progress = { mcqAnswers: {}, mcqFlags: {}, secBNotes: {}, secBScores: {}, secBFlags: {}, secBRubric: {}, theme: progress.theme };
-        saveProgress();
-        if (window.IML302_EXAMS) render(window.IML302_EXAMS);
+        if (!confirm("Reset ALL Section A, Section B, Flashcard, and Exam Simulation progress?")) return;
+        progress = {
+          ...Core.loadProgress(),
+          mcqAnswers: {},
+          mcqFirstCorrect: {},
+          mcqFlags: {},
+          mcqSrs: {},
+          secBNotes: {},
+          secBScores: {},
+          secBFlags: {},
+          secBRubric: {},
+          secBManual: {},
+          examHistory: [],
+          flashcards: {},
+          theme: progress.theme,
+        };
+        Core.saveProgress(progress);
+        if (hubData) render(hubData);
       });
 
-      if (window.IML302_EXAMS) {
-        render(window.IML302_EXAMS);
-      } else {
-        fetch("data/exams.json")
-          .then((r) => r.json())
-          .then(render);
+      if (window.IML302_HUB) {
+        render(window.IML302_HUB);
       }
     })();
   </script>

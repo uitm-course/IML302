@@ -1,5 +1,5 @@
 (() => {
-  const STORAGE_KEY = "iml302_exam_bank_v1";
+  const Core = window.IML302Core;
 
   const state = {
     ch: null,
@@ -7,149 +7,15 @@
     finished: false,
     listMode: false,
     order: null,
+    optionSalt: 0,
+    snapshotNumbers: [],
+    drill: null, // { label, numbers, answers: {}, optionSalt }
     timer: { seconds: 0, running: false, intervalId: null },
-    progress: loadProgress(),
+    progress: Core.loadProgress(),
   };
 
-  function loadProgress() {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const parsed = JSON.parse(raw);
-        return {
-          mcqAnswers: parsed.mcqAnswers || {},
-          mcqFlags: parsed.mcqFlags || {},
-          secBNotes: parsed.secBNotes || {},
-          secBScores: parsed.secBScores || {},
-          secBFlags: parsed.secBFlags || {},
-          theme: parsed.theme || "light",
-        };
-      }
-    } catch (_) {
-      // Ignore storage errors
-    }
-    return {
-      mcqAnswers: {},
-      mcqFlags: {},
-      secBNotes: {},
-      secBScores: {},
-      secBFlags: {},
-      theme: "light",
-    };
-  }
-
-  function saveProgress() {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
-    } catch (_) {
-      // Ignore quota errors
-    }
-  }
-
-  function escapeHtml(str) {
-    return String(str)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
-
-  function formatLatexInline(expr) {
-    let s = escapeHtml(expr.trim());
-    s = s.replace(/\\text\{([^}]*)\}/g, "$1");
-    s = s.replace(/\\mathbf\{([^}]*)\}/g, "<strong>$1</strong>");
-    s = s.replace(/\\times/g, "×");
-    s = s.replace(/\\%/g, "%");
-    s = s.replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, (_, num, den) => {
-      return `<span class="frac"><span class="num">${num}</span><span class="den">${den}</span></span>`;
-    });
-    return s;
-  }
-
-  function formatInlineMarkdown(raw) {
-    const tokens = [];
-    let withTokens = String(raw).replace(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g, (m, d, i) => {
-      const inner = d || i;
-      if (
-        inner.includes("\\frac") ||
-        inner.includes("\\text") ||
-        inner.includes("\\mathbf") ||
-        inner.includes("\\times") ||
-        inner.includes("\\%") ||
-        /\d+\/\d+/.test(inner)
-      ) {
-        const idx = tokens.length;
-        tokens.push(formatLatexInline(inner));
-        return `@@TOK_${idx}@@`;
-      }
-      return m;
-    });
-
-    withTokens = withTokens.replace(/`([^`]+)`/g, (_, codeText) => {
-      const idx = tokens.length;
-      tokens.push(`<code>${escapeHtml(codeText)}</code>`);
-      return `@@TOK_${idx}@@`;
-    });
-
-    let html = escapeHtml(withTokens);
-    html = html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
-    html = html.replace(/\*([^*\n]+?)\*/g, "<em>$1</em>");
-    html = html.replace(/@@TOK_(\d+)@@/g, (_, idx) => tokens[Number(idx)] || "");
-    return html;
-  }
-
-  function formatBlockMarkdown(raw) {
-    const lines = String(raw || "").split(/\r?\n/);
-    const out = [];
-    let inList = false;
-
-    for (const rawLine of lines) {
-      const trimmed = rawLine.trim();
-      if (!trimmed || /^---+$/.test(trimmed)) {
-        if (inList) {
-          out.push("</ul>");
-          inList = false;
-        }
-        continue;
-      }
-
-      const bulletMatch = trimmed.match(/^(?:[-*]|\d+\.)\s+(.*)$/);
-      if (bulletMatch) {
-        if (!inList) {
-          out.push("<ul>");
-          inList = true;
-        }
-        out.push(`<li>${formatInlineMarkdown(bulletMatch[1])}</li>`);
-      } else {
-        if (inList) {
-          out.push("</ul>");
-          inList = false;
-        }
-        out.push(`<p>${formatInlineMarkdown(trimmed)}</p>`);
-      }
-    }
-
-    if (inList) out.push("</ul>");
-    return out.join("");
-  }
-
   function mcqKey(qNum) {
-    return `c${state.ch.chapter}_a${qNum}`;
-  }
-
-  function applyTheme(theme) {
-    state.progress.theme = theme;
-    document.documentElement.setAttribute("data-theme", theme);
-    saveProgress();
-  }
-
-  function shuffleArray(arr) {
-    const copy = arr.slice();
-    for (let i = copy.length - 1; i > 0; i -= 1) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [copy[i], copy[j]] = [copy[j], copy[i]];
-    }
-    return copy;
+    return Core.mcqKey(state.ch.chapter, qNum);
   }
 
   function getOrderedMcqs() {
@@ -161,12 +27,16 @@
     return list;
   }
 
-  function getFilteredMcqs() {
+  function rebuildSnapshot() {
+    if (state.drill) {
+      state.snapshotNumbers = state.drill.numbers.slice();
+      return;
+    }
     const topicVal = document.getElementById("topicFilter").value;
     const statusVal = document.getElementById("statusFilter").value;
     const query = document.getElementById("searchInput").value.trim().toLowerCase();
 
-    return getOrderedMcqs().filter((q) => {
+    const filtered = getOrderedMcqs().filter((q) => {
       const k = mcqKey(q.number);
       const ans = state.progress.mcqAnswers[k];
       const flagged = !!state.progress.mcqFlags[k];
@@ -183,6 +53,57 @@
       }
       return true;
     });
+
+    state.snapshotNumbers = filtered.map((q) => q.number);
+  }
+
+  function getActiveMcqs() {
+    const map = new Map(state.ch.sectionA.map((q) => [q.number, q]));
+    return state.snapshotNumbers.map((n) => map.get(n)).filter(Boolean);
+  }
+
+  function getAnswerFor(k) {
+    return state.drill ? state.drill.answers[k] : state.progress.mcqAnswers[k];
+  }
+
+  function setAnswerFor(q, canonLetter) {
+    const k = mcqKey(q.number);
+    const isCorrect = canonLetter === q.answer;
+    if (state.drill) {
+      state.drill.answers[k] = canonLetter;
+    }
+    if (state.progress.mcqFirstCorrect[k] === undefined) {
+      state.progress.mcqFirstCorrect[k] = isCorrect;
+    }
+    state.progress.mcqAnswers[k] = canonLetter;
+    Core.recordSrsResult(state.progress, k, isCorrect);
+    Core.saveProgress(state.progress);
+  }
+
+  function clearAnswerFor(k) {
+    if (state.drill) {
+      delete state.drill.answers[k];
+    } else {
+      delete state.progress.mcqAnswers[k];
+      Core.saveProgress(state.progress);
+    }
+  }
+
+  function renderDrillBanner() {
+    const banner = document.getElementById("drillBanner");
+    if (!banner) return;
+    if (!state.drill) {
+      banner.classList.add("hidden");
+      banner.innerHTML = "";
+      return;
+    }
+    banner.classList.remove("hidden");
+    banner.innerHTML = `
+      <div>
+        <strong>${Core.escapeHtml(state.drill.label)}</strong> · ${state.drill.numbers.length} question${state.drill.numbers.length === 1 ? "" : "s"} (fresh attempt)
+      </div>
+      <button id="exitDrillBtn" class="btn btn-sm btn-secondary" type="button">Exit Drill</button>
+    `;
   }
 
   function renderStats() {
@@ -218,13 +139,17 @@
     let answered = 0;
     let correct = 0;
     let wrong = 0;
+    const wrongNumbers = [];
 
     for (const q of list) {
-      const ans = state.progress.mcqAnswers[mcqKey(q.number)];
+      const ans = getAnswerFor(mcqKey(q.number));
       if (ans) {
         answered += 1;
         if (ans === q.answer) correct += 1;
-        else wrong += 1;
+        else {
+          wrong += 1;
+          wrongNumbers.push(q.number);
+        }
       }
     }
 
@@ -232,26 +157,28 @@
     const nextCh = state.ch.chapter < 7 ? state.ch.chapter + 1 : null;
 
     card.innerHTML = `
-      <h3>Chapter ${state.ch.chapter} Quiz Complete!</h3>
-      <p class="muted">${escapeHtml(state.ch.title)} · ${answered} of ${list.length} answered</p>
+      <h3>${state.drill ? "Drill Complete!" : `Chapter ${state.ch.chapter} Quiz Complete!`}</h3>
+      <p class="muted">${Core.escapeHtml(state.ch.title)} · ${answered} of ${list.length} answered</p>
       <div class="quiz-score-big">${correct} / ${list.length} (${pct}%)</div>
       <p class="muted">${correct} correct · ${wrong} not correct</p>
       <div class="quiz-complete-actions">
-        ${wrong > 0 ? `<button id="retryWrongBtn" class="btn btn-primary" type="button">Practice ${wrong} Wrong Question${wrong > 1 ? "s" : ""} Only</button>` : ""}
-        <button id="restartQuizBtn" class="btn btn-secondary" type="button">Restart Chapter ${state.ch.chapter}</button>
-        ${nextCh ? `<a class="btn btn-secondary" href="chapter-${nextCh}.html">Next: Chapter ${nextCh} Quiz →</a>` : ""}
+        ${wrong > 0 ? `<button id="retryWrongBtn" class="btn btn-primary" data-wrong="${wrongNumbers.join(",")}" type="button">Practice ${wrong} Wrong Question${wrong > 1 ? "s" : ""} Only</button>` : ""}
+        <button id="restartQuizBtn" class="btn btn-secondary" type="button">${state.drill ? "Re-run Drill" : `Restart Chapter ${state.ch.chapter}`}</button>
+        ${state.drill ? `<button id="backNormalBtn" class="btn btn-ghost" type="button">Back to Chapter ${state.ch.chapter}</button>` : ""}
+        ${!state.drill && nextCh ? `<a class="btn btn-secondary" href="chapter-${nextCh}.html">Next: Chapter ${nextCh} Quiz →</a>` : ""}
         <a class="btn btn-ghost" href="index.html">All Chapters Hub</a>
       </div>
     `;
   }
 
   function renderQuestions() {
-    const list = getFilteredMcqs();
+    const list = getActiveMcqs();
     const host = document.getElementById("mcqList");
     const nav = document.getElementById("focusNav");
     const completeEl = document.getElementById("quizCompleteCard");
 
     renderStats();
+    renderDrillBanner();
 
     if (!list.length) {
       nav.classList.add("hidden");
@@ -276,7 +203,7 @@
       visible = [list[state.index]];
       nav.classList.remove("hidden");
 
-      const answeredInList = list.filter((q) => !!state.progress.mcqAnswers[mcqKey(q.number)]).length;
+      const answeredInList = list.filter((q) => !!getAnswerFor(mcqKey(q.number))).length;
       const pct = Math.round(((state.index + 1) / list.length) * 100);
       document.getElementById("focusCounter").textContent = `Question ${state.index + 1} of ${list.length} (${answeredInList} answered)`;
       document.getElementById("quizProgressBar").style.width = `${pct}%`;
@@ -286,56 +213,67 @@
       nav.classList.add("hidden");
     }
 
+    const salt = state.drill ? state.drill.optionSalt : state.optionSalt;
+
     host.innerHTML = visible
       .map((q) => {
         const k = mcqKey(q.number);
-        const userAns = state.progress.mcqAnswers[k];
+        const userCanon = getAnswerFor(k);
         const flagged = !!state.progress.mcqFlags[k];
-        const isGraded = !!userAns;
-        const isCorrect = isGraded && userAns === q.answer;
-        const isWrong = isGraded && userAns !== q.answer;
+        const isGraded = !!userCanon;
+        const isCorrect = isGraded && userCanon === q.answer;
+        const isWrong = isGraded && userCanon !== q.answer;
+        const mapping = Core.getOptionMapping(k, salt);
+        const userDisp = userCanon ? mapping.canonToDisplay[userCanon] : null;
+        const correctDisp = mapping.canonToDisplay[q.answer];
 
-        const optionsHtml = ["A", "B", "C", "D"]
-          .map((letter) => {
+        const optionsHtml = mapping.letters
+          .map((dispLetter) => {
+            const canonLetter = mapping.displayToCanon[dispLetter];
             let cls = "opt-btn";
             if (isGraded) {
-              if (letter === q.answer) cls += " correct";
-              else if (letter === userAns) cls += " wrong";
+              if (canonLetter === q.answer) cls += " correct";
+              else if (canonLetter === userCanon) cls += " wrong";
             }
+            const pressed = userCanon === canonLetter ? "true" : "false";
+            const disabledAttr = isGraded ? "disabled" : "";
             return `
-              <button class="${cls}" data-k="${k}" data-opt="${letter}" type="button">
-                <span class="opt-key">${letter}</span>
-                <span>${formatInlineMarkdown(q.options[letter])}</span>
+              <button class="${cls}" data-k="${k}" data-q="${q.number}" data-opt="${canonLetter}" data-disp="${dispLetter}" aria-pressed="${pressed}" ${disabledAttr} type="button">
+                <span class="opt-key">${dispLetter}</span>
+                <span>${Core.formatInlineMarkdown(q.options[canonLetter])}</span>
               </button>`;
           })
           .join("");
 
         let feedbackHtml = "";
         if (isGraded) {
-          const explText = q.explanation ? formatInlineMarkdown(q.explanation) : formatInlineMarkdown(q.options[q.answer]);
+          const explText = q.explanation
+            ? Core.formatInlineMarkdown(q.explanation)
+            : Core.formatInlineMarkdown(q.options[q.answer]);
           if (isCorrect) {
             feedbackHtml = `
-              <div class="feedback-banner correct">
-                <div class="feedback-verdict">✓ Correct! (${q.answer})</div>
+              <div class="feedback-banner correct" aria-live="polite">
+                <div class="feedback-verdict">✓ Correct! (${correctDisp})</div>
                 <div class="feedback-expl"><strong>Explanation:</strong> ${explText}</div>
               </div>`;
           } else {
-            const wrongReason = q.wrongExplanations && q.wrongExplanations[userAns]
-              ? `<div class="feedback-wrong-reason"><strong>Why ${userAns} is wrong:</strong> ${formatInlineMarkdown(q.wrongExplanations[userAns])}</div>`
-              : "";
+            const wrongReason =
+              q.wrongExplanations && q.wrongExplanations[userCanon]
+                ? `<div class="feedback-wrong-reason"><strong>Why ${userDisp} is wrong:</strong> ${Core.formatInlineMarkdown(q.wrongExplanations[userCanon])}</div>`
+                : "";
             feedbackHtml = `
-              <div class="feedback-banner wrong">
-                <div class="feedback-verdict">✗ Not Correct — You selected ${userAns}.</div>
+              <div class="feedback-banner wrong" aria-live="polite">
+                <div class="feedback-verdict">✗ Not Correct — You selected ${userDisp}.</div>
                 ${wrongReason}
-                <div class="feedback-correct-line">Correct Answer: <strong>${q.answer})</strong> ${formatInlineMarkdown(q.options[q.answer])}</div>
-                <div class="feedback-expl"><strong>Why ${q.answer} is correct:</strong> ${explText}</div>
+                <div class="feedback-correct-line">Correct Answer: <strong>${correctDisp})</strong> ${Core.formatInlineMarkdown(q.options[q.answer])}</div>
+                <div class="feedback-expl"><strong>Why ${correctDisp} is correct:</strong> ${explText} <a href="notes.html#ch-${state.ch.chapter}">Review Ch ${state.ch.chapter} notes →</a></div>
               </div>`;
           }
         }
 
         const footerHtml = !state.listMode
           ? `<div class="quiz-card-footer">
-              <span class="quiz-hint">Shortcuts: A–D or 1–4 to answer · Enter / → for next</span>
+              <span class="quiz-hint">Shortcuts: A–D / 1–4 answer · F flag · R retry · Enter / → next</span>
               <button class="btn btn-sm btn-primary card-next-btn" type="button">
                 ${state.index === list.length - 1 ? "Finish &amp; See Results →" : "Next Question →"}
               </button>
@@ -347,17 +285,17 @@
             <div class="q-head">
               <div class="q-meta">
                 <span class="q-num">Question ${q.number}</span>
-                <span class="q-topic">${escapeHtml(q.topic)}</span>
+                <span class="q-topic">${Core.escapeHtml(q.topic)}</span>
                 <span class="q-topic">1 Mark</span>
               </div>
               <div class="q-actions">
-                ${userAns ? `<button class="flag-btn clear-mcq-btn" data-k="${k}" type="button">Retry</button>` : ""}
-                <button class="flag-btn toggle-flag-btn ${flagged ? "flagged" : ""}" data-k="${k}" type="button">
+                ${userCanon ? `<button class="flag-btn clear-mcq-btn" data-k="${k}" type="button">Retry</button>` : ""}
+                <button class="flag-btn toggle-flag-btn ${flagged ? "flagged" : ""}" data-k="${k}" aria-pressed="${flagged ? "true" : "false"}" type="button">
                   ${flagged ? "★ Flagged" : "☆ Flag"}
                 </button>
               </div>
             </div>
-            <div class="q-stem">${formatBlockMarkdown(q.question)}</div>
+            <div class="q-stem">${Core.formatBlockMarkdown(q.question)}</div>
             <div class="options-grid">${optionsHtml}</div>
             ${feedbackHtml}
             ${footerHtml}
@@ -367,14 +305,12 @@
   }
 
   function updateTimerUI() {
-    const m = String(Math.floor(state.timer.seconds / 60)).padStart(2, "0");
-    const s = String(state.timer.seconds % 60).padStart(2, "0");
-    document.getElementById("timerDisplay").textContent = `${m}:${s}`;
+    document.getElementById("timerDisplay").textContent = Core.formatSeconds(state.timer.seconds);
     document.getElementById("timerToggleBtn").textContent = state.timer.running ? "Pause" : "Start";
   }
 
   function advanceQuiz() {
-    const list = getFilteredMcqs();
+    const list = getActiveMcqs();
     if (state.index >= list.length - 1) {
       state.finished = true;
     } else {
@@ -383,19 +319,43 @@
     renderQuestions();
   }
 
+  function startDrill(label, numbers) {
+    if (!numbers.length) return;
+    state.drill = {
+      label,
+      numbers: numbers.slice(),
+      answers: {},
+      optionSalt: state.optionSalt + 1,
+    };
+    state.index = 0;
+    state.finished = false;
+    rebuildSnapshot();
+    renderQuestions();
+  }
+
+  function exitDrill() {
+    state.drill = null;
+    state.index = 0;
+    state.finished = false;
+    rebuildSnapshot();
+    renderQuestions();
+  }
+
   function init(chData) {
     state.ch = chData;
-    applyTheme(state.progress.theme || "light");
+    Core.applyTheme(state.progress, state.progress.theme || "light");
+    Core.registerServiceWorker();
 
     const topicSel = document.getElementById("topicFilter");
     topicSel.innerHTML =
       `<option value="all">All Topics (${chData.topics.length})</option>` +
-      chData.topics.map((t) => `<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`).join("");
+      chData.topics.map((t) => `<option value="${Core.escapeHtml(t)}">${Core.escapeHtml(t)}</option>`).join("");
 
+    rebuildSnapshot();
     renderQuestions();
 
     document.getElementById("themeToggleBtn").addEventListener("click", () => {
-      applyTheme(state.progress.theme === "dark" ? "light" : "dark");
+      Core.applyTheme(state.progress, state.progress.theme === "dark" ? "light" : "dark");
     });
 
     document.getElementById("timerToggleBtn").addEventListener("click", () => {
@@ -419,23 +379,17 @@
       updateTimerUI();
     });
 
-    document.getElementById("topicFilter").addEventListener("change", () => {
+    const onFilterChange = () => {
+      state.drill = null;
       state.index = 0;
       state.finished = false;
+      rebuildSnapshot();
       renderQuestions();
-    });
+    };
 
-    document.getElementById("statusFilter").addEventListener("change", () => {
-      state.index = 0;
-      state.finished = false;
-      renderQuestions();
-    });
-
-    document.getElementById("searchInput").addEventListener("input", () => {
-      state.index = 0;
-      state.finished = false;
-      renderQuestions();
-    });
+    document.getElementById("topicFilter").addEventListener("change", onFilterChange);
+    document.getElementById("statusFilter").addEventListener("change", onFilterChange);
+    document.getElementById("searchInput").addEventListener("input", onFilterChange);
 
     document.getElementById("listModeChk").addEventListener("change", (e) => {
       state.listMode = e.target.checked;
@@ -444,9 +398,15 @@
     });
 
     document.getElementById("shuffleBtn").addEventListener("click", () => {
-      state.order = shuffleArray(state.ch.sectionA.map((q) => q.number));
+      state.order = Core.shuffleArray(state.ch.sectionA.map((q) => q.number));
+      state.optionSalt += 1;
+      if (state.drill) {
+        state.drill.numbers = Core.shuffleArray(state.drill.numbers);
+        state.drill.optionSalt += 1;
+      }
       state.index = 0;
       state.finished = false;
+      rebuildSnapshot();
       renderQuestions();
     });
 
@@ -455,9 +415,11 @@
       for (const q of state.ch.sectionA) {
         delete state.progress.mcqAnswers[mcqKey(q.number)];
       }
+      state.drill = null;
       state.index = 0;
       state.finished = false;
-      saveProgress();
+      Core.saveProgress(state.progress);
+      rebuildSnapshot();
       renderQuestions();
     });
 
@@ -471,22 +433,31 @@
 
     document.getElementById("nextBtn").addEventListener("click", advanceQuiz);
 
+    const drillBanner = document.getElementById("drillBanner");
+    if (drillBanner) {
+      drillBanner.addEventListener("click", (e) => {
+        if (e.target.closest("#exitDrillBtn")) exitDrill();
+      });
+    }
+
     document.getElementById("mcqList").addEventListener("click", (e) => {
       if (e.target.closest(".card-next-btn")) {
         advanceQuiz();
         return;
       }
       const optBtn = e.target.closest(".opt-btn");
-      if (optBtn) {
-        state.progress.mcqAnswers[optBtn.dataset.k] = optBtn.dataset.opt;
-        saveProgress();
-        renderQuestions();
+      if (optBtn && !optBtn.disabled) {
+        const qNum = Number(optBtn.dataset.q);
+        const q = state.ch.sectionA.find((item) => item.number === qNum);
+        if (q) {
+          setAnswerFor(q, optBtn.dataset.opt);
+          renderQuestions();
+        }
         return;
       }
       const clearBtn = e.target.closest(".clear-mcq-btn");
       if (clearBtn) {
-        delete state.progress.mcqAnswers[clearBtn.dataset.k];
-        saveProgress();
+        clearAnswerFor(clearBtn.dataset.k);
         renderQuestions();
         return;
       }
@@ -494,63 +465,76 @@
       if (flagBtn) {
         const k = flagBtn.dataset.k;
         state.progress.mcqFlags[k] = !state.progress.mcqFlags[k];
-        saveProgress();
+        Core.saveProgress(state.progress);
         renderQuestions();
       }
     });
 
     document.getElementById("quizCompleteCard").addEventListener("click", (e) => {
-      if (e.target.closest("#retryWrongBtn")) {
-        document.getElementById("statusFilter").value = "wrong";
-        state.index = 0;
-        state.finished = false;
-        renderQuestions();
+      const retryBtn = e.target.closest("#retryWrongBtn");
+      if (retryBtn) {
+        const nums = retryBtn.dataset.wrong
+          .split(",")
+          .map((n) => Number(n))
+          .filter(Boolean);
+        startDrill("Wrong Questions Drill", nums);
       } else if (e.target.closest("#restartQuizBtn")) {
-        for (const q of state.ch.sectionA) {
-          delete state.progress.mcqAnswers[mcqKey(q.number)];
+        if (state.drill) {
+          state.drill.answers = {};
+          state.drill.optionSalt += 1;
+          state.index = 0;
+          state.finished = false;
+          renderQuestions();
+        } else {
+          for (const q of state.ch.sectionA) {
+            delete state.progress.mcqAnswers[mcqKey(q.number)];
+          }
+          document.getElementById("statusFilter").value = "all";
+          state.index = 0;
+          state.finished = false;
+          Core.saveProgress(state.progress);
+          rebuildSnapshot();
+          renderQuestions();
         }
-        document.getElementById("statusFilter").value = "all";
-        state.index = 0;
-        state.finished = false;
-        saveProgress();
-        renderQuestions();
+      } else if (e.target.closest("#backNormalBtn")) {
+        exitDrill();
       }
     });
 
     document.addEventListener("keydown", (e) => {
-      if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT" || e.target.tagName === "SELECT") {
-        return;
-      }
+      if (Core.isShortcutBlocked(e)) return;
       if (!state.listMode && !state.finished) {
-        const keyMap = { "1": "A", "2": "B", "3": "C", "4": "D", "a": "A", "b": "B", "c": "C", "d": "D" };
-        const letter = keyMap[e.key.toLowerCase()];
-        if (letter) {
-          const list = getFilteredMcqs();
-          const q = list[state.index];
-          if (q) {
-            state.progress.mcqAnswers[mcqKey(q.number)] = letter;
-            saveProgress();
-            renderQuestions();
-          }
+        const keyMap = { "1": "A", "2": "B", "3": "C", "4": "D", a: "A", b: "B", c: "C", d: "D" };
+        const dispLetter = keyMap[e.key.toLowerCase()];
+        const list = getActiveMcqs();
+        const q = list[state.index];
+        if (!q) return;
+        const k = mcqKey(q.number);
+
+        if (dispLetter) {
+          if (getAnswerFor(k)) return; // locked until Retry
+          const salt = state.drill ? state.drill.optionSalt : state.optionSalt;
+          const mapping = Core.getOptionMapping(k, salt);
+          setAnswerFor(q, mapping.displayToCanon[dispLetter]);
+          renderQuestions();
         } else if (e.key === "ArrowRight" || e.key === "Enter") {
           advanceQuiz();
         } else if (e.key === "ArrowLeft" && state.index > 0) {
           state.index -= 1;
+          renderQuestions();
+        } else if (e.key.toLowerCase() === "f") {
+          state.progress.mcqFlags[k] = !state.progress.mcqFlags[k];
+          Core.saveProgress(state.progress);
+          renderQuestions();
+        } else if (e.key.toLowerCase() === "r" && getAnswerFor(k)) {
+          clearAnswerFor(k);
           renderQuestions();
         }
       }
     });
   }
 
-  const chAttr = document.body.dataset.chapter;
   if (window.IML302_CHAPTER) {
     init(window.IML302_CHAPTER);
-  } else if (chAttr) {
-    fetch(`data/chapter-${chAttr}.json`)
-      .then((res) => res.json())
-      .then((data) => init(data))
-      .catch((err) => {
-        document.getElementById("mcqList").innerHTML = `<div class="empty-state">Failed to load chapter quiz: ${escapeHtml(err.message)}</div>`;
-      });
   }
 })();

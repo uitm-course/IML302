@@ -3,14 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>IML302 Exhaustive Exam Bank (Chapters 1–7)</title>
+  <title>IML302 Exhaustive Exam Bank &amp; Exam Simulator (Chapters 1–7)</title>
+  <meta name="description" content="Interactive IML302 study bank, custom mock mixer, timed exam simulation, and Section B rubric practice." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <script>
+    (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
   <div class="app-shell">
-    <!-- Mobile top bar -->
     <header class="mobile-bar">
-      <button id="menuToggleBtn" class="icon-btn" aria-label="Toggle menu" title="Chapters & Settings">
+      <button id="menuToggleBtn" class="icon-btn" aria-label="Toggle menu" title="Chapters &amp; Settings">
         ☰
       </button>
       <div class="mobile-title">
@@ -22,7 +28,6 @@
       </button>
     </header>
 
-    <!-- Sidebar -->
     <aside id="sidebar" class="sidebar" aria-label="Course Navigation">
       <div class="sidebar-header">
         <a class="hub-back-link" href="index.html">← Chapter Quizzes Hub</a>
@@ -31,7 +36,7 @@
         <p class="subtitle">Chapters 1–7 · 385 MCQs · 92 Structured · 1,305 Marks</p>
       </div>
 
-      <div class="mode-switch" role="tablist" aria-label="Study Mode">
+      <div id="modeTablist" class="mode-switch mode-switch-4" role="tablist" aria-label="Study Mode">
         <button class="mode-btn active" data-mode="chapter" role="tab" aria-selected="true">
           By Chapter
         </button>
@@ -40,6 +45,9 @@
         </button>
         <button class="mode-btn" data-mode="mixer" role="tab" aria-selected="false">
           Mock Mixer
+        </button>
+        <button class="mode-btn" data-mode="sim" role="tab" aria-selected="false">
+          Exam Sim
         </button>
       </div>
 
@@ -61,24 +69,21 @@
         </div>
 
         <div class="footer-actions">
-          <button id="themeToggleBtn" class="btn btn-ghost btn-sm" type="button">
-            ◐ Theme
-          </button>
-          <button id="printBtn" class="btn btn-ghost btn-sm" type="button">
-            ⎙ Print
-          </button>
-          <button id="resetProgressBtn" class="btn btn-danger-ghost btn-sm" type="button">
-            ↺ Reset
-          </button>
+          <button id="themeToggleBtn" class="btn btn-ghost btn-sm" type="button">◐ Theme</button>
+          <button id="printBtn" class="btn btn-ghost btn-sm" type="button">⎙ Print</button>
+          <button id="resetProgressBtn" class="btn btn-danger-ghost btn-sm" type="button">↺ Reset</button>
+        </div>
+        <div class="footer-actions" style="margin-top:6px;">
+          <button id="exportProgressBtn" class="btn btn-ghost btn-sm" style="flex:1" type="button">↓ Export</button>
+          <button id="importProgressBtn" class="btn btn-ghost btn-sm" style="flex:1" type="button">↑ Import</button>
+          <input id="importProgressInput" type="file" accept="application/json,.json" class="hidden" />
         </div>
       </div>
     </aside>
 
     <div id="sidebarBackdrop" class="backdrop hidden"></div>
 
-    <!-- Main Content -->
     <main class="main-content">
-      <!-- Sticky Top Dashboard -->
       <section class="chapter-hero">
         <div class="hero-top">
           <div>
@@ -90,7 +95,7 @@
             <h2 id="heroTitle">Introduction to Reference and Information Services</h2>
           </div>
 
-          <div class="timer-box" aria-label="Study Timer">
+          <div id="timerBox" class="timer-box" aria-label="Study Timer">
             <span id="timerDisplay" class="timer-display">00:00</span>
             <div class="timer-controls">
               <button id="timerToggleBtn" class="btn btn-sm btn-secondary" type="button">Start</button>
@@ -122,30 +127,29 @@
           </div>
         </div>
 
-        <!-- Tabs -->
-        <div class="view-tabs" role="tablist">
-          <button class="tab-btn active" data-tab="secA" role="tab" aria-selected="true">
+        <div id="viewTablist" class="view-tabs" role="tablist" aria-label="Section Views">
+          <button id="tabBtnSecA" class="tab-btn active" data-tab="secA" role="tab" aria-selected="true" aria-controls="panelSecA">
             Section A: MCQs <span id="tabCountA" class="tab-badge">50</span>
           </button>
-          <button class="tab-btn" data-tab="secB" role="tab" aria-selected="false">
+          <button id="tabBtnSecB" class="tab-btn" data-tab="secB" role="tab" aria-selected="false" aria-controls="panelSecB">
             Section B: Structured <span id="tabCountB" class="tab-badge">15</span>
           </button>
-          <button class="tab-btn" data-tab="summary" role="tab" aria-selected="false">
+          <button id="tabBtnSummary" class="tab-btn" data-tab="summary" role="tab" aria-selected="false" aria-controls="panelSummary">
             Topic Breakdown &amp; Weak Spots
           </button>
         </div>
       </section>
 
-      <!-- Mock Mixer Panel (shown when mode === 'mixer') -->
+      <!-- Mock Mixer Panel -->
       <section id="mixerPanel" class="mixer-panel hidden">
         <div class="mixer-card">
           <div class="mixer-header">
             <div>
               <h3>Custom Mock Exam Generator</h3>
-              <p>Build a timed simulation (e.g., Monday's 20 MCQ + 4 Structured format) or drill all missed/flagged questions across chapters.</p>
+              <p>Build a fresh practice paper (for example, 20 MCQ + 4 Structured) or drill missed, flagged, due, or weak-topic questions.</p>
             </div>
             <button id="generateMockBtn" class="btn btn-primary" type="button">
-              Generate Mock Paper
+              Generate Fresh Paper
             </button>
           </div>
           <div class="mixer-grid">
@@ -177,6 +181,7 @@
                 <option value="all" selected>All Questions (Random Sample)</option>
                 <option value="unanswered">Unanswered Questions Only</option>
                 <option value="missed">Wrong / Missed MCQs Only</option>
+                <option value="due">Due for Review (Spaced Repetition)</option>
                 <option value="flagged">Flagged Items Only</option>
               </select>
             </div>
@@ -184,8 +189,55 @@
         </div>
       </section>
 
+      <!-- Exam Simulation Panel -->
+      <section id="simPanel" class="mixer-panel hidden">
+        <div class="mixer-card">
+          <div class="mixer-header">
+            <div>
+              <h3>Timed Final Test Simulator</h3>
+              <p>Simulates real test conditions: fresh questions, feedback hidden until submission, countdown timer, and saved score history.</p>
+            </div>
+            <div class="toolbar-group">
+              <button id="startSimBtn" class="btn btn-primary" type="button">Start Timed Exam</button>
+              <button id="submitSimBtn" class="btn btn-secondary hidden" type="button">Submit &amp; Grade Exam</button>
+            </div>
+          </div>
+          <div class="mixer-grid">
+            <div class="mixer-field">
+              <label>Exam Scope (Chapters)</label>
+              <div id="simChapters" class="mixer-chapters"></div>
+            </div>
+            <div class="mixer-field">
+              <label for="simFormat">Paper Format</label>
+              <select id="simFormat" class="input">
+                <option value="20_4" selected>Standard: 20 MCQ + 4 Sec B (60m)</option>
+                <option value="30_4">Extended: 30 MCQ + 4 Sec B (70m)</option>
+                <option value="40_5">Heavy: 40 MCQ + 5 Sec B (90m)</option>
+                <option value="30_0">MCQ Blitz: 30 MCQ Only (30m)</option>
+              </select>
+            </div>
+            <div class="mixer-field">
+              <label for="simMinutes">Time Limit</label>
+              <select id="simMinutes" class="input">
+                <option value="120" selected>2 Hours (120 min — Final Test)</option>
+                <option value="60">1 Hour (60 min)</option>
+                <option value="30">30 Minutes</option>
+                <option value="15">15 Minutes (Quick Sprint)</option>
+              </select>
+            </div>
+            <div class="mixer-field">
+              <label>Simulation Status</label>
+              <div id="simStatusText" class="input" style="background:var(--surface-alt);">Ready to start</div>
+            </div>
+          </div>
+          <div id="simHistoryBox" class="sim-history-list"></div>
+        </div>
+      </section>
+
+      <div id="sessionBanner" class="session-banner hidden"></div>
+
       <!-- SECTION A PANEL -->
-      <section id="panelSecA" class="panel">
+      <section id="panelSecA" class="panel" role="tabpanel" aria-labelledby="tabBtnSecA">
         <div class="toolbar">
           <div class="toolbar-group">
             <select id="topicFilterA" class="input input-sm" aria-label="Filter by topic">
@@ -232,13 +284,15 @@
       </section>
 
       <!-- SECTION B PANEL -->
-      <section id="panelSecB" class="panel hidden">
+      <section id="panelSecB" class="panel hidden" role="tabpanel" aria-labelledby="tabBtnSecB">
         <div class="toolbar">
           <div class="toolbar-group">
             <select id="statusFilterB" class="input input-sm" aria-label="Filter Section B">
               <option value="all">All Questions</option>
               <option value="ungraded">Ungraded</option>
               <option value="graded">Self-Graded</option>
+              <option value="weak">Needs Review (&lt;70%)</option>
+              <option value="mastered">Mastered (≥70%)</option>
               <option value="flagged">Flagged</option>
             </select>
             <input id="searchB" class="input input-sm" type="search" placeholder="Search Structured Qs..." aria-label="Search Structured Questions" />
@@ -255,17 +309,17 @@
       </section>
 
       <!-- SUMMARY PANEL -->
-      <section id="panelSummary" class="panel hidden">
+      <section id="panelSummary" class="panel hidden" role="tabpanel" aria-labelledby="tabBtnSummary">
         <div class="summary-grid">
           <div class="card">
             <h3>Topic-by-Topic Accuracy (Section A)</h3>
-            <p class="muted">Spot which subtopics inside this chapter need another pass before Monday.</p>
+            <p class="muted">Spot which subtopics inside this set need another pass before the Week 12 Final Test.</p>
             <div id="topicBreakdownList" class="topic-breakdown"></div>
           </div>
 
           <div class="card">
             <h3>Quick Revision Actions</h3>
-            <p class="muted">Target only what you haven't mastered yet.</p>
+            <p class="muted">Target only what you haven't mastered yet (opens as a fresh drill).</p>
             <div class="action-stack">
               <button id="drillWrongBtn" class="btn btn-primary" type="button">
                 Drill Wrong / Missed MCQs
@@ -276,6 +330,9 @@
               <button id="jumpUngradedBBtn" class="btn btn-secondary" type="button">
                 Jump to Ungraded Section B Questions
               </button>
+              <a id="openNotesLink" class="btn btn-ghost" href="notes.html" style="text-decoration:none;">
+                Open Study Notes →
+              </a>
             </div>
             <div class="source-note">
               <strong>Source Paper:</strong> <span id="sourceFileName"></span>
@@ -286,7 +343,7 @@
     </main>
   </div>
 
-  <!-- Embedded offline-compatible dataset + JSON fallback -->
+  <script src="core.js"></script>
   <script src="data/exams.js"></script>
   <script src="app.js"></script>
 </body>

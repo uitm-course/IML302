@@ -1,170 +1,35 @@
 (() => {
-  const STORAGE_KEY = "iml302_exam_bank_v1";
+  const Core = window.IML302Core;
 
   const state = {
     ch: null,
     index: 0,
     finished: false,
     listMode: false,
+    snapshotNumbers: [],
     revealed: {},
+    keywordChecked: {},
     timer: { seconds: 0, running: false, intervalId: null },
-    progress: loadProgress(),
+    progress: Core.loadProgress(),
   };
 
-  function loadProgress() {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (raw) {
-        const p = JSON.parse(raw);
-        return {
-          mcqAnswers: p.mcqAnswers || {},
-          mcqFlags: p.mcqFlags || {},
-          secBNotes: p.secBNotes || {},
-          secBScores: p.secBScores || {},
-          secBFlags: p.secBFlags || {},
-          secBRubric: p.secBRubric || {},
-          theme: p.theme || "light",
-        };
-      }
-    } catch (_) {
-      // Ignore storage errors
-    }
-    return {
-      mcqAnswers: {},
-      mcqFlags: {},
-      secBNotes: {},
-      secBScores: {},
-      secBFlags: {},
-      secBRubric: {},
-      theme: "light",
-    };
-  }
-
-  function saveProgress() {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
-    } catch (_) {
-      // Ignore quota errors
-    }
-  }
-
-  function escapeHtml(str) {
-    return String(str)
-      .replace(/&/g, "&amp;")
-      .replace(/</g, "&lt;")
-      .replace(/>/g, "&gt;")
-      .replace(/"/g, "&quot;");
-  }
-
-  function formatLatexInline(expr) {
-    let s = escapeHtml(expr.trim());
-    s = s.replace(/\\text\{([^}]*)\}/g, "$1");
-    s = s.replace(/\\mathbf\{([^}]*)\}/g, "<strong>$1</strong>");
-    s = s.replace(/\\times/g, "×");
-    s = s.replace(/\\%/g, "%");
-    s = s.replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, (_, num, den) => {
-      return `<span class="frac"><span class="num">${num}</span><span class="den">${den}</span></span>`;
-    });
-    return s;
-  }
-
-  function formatInlineMarkdown(raw) {
-    const tokens = [];
-    let withTokens = String(raw).replace(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g, (m, d, i) => {
-      const inner = d || i;
-      if (
-        inner.includes("\\frac") ||
-        inner.includes("\\text") ||
-        inner.includes("\\mathbf") ||
-        inner.includes("\\times") ||
-        inner.includes("\\%") ||
-        /\d+\/\d+/.test(inner)
-      ) {
-        const idx = tokens.length;
-        tokens.push(formatLatexInline(inner));
-        return `@@TOK_${idx}@@`;
-      }
-      return m;
-    });
-
-    withTokens = withTokens.replace(/`([^`]+)`/g, (_, codeText) => {
-      const idx = tokens.length;
-      tokens.push(`<code>${escapeHtml(codeText)}</code>`);
-      return `@@TOK_${idx}@@`;
-    });
-
-    let html = escapeHtml(withTokens);
-    html = html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
-    html = html.replace(/\*([^*\n]+?)\*/g, "<em>$1</em>");
-    html = html.replace(/@@TOK_(\d+)@@/g, (_, idx) => tokens[Number(idx)] || "");
-    return html;
-  }
-
-  function formatBlockMarkdown(raw) {
-    const lines = String(raw || "").split(/\r?\n/);
-    const out = [];
-    let listDepth = 0;
-
-    for (const rawLine of lines) {
-      const trimmed = rawLine.trim();
-      if (!trimmed || /^---+$/.test(trimmed)) {
-        while (listDepth > 0) {
-          out.push("</ul>");
-          listDepth -= 1;
-        }
-        continue;
-      }
-
-      const indentMatch = rawLine.match(/^(\s*)(?:[-*]|\d+\.)\s+(.*)$/);
-      if (indentMatch) {
-        const depth = indentMatch[1].length >= 2 ? 2 : 1;
-        while (listDepth < depth) {
-          out.push("<ul>");
-          listDepth += 1;
-        }
-        while (listDepth > depth) {
-          out.push("</ul>");
-          listDepth -= 1;
-        }
-        out.push(`<li>${formatInlineMarkdown(indentMatch[2].trim())}</li>`);
-      } else {
-        while (listDepth > 0) {
-          out.push("</ul>");
-          listDepth -= 1;
-        }
-        out.push(`<p>${formatInlineMarkdown(trimmed)}</p>`);
-      }
-    }
-
-    while (listDepth > 0) {
-      out.push("</ul>");
-      listDepth -= 1;
-    }
-    return out.join("");
-  }
-
   function secBKey(qNum) {
-    return `c${state.ch.chapter}_b${qNum}`;
+    return Core.secBKey(state.ch.chapter, qNum);
   }
 
-  function applyTheme(theme) {
-    state.progress.theme = theme;
-    document.documentElement.setAttribute("data-theme", theme);
-    saveProgress();
-  }
-
-  function getFilteredQuestions() {
+  function rebuildSnapshot() {
     const statusVal = document.getElementById("statusFilter").value;
     const query = document.getElementById("searchInput").value.trim().toLowerCase();
 
-    return state.ch.sectionB.filter((q) => {
+    const filtered = state.ch.sectionB.filter((q) => {
       const k = secBKey(q.number);
       const score = state.progress.secBScores[k];
       const flagged = !!state.progress.secBFlags[k];
+      const mastered = Core.isSecBMastered(score, q.marks);
 
       if (statusVal === "ungraded" && typeof score === "number") return false;
-      if (statusVal === "weak" && (typeof score !== "number" || score >= 7)) return false;
-      if (statusVal === "mastered" && (typeof score !== "number" || score < 7)) return false;
+      if (statusVal === "weak" && (typeof score !== "number" || mastered)) return false;
+      if (statusVal === "mastered" && !mastered) return false;
       if (statusVal === "flagged" && !flagged) return false;
 
       if (query) {
@@ -173,6 +38,21 @@
       }
       return true;
     });
+
+    state.snapshotNumbers = filtered.map((q) => q.number);
+  }
+
+  function getActiveQuestions() {
+    const map = new Map(state.ch.sectionB.map((q) => [q.number, q]));
+    return state.snapshotNumbers.map((n) => map.get(n)).filter(Boolean);
+  }
+
+  function computeRubricTotal(q, checks) {
+    let total = 0;
+    (q.rubric || []).forEach((part, i) => {
+      if (checks[i]) total += Number(part.marks || 0);
+    });
+    return Math.min(q.marks, Math.round(total));
   }
 
   function renderStats() {
@@ -188,7 +68,7 @@
       if (typeof sc === "number") {
         graded += 1;
         totalScore += sc;
-        if (sc >= 7) mastered += 1;
+        if (Core.isSecBMastered(sc, q.marks)) mastered += 1;
         else weak += 1;
       }
       if (state.progress.secBFlags[k]) flagged += 1;
@@ -218,7 +98,7 @@
       if (typeof sc === "number") {
         graded += 1;
         earned += sc;
-        if (sc < 7) weak += 1;
+        if (!Core.isSecBMastered(sc, q.marks)) weak += 1;
       }
     }
 
@@ -227,11 +107,11 @@
 
     card.innerHTML = `
       <h3>Chapter ${state.ch.chapter} Section B Practice Complete!</h3>
-      <p class="muted">${escapeHtml(state.ch.title)} · ${graded} of ${list.length} self-graded</p>
+      <p class="muted">${Core.escapeHtml(state.ch.title)} · ${graded} of ${list.length} self-graded</p>
       <div class="quiz-score-big">${earned} / ${possible} (${pct}%)</div>
-      <p class="muted">${weak} question${weak === 1 ? "" : "s"} scored below 7/10</p>
+      <p class="muted">${weak} question${weak === 1 ? "" : "s"} scored below 70%</p>
       <div class="quiz-complete-actions">
-        ${weak > 0 ? `<button id="retryWeakBBtn" class="btn btn-primary" type="button">Review ${weak} Weak Question${weak > 1 ? "s" : ""} (&lt;7/10)</button>` : ""}
+        ${weak > 0 ? `<button id="retryWeakBBtn" class="btn btn-primary" type="button">Review ${weak} Weak Question${weak > 1 ? "s" : ""} (&lt;70%)</button>` : ""}
         <a class="btn btn-secondary" href="chapter-${state.ch.chapter}.html">Chapter ${state.ch.chapter} MCQ Quiz</a>
         ${nextCh ? `<a class="btn btn-secondary" href="section-b-${nextCh}.html">Next: Chapter ${nextCh} Section B →</a>` : ""}
         <a class="btn btn-ghost" href="index.html">All Chapters Hub</a>
@@ -239,8 +119,26 @@
     `;
   }
 
+  function renderKeywordPanel(q, note) {
+    const k = secBKey(q.number);
+    if (!state.keywordChecked[k]) return "";
+    const analysis = Core.analyzeDraftKeywords(note, q.rubric, q.modelAnswer);
+    if (!analysis.concepts.length) {
+      return `<div class="keyword-check-panel">No distinct keywords found to match.</div>`;
+    }
+    return `
+      <div class="keyword-check-panel">
+        <strong>Key Concept Check (${analysis.matched.length}/${analysis.concepts.length} covered in your draft):</strong>
+        <div class="kw-chips">
+          ${analysis.matched.map((c) => `<span class="kw-chip hit">✓ ${Core.escapeHtml(c)}</span>`).join("")}
+          ${analysis.missing.map((c) => `<span class="kw-chip miss">○ ${Core.escapeHtml(c)}</span>`).join("")}
+        </div>
+      </div>
+    `;
+  }
+
   function renderQuestions() {
-    const list = getFilteredQuestions();
+    const list = getActiveQuestions();
     const host = document.getElementById("secBList");
     const nav = document.getElementById("focusNav");
     const completeEl = document.getElementById("secBCompleteCard");
@@ -290,11 +188,15 @@
         const flagged = !!state.progress.secBFlags[k];
         const revealed = !!state.revealed[k];
         const checks = state.progress.secBRubric[k] || [];
+        const isManual = !!state.progress.secBManual[k];
+        const rubricTotal = computeRubricTotal(q, checks);
         const wordCount = note.trim() ? note.trim().split(/\s+/).length : 0;
+        const targetMin = q.marks * 15;
+        const targetMax = q.marks * 25;
 
         const scorePills = Array.from({ length: q.marks + 1 }, (_, n) => {
           const active = score === n ? "active" : "";
-          return `<button class="grade-pill ${active}" data-k="${k}" data-score="${n}" type="button">${n}</button>`;
+          return `<button class="grade-pill ${active}" data-k="${k}" data-score="${n}" aria-pressed="${score === n ? "true" : "false"}" type="button">${n}</button>`;
         }).join("");
 
         const rubricHtml = (q.rubric || [])
@@ -303,14 +205,14 @@
             return `
               <label class="rubric-check ${checked ? "checked" : ""}">
                 <input type="checkbox" class="rubric-cb" data-k="${k}" data-idx="${idx}" data-marks="${item.marks}" ${checked ? "checked" : ""} />
-                <span>${formatInlineMarkdown(item.label)}</span>
+                <span>${Core.formatInlineMarkdown(item.label)}</span>
               </label>`;
           })
           .join("");
 
         const footerHtml = !state.listMode
           ? `<div class="quiz-card-footer">
-              <span class="quiz-hint">Draft your points above, reveal the guide, tick off points you covered, then move on.</span>
+              <span class="quiz-hint">Draft your points above, check key concepts or reveal the guide, then score yourself.</span>
               <button class="btn btn-sm btn-primary card-next-btn" type="button">
                 ${state.index === list.length - 1 ? "Finish &amp; See Summary →" : "Next Question →"}
               </button>
@@ -321,32 +223,37 @@
           <article class="q-card">
             <div class="q-head">
               <div class="q-meta">
-                <span class="q-num">Question ${q.number}: ${escapeHtml(q.title)}</span>
+                <span class="q-num">Question ${q.number}: ${Core.escapeHtml(q.title)}</span>
                 <span class="q-topic">${q.marks} Marks</span>
                 ${typeof score === "number" ? `<span class="pill pill-accent">Self-Score: ${score}/${q.marks}</span>` : ""}
               </div>
               <div class="q-actions">
-                <button class="flag-btn toggle-flag-btn ${flagged ? "flagged" : ""}" data-k="${k}" type="button">
+                <button class="flag-btn toggle-flag-btn ${flagged ? "flagged" : ""}" data-k="${k}" aria-pressed="${flagged ? "true" : "false"}" type="button">
                   ${flagged ? "★ Flagged" : "☆ Flag"}
                 </button>
               </div>
             </div>
 
-            <div class="secb-body">${formatBlockMarkdown(q.body)}</div>
+            <div class="secb-body">${Core.formatBlockMarkdown(q.body)}</div>
 
             <div class="scratchpad-wrap">
               <textarea
                 class="scratchpad"
                 data-k="${k}"
                 placeholder="Write your structured answer points here (auto-saved)..."
-              >${escapeHtml(note)}</textarea>
-              <div class="scratchpad-meta" data-meta="${k}">${wordCount} word${wordCount === 1 ? "" : "s"} drafted</div>
+              >${Core.escapeHtml(note)}</textarea>
+              <div class="scratchpad-meta" data-meta="${k}" data-min="${targetMin}" data-max="${targetMax}">${wordCount} word${wordCount === 1 ? "" : "s"} drafted · target ~${targetMin}–${targetMax} words</div>
             </div>
 
             <div class="secb-controls">
-              <button class="btn btn-sm ${revealed ? "btn-secondary" : "btn-primary"} toggle-ans-btn" data-k="${k}" type="button">
-                ${revealed ? "Hide Model Answer &amp; Rubric" : "Reveal Model Answer &amp; Self-Mark"}
-              </button>
+              <div class="toolbar-group">
+                <button class="btn btn-sm ${revealed ? "btn-secondary" : "btn-primary"} toggle-ans-btn" data-k="${k}" type="button">
+                  ${revealed ? "Hide Model Answer &amp; Rubric" : "Reveal Model Answer &amp; Self-Mark"}
+                </button>
+                <button class="btn btn-sm btn-secondary toggle-kw-btn" data-k="${k}" type="button">
+                  ${state.keywordChecked[k] ? "Hide Key Points Check" : "Check Key Points"}
+                </button>
+              </div>
 
               <div class="grade-pills" aria-label="Self-score">
                 <span class="grade-label">Score:</span>
@@ -354,15 +261,24 @@
               </div>
             </div>
 
+            ${renderKeywordPanel(q, note)}
+
             ${
               revealed
                 ? `<div class="model-answer">
                     <div class="rubric-box">
-                      <div class="model-answer-title">Interactive Marking Checklist (auto-totals score)</div>
+                      <div class="rubric-sync-row">
+                        <span class="model-answer-title" style="margin-bottom:0">Interactive Marking Checklist (Rubric total: ${rubricTotal}/${q.marks})</span>
+                        ${
+                          isManual
+                            ? `<button class="btn btn-sm btn-ghost sync-rubric-btn" data-k="${k}" type="button">Manual score active · Sync to ${rubricTotal}/${q.marks}</button>`
+                            : ""
+                        }
+                      </div>
                       <div class="rubric-grid">${rubricHtml}</div>
                     </div>
                     <div class="model-answer-title">Model Answer &amp; Marking Guide</div>
-                    ${formatBlockMarkdown(q.modelAnswer)}
+                    ${Core.formatBlockMarkdown(q.modelAnswer)}
                   </div>`
                 : ""
             }
@@ -373,14 +289,12 @@
   }
 
   function updateTimerUI() {
-    const m = String(Math.floor(state.timer.seconds / 60)).padStart(2, "0");
-    const s = String(state.timer.seconds % 60).padStart(2, "0");
-    document.getElementById("timerDisplay").textContent = `${m}:${s}`;
+    document.getElementById("timerDisplay").textContent = Core.formatSeconds(state.timer.seconds);
     document.getElementById("timerToggleBtn").textContent = state.timer.running ? "Pause" : "Start";
   }
 
   function advance() {
-    const list = getFilteredQuestions();
+    const list = getActiveQuestions();
     if (state.index >= list.length - 1) {
       state.finished = true;
     } else {
@@ -391,11 +305,14 @@
 
   function init(chData) {
     state.ch = chData;
-    applyTheme(state.progress.theme || "light");
+    Core.applyTheme(state.progress, state.progress.theme || "light");
+    Core.registerServiceWorker();
+
+    rebuildSnapshot();
     renderQuestions();
 
     document.getElementById("themeToggleBtn").addEventListener("click", () => {
-      applyTheme(state.progress.theme === "dark" ? "light" : "dark");
+      Core.applyTheme(state.progress, state.progress.theme === "dark" ? "light" : "dark");
     });
 
     document.getElementById("timerToggleBtn").addEventListener("click", () => {
@@ -419,17 +336,15 @@
       updateTimerUI();
     });
 
-    document.getElementById("statusFilter").addEventListener("change", () => {
+    const onFilterChange = () => {
       state.index = 0;
       state.finished = false;
+      rebuildSnapshot();
       renderQuestions();
-    });
+    };
 
-    document.getElementById("searchInput").addEventListener("input", () => {
-      state.index = 0;
-      state.finished = false;
-      renderQuestions();
-    });
+    document.getElementById("statusFilter").addEventListener("change", onFilterChange);
+    document.getElementById("searchInput").addEventListener("input", onFilterChange);
 
     document.getElementById("listModeChk").addEventListener("change", (e) => {
       state.listMode = e.target.checked;
@@ -454,11 +369,14 @@
         delete state.progress.secBNotes[k];
         delete state.progress.secBScores[k];
         delete state.progress.secBRubric[k];
+        delete state.progress.secBManual[k];
       }
       state.revealed = {};
+      state.keywordChecked = {};
       state.index = 0;
       state.finished = false;
-      saveProgress();
+      Core.saveProgress(state.progress);
+      rebuildSnapshot();
       renderQuestions();
     });
 
@@ -485,10 +403,32 @@
         renderQuestions();
         return;
       }
+      const kwBtn = e.target.closest(".toggle-kw-btn");
+      if (kwBtn) {
+        const k = kwBtn.dataset.k;
+        state.keywordChecked[k] = !state.keywordChecked[k];
+        renderQuestions();
+        return;
+      }
+      const syncBtn = e.target.closest(".sync-rubric-btn");
+      if (syncBtn) {
+        const k = syncBtn.dataset.k;
+        const q = state.ch.sectionB.find((item) => secBKey(item.number) === k);
+        if (q) {
+          const checks = state.progress.secBRubric[k] || [];
+          state.progress.secBScores[k] = computeRubricTotal(q, checks);
+          delete state.progress.secBManual[k];
+          Core.saveProgress(state.progress);
+          renderQuestions();
+        }
+        return;
+      }
       const gradeBtn = e.target.closest(".grade-pill");
       if (gradeBtn) {
-        state.progress.secBScores[gradeBtn.dataset.k] = Number(gradeBtn.dataset.score);
-        saveProgress();
+        const k = gradeBtn.dataset.k;
+        state.progress.secBScores[k] = Number(gradeBtn.dataset.score);
+        state.progress.secBManual[k] = true;
+        Core.saveProgress(state.progress);
         renderQuestions();
         return;
       }
@@ -496,7 +436,7 @@
       if (flagBtn) {
         const k = flagBtn.dataset.k;
         state.progress.secBFlags[k] = !state.progress.secBFlags[k];
-        saveProgress();
+        Core.saveProgress(state.progress);
         renderQuestions();
       }
     });
@@ -511,13 +451,9 @@
       const checks = state.progress.secBRubric[k] ? state.progress.secBRubric[k].slice() : [];
       checks[idx] = cb.checked;
       state.progress.secBRubric[k] = checks;
-
-      let total = 0;
-      (q.rubric || []).forEach((part, i) => {
-        if (checks[i]) total += Number(part.marks || 0);
-      });
-      state.progress.secBScores[k] = Math.min(q.marks, Math.round(total));
-      saveProgress();
+      delete state.progress.secBManual[k];
+      state.progress.secBScores[k] = computeRubricTotal(q, checks);
+      Core.saveProgress(state.progress);
       renderQuestions();
     });
 
@@ -526,10 +462,12 @@
       if (ta) {
         const k = ta.dataset.k;
         state.progress.secBNotes[k] = ta.value;
-        saveProgress();
+        Core.saveProgress(state.progress);
         const words = ta.value.trim() ? ta.value.trim().split(/\s+/).length : 0;
         const metaEl = host.querySelector(`.scratchpad-meta[data-meta="${k}"]`);
-        if (metaEl) metaEl.textContent = `${words} word${words === 1 ? "" : "s"} drafted`;
+        if (metaEl) {
+          metaEl.textContent = `${words} word${words === 1 ? "" : "s"} drafted · target ~${metaEl.dataset.min}–${metaEl.dataset.max} words`;
+        }
       }
     });
 
@@ -538,20 +476,13 @@
         document.getElementById("statusFilter").value = "weak";
         state.index = 0;
         state.finished = false;
+        rebuildSnapshot();
         renderQuestions();
       }
     });
   }
 
-  const chAttr = document.body.dataset.chapter;
   if (window.IML302_SECTION_B) {
     init(window.IML302_SECTION_B);
-  } else if (chAttr) {
-    fetch(`data/section-b-${chAttr}.json`)
-      .then((r) => r.json())
-      .then(init)
-      .catch((err) => {
-        document.getElementById("secBList").innerHTML = `<div class="empty-state">Failed to load Section B data: ${escapeHtml(err.message)}</div>`;
-      });
   }
 })();

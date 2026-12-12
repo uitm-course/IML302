@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IML302 Key-Term Flashcards (Chapters 1–8)</title>
+  <meta name="description" content="Interactive flashcards for UiTM IML302 key terms across Chapters 1 to 8." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <script>
+    (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="quiz-page">
+    <header class="quiz-topbar">
+      <div class="topbar-left">
+        <a class="btn btn-sm btn-secondary" href="index.html">← All Chapters</a>
+        <a class="btn btn-sm btn-ghost" href="notes.html">Study Notes</a>
+        <a class="btn btn-sm btn-ghost" href="study-bank.html">Exam Bank</a>
+      </div>
+      <div class="topbar-right">
+        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
+      </div>
+    </header>
+
+    <section class="chapter-hero">
+      <div class="hero-top">
+        <div>
+          <div class="hero-pills">
+            <span class="pill pill-primary">Flashcards</span>
+            <span class="pill pill-neutral">Chapters 1–8</span>
+            <span id="fcTotalPill" class="pill pill-accent">52 Cards</span>
+          </div>
+          <h2>Key Terminology &amp; Definitions</h2>
+        </div>
+      </div>
+
+      <div class="scoreboard quiz-scoreboard">
+        <div class="stat-box">
+          <span class="stat-label">Known</span>
+          <strong id="fcKnown" class="stat-value">0 / 52</strong>
+          <span class="stat-sub">Marked got it</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Still Learning</span>
+          <strong id="fcReview" class="stat-value">0</strong>
+          <span class="stat-sub">Needs another pass</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Unseen</span>
+          <strong id="fcUnseen" class="stat-value">52</strong>
+          <span class="stat-sub">Not yet rated</span>
+        </div>
+        <div class="stat-box">
+          <span class="stat-label">Mastery</span>
+          <strong id="fcPct" class="stat-value">0%</strong>
+          <span class="stat-sub">Of deck</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="toolbar">
+      <div class="toolbar-group">
+        <select id="fcChapterFilter" class="input input-sm" aria-label="Filter by chapter">
+          <option value="all">All Chapters</option>
+        </select>
+        <select id="fcDiffFilter" class="input input-sm" aria-label="Filter by difficulty">
+          <option value="all">All Difficulties</option>
+          <option value="Easy">Easy</option>
+          <option value="Medium">Medium</option>
+          <option value="Hard">Hard</option>
+        </select>
+        <select id="fcStatusFilter" class="input input-sm" aria-label="Filter by status">
+          <option value="all">All Status</option>
+          <option value="unseen">Unseen</option>
+          <option value="review">Still Learning</option>
+          <option value="known">Known</option>
+        </select>
+        <input id="fcSearch" class="input input-sm" type="search" placeholder="Search terms..." aria-label="Search flashcards" />
+      </div>
+
+      <div class="toolbar-group">
+        <label class="toggle-chip">
+          <input id="fcSwapChk" type="checkbox" />
+          <span>Definition First</span>
+        </label>
+        <button id="fcShuffleBtn" class="btn btn-sm btn-secondary" type="button">⇄ Shuffle</button>
+        <button id="fcResetBtn" class="btn btn-sm btn-ghost" type="button">Reset Deck</button>
+      </div>
+    </div>
+
+    <div id="fcNav" class="focus-nav">
+      <div class="focus-nav-row">
+        <button id="fcPrevBtn" class="btn btn-sm btn-secondary" type="button">← Previous</button>
+        <span id="fcCounter" class="focus-counter">Card 1 of 52</span>
+        <button id="fcNextBtn" class="btn btn-sm btn-primary" type="button">Next →</button>
+      </div>
+      <div class="progress-track quiz-progress-track">
+        <div id="fcProgressBar" class="progress-fill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div id="fcStage" class="flashcard-stage"></div>
+  </div>
+
+  <script src="core.js"></script>
+  <script src="data/flashcards.js"></script>
+  <script src="flashcards.js"></script>
+</body>
+</html>

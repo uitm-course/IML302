@@ -4,6 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>IML302 Chapter 7 Section B Structured — Seven Layers of Reference and Social Media Analytics</title>
+  <meta name="description" content="Interactive IML302 exam practice bank: MCQs with explanations, Section B rubric self-grading, timed exam simulation, flashcards, and study notes." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <script>
+    (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-chapter="7">
@@ -16,6 +23,7 @@
       </div>
       <div class="topbar-right">
         <a class="btn btn-sm btn-secondary" href="chapter-7.html">Ch 7 MCQ Quiz</a>
+        <a class="btn btn-sm btn-ghost" href="notes.html#ch-7">Study Notes</a>
         <a class="btn btn-sm btn-ghost" href="study-bank.html">Mock Mixer</a>
         <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
       </div>
@@ -48,12 +56,12 @@
           <span id="statGraded" class="stat-sub">0 / 14 graded</span>
         </div>
         <div class="stat-box">
-          <span class="stat-label">Mastered (≥7/10)</span>
+          <span class="stat-label">Mastered (≥70%)</span>
           <strong id="statMastered" class="stat-value">0 / 14</strong>
           <span class="stat-sub">Target threshold</span>
         </div>
         <div class="stat-box">
-          <span class="stat-label">Needs Review (&lt;7)</span>
+          <span class="stat-label">Needs Review (&lt;70%)</span>
           <strong id="statWeak" class="stat-value">0</strong>
           <span class="stat-sub">Re-practice list</span>
         </div>
@@ -70,8 +78,8 @@
         <select id="statusFilter" class="input input-sm" aria-label="Filter Section B">
           <option value="all">All Questions (14)</option>
           <option value="ungraded">Ungraded Only</option>
-          <option value="weak">Needs Review (&lt;7/10)</option>
-          <option value="mastered">Mastered (≥7/10)</option>
+          <option value="weak">Needs Review (&lt;70%)</option>
+          <option value="mastered">Mastered (≥70%)</option>
           <option value="flagged">Flagged Only</option>
         </select>
         <input id="searchInput" class="input input-sm" type="search" placeholder="Search Chapter 7 Section B..." aria-label="Search Structured Questions" />
@@ -103,6 +111,7 @@
     <div id="secBCompleteCard" class="quiz-complete hidden"></div>
   </div>
 
+  <script src="core.js"></script>
   <script src="data/section-b-7.js"></script>
   <script src="section-b.js"></script>
 </body>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IML302 Study Notes (Chapters 1–8)</title>
+  <meta name="description" content="Complete IML302 study notes across Chapters 1 to 8 with chapter search and direct links to quizzes." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <script>
+    (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="quiz-page">
+    <header class="quiz-topbar">
+      <div class="topbar-left">
+        <a class="btn btn-sm btn-secondary" href="index.html">← All Chapters</a>
+        <a class="btn btn-sm btn-ghost" href="flashcards.html">Flashcards</a>
+        <a class="btn btn-sm btn-ghost" href="study-bank.html">Exam Bank</a>
+      </div>
+      <div class="topbar-right">
+        <input id="notesSearch" class="input input-sm" type="search" placeholder="Search all study notes..." aria-label="Search study notes" />
+        <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
+      </div>
+    </header>
+
+    <div class="notes-layout">
+      <aside class="notes-sidebar" aria-label="Study Notes Chapters">
+        <div class="section-label">Study Notes (Ch 1–8)</div>
+        <nav id="notesNav" class="chapter-nav"></nav>
+      </aside>
+
+      <article id="notesArticle" class="notes-article"></article>
+    </div>
+  </div>
+
+  <script src="core.js"></script>
+  <script src="data/notes.js"></script>
+  <script src="notes.js"></script>
+</body>
+</html>

@@ -1326,15 +1326,318 @@ code {
 }
 
 @media print {
-  .sidebar, .mobile-bar, .toolbar, .focus-nav, .timer-box, .view-tabs, .q-actions, .scratchpad, .grade-pills, .mixer-panel {
+  .sidebar, .mobile-bar, .toolbar, .focus-nav, .timer-box, .view-tabs, .q-actions, .scratchpad, .grade-pills, .mixer-panel, .quiz-topbar, .keyword-check-panel, .quiz-card-footer {
     display: none !important;
   }
-  .main-content {
+  .main-content, .quiz-page, .notes-layout {
     max-width: none;
     padding: 0;
   }
-  .q-card, .chapter-hero {
+  .q-card, .chapter-hero, .notes-article {
     box-shadow: none;
     break-inside: avoid;
+  }
+}
+
+/* Accessibility: visible keyboard focus */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 2px;
+}
+
+.opt-btn:disabled {
+  cursor: default;
+}
+
+.opt-btn:disabled:hover {
+  border-color: var(--border);
+}
+
+.opt-btn.correct:disabled:hover {
+  border-color: var(--success);
+}
+
+.opt-btn.wrong:disabled:hover {
+  border-color: var(--danger);
+}
+
+.timer-box.timer-warn {
+  border-color: var(--danger);
+  background: var(--danger-soft);
+}
+
+.timer-box.timer-warn .timer-display {
+  color: var(--danger);
+}
+
+.session-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: var(--primary-soft);
+  border: 1px solid var(--primary);
+  color: var(--text);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  margin-bottom: 14px;
+  font-size: 0.86rem;
+}
+
+.session-banner strong {
+  color: var(--primary);
+}
+
+.mode-switch-4 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.hub-actions-bar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.hub-insights {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.weak-topic-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.weak-topic-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 11px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  font-size: 0.84rem;
+}
+
+.rubric-sync-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.keyword-check-panel {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 9px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  font-size: 0.82rem;
+}
+
+.kw-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.kw-chip {
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 600;
+}
+
+.kw-chip.hit {
+  background: var(--success-soft);
+  color: var(--success);
+  border: 1px solid var(--success);
+}
+
+.kw-chip.miss {
+  background: var(--warning-soft);
+  color: var(--warning);
+  border: 1px solid var(--warning);
+}
+
+.sim-history-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.sim-history-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding: 9px 12px;
+  background: var(--surface-alt);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  font-size: 0.84rem;
+}
+
+/* Markdown Tables & Blockquotes (for Study Notes & Rich Answers) */
+.md-table-wrap {
+  overflow-x: auto;
+  margin: 12px 0;
+}
+
+.md-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.md-table th,
+.md-table td {
+  border: 1px solid var(--border);
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.md-table th {
+  background: var(--surface-alt);
+  font-weight: 700;
+}
+
+blockquote {
+  margin: 10px 0;
+  padding: 8px 14px;
+  border-left: 4px solid var(--primary);
+  background: var(--primary-soft);
+  border-radius: 0 8px 8px 0;
+}
+
+blockquote p {
+  margin: 4px 0;
+}
+
+/* Flashcards */
+.flashcard-stage {
+  perspective: 1200px;
+  margin-bottom: 14px;
+}
+
+.flashcard-card {
+  width: 100%;
+  min-height: 270px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 28px 26px;
+  box-shadow: var(--shadow);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+  text-align: left;
+  color: var(--text);
+}
+
+.flashcard-card:hover {
+  border-color: var(--primary);
+}
+
+.flashcard-card.is-flipped {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+}
+
+.flashcard-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.flashcard-body {
+  font-size: 1.24rem;
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: center;
+  margin: 24px auto;
+  max-width: 680px;
+}
+
+.flashcard-card.is-flipped .flashcard-body {
+  font-size: 1.06rem;
+  font-weight: 500;
+}
+
+.flashcard-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Study Notes Reader */
+.notes-layout {
+  display: grid;
+  grid-template-columns: 270px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.notes-sidebar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 12px;
+  position: sticky;
+  top: 16px;
+  box-shadow: var(--shadow);
+}
+
+.notes-article {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 26px;
+  box-shadow: var(--shadow);
+}
+
+.notes-article h2 {
+  margin-top: 22px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--border);
+}
+
+.notes-article h3 {
+  margin-top: 16px;
+  color: var(--primary);
+}
+
+@media (max-width: 960px) {
+  .hub-insights,
+  .notes-layout {
+    grid-template-columns: 1fr;
+  }
+  .notes-sidebar {
+    position: static;
   }
 }

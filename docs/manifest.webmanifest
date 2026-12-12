@@ -1,0 +1,18 @@
+{
+  "name": "IML302 Exam Practice Hub",
+  "short_name": "IML302 Prep",
+  "description": "Interactive MCQ quizzes, Section B structured rubric practice, timed exam simulation, flashcards, and study notes for UiTM IML302.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fb",
+  "theme_color": "#1d4ed8",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

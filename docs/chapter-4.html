@@ -4,6 +4,13 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>IML302 Chapter 4 MCQ Quiz — Ready Reference Sources: Handbooks, Manuals & Directories</title>
+  <meta name="description" content="Interactive IML302 exam practice bank: MCQs with explanations, Section B rubric self-grading, timed exam simulation, flashcards, and study notes." />
+  <meta name="theme-color" content="#1d4ed8" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <script>
+    (function(){try{var r=localStorage.getItem("iml302_exam_bank_v1"),t=r&&JSON.parse(r).theme;if(!t&&window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches)t="dark";document.documentElement.setAttribute("data-theme",t==="dark"?"dark":"light");}catch(_){}})();
+  </script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body data-chapter="4">
@@ -16,6 +23,7 @@
       </div>
       <div class="topbar-right">
         <a class="btn btn-sm btn-secondary" href="section-b-4.html">Ch 4 Section B</a>
+        <a class="btn btn-sm btn-ghost" href="notes.html#ch-4">Study Notes</a>
         <a class="btn btn-sm btn-ghost" href="study-bank.html">Mock Mixer</a>
         <button id="themeToggleBtn" class="btn btn-sm btn-ghost" type="button">◐ Theme</button>
       </div>
@@ -65,6 +73,8 @@
       </div>
     </section>
 
+    <div id="drillBanner" class="session-banner hidden"></div>
+
     <div class="toolbar">
       <div class="toolbar-group">
         <select id="topicFilter" class="input input-sm" aria-label="Filter by topic">
@@ -105,6 +115,7 @@
     <div id="quizCompleteCard" class="quiz-complete hidden"></div>
   </div>
 
+  <script src="core.js"></script>
   <script src="data/chapter-4.js"></script>
   <script src="quiz.js"></script>
 </body>
