@@ -140,6 +140,7 @@ def parse_section_b_questions(sec_b_text: str) -> list[dict]:
         title_clean = re.sub(r"\s*\(\d+\s*Marks?\)\s*$", "", raw_title, flags=re.I)
         marks_match = re.search(r"\((\d+)\s*Marks?\)", raw_title, flags=re.I)
         marks = int(marks_match.group(1)) if marks_match else 10
+        body = re.sub(r"\n?---+\s*$", "", body).strip()
         questions.append(
             {
                 "number": num,
@@ -157,7 +158,7 @@ def parse_section_b_answers(ans_b_text: str) -> dict[int, str]:
     answers: dict[int, str] = {}
     for idx in range(1, len(parts), 2):
         num = int(parts[idx])
-        body = parts[idx + 1].strip()
+        body = re.sub(r"\n?---+\s*$", "", parts[idx + 1]).strip()
         answers[num] = body
     return answers
 

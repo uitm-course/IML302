@@ -67,13 +67,14 @@
   }
 
   function formatLatexInline(expr) {
-    let s = expr.trim();
+    let s = escapeHtml(expr.trim());
     s = s.replace(/\\text\{([^}]*)\}/g, "$1");
+    s = s.replace(/\\mathbf\{([^}]*)\}/g, "<strong>$1</strong>");
     s = s.replace(/\\times/g, "×");
     s = s.replace(/\\%/g, "%");
     // Render \frac{num}{den}
     s = s.replace(/\\frac\{([^}]*)\}\{([^}]*)\}/g, (_, num, den) => {
-      return `<span class="frac"><span class="num">${escapeHtml(num)}</span><span class="den">${escapeHtml(den)}</span></span>`;
+      return `<span class="frac"><span class="num">${num}</span><span class="den">${den}</span></span>`;
     });
     return s;
   }
@@ -83,7 +84,14 @@
     const tokens = [];
     let withTokens = String(raw).replace(/\$\$([\s\S]+?)\$\$|\$([^$\n]+?)\$/g, (m, d, i) => {
       const inner = d || i;
-      if (inner.includes("\\frac") || inner.includes("\\text") || inner.includes("\\times") || inner.includes("\\%") || /\d+\/\d+/.test(inner)) {
+      if (
+        inner.includes("\\frac") ||
+        inner.includes("\\text") ||
+        inner.includes("\\mathbf") ||
+        inner.includes("\\times") ||
+        inner.includes("\\%") ||
+        /\d+\/\d+/.test(inner)
+      ) {
         const idx = tokens.length;
         tokens.push(formatLatexInline(inner));
         return `@@TOK_${idx}@@`;
@@ -98,8 +106,8 @@
     });
 
     let html = escapeHtml(withTokens);
-    html = html.replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
-    html = html.replace(/\*([^*]+)\*/g, "<em>$1</em>");
+    html = html.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>");
+    html = html.replace(/\*([^*\n]+?)\*/g, "<em>$1</em>");
     html = html.replace(/@@TOK_(\d+)@@/g, (_, idx) => tokens[Number(idx)] || "");
     return html;
   }
@@ -111,7 +119,7 @@
 
     for (const rawLine of lines) {
       const trimmed = rawLine.trim();
-      if (!trimmed) {
+      if (!trimmed || /^---+$/.test(trimmed)) {
         if (inList) {
           out.push("</ul>");
           inList = false;
